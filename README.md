@@ -148,7 +148,7 @@ Lemma 10.5 uses a finite-crossing criterion for the topology of complementary bo
 ## Checking the proofs
 
 - The library proofs contain no `sorry`. The [axiom audit](checks/AxiomGate.lean) checks the numbered results and auxiliary declarations for dependence on axioms outside `propext`, `Classical.choice` and `Quot.sound`.
-- [CI](.github/workflows/build.yml) builds the library and runs the audit. To run the audit after building, use `lake env lean checks/AxiomGate.lean`.
+- [CI](.github/workflows/build.yml) requires zero project warnings and runs the audit. Dependency warnings remain visible in the build log. To run the audit after building, use `lake env lean checks/AxiomGate.lean`.
 - The [comparator](.github/workflows/comparator.yml) checks that the challenge and solution statements agree, including their definitions. It replays the proofs with Lean and the independent nanoda kernel.
 - The challenges import the statement modules for [the introduction](HarmonicBallsAudit/Introduction) and [Facts 2.1 and 2.2](HarmonicBallsAudit/Section2). Only the challenge files use placeholders.
 
