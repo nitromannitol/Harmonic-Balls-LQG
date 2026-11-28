@@ -50,7 +50,7 @@ The names below are relative to the `HarmonicBalls` namespace. Each link opens t
 | 1.1 | [`firstPass_1_1_derivedInputs43`](HarmonicBalls/FirstPass/Phase2/DerivedInputs43.lean) | Existence and uniqueness of the growing family at every centre. |
 | 1.2 | [`firstPass_1_2_forallXi_derived`](HarmonicBalls/FirstPass/Phase2/WeylExponentOfDG20.lean) | For almost every mass the ball at zero is neither Lipschitz nor a metric ball. Complementary boundaries are Jordan curves. |
 | 1.3 | [`Closure.closure_1_3_derivedInputs43`](HarmonicBalls/FirstPass/Phase2/DerivedInputs43.lean) | Containment of a closed ball in an open set is determined by the field there. |
-| 2.1 | [`lqgMeasureFact_holds`](HarmonicBalls/Proofs/GFF/Section2Facts.lean) | Existence and locality of the nonatomic area measure, dyadic Weyl scaling and affine covariance. |
+| 2.1 | [`lqgMeasureFact_holds`](HarmonicBalls/Proofs/GFF/Section2Facts.lean) | Existence and locality of the nonatomic area measure, Weyl scaling along all radii and affine covariance. |
 | 2.2 | [`lqgMetricFact_holds`](HarmonicBalls/Proofs/GFF/Section2Facts.lean) | Metric existence, uniqueness up to scale, the four field axioms and the Weyl exponent. |
 | 2.3 | [`Closure.closure_2_3`](HarmonicBalls/FirstPass/Closure.lean) | The Green function of a disk, its Laplacian, boundary values and regularity. |
 | 2.4 | [`liouvilleVolumeGrowthStmt_of_ballMass_derivedInputs44`](HarmonicBalls/FirstPass/Phase2/DerivedInputs44.lean) | Uniform power bounds on the quantum mass of small disks and annuli. |
@@ -140,7 +140,7 @@ Lemma 10.5 uses a finite-crossing criterion for the topology of complementary bo
 
 ## Scope
 
-- Fact 2.1 includes convergence of area through all positive radii. Weyl scaling uses dyadic radii, and coordinate covariance covers all invertible complex affine maps.
+- In Fact 2.1, adding any continuous function $f$ to the field multiplies area by $e^{γ f}$ along all radii. Coordinate covariance holds along dyadic radii for all invertible complex affine maps.
 - Fact 2.2 identifies the Weyl exponent with $γ/d_γ$ for the Liouville first-passage percolation parameter $d_γ$. Its Hausdorff dimension interpretation and the bound $d_γ>2$ are outside the formalization. [Precise statements](ASSUMPTIONS.md)
 - Proposition 2.6 uses closed axis-parallel squares. Its heat kernel is a density with respect to quantum area and is continuous at positive times.
 - Positive inner probability means that an event contains a measurable subset of positive probability. [Paper correspondence](CORRESPONDENCE.md)
