@@ -18,3 +18,7 @@ The formal statement leaves open the identification of this parameter with the a
 Hausdorff dimension of the metric plane and the inequality $d_γ>2$.
 
 The [statement module](HarmonicBalls/FirstPass/Cited/Section2Facts.lean) gives the precise quantifiers.
+
+For Proposition 2.6 the [unit-square proof](HarmonicBalls/Proofs/Potential/ReflectedLBMHeatKernelProved.lean)
+constructs the eigenfunction kernel and proves positivity improvement directly. This replaces the
+general semigroup criterion of Keller–Lenz–Vogt–Wojciechowski as a hypothesis.

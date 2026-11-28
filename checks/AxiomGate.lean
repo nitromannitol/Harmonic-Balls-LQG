@@ -608,11 +608,8 @@ import HarmonicBalls.Steps.Sec2.VolumeGrowth
 #print axioms HarmonicBalls.isLBMHeatKernel_symm
 #print axioms HarmonicBalls.isIrreducibleSemigroup_heatKernelL2Semigroup
 #print axioms HarmonicBalls.isLBMHeatKernel_symm_of_volume_bounds
-#print axioms HarmonicBalls.reflectedLBMHeatKernelStmt_of_kigami_of_klvw
 #print axioms HarmonicBalls.reflectedLBMHeatKernelStmt_of_instances
 #print axioms HarmonicBalls.kigamiLQGInstanceStmt_of_cited
-#print axioms HarmonicBalls.klvwHeatKernelInstanceStmt_of_cited
-#print axioms HarmonicBalls.klvwPositivityImprovingCited
 #print axioms HarmonicBalls.exists_abs_neumannKernel_sub_one_le
 #print axioms HarmonicBalls.ae_tendsto_atTop_of_isUnitSquarePCAF
 #print axioms HarmonicBalls.exists_abs_centeredGreenKernel_le

@@ -4,24 +4,15 @@ import HarmonicBalls.Proofs.Potential.ReflectedLQGRevuzMeasure
 import HarmonicBalls.Proofs.Potential.LQGClockStrictEveryStart
 
 /-!
-# Proposition 2.6 from the cited theorems, symmetry and irreducibility of the time change
+# Positivity of the reflected Liouville heat kernel
 
-Proposition 2.6 (prop:lbm-continuity) was reduced to the cited theorem of Kigami
-(`kigamiHeatKernelContinuityCited`, [Kig19, Theorem 13.1]) and positivity of the unit-square
-kernel `p'` for every additive functional with the right Revuz measure
-(`reflectedLBMHeatKernel_of_kigami_of_positivity`). This module
+The clock on a square is a rescaled additive functional of reflected Brownian motion on the unit
+square. The theorem `reflectedLBMHeatKernel_of_identification_of_clockPositivity` transfers
+positivity from its unit-square kernel. The theorem `reflectedLBMHeatKernel_of_kigami_of_klvw`
+uses the unit-square continuity and positivity-improvement properties, symmetry of the kernel,
+and irreducibility of the transition semigroup.
 
-* requires positivity only for the clock `A` of the square, the additive functional of reflected
-  Brownian motion in `K₀` with `F x b s = μ_h(K) A(s / L², Ψ b)` from every start
-  (`reflectedLBMHeatKernel_of_identification_of_clockPositivity`);
-* proves that positivity from the cited Keller–Lenz–Vogt–Wojciechowski Theorem A.2
-  (`klvwPositivityImprovingCited`) and two properties of the transition semigroup of the time
-  change on `L²(ν)` that enter as explicit hypotheses: the symmetry of the kernel `p'` (`hsymm`,
-  the `ν`-symmetry of the time change, Fukushima–Oshima–Takeda (2011), Section 6.2) and the
-  irreducibility of its transition semigroup `heatKernelL2Semigroup ν p'` (`hirr`, [KLVW]
-  Definition A.1) (`reflectedLBMHeatKernel_of_kigami_of_klvw`).
-
-The other inputs are proved: the clock identification (`ae_exists_isUnitSquarePCAF_revuz_eq`), the
+The proof uses the clock identification (`ae_exists_isUnitSquarePCAF_revuz_eq`), the
 Chapman–Kolmogorov identity (`IsLBMHeatKernel.chapmanKolmogorov`), the positivity of the clock at
 positive times from almost every start (`ae_ae_forall_pos_unitSquareClock`, with the strictly
 increasing planar clock of Proposition 2.5, `exists_ae_forall_isLQGClock_isTimeChangeClock`), the

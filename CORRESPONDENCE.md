@@ -9,4 +9,7 @@ Facts 2.1 and 2.2 have the scopes described in [ASSUMPTIONS.md](ASSUMPTIONS.md).
 For Proposition 9.2 the formalization proves [C51]. For Lemma 10.5 it proves [C48].
 The corrected Lemmas 11.12 and 11.13 cover logarithmic insertions.
 The continuity and positivity in Proposition 2.6 are for reflected Liouville Brownian motion
-on closed axis-parallel squares. See the [corrections](CORRECTIONS.md).
+on closed axis-parallel squares. The [spectral proof](HarmonicBalls/Proofs/Potential/ReflectedLBMHeatKernelProved.lean)
+gives positivity improvement for this time change. It replaces the general citation of
+Keller–Lenz–Vogt–Wojciechowski, Theorem A.2, and the two lemmas that specialized it.
+See the [corrections](CORRECTIONS.md).

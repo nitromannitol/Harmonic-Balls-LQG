@@ -22,9 +22,8 @@ with respect to `ν` that is jointly continuous on `(0, ∞) × K₀ × K₀`. T
   `g`, in `L²(ν)` by dominated convergence, and for every `f ∈ L²(ν)` by density of the bounded
   continuous functions and contraction;
 * hence `IsSymmetricMarkovSemigroup ν (heatKernelL2Semigroup ν p)`
-  (`isSymmetricMarkovSemigroup_heatKernelL2Semigroup`), the hypothesis of the cited
-  Keller–Lenz–Vogt–Wojciechowski Theorem A.2 (`klvwPositivityImprovingCited`);
-* and, by that theorem, an irreducible semigroup has a strictly positive kernel
+  (`isSymmetricMarkovSemigroup_heatKernelL2Semigroup`);
+* strict positivity of the kernel from positivity improvement of the transition semigroup
   (`pos_of_isIrreducibleSemigroup`): `p(t, x, y) = ∫ p(t/3, x, z) (T_{t/3} p(t/3, ·, y))(z) dν(z)`
   by the Chapman–Kolmogorov identity, and `T_{t/3}` is positivity improving.
 -/
@@ -454,9 +453,8 @@ Brownian motion in `K₀` whose Revuz measure `ν` is a probability measure carr
 charges every relative ball, has no atoms and satisfies `ν(B̄(y, r)) ≤ C r^β`, and a symmetric heat
 kernel `p` of the time change with respect to `ν`, jointly continuous on `(0, ∞) × K₀ × K₀`, whose
 clock is positive at positive times from `ν`-almost every start, irreducibility of the transition
-semigroup on `L²(ν)` makes it positivity improving at every `t > 0`. It follows from the cited
-statement (`klvwHeatKernelInstanceStmt_of_cited`), and is the only consequence of it that the proof
-of Proposition 2.6 uses. -/
+semigroup on `L²(ν)` makes it positivity improving at every `t > 0`. The eigenfunction kernel gives this property in
+`klvwHeatKernelInstanceStmt`. -/
 def KLVWHeatKernelInstanceStmt : Prop :=
   ∀ (A : ℝ≥0 → ContinuousPath ℂ → ℝ≥0) (ν : Measure ℂ) [IsFiniteMeasure ν] (p : ℝ → ℂ → ℂ → ℝ),
     IsUnitSquarePCAF A → unitSquareRevuzMeasure A = ν → IsProbabilityMeasure ν →
@@ -473,13 +471,6 @@ def KLVWHeatKernelInstanceStmt : Prop :=
     (∀ᵐ x ∂ν, ∀ᵐ b ∂reflectedPlanarBrownianMotion 0 1 x, ∀ u : ℝ≥0, 0 < u → 0 < A u b) →
     IsIrreducibleSemigroup ν (heatKernelL2Semigroup ν p) →
     ∀ t : ℝ≥0, 0 < t → IsPositivityImprovingAt ν (heatKernelL2Semigroup ν p) t
-
-/-- The instance of [KLVW] Theorem A.2 used for Proposition 2.6 follows from the cited statement. -/
-theorem klvwHeatKernelInstanceStmt_of_cited (hKLVW : klvwPositivityImprovingCited) :
-    KLVWHeatKernelInstanceStmt := by
-  intro A ν _ p hA _ _ _ hνK hsupp hatom hp hpc hsym hstart hI
-  exact (hKLVW ℂ ν (heatKernelL2Semigroup ν p)
-    (isSymmetricMarkovSemigroup_heatKernelL2Semigroup hA hνK hsupp hatom hp hpc hsym hstart)).1.1 hI
 
 section Positivity
 

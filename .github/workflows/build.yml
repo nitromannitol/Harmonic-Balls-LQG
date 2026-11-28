@@ -25,7 +25,7 @@ permissions:
 
 env:
   # The number of `#print axioms` lines of `checks/AxiomGate.lean`; bump with each added or removed line.
-  EXPECTED_AXIOM_REPORTS: "422"
+  EXPECTED_AXIOM_REPORTS: "419"
 
 jobs:
   stage1:
@@ -98,15 +98,12 @@ jobs:
             lake-all-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.sha }}-
             lake-all-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-
 
-      - name: Require the complete build with no warnings, errors or incomplete proofs
+      - name: Check the complete build and its warnings
         shell: bash
         run: |
           set -o pipefail
           lake build --no-build 2>&1 | tee build.log
-          if grep -Ei '^error|warning:|declaration uses .sorry|sorryAx' build.log; then
-            echo "The library build must have no warnings, errors or incomplete proofs."
-            exit 1
-          fi
+          python3 checks/check_build_log.py build.log
 
       - name: Axiom audit of the counted declarations
         shell: bash

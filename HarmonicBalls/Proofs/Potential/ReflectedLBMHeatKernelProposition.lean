@@ -3,14 +3,10 @@ import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelIrreducible
 import HarmonicBalls.Proofs.Potential.ReflectedLQGHeatKernelPositivity
 
 /-!
-# Proposition 2.6 from the cited theorems of Kigami and of Keller–Lenz–Vogt–Wojciechowski
+# Symmetry and irreducibility in Proposition 2.6
 
-Proposition 2.6 (prop:lbm-continuity, paper/lqg_harmonic_ball-corrected.tex:560) holds
-(`reflectedLBMHeatKernelStmt_of_kigami_of_klvw`) given the cited statements
-`kigamiHeatKernelContinuityCited` (Kigami 2019, Theorem 13.1) and `klvwPositivityImprovingCited`
-(Keller–Lenz–Vogt–Wojciechowski 2015, Definition A.1 and Theorem A.2). The two hypotheses of
-`reflectedLBMHeatKernel_of_kigami_of_klvw` on the unit-square kernel `p'` of the clock of the
-square are discharged:
+The theorem `reflectedLBMHeatKernelStmt_of_instances` combines the continuity and positivity
+of the unit-square kernel. The following properties give the needed semigroup hypotheses:
 
 * **symmetry** `p'(t, x, y) = p'(t, y, x)` (`isLBMHeatKernel_symm`): from the occupation identity
   of the clock from every start, the symmetric Green kernel of the square, the resolvent identity
@@ -80,12 +76,5 @@ theorem reflectedLBMHeatKernelStmt_of_instances (hKig : KigamiLQGInstanceStmt.{u
   obtain ⟨-, hcarried, -⟩ := hω a L hL
   exact isIrreducibleSemigroup_heatKernelL2Semigroup hA hcarried (hpω a L hL) (haω a L hL) hp' hpc
     (hsω A p' hA hRev hFA hp' hpc)
-
-/-- **Proposition 2.6** (prop:lbm-continuity) from the cited theorems of Kigami (2019,
-Theorem 13.1) and of Keller–Lenz–Vogt–Wojciechowski (2015, Theorem A.2). -/
-theorem reflectedLBMHeatKernelStmt_of_kigami_of_klvw (hKig : kigamiHeatKernelContinuityCited)
-    (hKLVW : klvwPositivityImprovingCited) : ReflectedLBMHeatKernelStmt.{u} :=
-  reflectedLBMHeatKernelStmt_of_instances (kigamiLQGInstanceStmt_of_cited hKig)
-    (klvwHeatKernelInstanceStmt_of_cited hKLVW)
 
 end HarmonicBalls
