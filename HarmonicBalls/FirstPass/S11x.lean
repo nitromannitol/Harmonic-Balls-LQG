@@ -12,7 +12,7 @@ The derived theorem `lqgMetricExponentPositive_of_inputs` proves the frozen Prop
 (FirstPass/Frozen/S11j.lean:94) from two named inputs, both used as explicit hypotheses:
 * `WholePlaneGFFExistsFrozen` (FirstPass/S11r/Frozen.lean:31): a whole-plane GFF on some `Type` (truth TRUE);
 * `WholePlaneGFFAffineInvariance` (Proposed/LQG.lean:51): the normalized whole-plane GFF is invariant under
-  `h ↦ h(a · ) - h_a(0)` (PENDING TRUTH CHECK, kept as a hypothesis).
+  `h ↦ h(a · ) - h_a(0)` (a hypothesis here).
 
 Argument (Bou-Rabee-Gwynne
 arXiv:2208.11795v3, Section 2.1, (2.1)-(2.2), p. 8; Duplantier-Sheffield, Berestycki-Powell for the GFF):

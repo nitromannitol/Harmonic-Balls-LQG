@@ -19,7 +19,7 @@ proof of Proposition 3.17, pp. 43-44).
   `ConnectedSquareUnionDiamFiniteFrozen`, is `connectedSquareUnionDiamFiniteFrozen_of_unitTail_derived`
   (`hAx`, positivity of `ξ` and `hUniv`).
 
-The positivity of `ξ` is `isLQGMetric_xi_pos`. Substituting these two theorems in the forms binding
+The positivity of `ξ` is `lqgMetricExponentPositive_holds`. Substituting these two theorems in the forms binding
 `hDC hFin hAx` gives forms binding `hAx` and `hUniv` only.
 
 ## Main statements
@@ -42,7 +42,7 @@ universe u
 namespace HarmonicBalls
 
 /-- **Derived.** The small internal diameters of the clipped enlarged dyadic cells from the unit-square crossing tail
-alone: `dyadicCellDiamSmallFrozen_of_unitTail_derived` with the positivity of `ξ` supplied by `isLQGMetric_xi_pos`. -/
+alone: `dyadicCellDiamSmallFrozen_of_unitTail_derived` with the positivity of `ξ` supplied by `lqgMetricExponentPositive_holds`. -/
 theorem dyadicCellDiamSmallFrozen_of_unitTail_xiPos
     (hUniv : ∀ (γ ξ : ℝ) (𝔇 : ((ℂ → ℝ) → ℝ) → ℂ → ℂ → ℝ), 0 < γ → γ < 2 → IsLQGMetric γ ξ 𝔇 →
       ∃ δ : ℝ, δ < ξ * (lqgQ γ - 2) * Real.log 2 ∧ ∃ p : ℕ → ℝ≥0∞, ∑' n, 4 ^ n * p n ≠ ⊤ ∧
@@ -51,11 +51,11 @@ theorem dyadicCellDiamSmallFrozen_of_unitTail_xiPos
             P {ω | ¬ LatticeProb.LQG.HasShortHalfCrossings (𝔇 (hC ω)) 0 1 0 1
               (ENNReal.ofReal (Real.exp (δ * n)))} ≤ p n) :
     DyadicCellDiamSmallFrozen.{u} :=
-  dyadicCellDiamSmallFrozen_of_unitTail_derived isLQGMetric_xi_pos hUniv
+  dyadicCellDiamSmallFrozen_of_unitTail_derived lqgMetricExponentPositive_holds hUniv
 
 /-- **Derived.** The finite internal diameters of connected finite unions of closed rectangles from the field axioms
 and the unit-square crossing tail: `connectedSquareUnionDiamFiniteFrozen_of_unitTail_derived` with the positivity of
-`ξ` supplied by `isLQGMetric_xi_pos`. -/
+`ξ` supplied by `lqgMetricExponentPositive_holds`. -/
 theorem connectedSquareUnionDiamFiniteFrozen_of_unitTail_xiPos
     (hAx : LQGMetricFieldAxiomsUnivFrozen.{u})
     (hUniv : ∀ (γ ξ : ℝ) (𝔇 : ((ℂ → ℝ) → ℝ) → ℂ → ℂ → ℝ), 0 < γ → γ < 2 → IsLQGMetric γ ξ 𝔇 →
@@ -65,7 +65,7 @@ theorem connectedSquareUnionDiamFiniteFrozen_of_unitTail_xiPos
             P {ω | ¬ LatticeProb.LQG.HasShortHalfCrossings (𝔇 (hC ω)) 0 1 0 1
               (ENNReal.ofReal (Real.exp (δ * n)))} ≤ p n) :
     ConnectedSquareUnionDiamFiniteFrozen.{u} :=
-  connectedSquareUnionDiamFiniteFrozen_of_unitTail_derived hAx isLQGMetric_xi_pos hUniv
+  connectedSquareUnionDiamFiniteFrozen_of_unitTail_derived hAx lqgMetricExponentPositive_holds hUniv
 
 /-- **Derived.** Draft Lemma 11.17 (`PinchThirdEventPositiveStmt`, every real `ξ`) from the field axioms and the
 unit-square crossing tail: `pinchThirdEventPositiveStmt_derivedInputsMetric` with `hDC` and `hFin` supplied by

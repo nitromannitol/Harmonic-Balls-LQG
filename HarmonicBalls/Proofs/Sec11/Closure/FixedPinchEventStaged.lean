@@ -11,7 +11,7 @@ Assembly of `fixed_raw_positive_null_of_staged_volume_growth_outside`
 `PinchEventPositiveProbabilityStmt` (`Draft/Section11.lean:246`) through the existing
 `exists_pinchEvent_typeZero_fixed_of_raw_gff` (`ClosureMeasureMeasurable.lean`).
 
-The hypotheses kept explicit are the staged inputs `hDG hCC hE` (`Proposed/LQG.lean`, source-checked) and the
+The hypotheses kept explicit are the staged inputs `hDG hCC hE` (`Proposed/LQG.lean`) and the
 square-tail family `hdata` (the `SquareDyadicTailInput` producer, not yet discharged). The carrier is
 `Ω : Type`; the statement for `Ω : Type*` of `PinchEventPositiveProbabilityStmt` awaits the transfer lemma. Nothing is claimed beyond this conditional statement.
 -/

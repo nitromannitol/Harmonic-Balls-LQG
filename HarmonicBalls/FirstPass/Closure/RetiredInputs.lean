@@ -6,7 +6,7 @@ import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived2
 import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
 
 /-!
-# Closure theorems with the two retired inputs supplied
+# Closure theorems from the circle-average limit and whole-plane field existence
 
 Two inputs bound by closure theorems of `FirstPass/Closure/` are theorems:
 

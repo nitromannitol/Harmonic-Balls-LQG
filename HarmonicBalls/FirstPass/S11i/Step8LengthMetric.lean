@@ -10,7 +10,7 @@ import HarmonicBalls.Proposed.LQG
 are stated for `h^ℂ + f` with `f` continuous, not for the log-singular field `h^ℂ - α₀ log|·|`. So it is obtained from
 the Proposed input `LQGMetricFieldAxioms` (`Proposed/LQG.lean`), item I (Fact 2.2 I for the field of the paper,
 Gwynne-Miller 2021, Theorem 1.2 and Remark 1.5; Dubédat-Falconet-Gwynne-Pfeffer-Sun 2020, Theorem 1.10).
-That input is pending source-check and is used here only as an explicit hypothesis.
+That input is an explicit hypothesis and is used here only as an explicit hypothesis.
 -/
 
 namespace HarmonicBalls.FirstPassS11iStep8LengthMetric

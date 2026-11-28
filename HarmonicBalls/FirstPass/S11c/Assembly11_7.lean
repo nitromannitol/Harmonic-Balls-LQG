@@ -10,7 +10,7 @@ Conditional on the fixed-root input `hRef` (not yet proved, see the report), thi
 that, for `μ_h`-a.e. `z` and all large `N`, `a N ≤ #{n ∈ [N+1, 2N] : coneMassEvent (μ ω) Q M 2^{-n} z}`.
 
 Inputs: `LocalCampbellMarkedRestrictionFrozen` (hCamp, Frozen/S11c.lean; a frozen EXTERNAL input);
-`LQGMeasureNonatomic` (hNA, Proposed/LQG.lean:75, HB Fact 2.1 I: `μ_h({x}) = 0` a.s.; pending source-check);
+`LQGMeasureNonatomic` (hNA, Proposed/LQG.lean:75, HB Fact 2.1 I: `μ_h({x}) = 0` a.s.);
 `hRef` (per rational disc: a decoder kernel and the null fixed-root bad section; to be discharged).
 The local-to-global step is `ae_forall_of_ratDiscs` (LocalGlobal11_7.lean); the window comparison is
 `globalWindowSum_le_ncard` (CampbellLocal11_7.lean) at `M' = M`.

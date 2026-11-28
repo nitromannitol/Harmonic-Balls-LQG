@@ -95,7 +95,7 @@ theorem exists_fieldLocal_open_horizons_with_conditional_boundary_contact
 
 /-- On a bounded open domain, a field-local containment horizon is bounded by
 the domain mass. At a positive horizon, the regularized family reaches the
-boundary. The field locality input is proposed and awaits source review. -/
+boundary. The field locality input is proposed. -/
 theorem exists_fieldLocal_open_horizons_with_boundary_contact
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

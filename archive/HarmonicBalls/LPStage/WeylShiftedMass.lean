@@ -7,23 +7,7 @@ import HarmonicBalls.LPStage.PlaneTopology
 import HarmonicBalls.LPStage.WeylMassMeasurable
 import HarmonicBalls.LPStage.CircleAverageApprox2
 
-/-!
-# LP stage: the Weyl-shifted LQG mass is AE-measurable (row 27, `WeylShiftedMassMeasurableFrozen`)
-
-Worker z4, task `fp-lpstage-row27-then-rows51-15`, item (1). The LP form of the frozen Prop
-`HarmonicBalls.WeylShiftedMassMeasurableFrozen` (`FirstPass/Frozen/S11c.lean:233`) uses the LP predicates
-`LatticeProb.Gauss.IsWholePlaneGFF`, `LatticeProb.LQG.IsLQGMeasureOfField`, `LatticeProb.LQG.IsLQGMetricOfField`,
-`LatticeProb.LQG.weylShiftPair` and `LatticeProb.Topology.IsClosedDyadicSquare`. The proof is ported from
-`HarmonicBalls.weylShiftedMassMeasurable_derived` (`FirstPass/Phase2/WeylShiftedMassDerived.lean:96`) with the same
-route and no change of argument; only the names are those of the LP stage. No hypothesis is added: the derivation uses
-only the structure fields of `IsWholePlaneGFF` and `IsLQGLimit`, and the measure-theory facts of
-`LPStage/WeylMassMeasurable.lean`.
-
-Route. For a closed dyadic square `S`, the mass `(μ ω).withDensity (exp (γ f)) S` is the a.s. limit of
-`∫⁻ ofReal (ψ n) dμ_ω` for approximations `ψ n` of `S.indicator (exp (γ f))`. Off a null set `N`, the approximating
-densities `ε^{γ²/2} exp (γ H_ε(ω, z))` are jointly measurable in `(ω, z)` (Carathéodory integrand), so each integral is
-AE-measurable, and the mass is an a.e. limit of these integrals.
--/
+/-! # Measurability of quantum mass after a Weyl shift -/
 
 open MeasureTheory Set Filter Topology Metric
 open scoped ENNReal

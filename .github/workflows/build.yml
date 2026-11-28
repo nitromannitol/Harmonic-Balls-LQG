@@ -11,7 +11,6 @@ on:
     paths-ignore:
       - '**/*.md'
       - 'paper/**'
-      - 'docs/**'
       - 'notes/**'
       - 'archive/**'
   workflow_dispatch:
@@ -26,7 +25,7 @@ permissions:
 
 env:
   # The number of `#print axioms` lines of `checks/AxiomGate.lean`; bump with each added or removed line.
-  EXPECTED_AXIOM_REPORTS: "390"
+  EXPECTED_AXIOM_REPORTS: "422"
 
 jobs:
   stage1:
@@ -99,27 +98,23 @@ jobs:
             lake-all-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.sha }}-
             lake-all-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-
 
-      - name: Require the complete build, with no error and no incomplete proof
+      - name: Require the complete build with no warnings, errors or incomplete proofs
         shell: bash
         run: |
           set -o pipefail
           lake build --no-build 2>&1 | tee build.log
-          if grep -E '^error|declaration uses .sorry|sorryAx' build.log; then
-            echo "The library build must have no error and no incomplete proof."
+          if grep -Ei '^error|warning:|declaration uses .sorry|sorryAx' build.log; then
+            echo "The library build must have no warnings, errors or incomplete proofs."
             exit 1
           fi
 
-      # `checks/AxiomGate.lean` prints the axioms of each counted declaration of
-      # docs/campaign/COUNTED-MANIFEST.md and of the forms recorded in docs/campaign/AXIOM-GATE.md.
-      # Every report must list exactly `propext`, `Classical.choice` and `Quot.sound`, and the
-      # number of reports must be EXPECTED_AXIOM_REPORTS.
       - name: Axiom audit of the counted declarations
         shell: bash
         run: |
           set -euo pipefail
           lake env lean checks/AxiomGate.lean 2>&1 | tee axiom-gate.log
           python3 - axiom-gate.log "$EXPECTED_AXIOM_REPORTS" <<'PY'
-          import re, sys
+          import csv, re, sys
           text = open(sys.argv[1]).read()
           expected = int(sys.argv[2])
           reports = []
@@ -128,12 +123,25 @@ jobs:
                   reports[-1] += ' ' + line.strip()
               elif line.strip():
                   reports.append(line.strip())
-          pattern = re.compile(r"^'.+' depends on axioms: \[propext, Classical\.choice, Quot\.sound\]$")
-          bad = [r for r in reports if not pattern.match(r)]
-          if bad:
-              print('Unexpected output of the axiom gate:')
-              print('\n'.join(bad[:40]))
-              raise SystemExit(1)
+          names = re.findall(r'^#print axioms (\S+)$', open('checks/AxiomGate.lean').read(), re.M)
+          with open('docs/INVENTORY.tsv', newline='') as source:
+              rows = csv.DictReader(source, delimiter='\t')
+              required = {name for row in rows for name in row['declarations'].split(', ')}
+          missing = required - set(names)
+          if missing:
+              raise SystemExit(f'Numbered declarations missing from the gate: {sorted(missing)}')
+          allowed = {'propext', 'Classical.choice', 'Quot.sound'}
+          actual = []
+          for report in reports:
+              match = re.fullmatch(r"'(.+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])", report)
+              if match is None:
+                  raise SystemExit(f'Unexpected axiom report: {report}')
+              used = set((match[2] or '').split(', ')) - {''}
+              if used - allowed:
+                  raise SystemExit(f'Unexpected axioms: {report}')
+              actual.append(match[1])
+          if actual != names or len(names) != len(set(names)):
+              raise SystemExit('The reports must match the declarations in the gate, in order, without duplicates.')
           if len(reports) != expected:
               raise SystemExit(f'Expected {expected} standard-axiom reports, saw {len(reports)}.')
           print(f'{len(reports)} declarations, each depending only on propext, Classical.choice and Quot.sound.')

@@ -48,8 +48,7 @@ structure Step8UnitBallInputs2 (P : Measure Ω) (γ ξ q δ M : ℝ) (U V W T Q'
   hBad : ∀ (𝔇 : ((ℂ → ℝ) → ℝ) → ℂ → ℂ → ℝ) (h𝔇 : IsLQGMetric γ ξ 𝔇) (p : ℚ × ℚ × ℚ), ValidBall p →
     MeasurableSet (HarmonicBalls.ReferenceNullS11i.refBadWindowSet
       (localCertSeq (κ p) (m 𝔇 h𝔇 p) (pinchOmegaGeom W Q δ) U V W T Q' Q δ M) q)
-  /-- NAMED: reference observations avoid the failure set at `q` (Step8HrefBall.lean, doubled-disc instance
-  pending). -/
+  /-- NAMED: reference observations avoid the failure set at `q` on the doubled disc. -/
   href : ∀ (hC' : Ω → (ℂ → ℝ) → ℝ) (hcirc' : Ω → ℝ → ℂ → ℝ) (μ' : Ω → Measure ℂ)
     (𝔇 : ((ℂ → ℝ) → ℝ) → ℂ → ℂ → ℝ) (h𝔇 : IsLQGMetric γ ξ 𝔇),
     IsWholePlaneGFF P hC' hcirc' → IsLQGMeasureOfField P γ 0 hcirc' μ' → ∀ p : ℚ × ℚ × ℚ, ValidBall p →

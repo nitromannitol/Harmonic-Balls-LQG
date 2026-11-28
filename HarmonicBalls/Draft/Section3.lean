@@ -2,35 +2,10 @@ import HarmonicBalls.Defs.GFF
 import HarmonicBalls.Defs.LQG
 import HarmonicBalls.Defs.Obstacle
 
-/-!
-# Section 3: statements of Lemmas 3.1-3.5 (basic properties of the obstacle problem)
+/-! # The obstacle problem on a disk
 
-Statements of the numbered results of Section 3.2 (subsec:basic-properties, lines 614-662) of the corrected draft,
-for the obstacle problem of Section 3.1 (subsec:obstacle-def, lines 579-602) with measure `μ = μ_h`, the γ-LQG
-measure of the field `h = h^ℂ - α₀ log |·|`.
-
-## Random setting
-
-Each statement quantifies over `0 < γ < 2`, `α₀ < Q = lqgQ γ` (line 373: needed for `μ_h` to be locally finite near
-the origin), a probability space `(Ω, P)`, a whole-plane GFF `h^ℂ` (`IsWholePlaneGFF P hC hcirc`) and a random measure
-`μ` with `μ ω = μ_h` (`IsLQGMeasureOfField P γ α₀ hcirc μ`). "On an event of probability 1, for all `t, r, z`" is
-`∀ᵐ ω ∂P, ∀ t r z`; Lemma 3.5 ("for each `R > 0` on an event of probability 1") is `∀ R, ∀ᵐ ω ∂P, ...`.
-
-## Conventions
-
-* The obstacle-problem objects are those of `HarmonicBalls/Defs/Obstacle.lean`: `supersolutions` (`S_{B_r;z}(t)`),
-  `leastSupersolution` (`v_{B_r;z}(t)`), `cluster` (`Λ_{B_r;z}(t)`), `odometer` (`u_{B_r;z}(t)`). They are defined
-  (line 581) for `t, r > 0` and `z ∈ B_r`, which are hypotheses of every statement.
-* "Finite" for the least supersolution (an infimum, possibly `-∞` a priori, see `leastSupersolution`) is the bounded
-  below property of the set of values of supersolutions at every point of the closed ball.
-* Differential identities are distributional (line 325): `HasLaplacian w μpos μneg U` is `Δw = μpos - μneg` in `U`.
-* "Connected" is `IsConnected` (nonempty and preconnected; the cluster contains the pole).
-
-## Corrections applied
-
-[C3] (pole `z` of the odometer and of the cluster, lines 593, 597) through `odometer` and `cluster` of `Defs/Obstacle.lean`;
-[C4] (`μ` → `μ_h` in Lemma 3.4, line 650). See `~/paper-fleets/hb/CORRECTIONS-PROPOSED.md`.
--/
+A least supersolution with pole at the centre of the cluster defines the odometer. Its positive set is the cluster.
+These statements give its continuity, Laplacian, monotonicity, mass and compatibility across disks. -/
 
 namespace HarmonicBalls
 

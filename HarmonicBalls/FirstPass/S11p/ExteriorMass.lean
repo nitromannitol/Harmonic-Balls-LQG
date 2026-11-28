@@ -193,7 +193,7 @@ theorem exists_exterior_annulusGreenPotentialSup_of_buffered {Ω : Type u} [Meas
 
 /-- N2 with the singular identity discharged: `hSing` is `singular_measure_identity` (`FirstPass/S11q.lean`) for the
 exponent-`α₀` LQG measure `μ` and the exponent-`0` base `μ₀`. Named inputs: the Proposed `hWeyl`, `hNa0`, `hNa`
-(`LQGMeasureWeylScaling`, `LQGMeasureNonatomic`, pending operator source-check), the cited HB Prop. 2.5 `hholder`, and the
+(`LQGMeasureWeylScaling`, `LQGMeasureNonatomic`), the cited HB Prop. 2.5 `hholder`, and the
 frozen `hFr` (the circle-average limit is derived, `wholePlaneCircleAverageLimit_derived`); the geometry is `IsBufferedPinchGeometry`. -/
 theorem exists_exterior_annulusGreenPotentialSup_of_buffered_singular {Ω : Type u} [MeasurableSpace Ω]
     {P : Measure Ω} [IsProbabilityMeasure P] {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}

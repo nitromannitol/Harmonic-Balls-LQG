@@ -29,7 +29,7 @@ Proof (Cameron-Martin, the paper's sentence "a smooth compactly supported functi
    `𝔇 (h^ℂ + f)` on `D` is that of the Weyl scaling by `-α log|·|` on `D` (`internalMetric_weylScaling_eq_of_eqOn`).
 
 Axioms I and III at universe `u` are `FirstPassS11aa.ae_isEuclideanLengthMetric_universe` and `FirstPassS11aa.ae_weylScaling_universe` (commit b44b873). The length
-property of `h^α` is item I of the Proposed `LQGMetricFieldAxioms` (Proposed/LQG.lean, pending source-check).
+property of `h^α` is item I of the Proposed `LQGMetricFieldAxioms` (Proposed/LQG.lean).
 -/
 
 namespace HarmonicBalls

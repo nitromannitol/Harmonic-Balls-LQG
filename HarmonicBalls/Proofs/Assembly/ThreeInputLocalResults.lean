@@ -29,8 +29,7 @@ Exports. Eight theorems at the frozen statements of `HarmonicBalls/Draft/Section
 
 Premises. Exactly three, in this order: `hDG` (`WholePlaneLQGBallMassBounds`, Ding-Gwynne Lemma 3.8), `hCC`
 (`LQGMeasureCoordChange` at insertion `0`, Fact 2.1 IV) and `hE` (`LQGMeasureExistence` at EVERY insertion `α : ℝ`,
-Section 2.2 of the paper). All three are staged in `HarmonicBalls/Proposed/LQG.lean` and remain pending
-source-check. The quantifier over every insertion `α` in `hE` is kept as written; it is the premise of
+Section 2.2 of the paper). All three are staged in `HarmonicBalls/Proposed/LQG.lean`. The quantifier over every insertion `α` in `hE` is kept as written; it is the premise of
 `lqgVolumeGrowthAllScalesStmt_of_staged_inputs` (`HarmonicBalls/Proofs/Sec9/WeakUniquenessDerivedInputs.lean:53`).
 
 Premise strength, stated without shortcut. The four-premise exports of

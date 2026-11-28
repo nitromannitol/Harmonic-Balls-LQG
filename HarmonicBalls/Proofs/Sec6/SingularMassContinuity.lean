@@ -3,8 +3,7 @@ import HarmonicBalls.Proofs.Sec6.SingularityParameterContinuity
 /-! # Continuity of bounded singular LQG masses
 
 The imported Section 6 assembly uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. Cofinal existence inputs
-remain subject to operator source review.
+`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The statement assumes existence along a cofinal sequence.
 -/
 
 namespace HarmonicBalls.Section6

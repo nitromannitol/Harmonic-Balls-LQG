@@ -18,7 +18,7 @@ balls, and the scaled-field comparison `annulusMassBoundByHarmonicChainStmt_of_s
 Explicit hypotheses of the main theorem:
 * the staged LQG inputs of `HarmonicBalls.Proposed.LQG` (`WholePlaneLQGBallMassBounds`,
   `WholePlaneGFFAffineInvariance`, `LQGMeasureCoordChange`, `LQGMeasureWeylScaling`, `LQGMeasureExistence`,
-  `LQGMeasureNonatomic`), pending source check;
+  `LQGMeasureNonatomic`);
 * `BoundaryMeasureZeroOfCompactClusterStmt` (Proposition 8.1) and `HarnackTypeEstimateStmt` (Section 6).
 -/
 

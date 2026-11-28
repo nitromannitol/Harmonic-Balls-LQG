@@ -8,7 +8,7 @@ import HarmonicBalls.Draft.Section9
 /-! # Result 9.2, corrected form [C51]: `firstPass_9_2_corrected`
 
 Proposition 9.2 of "Harmonic balls in Liouville quantum gravity" (Bou-Rabee-Gwynne, arXiv:2208.11795), in the corrected
-form [C51] of docs/campaign/CORRECTIONS.md: `SubharmonicBallUniquenessC51Stmt` (section 1). The weak form `SubharmonicBallUniquenessWeakStmt` (Draft/Section9.lean)
+form [C51] of CORRECTIONS.md: `SubharmonicBallUniquenessC51Stmt` (section 1). The weak form `SubharmonicBallUniquenessWeakStmt` (Draft/Section9.lean)
 gives only `cluster ⊆ A` and `μ(A \ regularizedCluster) = 0`.
 
 Route (the "smallest upgrade of the weak theorem"):
@@ -37,7 +37,7 @@ the cluster `Λ^{B_R;z}_t` (eq:non-co-set) is contained in `A`, `A` is contained
 `μ_h(Λ̂^{B_R;z}_t \ A) = 0`, and `A = Λ̂^{B_R;z}_t` when `A` is regular open (`int(closure A) = A`).
 The conull event is fixed before `A`, `z`, `t`, `R`.
 
-The printed strong form `SubharmonicBallUniquenessStmt` is false ([C51]); this is the corrected statement. -/
+See [C51] in CORRECTIONS.md for the role of regular openness. -/
 def SubharmonicBallUniquenessC51Stmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ)

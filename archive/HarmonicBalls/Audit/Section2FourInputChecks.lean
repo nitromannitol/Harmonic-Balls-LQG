@@ -3,8 +3,7 @@ import HarmonicBalls.Proofs.Sec2.SingularAtomAtZero
 /-! # Four-input Section 2 consumption checks
 
 The imported proof uses Leonardo Bonanno's Section 6 annulus iteration.
-These checks are conditional on the four proposed inputs, whose source review
-is separate from Lean type checking. -/
+These checks are conditional on the four proposed inputs. -/
 
 namespace HarmonicBalls
 

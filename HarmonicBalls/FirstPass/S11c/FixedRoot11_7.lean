@@ -16,7 +16,7 @@ Inputs (all explicit):
   `z = 0` only, and its proof (paper lines 2903-2934) does not cite Lemma 11.7 (`lemma:mu_h-bad-and-harnack`, line 2896), so
   it is admissible as a hypothesis. The constant `p` is passed in, so that one `p` serves all discs and
   all `Ω` (the Draft requires `δ` fixed before `Ω`);
-* the whole-plane GFF `hW'` of the translated field (`WholePlaneGFFAffineInvariance`, Proposed; pending approval);
+* the whole-plane GFF `hW'` of the translated field (`WholePlaneGFFAffineInvariance`, the whole-plane scaling law);
 * the coordinate change `LQGMeasureCoordChange` (Proposed, approved as hypothesis);
 * the decoder identity `hdec0` for the rooted observation at insertion `0` (the decoder kernel `K` is supplied by the caller, the decision on its α₀-dependence, is not made here).
 -/

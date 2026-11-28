@@ -5,7 +5,7 @@ import HarmonicBalls.Proposed.LQG
 
 This isolates the metric consequence of the staged literature proposition for use
 in the deterministic argument of Lemma 11.14. The proposition is an explicit
-hypothesis and has not been source-checked here.
+hypothesis.
 -/
 
 namespace HarmonicBalls

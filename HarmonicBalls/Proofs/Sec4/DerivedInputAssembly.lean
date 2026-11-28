@@ -26,7 +26,7 @@ This file discharges the two premises that have proved providers and keeps four 
   follows from the vague-limit definition of the LQG measure.
 * Explicit: `hDG` (`WholePlaneLQGBallMassBounds`, Ding-Gwynne 2020, Lemma 3.8), `hCC` (`LQGMeasureCoordChange`, Fact 2.1 IV),
   `hE` (`LQGMeasureExistence`, Section 2.2 of the paper) and `hN` (`LQGMeasureNonatomic`, Fact 2.1 I). They are staged in
-  `HarmonicBalls/Proposed/LQG.lean` and remain pending source-check; this file does not certify them.
+  `HarmonicBalls/Proposed/LQG.lean` as explicit hypotheses; this file does not certify them.
 
 Input I2 (`LQGVolumeGrowthAllScalesStmt`) is produced inside `lqgVolumeGrowthAllScalesStmt_of_literature`, so it is not a
 hypothesis of the exports here. Both providers are instantiated at the carrier universe `u`.

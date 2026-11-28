@@ -3,24 +3,15 @@ import HarmonicBalls.Defs.Notation
 import HarmonicBalls.Defs.GFF
 import HarmonicBalls.Defs.LQGMetric
 
-/-! # Pfeffer's weak LQG metrics: Definition 1.6 and the background scaling (1.10) (proposed)
+/-! # Weak LQG metrics and scale normalization
 
-Source: Pfeffer, *Weak Liouville quantum gravity metrics with matter central charge up to 25*, arXiv:2104.04020v3.
-* Section 1 definitions, p. 5: length space, internal metric (1.5), `D`-distance across and around an annulus,
-  and `h_r(0)`, the average of `h` over `∂B_r(0)`.
-* (1.4), p. 4: the background charge `Q = Q(ξ)` (cited there from Ding–Gwynne, DG18 Theorem 1.5 and DG20 Proposition 1.1).
-* Definition 1.6, p. 6: a weak LQG metric with parameter `ξ > 0`; Axioms I–V and the bound (1.7).
-* Proposition 1.9, equation (1.10), p. 8: `c_{δr}/c_r = δ^{ξQ + o_δ(1)}` as `δ → 0`, uniformly over `r > 0`.
-
-Each input is a `def ... : Prop`, taken as an explicit hypothesis. Nothing here is a derived conclusion. The membership of the LQG metric
-`IsLQGMetric` in the class `IsPfefferWeakLQGMetric`, the tightness of its normalized distances, and the identification
-of the background charge with `lqgQ γ` are proof targets, not assumptions. The background charge enters only as the
-real parameter `Q` of `PfefferBackgroundScaling`; the value of (1.4) is not staged here.
+Pfeffer, *Weak Liouville quantum gravity metrics with matter central charge up to 25*, arXiv:2104.04020v3,
+Section 1, pp. 5–6, defines the internal, across and around distances and the weak metric axioms I–V.
 
 Credit: the whole-plane GFF carriers `IsWholePlaneGFF`, the pairing functionals and their σ-algebras come from
 `HarmonicBalls.Defs.GFF` and `HarmonicBalls.Defs.LQGMetric`. Their whole-plane GFF construction is due to Leonardo Bonanno.
 
-Deviations from the printed statement, flagged for the source check:
+Conventions for Definition 1.6:
 1. Metrics are real-valued `D : ℂ → ℂ → ℝ`, as in `IsLQGMetric`. The printed metrics may take the value `∞`
    (internal metrics, p. 5). Such values enter through `ENNReal.ofReal` and the `ℝ≥0∞`-valued `internalMetric`,
    `curveLength`, `pathLength`.
@@ -33,8 +24,7 @@ Deviations from the printed statement, flagged for the source check:
    annulus" is read as universal in `A`. The constants `c_r` precede `A`, as printed.
 5. The random continuous function `f` in "a whole-plane GFF plus a continuous function" is random, as in `IsLQGMetric`.
 6. The printed codomain (lower semicontinuous metrics, Definition 1.6) is imposed almost surely on the field instances
-   `h = h^ℂ + f` only, not for every pairing functional `T`; the repository's `IsLQGMetric` uses the same domain.
--/
+   `h = h^ℂ + f` only, not for every pairing functional `T`; the repository's `IsLQGMetric` uses the same domain. -/
 
 namespace HarmonicBalls
 
@@ -137,19 +127,5 @@ def IsPfefferWeakLQGMetric (ξ : ℝ) (𝔇 : ((ℂ → ℝ) → ℝ) → ℂ �
   ∀ (Ω : Type) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)
     (f : Ω → ℂ → ℝ), IsWholePlaneGFF P hC hcirc → (∀ ω, Continuous (f ω)) →
       (∀ x, Measurable fun ω => f ω x) → PfefferWeakAxioms P ξ 𝔇 hC hcirc f
-
-/-- Proposition 1.9, equation (1.10) (p. 8) of Pfeffer. Let `Q = Q(ξ)` be the background charge of (1.4). For every
-weak LQG metric `𝔇` with parameter `ξ`, every instance of the field `h = h^ℂ + f` and every family `c` of scaling
-constants of Axiom V for that instance, `c_{δr}/c_r = δ^{ξQ + o_δ(1)}` as `δ → 0`, uniformly over `r > 0`. Written out:
-for every `η > 0`, for all sufficiently small `δ > 0`, for all `r > 0`,
-`|log (c_{δr}/c_r) / log δ - ξ Q| ≤ η`. -/
-def PfefferBackgroundScaling (ξ Q : ℝ) : Prop :=
-  ∀ 𝔇 : ((ℂ → ℝ) → ℝ) → ℂ → ℂ → ℝ, IsPfefferWeakLQGMetric ξ 𝔇 →
-    ∀ (Ω : Type) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)
-      (f : Ω → ℂ → ℝ), IsWholePlaneGFF P hC hcirc → (∀ ω, Continuous (f ω)) →
-      (∀ x, Measurable fun ω => f ω x) →
-      ∀ c : ℝ → ℝ, PfefferAxiomVScale P ξ 𝔇 hC hcirc f c →
-        ∀ η : ℝ, 0 < η → ∀ᶠ δ in 𝓝[>] (0 : ℝ), ∀ r : ℝ, 0 < r →
-          |Real.log (c (δ * r) / c r) / Real.log δ - ξ * Q| ≤ η
 
 end HarmonicBalls

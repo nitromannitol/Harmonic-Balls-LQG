@@ -3,7 +3,7 @@ import HarmonicBalls.Steps.Sec11.SingularWeylBumpLength
 
 /-! # Zero Weyl scaling after a singular-field bump
 
-The metric-field axioms are staged and await source check. The inverse Weyl
+The metric-field axioms are explicit hypotheses. The inverse Weyl
 identity is not established here.
 -/
 

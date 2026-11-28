@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec5.ScalingMeasure
 
 The metric representation of the normalized field remains explicit. The
 whole-plane affine invariance, measure coordinate change and metric axioms
-on the mixture are staged inputs pending source checking.
+on the mixture are explicit hypotheses.
 -/
 
 namespace HarmonicBalls

@@ -14,8 +14,7 @@ import LatticeProb.LQG.LQGMeasureSquarePositive
 The LP-stage proof is `LatticeProb.LQG.lqgMeasureSquarePositiveLP_of_inputs`, from the three LP literature inputs
 `WholePlaneLQGBallMassBoundsLP`, `LQGMeasureCoordChangeLP` and `LQGMeasureExistenceLP` (the binders of the HB
 derivation `HarmonicBalls.lqgMeasureSquarePositiveFrozen_derived`, `FirstPass/Phase2/SquarePositiveDerived.lean:40`).
-These inputs are hypotheses of the bridge: they are not proved here and remain pending the operator's source
-check of their Proposed counterparts.
+These inputs are hypotheses of the bridge.
 -/
 
 namespace HarmonicBalls

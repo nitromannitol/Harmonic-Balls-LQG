@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "Harmonic balls in Liouville quantum gravity: Lean formalization"
+type: software
+repository-code: "https://github.com/nitromannitol/Harmonic-Balls-LQG"
+abstract: >-
+  Lean proofs of the existence, uniqueness, geometry and locality of harmonic balls
+  for the area measure of a subcritical Liouville quantum gravity surface.
+authors:
+  - family-names: Bou-Rabee
+    given-names: Ahmed
+    affiliation: "Department of Mathematics, University of Pennsylvania"
+keywords:
+  - Lean
+  - Liouville quantum gravity
+  - harmonic balls
+  - Gaussian free field
+references:
+  - type: article
+    title: "Harmonic balls in Liouville quantum gravity"
+    authors:
+      - family-names: Bou-Rabee
+        given-names: Ahmed
+      - family-names: Gwynne
+        given-names: Ewain
+    journal: "Proceedings of the London Mathematical Society"
+    year: 2025
+    doi: "10.1112/plms.70018"
+    url: "https://arxiv.org/abs/2208.11795"

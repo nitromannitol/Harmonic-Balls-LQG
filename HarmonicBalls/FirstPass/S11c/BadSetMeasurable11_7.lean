@@ -4,7 +4,7 @@ import HarmonicBalls.FirstPass.S11c.BadEventMeasurable11_7
 # Lemma 11.7: measurability of the local bad set
 
 For an s-finite kernel `K` from a measurable space `X` (the observations of `Σ_D`) to measures on `ℂ` (the decoded local
-measures, `LocalLQGDecoderFrozen`), and a deterministic disk-index set `U`, the set of pairs `(z, x)` with `z ∈ U` such
+measures), and a deterministic disk-index set `U`, the set of pairs `(z, x)` with `z ∈ U` such
 that, for every `k`, some `N ≥ max(k, n_D)` has `∑_{n=N+1}^{2N} 1_{n ≥ n_D} 1_{C_{2M}(K x, 2^{-n}, z)} < aN`, is
 measurable in `ℂ × X`. The window sums are finite sums of indicators of measurable sets, and the quantifiers over
 `k` and `N` are countable.

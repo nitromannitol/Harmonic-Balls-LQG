@@ -23,7 +23,7 @@ Route: the threshold event `Θ` (`exists_thresholds_fieldLevel`) has positive pr
 (`cameronMartinFieldCertificateTransfer`) gives a positive measurable subset of the base event; a null trimming
 yields `pinchFirstEvent` for the base metric.
 
-Named hypotheses still open: `hM2a`, `hM2b` (almost sure finiteness), `haxioms` (Proposed input, pending source-check), the frozen inputs
+The theorem assumes `hM2a`, `hM2b` (almost sure finiteness), `haxioms` (Proposed input), the frozen inputs
 `hCM`, `hfr`, `hFW`, `hEx` (`hQ1` and `hLen` are removed, see `ae_shift_metric_eq`), and the instance `[IsProbabilityMeasure P]` (not in `IsWholePlaneGFF`).
 -/
 
@@ -271,7 +271,7 @@ The five hypotheses are exactly those of the signature:
 the Cameron-Martin transfer `hCM : CameronMartinGFFMutualAbsCont.{u}`, the field-level measurable Weyl-scaled metric
 `hfr : LQGInternalMetricWeylAeMeasurableFrozen.{u}`, the Weyl composition `hFW : WeylScalingCompositionFrozen.{u}`, the
 positivity of the Weyl exponent `hEx : LQGMetricExponentPositive`, and the Proposed field axioms
-`haxioms : LQGMetricFieldAxiomsUnivFrozen.{u}` (pending operator source-check). The finiteness of the thresholds X2, X4
+`haxioms : LQGMetricFieldAxiomsUnivFrozen.{u}`. The finiteness of the thresholds X2, X4
 (B2) is proved (`FirstPass/S11j/B2Finite.lean`). -/
 theorem firstPass_11_15_corrected
     (hCM : CameronMartinGFFMutualAbsCont.{u}) (hfr : LQGInternalMetricWeylAeMeasurableFrozen.{u})

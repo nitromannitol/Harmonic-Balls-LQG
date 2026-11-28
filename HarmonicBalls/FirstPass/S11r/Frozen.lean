@@ -24,9 +24,7 @@ open MeasureTheory Metric Set
 
 universe u
 
-/-- FROZEN. Truth check TRUE,
-in every universe `u` (ULift for larger universes).
-RETIRED (derived: FirstPass/Phase2/GFFExistsDerived2.lean, `wholePlaneGFFExistsFrozen_derived'`, commit 03c0acd4; the frozen statement is unchanged). Existence of the whole-plane Gaussian free field (EXTERNAL, general): for every universe `u` there
+/-- Existence of the whole-plane Gaussian free field (EXTERNAL, general): for every universe `u` there
 are a probability space `Ω : Type u`, a pairing `hC` and a circle-average process `hcirc` with `IsWholePlaneGFF P hC hcirc`,
 that is a centred Gaussian field with covariance `wholePlaneCov` (`log (max(|z|,1) max(|w|,1) / |z-w|)`, normalised so that
 the average on the unit circle vanishes), whose circle averages are a.s. continuous in `(r, z) ∈ (0, ∞) × ℂ`.
@@ -34,14 +32,12 @@ Sources: Miller-Sheffield, Imaginary Geometry IV, arXiv:1302.4738v2 §2.2.1, pp.
 arXiv:0808.1560v2 §3.1, eq. (10) and Prop. 3.1, p. 17; Bou-Rabee-Gwynne, arXiv:2208.11795v3 §2.1, eq. (2.1), p. 8.
 Used by: `hmodel_at_gamma` (FirstPass/S11r.lean), hence the model hypothesis `hmodel` of `certificate_canonical_pos`
 (FirstPass/S11i/CertificateCanonical.lean).
-Truth check TRUE: true in every universe `u`
-(by `ULift` for larger universes). -/
+The construction extends to every universe by `ULift`. -/
 def WholePlaneGFFExistsFrozen : Prop :=
   ∃ (Ω : Type u) (_ : MeasurableSpace Ω) (P : Measure Ω) (_ : IsProbabilityMeasure P)
     (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ), IsWholePlaneGFF P hC hcirc
 
-/-- FROZEN, EXTERNAL. Truth check TRUE.
-The fixed-metric normalised local metric decoder of the ordinary GFF (used with the write-up equation (21)). The metric assignment `𝔇` is fixed BEFORE the decoder is
+/-- FROZEN, EXTERNAL. The fixed-metric normalised local metric decoder of the ordinary GFF (used with the write-up equation (21)). The metric assignment `𝔇` is fixed BEFORE the decoder is
 chosen: for every LQG metric `𝔇` of exponent `ξ` (`IsLQGMetric γ ξ 𝔇`) there are a smooth probability bump `ρ` supported in
 `D = ball c r` and a Borel map `M` from the mean-zero observables of `D` to continuous functions on `D × D` such that, for
 every whole-plane GFF `(Ω, P, hC, hcirc)`, almost surely, for all endpoints `p ∈ D × D`,
@@ -69,7 +65,7 @@ def LocalLQGMetricNormalizedMeasurableFixedMetricFrozen : Prop :=
             ENNReal.ofReal (Real.exp (-ξ * fieldPairing 0 (hC ω) ρ)) *
               internalMetric (𝔇 (hC ω)) (ball c r) p.1.1 p.1.2
 
-/-- FROZEN, EXTERNAL. Truth check TRUE, as typed: no
+/-- No
 change to the hypotheses, the quantifier order or the `nhds` filter. Continuity of the physical metric of the rooted field
 at its insertion (DFGPS Prop 3.17). For `0 < γ < 2`, `α < Q_γ = lqgQ γ`, a point `z ≠ 0`, a whole-plane GFF `hC` and an LQG
 metric `𝔇` of exponent `ξ`, for each fixed `z` and almost surely in `ω`, the Weyl-scaled metric of `𝔇 (hC ω)` by the rooted
@@ -91,7 +87,7 @@ def RootedPhysicalMetricContinuousAtInsertionFrozen : Prop :=
           (fun w => -α * Real.log ‖w‖ - γ * Real.log ‖w - z‖ + γ * Real.log (max 1 ‖w‖)) x z)
         (nhds z) (nhds 0)
 
-/-- FROZEN, EXTERNAL. Truth check TRUE (no change needed). The whole-measure local kernel identity (A) (first line), the measure companion of `LocalMetricReplacementStmt` on the same disks
+/-- FROZEN, EXTERNAL. The whole-measure local kernel identity (A) (first line), the measure companion of `LocalMetricReplacementStmt` on the same disks
 `U = ball c₁ r₁`, `D = ball c₂ r₂`, with `0 < γ < 2`, `closedBall c₁ r₁ ⊆ D`, `closedBall c₂ r₂ ⊆ ball 0 1`, `0 ∉ closedBall c₂ r₂`.
 There is one measurable kernel `κ` from the mean-zero observations of `D` to measures on `ℂ`, fixed before `α`, the
 probability space and the root, such that, restricted to `D`: (A-unrooted) for `α < Q_γ`, every whole-plane GFF model and

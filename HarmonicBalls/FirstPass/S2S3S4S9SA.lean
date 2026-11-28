@@ -118,8 +118,7 @@ variable
 
 include hDG hCC hW hE hN h82
 
-/-- **Proposition 9.2**, weak form (`SubharmonicBallUniquenessWeakStmt`, [C51]) — The printed strong form
-`SubharmonicBallUniquenessStmt` is false ([C51]); this is the corrected weak statement. Hypotheses: five staged literature
+/-- **Proposition 9.2**, weak form (`SubharmonicBallUniquenessWeakStmt`, [C51]) — See [C51] in CORRECTIONS.md for the regular-open case. Hypotheses: five staged literature
 Props and the Draft statement `TypicalPointManyGoodScalesStmt` (Lemma 8.x, Draft/Section8.lean). -/
 theorem firstPass_9_2_corrected : SubharmonicBallUniquenessWeakStmt.{u} :=
   subharmonicBallUniquenessWeak_of_five_staged_inputs hDG hCC hW hE hN h82

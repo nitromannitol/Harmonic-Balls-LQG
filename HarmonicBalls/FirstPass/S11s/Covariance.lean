@@ -17,7 +17,7 @@ surely with `L = alphaCanon α hC ω`:
 Universe: the models are over `Ω : Type` (as required by `ae_weylScaling_affinePullback_background`), so the frozen
 identification is used at universe `0`.
 
-Input (PENDING TRUTH CHECK): `WholePlaneGFFAffineInvariance` (`Proposed/LQG.lean`) is a hypothesis `hAff`.
+Input: `WholePlaneGFFAffineInvariance` (`Proposed/LQG.lean`) is a hypothesis `hAff`.
 Input (GAP A): the a.s. homogeneity `PairingHomogeneous (hC ω)` is a hypothesis `hhom`.
 -/
 

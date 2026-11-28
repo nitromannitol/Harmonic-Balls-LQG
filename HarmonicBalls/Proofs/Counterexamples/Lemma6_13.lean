@@ -5,17 +5,17 @@ import HarmonicBalls.Draft.Section6
 import HarmonicBalls.Proofs.Potential.GreenBall
 
 /-!
-# Lemma 6.13 as printed is false (correction [C15])
+# The pole hypothesis in Lemma 6.13 ([C64])
 
 Lemma 6.13 (lemma:low-mass-implies-small-odometer, lines 1710-1726) assumes only that the annulus
-`𝔸_{ρ/2,ρ}(x₀)` does not contain the pole `z`. This allows `z = x₀`. The correction [C15] (used by
+`𝔸_{ρ/2,ρ}(x₀)` does not contain the pole `z`. This allows `z = x₀`. The correction [C64] (used by
 `LowMassSmallOdometerStmt`) assumes `closure B_ρ(x₀) ⊆ B_1 \ {z}`. This file certifies the counterexample to the
 printed form.
 
 ## Structure
 
 * `LowMassSmallOdometerPrintedStmt`: the printed statement, in the reading of `LowMassSmallOdometerStmt`
-  (Draft/Section6.lean) with the printed hypothesis `z ∉ 𝔸_{ρ/2,ρ}(x₀)` in place of [C15]. It also assumes
+  (Draft/Section6.lean) with the printed hypothesis `z ∉ 𝔸_{ρ/2,ρ}(x₀)` in place of [C64]. It also assumes
   `closure B_ρ(x₀) ⊆ B_1`, which is implicit in the paper; this extra hypothesis only weakens the statement.
 * `odometer_le_of_le_dist` (deterministic): `u^z_t(x) ≤ t (4π)⁻¹ δ⁻²` when `|x - z| ≥ δ`, from `v ≤ 0` and the explicit
   Green function of `B_1`.
@@ -58,7 +58,7 @@ def PrintedConclusion (μ : Measure ℂ) (z : ℂ) (t ρ : ℝ) (x₀ : ℂ) (Λ
   ⨆ x ∈ Λ ∩ annulus x₀ (ρ / 2) (shellOuterRadius ρ (j + 1)), odometerExt μ z t x ≤
     ENNReal.ofReal c * ⨆ x ∈ Λ ∩ annulus x₀ (ρ / 2) (shellOuterRadius ρ j), odometerExt μ z t x
 
-/-- Lemma 6.13 as printed (lines 1710-1726), in the reading of `LowMassSmallOdometerStmt`: the hypothesis [C15]
+/-- Lemma 6.13 as printed (lines 1710-1726), in the reading of `LowMassSmallOdometerStmt`: the hypothesis [C64]
 `closure B_ρ(x₀) ⊆ B_1 \ {z}` is replaced by the printed "`𝔸_{ρ/2,ρ}(x₀)` not containing `z`", together with
 `closure B_ρ(x₀) ⊆ B_1` (implicit in the paper; it only weakens the statement). -/
 def LowMassSmallOdometerPrintedStmt : Prop :=
@@ -329,7 +329,7 @@ theorem exists_collar_time (μ : Measure ℂ) [IsLocallyFiniteMeasure μ] {z : �
 theorem center_not_mem_annulus (x₀ : ℂ) {ρ : ℝ} (hρ : 0 ≤ ρ) : x₀ ∉ annulus x₀ (ρ / 2) ρ := fun h =>
   h.2 (mem_closedBall_self (by linarith))
 
-/-- The corrected hypothesis [C15] excludes `z = x₀`. -/
+/-- The corrected hypothesis [C64] excludes `z = x₀`. -/
 theorem not_closedBall_subset_diff_center (x₀ : ℂ) {ρ : ℝ} (hρ : 0 ≤ ρ) :
     ¬ closedBall x₀ ρ ⊆ ball 0 1 \ {x₀} := fun h => (h (mem_closedBall_self hρ)).2 rfl
 
@@ -343,7 +343,7 @@ theorem three_fifths_le_shellOuterRadius {ρ : ℝ} (hρ : 0 ≤ ρ) :
   simp only [shellOuterRadius, shellRadius, hw0]
   constructor <;> linarith
 
-/-- **Lemma 6.13 as printed is false**, granted the paper's own statements of Lemmas 3.2, 3.3, 3.4, 6.7,
+/-- A collar centred at the pole gives an obstruction to the annulus-only bound under Lemmas 3.2, 3.3, 3.4, 6.7,
 Propositions 5.2, 5.3, input I1 (full support of `μ_h`), and one whole-plane GFF `h^ℂ` with the LQG measure `μ_h` of
 `h = h^ℂ - α₀ log |·|` for some admissible `γ, α₀, β⁻`.
 

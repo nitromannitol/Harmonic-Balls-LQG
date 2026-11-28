@@ -67,7 +67,7 @@ theorem ae_regularizedFamily_small_open_neighborhoods
   linarith
 
 /-- The field-local open-domain horizon is positive for every half-disc
-centre in the domain. The locality input is proposed and awaits source review. -/
+centre in the domain. The locality input is proposed. -/
 theorem exists_fieldLocal_open_horizons_positive_on_halfDisc
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}
@@ -97,8 +97,7 @@ theorem exists_fieldLocal_open_horizons_positive_on_halfDisc
   exact ⟨hpos, (hchar z).1, (hchar z).2 hpos⟩
 
 /-- After scaling the unit-disc estimate, every centre has arbitrarily small
-regularized clusters. The affine and coordinate-change inputs are proposed
-and await source review. -/
+regularized clusters. The affine and coordinate-change inputs are proposed. -/
 theorem ae_regularizedFamily_small_open_neighborhoods_all_centres
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}
@@ -202,7 +201,7 @@ theorem ae_regularizedFamily_small_open_neighborhoods_all_centres
 
 /-- Every open-domain containment horizon is positive; if finite, it is a
 boundary-contact time. The field locality, affine invariance, and coordinate
-change inputs are proposed and await source review. -/
+change inputs are proposed. -/
 theorem exists_fieldLocal_open_horizons_positive
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}
@@ -234,7 +233,7 @@ theorem exists_fieldLocal_open_horizons_positive
 
 /-- In a bounded open domain every centre has a positive finite field-local
 horizon, bounded by the domain mass, and the family reaches the boundary at
-that horizon. Proposed inputs await source review. -/
+that horizon. Proposed inputs are explicit hypotheses. -/
 theorem exists_fieldLocal_bounded_open_horizons_positive
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

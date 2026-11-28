@@ -362,7 +362,7 @@ def RootedShiftedDecoderNullTransferCanonical {Ω : Type*} [MeasurableSpace Ω] 
 
 /-- Canonical form of `ShiftedDecoderNullTransferStmt` (`RootedDominationJoint.lean:138`): the α₀-measure `μ` is the
 canonical decoded measure of the field, and the conclusion is `RootedShiftedDecoderNullTransferCanonical`. The three
-existence and a.e.-root inputs of `ae_rootedShiftedNullEvent` are named hypotheses (Proposed, pending source-check). -/
+existence and a.e.-root inputs of `ae_rootedShiftedNullEvent` are named hypotheses (Proposed). -/
 def ShiftedDecoderNullTransferCanonicalStmt : Prop :=
   ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P] (γ α₀ : ℝ)
     (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ) (μ ν : Ω → Measure ℂ),

@@ -3,7 +3,7 @@ import HarmonicBalls.Steps.Sec11.SingularWeylBumpSymmetry
 
 /-! # Metric properties of a singular-field Weyl bump
 
-The metric-field hypotheses used here are staged and await source check.
+The metric-field hypotheses used here are explicit hypotheses.
 The length and inverse-Weyl properties are not established here.
 -/
 

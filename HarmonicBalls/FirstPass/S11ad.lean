@@ -19,9 +19,9 @@ Named inputs (not proved here; see the hypotheses of `pinchLocal_events_pos`):
 * `hCM` (`CameronMartinGFFMutualAbsCont`), and the literature/locality inputs of `S11y.pinchLocal_E2_positive`
   (`hAx`, `hD`, `hM`, `hDiam`, `hMk`, `hS`).
 * `hE1rule`: `MetricEventCertificateStmt` for `E₁` (rule measurability (e) of `E₁`, discharged in FirstPass/S11ae).
-* `hE1shift`, `hE3shift`: the shift clauses of the Cameron–Martin transfers (pending).
+* `hE1shift`, `hE3shift`: the shift clauses of the Cameron–Martin transfers.
 * `hpairB`: the distribution-measurable certificate of the pair event `E₁ ∩ E₂ ∩ E₃` for the field `hC`, the metric `D`
-  and the measure `μ` (pending: no rule for pair events exists yet).
+  and the measure `μ`.
 
 Names follow Armstrong–Kuusi–Mourrat (internal metric, Weyl scaling) and Duplantier–Sheffield (LQG metric and measure).
 -/

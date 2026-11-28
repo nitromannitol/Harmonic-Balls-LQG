@@ -13,7 +13,7 @@ This file imports only the statement module `HarmonicBalls.Draft.Section1` and, 
 definitions of `HarmonicBalls/Defs/` (the whole-plane Gaussian free field, the LQG measure and
 metric, harmonic balls) and the Mathlib and Lattice-Probability modules they use. Each theorem
 below has for its type the statement of the result in `HarmonicBalls/Draft/Section1.lean`, with no
-hypothesis beyond those of the printed result; `docs/campaign/COUNTED-MANIFEST.md` records the check
+hypothesis beyond those of the printed result; `CORRESPONDENCE.md` records the check
 of each statement against the corrected draft. The three proofs are the intentional `sorry`s of this
 file; `Solution.lean` proves the same three statements from the library.
 -/

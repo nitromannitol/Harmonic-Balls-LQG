@@ -1,3 +1,4 @@
+import HarmonicBalls.FirstPass.S11m.WeylShiftAlphaLength
 import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
 import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
 import HarmonicBalls.FirstPass.Phase2.WeylContinuousShiftDerived
@@ -63,6 +64,15 @@ theorem weylShiftedSupMeasurableFrozen_derived : WeylShiftedSupMeasurableFrozen.
 theorem lqgInternalDiamInnerMeasurableFrozen_derived : LQGInternalDiamInnerMeasurableFrozen.{u} :=
   lqgInternalDiamInnerMeasurable_derived lqgMetricFieldAxioms_forall_derived
 
+/-- Each pointwise evaluation of a realized metric at zero insertion is almost surely measurable. -/
+theorem lqgMetricPointwiseAEMeasurable_holds : LQGMetricPointwiseAEMeasurableFrozen :=
+  lqgMetricPointwiseAEMeasurable_derived lqgMetricFieldAxioms_forall_derived
+
+/-- After a subcritical logarithmic insertion and a smooth compactly supported Weyl shift,
+the realized metric is almost surely a length metric inducing the Euclidean topology. -/
+theorem lqgMetricAlphaWeylShiftLength_holds : LQGMetricAlphaWeylShiftLengthFrozen.{u} :=
+  lqgMetricAlphaWeylShiftLength_of_axioms lqgMetricFieldAxiomsUnivFrozen_derived
+
 /-- **Proposition 11.9, derived.** Small metric diameter forces large LQG mass, from the field axioms and
 Proposition 11.10 (`S11c.firstPass_11_10_derived`). -/
 theorem firstPass_11_9_derived : SmallMetricDiameterLargeMassStmt.{u} :=
@@ -74,6 +84,6 @@ theorem firstPass_11_14_derived : PinchEventMetricBallConsequenceStmt.{u} :=
 
 /-- **Lemma 11.15, derived.** Positive probability of the first pinch event. -/
 theorem firstPass_11_15_derived : PinchFirstEventPositiveStmt.{u} :=
-  firstPass_11_15_fieldAxioms lqgMetricFieldAxiomsUnivFrozen_derived.{0}
+  firstPass_11_15 lqgMetricPointwiseAEMeasurable_holds
 
 end HarmonicBalls

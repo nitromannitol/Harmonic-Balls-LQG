@@ -10,8 +10,7 @@ import HarmonicBalls.FirstPass.Frozen.S11c
   `χ = 1` on `ball c r`, supported in a closed ball avoiding `0`, such that `b χ` (`campbellShift · χ`) is locally Lipschitz
   with compact support. On the support of `χ`, `b` equals `log max(ε, |·|)`, so `b χ = χ · H` with `H` locally Lipschitz
   (no smoothness of `b` across `|w| = 1` is needed).
-* `campbellRef_absCont_of_CM`: the frozen Cameron-Martin input `CameronMartinLocallyLipschitzShiftAbsCont` (pending truth
-  check, option A) turns a null rooted observation event into a null reference observation event: the hypothesis `hAC`
+* `campbellRef_absCont_of_CM`: the frozen Cameron-Martin input `CameronMartinLocallyLipschitzShiftAbsCont` turns a null rooted observation event into a null reference observation event: the hypothesis `hAC`
   of `lintegral_localBadSet_campbellRef_eq_zero` (ShiftObs11_7.lean).
 -/
 

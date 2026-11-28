@@ -14,7 +14,7 @@ universe u
 all half-disc-centred clusters are Hausdorff continuous at every positive
 time up to and including that threshold. At the threshold the conclusion also
 holds if the cluster touches the unit circle. The field locality, affine
-invariance and coordinate-change inputs are proposed and await source review. -/
+invariance and coordinate-change inputs are proposed. -/
 theorem exists_fieldLocal_threshold_with_hausdorff_continuity
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

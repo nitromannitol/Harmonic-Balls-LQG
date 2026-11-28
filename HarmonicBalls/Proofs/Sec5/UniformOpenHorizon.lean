@@ -10,8 +10,7 @@ open scoped ENNReal Topology Pointwise
 universe u
 
 /-- The regularized family shrinks uniformly over each bounded set of centres.
-The affine-invariance and coordinate-change inputs are proposed and await
-source review. -/
+The affine-invariance and coordinate-change inputs are proposed. -/
 theorem ae_regularizedFamily_uniform_small_time
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}
@@ -114,7 +113,7 @@ theorem ae_regularizedFamily_uniform_small_time
 /-- Compact subsets of an open domain have a common positive containment
 horizon, simultaneously for all compact subsets. The field-local horizon is
 measurable in the field restricted to the domain. The locality, affine, and
-coordinate-change inputs are proposed and await source review. -/
+coordinate-change inputs are proposed. -/
 theorem exists_fieldLocal_open_horizons_uniform_on_compacts
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

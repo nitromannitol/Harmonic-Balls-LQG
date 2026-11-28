@@ -606,7 +606,7 @@ open HarmonicBalls HarmonicBalls.S11c
 /-! ### Rooted local identification: the decoded mass identity `hMass`
 
 Inputs. `κ` is the decoder on the large domain `D = ball c₂ r₂`; `κj j` and `Dj j` are the decoders and buffered windows of
-countable family (`RootedLocalIdent.lean`, pending; `Uj j` the root windows). The inputs `hμ` (rooted LQG measure
+countable family (`RootedLocalIdent.lean`, with root windows `Uj j`). The inputs `hμ` (rooted LQG measure
 existence, LQGMeasureExistence threaded), `hκ`, `hκj` (the rooted clauses of `LocalMeasureKernelStmt`, second conjunct at
 `α₀`) and `hRLI` (the buffered identification, outputs of `ae_rootedLocalIdent_base` and `ae_rootedLocalIdent_shifted`)
 are hypotheses of this statement. -/

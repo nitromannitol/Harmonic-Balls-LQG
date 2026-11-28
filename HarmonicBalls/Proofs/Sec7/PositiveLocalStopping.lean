@@ -14,7 +14,7 @@ universe u
 /-- A positive field-local time at which the regularized family centred at
 all points of the half-disc is compactly contained in the unit disc. The
 stopped family has a simultaneous field-local representative. The
-field-locality input is proposed and awaits source review. -/
+field-locality input is proposed. -/
 theorem exists_positive_fieldLocal_time_and_family
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

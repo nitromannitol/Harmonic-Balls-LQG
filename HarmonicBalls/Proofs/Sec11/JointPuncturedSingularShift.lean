@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.JointSingularWeylShift
 /-! # Joint singular observables on punctured domains
 
 The Cameron–Martin argument uses Leonardo Bonanno's LatticeProb formalization.
-The metric-field axioms used here are staged and await source check.
+The metric-field axioms used here are explicit hypotheses.
 -/
 
 noncomputable section

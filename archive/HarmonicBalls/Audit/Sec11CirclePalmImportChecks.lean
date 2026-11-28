@@ -12,7 +12,7 @@ potential (also reached through `PalmStepMDMS` and `PalmDMSConstant`), the Secti
 (`CircleDecoderGFFIdentification`). Each typed theorem below restates the public type of one of these declarations
 verbatim and is proved by that declaration, so the combined environment is checked against the stated types. No
 hypothesis is added or removed: the StepM export stays conditional on the DMS input `DMSLemmaA10WholePlaneUnnormalized`
-(a staged Proposed input, pending operator source-check), and the decoder identification keeps its hypotheses
+(a staged Proposed input), and the decoder identification keeps its hypotheses
 `IsLiteralMollifier rho`, `Countable I`, `DenseRange q` and `IsWholePlaneGFF`. No numbered result is claimed.
 
 Credit. The import closure of this file contains Leonardo Bonanno's Lattice-Probability formalization: 12

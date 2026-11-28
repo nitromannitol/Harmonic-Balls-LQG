@@ -2,13 +2,13 @@ import HarmonicBalls.FirstPass.S11y.ShiftE3
 import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
 
 /-!
-# The shifted length metric, without a frozen input (Lemma 11.12, E3)
+# The shifted length metric in Lemma 11.12 (E3)
 
 `pinchLocal_E3_of_shift` takes the length-metric property of the shifted metric as a hypothesis `hE`.
 This file discharges it deterministically. For a Euclidean length metric `D`, real `ξ`, and the shift weight
 `ξ⁻¹ · log k · φ` with `φ` smooth and compactly supported, the real part of `weylScaling D ξ (shiftWeight3 ξ k φ)`
 is again a Euclidean length metric (`weylScaling_continuous_compactSupport_length`,
-FirstPass/S11m/WeylLengthCompact.lean). The frozen Prop `LQGMetricAlphaWeylShiftLengthFrozen` is not used.
+FirstPass/S11m/WeylLengthCompact.lean).
 -/
 
 open MeasureTheory Set Metric Filter

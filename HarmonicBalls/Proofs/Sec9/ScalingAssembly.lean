@@ -5,8 +5,7 @@ import HarmonicBalls.Proofs.Sec2.Assembly
 /-!
 # Weak uniqueness with proved cluster scaling
 
-The field invariance and LQG coordinate-change assumptions are staged
-literature inputs pending source review.
+The field invariance and LQG coordinate-change assumptions are explicit hypotheses.
 -/
 
 namespace HarmonicBalls

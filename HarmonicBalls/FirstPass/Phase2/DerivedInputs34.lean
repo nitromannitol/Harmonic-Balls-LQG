@@ -3,7 +3,7 @@ import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
 import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
 
 /-!
-# Trade wrapper of the counted result 11.16: inner measurability binders (audit R2, line 40)
+# Lemma 11.16 under mass and internal-diameter measurability
 
 `firstPass_11_16_corrected_derivedInputs` (`FirstPass/Phase2/DerivedInputs31.lean:24`) is the counted declaration of
 the result 11.16 and has eleven binders. Two of them are inner measurability inputs that have a theorem of their Prop
@@ -18,8 +18,7 @@ with no hypothesis:
   reordered by a lambda. No Prop is edited.
 
 The binders `hAx`, `hholder`, `hEx`, `hWeyl`, `hNa0`, `hNa`, `hPos`, `hD`, `hMk` keep their types, so the number of
-binders decreases from eleven to nine. The counted row of 11.16 binds none of the ledger rows 8, 17, 23 of
-`docs/campaign/PHASE2-DERIVATION-STATUS.md`, so this trade does not touch the wrappers of those rows.
+binders decreases from eleven to nine.
 -/
 
 open MeasureTheory

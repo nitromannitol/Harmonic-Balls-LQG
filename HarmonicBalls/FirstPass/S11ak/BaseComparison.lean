@@ -16,7 +16,7 @@ The proof is the bridge from the frozen canonical identification `LQGCanonicalDe
 The insertion-zero Weyl scaling is the metric itself (`IsEuclideanLengthMetric.weylScaling_zero`).
 
 Inputs: `LQGCanonicalDecodersExistStmt.{u}` (frozen), `LQGMetricLengthUnivFrozen.{u}` (frozen, axiom I of Fact 2.2 for
-`𝔇(h^ℂ)`), and `LQGMeasureExistence` (Proposed, pending source-check; used only to supply the measure that the
+`𝔇(h^ℂ)`), and `LQGMeasureExistence` (Proposed; used only to supply the measure that the
 identification clause takes as a premise).
 -/
 

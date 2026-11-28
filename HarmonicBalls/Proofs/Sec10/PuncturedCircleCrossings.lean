@@ -115,7 +115,7 @@ theorem encard_crossingComponents_le_one_of_sphere_frontier_subset_singleton
 
 /-- At the selected exact radius, excess crossings require a nearby pole and
 at least two distinct frontier points on every intermediate circle. The
-field-scaling inputs remain staged pending source review. -/
+field-scaling inputs are explicit hypotheses. -/
 theorem ae_boundary_free_excess_crossings_force_two_frontier_points
     (hI2 : LQGVolumeGrowthAllScalesStmt.{u}) (h6 : HarnackTypeComponentStmt.{u})
     (hAff : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω)

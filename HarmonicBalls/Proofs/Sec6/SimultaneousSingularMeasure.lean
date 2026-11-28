@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.Section6FromCofinalExistence
 
 The Section 6 assembly imported here uses Leonardo Bonanno's Gwynne–Miller
 lemma in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The existence
-assumptions below are staged literature inputs pending source review.
+assumptions below are explicit hypotheses.
 -/
 
 namespace HarmonicBalls.Section6

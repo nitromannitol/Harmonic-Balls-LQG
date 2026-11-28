@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
 
 The prevalence estimate follows from the Section 6 fine-support argument.
 The LQG existence and other literature assumptions below are staged and
-await source review; the Section 6 dependency chain also awaits audit.
+are explicit hypotheses; the Section 6 dependency chain also awaits audit.
 -/
 
 namespace HarmonicBalls

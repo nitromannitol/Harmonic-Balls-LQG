@@ -12,7 +12,7 @@ evaluations of the modification `G.indicator μ`, where `G` is a measurable set 
 many evaluations on `piQ` agree with measurable versions.
 
 Applied to the LQG measure, this discharges `haem` of `PinchEventTypeZero.lean` from the staged input
-`LQGMeasureLocality` (Fact 2.1 II, `Proposed/LQG.lean`, pending source check). The original theorem is not
+`LQGMeasureLocality` (Fact 2.1 II, `Proposed/LQG.lean`). The original theorem is not
 changed. No LatticeProb.Bonanno code is used.
 -/
 

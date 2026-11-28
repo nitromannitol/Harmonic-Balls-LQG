@@ -3,16 +3,10 @@ import HarmonicBalls.FirstPass.Frozen.S11d
 import HarmonicBalls.FirstPass.Frozen.S11g
 import HarmonicBalls.Draft.Section11
 
-/-!
-# Section 11: measurability of the third pinch event
+/-! # Measurability of the third pinch event
 
-Step N2 of `firstPass_11_17` (paper `lemma:third-event-proof`, corrected draft lines 3630-3633: each pinch event is measurable
-with respect to the field). This file holds the field-level helpers and the α = 0 internal-metric measurability. The
-third-event null-measurability for insertion `α₀ < Q` is in `FirstPass/S11h/ThirdEventAlpha.lean`, from the inputs
-`LQGInternalMetricContinuousAlphaGFFFrozen` and `LQGMetricLengthIdentityAlphaGFFFrozen` (`Frozen/S11g.lean`). General
-steps: `CountableSup.lean`.
-The Cameron-Martin transfer is not in this file.
--/
+This module proves measurability of the internal metric at insertion zero. The general insertion
+is treated in ThirdEventAlpha using the countable supremum on a dense set. -/
 
 namespace HarmonicBalls
 

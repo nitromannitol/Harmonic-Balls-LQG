@@ -21,8 +21,7 @@ reflected Brownian motion by a deterministic measure, not about the Gaussian fre
 
 ## Theorem 13.1 of [Kig19]
 
-As recorded in docs/campaign/E19-route-b.md:160-:166 (checked there against the 98-page preprint, p. 59; it restates
-Theorem 1.1, preprint p. 5): "Assume that α = 0. Let µ be a Borel regular probability measure on K. Suppose that there
+Theorem 13.1 (preprint p. 59) specializes Theorem 1.1 (p. 5): "Assume that α = 0. Let µ be a Borel regular probability measure on K. Suppose that there
 exist positive constants c1, c2, α1, α2 such that α1 ≥ α2 and c1 r^{α1} ≤ µ(B∗(x, r)) ≤ c2 r^{α2} (13.1) for any
 x ∈ K and any r ∈ (0, 1]. Then µ has weak exponential decay, there exists a jointly continuous heat kernel
 pµ(t, x, y) on (0, ∞) × K × K associated with the time change of the Brownian motion with respect to µ and
@@ -160,7 +159,7 @@ noncomputable def unitSquareRevuzMeasure (A : ℝ≥0 → ContinuousPath ℂ →
 /-- Kigami's heat kernel continuity theorem, the literature input of the proof of Proposition 2.6
 (prop:lbm-continuity, paper/lqg_harmonic_ball-corrected.tex:563-:567), cited as printed: "This is [Kig19, Theorem
 13.1] with input given by Lemma 2.4" (J. Kigami, *Time changes of the Brownian motion: Poincaré inequality, heat
-kernel estimate and protodistance*, Mem. Amer. Math. Soc. 259(1250), 2019, Theorem 13.1). PENDING TRUTH CHECK.
+kernel estimate and protodistance*, Mem. Amer. Math. Soc. 259(1250), 2019, Theorem 13.1). The unit-square conclusion is proved by `kigamiHeatKernelContinuity_unitSquare`.
 
 Statement, in the case the paper uses (the unit square `K₀ = closedSquare 0 1`, resistance exponent `α = 0`). Let
 `μ` be a Borel probability measure carried by `K₀` with two-sided power bounds (13.1):

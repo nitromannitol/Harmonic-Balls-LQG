@@ -2,7 +2,7 @@ import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
 
 /-! # Volume growth and full support from staged LQG inputs
 
-The staged inputs await source review; the Section 6 chain awaits audit. -/
+The staged inputs are explicit hypotheses; the Section 6 estimate is a separate hypothesis. -/
 
 namespace HarmonicBalls
 

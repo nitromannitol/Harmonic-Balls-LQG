@@ -11,7 +11,7 @@ Lemma 11.13, `h13 : CorrectedLemma11_13CanonicalStmt` (`FirstPass/S11i/Faithful.
 `Step8IdentityGivenPinchEventCanonicalStmt`. They are stated at the exponent `ξ = lqgXi γ`
 (`FirstPass/S11i/Faithful.lean:94`). That identity is the paper's exponent `ξ = γ / d_γ` (eq:xi,
 `paper/lqg_harmonic_ball-corrected.tex:443`) only under the PROPOSED input `WholePlaneLQGGraphDimension`
-(`HarmonicBalls/Proposed/LQGDimension.lean:19`, pending source-check).
+(`HarmonicBalls/Proposed/LQGDimension.lean:19`).
 
 As in `FirstPass/PaperExponent.lean` (F2), the dimension input is an explicit first hypothesis
 `_hDim` of each wrapper. It is not used in the proof, and no new frozen input is introduced. Each wrapper has the binders of

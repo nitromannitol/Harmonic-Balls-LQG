@@ -1,15 +1,6 @@
 import HarmonicBalls.LPStage.LocalMeasureKernel4
 
-/-!
-# LP stage: local decoder, the two statements and the rooted clause 2 (rows 51 and 15, piece 5)
-
-Worker z4, task `fp-lpstage-row27-then-rows51-15`, item (2), piece 5 (budget decision R62). LP forms of the frozen Props
-`LocalMeasureKernelStmt` (`FirstPass/S11r/Frozen.lean:144`, row 51) and `LocalLQGDecoderCommonFrozen`
-(`FirstPass/Frozen/S11c.lean:388`, row 15), with the same binders and conclusions and the LP predicates, and their proofs
-`localMeasureKernelStmt_lp` and `localLQGDecoderCommonFrozen_lp`, ported from `localMeasureKernelStmt_derived` and
-`localLQGDecoderCommonFrozen_derived` (`FirstPass/Phase2/LocalDecoderCommonDerived.lean` lines 1562-1886). Imports:
-LPStage modules only (LP import rule R41).
--/
+/-! # Common measure kernels for original and rooted field observations -/
 
 open MeasureTheory Set Metric Filter Topology
 open scoped ENNReal

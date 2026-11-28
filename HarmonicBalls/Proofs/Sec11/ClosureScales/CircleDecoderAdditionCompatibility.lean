@@ -31,8 +31,7 @@ Results.
 
 Inputs. `mollified_continuous_circle_limit` (approximate identity on a circle, continuous `u`) and
 `mollified_log_circle_limit` (logarithmic insertion). The function `dmsShift` is used as a definition only, from
-`HarmonicBalls.Proposed.DuplantierMillerSheffield` (Lemma A.10 of Duplantier-Miller-Sheffield, source check
-pending); no proposition of that file is used. The joint continuity of the circle average is re-proved locally by the
+`HarmonicBalls.Proposed.DuplantierMillerSheffield` (Lemma A.10 of Duplantier-Miller-Sheffield); no proposition of that file is used. The joint continuity of the circle average is re-proved locally by the
 parametric-integral argument of `Section6.continuous_circleAverage_radius_center`: importing that module would pull in
 the Lattice-Probability port, which this file does not consume.
 -/

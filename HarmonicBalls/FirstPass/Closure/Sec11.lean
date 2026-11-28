@@ -39,8 +39,7 @@ Universe `u`; the axiom-form hypothesis `LQGMetricFieldAxiomsUnivFrozen` is adap
 | 11.14 (`PinchEventMetricBallConsequenceStmt`) | `closure_11_14` | hAx (FROZEN) |
 | 11.15 (`PinchFirstEventFaithfulStmt`, corrected) | `closure_11_15` | hCM, hMet, hWSC, haxioms (FROZEN); affine invariance discharged by `affineInvariance_proved_input`; `hEx` discharged by `lqgMetricExponentPositive_of_inputs` (`FirstPass/S11x.lean:94`), with `hExists` (FROZEN) |
 
-Status: all 14 counted Section 11 results have closure theorems. OPEN (paper-owned, no proof in the repository, kept as
-hypotheses): `hStep8 = Step8IdentificationStmt` in `closure_11_13`, inherited by `closure_11_11`. The printed Lemma 11.13 (`ManyPinchScalesStmt`) is discharged by `manyPinchScales_of_corrected` (Bridge12). The volume-growth input I2 and affine invariance are discharged, not open. The S11c/S11d name clash is
+For the proofs under the hypotheses of the paper, see CORRESPONDENCE.md.
 -/
 
 namespace HarmonicBalls.Closure

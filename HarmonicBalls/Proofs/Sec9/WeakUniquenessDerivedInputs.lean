@@ -15,7 +15,7 @@ Its premises are exactly four:
 
 * `hDG`, `hCC`, `hE`: the staged measure inputs `WholePlaneLQGBallMassBounds` (Ding-Gwynne, Lemma 3.8),
   `LQGMeasureCoordChange` at insertion `0` (Fact 2.1 IV) and `LQGMeasureExistence` at every insertion `α`.
-  They are staged in `HarmonicBalls/Proposed/LQG.lean` and remain pending operator source-check.
+  They are defined in `HarmonicBalls/Proposed/LQG.lean`.
 * `h82 : TypicalPointManyGoodScalesStmt` (Lemma 8.2, `HarmonicBalls/Draft/Section8.lean:74`,
   lemma:mu_h-doubling-and-harnack). It is OPEN. It is kept as the frozen binder and is the derived proof
   obligation of this reduction.

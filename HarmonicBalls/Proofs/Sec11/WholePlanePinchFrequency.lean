@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec11.PinchFrequencyLQG
 The normalized metric-locality hypothesis in the frequency argument follows
 for zero logarithmic charge. The Section 8 ergodic theorem uses Leonardo
 Bonanno's LatticeProb code; the affine, measure-coordinate and mixture metric
-inputs remain staged and pending source checking.
+inputs are explicit hypotheses.
 -/
 
 namespace HarmonicBalls

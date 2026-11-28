@@ -9,7 +9,7 @@ For a whole-plane GFF model `hC` with LQG metric `D` (`IsLQGMetricOfField`) and 
 `ae_weylScaling_affinePullback_background` (FirstPass/S11q/Metric.lean) read back in real-valued form.
 The measure half is `FirstPass/S11i/DilateMeasure.lean`; both halves use the same constant `c_R = c - α₀ log R`
 (`c_R = dilationConstant`, FirstPass/S11q.lean, when `c = H R 0 + (Q_γ + α₀) log R`).
-Not used: measurability of `c` is an explicit hypothesis here (its derivation from the circle averages is pending).
+The lemma assumes that `c` is measurable.
 -/
 
 namespace HarmonicBalls.DilateMetric

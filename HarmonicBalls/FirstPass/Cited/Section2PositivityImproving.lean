@@ -103,7 +103,7 @@ def IsPositivityImprovingAt (m : Measure X) (T : ℝ≥0 → Lp ℝ 2 m →L[ℝ
 /-- **The irreducibility criterion for positivity improving semigroups** ([KLVW], Theorem A.2, (i) ⟺ (iii)),
 cited, for strongly continuous semigroups of self-adjoint sub-Markov contractions on `L²(X, m)` of a finite
 measure: the semigroup is irreducible if and only if it is positivity improving for all `t > 0`, if and only if it
-is positivity improving for one `t > 0`. PENDING TRUTH CHECK. See the module docstring for the reading. -/
+is positivity improving for one `t > 0`. See the module docstring for the reading. -/
 def klvwPositivityImprovingCited : Prop :=
   ∀ (X : Type) [MeasurableSpace X] (m : Measure X) [IsFiniteMeasure m]
     (T : ℝ≥0 → Lp ℝ 2 m →L[ℝ] Lp ℝ 2 m), IsSymmetricMarkovSemigroup m T →

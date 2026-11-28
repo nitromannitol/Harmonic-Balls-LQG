@@ -18,7 +18,7 @@ import HarmonicBalls.FirstPass.S1S10.CrossingLemma
 Each theorem `firstPass_<section>_<number>` has as conclusion the Draft statement of the numbered result
 (or its corrected form) and as hypotheses only:
 * Draft statements of other numbered results used by the printed proof (`Draft/Section*.lean`), and
-* external inputs: the Proposed statements of `Proposed/LQG.lean` (pending source-check).
+* external inputs: the Proposed statements of `Proposed/LQG.lean`.
 
 No new mathematics is proved in this file for the results below: each is a composition of committed reductions
 (`Assembly/`, `Proofs/Sec1`, `Proofs/Sec10`). Hypotheses are kept at the printed quantifier order and carrier.

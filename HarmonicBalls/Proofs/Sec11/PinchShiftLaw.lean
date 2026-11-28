@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.SingularFieldPinchWeylIdentities
 
 /-! # Shifts of the singular-field measure and event laws
 
-The measure Weyl-scaling input is staged and awaits source check. The shift
+The measure Weyl-scaling input is an explicit hypothesis. The shift
 map and its quasi-measure-preservation are explicit assumptions.
 -/
 

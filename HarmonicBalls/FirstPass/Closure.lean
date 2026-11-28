@@ -13,7 +13,7 @@ File `HarmonicBalls/FirstPass/Closure.lean`, namespace `HarmonicBalls.Closure`.
 
 Convention. For a counted numbered result `X.Y`, `closure_X_Y` has the conclusion of the counted theorem
 `firstPass_X_Y` (`FirstPass/*.lean`). Its hypotheses are FROZEN Props (`FirstPass/Frozen/*.lean`), PROPOSED
-Props (`Proposed/LQG.lean`, pending source-check), or CITED Props.
+Props (`Proposed/LQG.lean`), or CITED Props.
 Every paper-owned hypothesis is discharged by the closure of its result, recursively. The closures of this file and of
 `Closure/*.lean` are applications only. OPEN means: no proof in the repository, listed as a hypothesis where a closure
 exists at all.

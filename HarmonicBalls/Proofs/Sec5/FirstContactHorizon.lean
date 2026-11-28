@@ -15,7 +15,7 @@ universe u
 contact times: compact containment holds exactly before the horizon, and the
 cluster touches the circle at that time. Mass conservation and Hausdorff
 continuity hold through the horizon. The proposed locality, affine-invariance
-and coordinate-change hypotheses are explicit and await source review. -/
+and coordinate-change hypotheses are explicit. -/
 theorem exists_fieldLocal_firstContact_horizons
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

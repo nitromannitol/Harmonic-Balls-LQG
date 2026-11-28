@@ -44,7 +44,7 @@ theorem ae_canonicalSel_posPart_eq_field {Ω : Type u} [MeasurableSpace Ω] {P :
 /-- **Step 4 for the true shifted profile.** For Lebesgue-a.e. root `z` in
 the unit ball, almost surely: whenever the positive part of the DMS-shifted circle profile is the zero extension of a
 continuous profile `y`, `y` lies in the convergence locus `convSet T γ 0` and its LQG limit is `decoder T γ 0 y`.
-Given the candidate joint identity `hJoint` (PENDING TRUTH CHECK) as a hypothesis; no other hypothesis. -/
+Given the candidate joint identity `hJoint` as a hypothesis; no other hypothesis. -/
 theorem shifted_profile_decoder_limit_ae_root
     (hJoint : DMSLemmaA10WholePlaneMarkedJointPosStmt.{u})
     (T : ProfileDecoderDerived.TestFamily) (γ : ℝ) (hγ0 : 0 < γ) (hγ2 : γ < 2)

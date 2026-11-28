@@ -14,7 +14,7 @@ universe u
 /-- The compact-containment predicates of the entire positive-time disc
 cluster family have a field-local representative. Equality holds at all
 centres and times on one event of full probability. The field locality input
-is proposed and awaits source review. -/
+is proposed. -/
 theorem exists_local_lqg_compactContainmentFamily_representative
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

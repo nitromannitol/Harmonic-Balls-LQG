@@ -13,7 +13,7 @@ The insertion-0 LQG measure `μ₀` on the same space is produced by the Propose
 Named hypotheses. The step quantifies over every model, so each model-level input is taken universally:
 * frozen: `LQGMassInnerMeasurableFrozen` (`hFr`), `WholePlaneCircleAverageLimitFrozen` (`hBr`);
 * cited: `GreenPotentialHolderStmt` (`hholder`, Bou-Rabee-Gwynne Prop 2.5);
-* Proposed, pending operator source-check: `LQGMeasureExistence` at insertion 0 (`hEx`), `LQGMeasureWeylScaling` at
+* Proposed: `LQGMeasureExistence` at insertion 0 (`hEx`), `LQGMeasureWeylScaling` at
   insertion 0 (`hWeyl`), `LQGMeasureNonatomic` at insertion 0 (`hNa0`) and at insertion `α₀` (`hNa`).
 -/
 

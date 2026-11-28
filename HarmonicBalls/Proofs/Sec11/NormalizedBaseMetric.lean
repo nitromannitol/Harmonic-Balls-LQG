@@ -25,7 +25,7 @@ theorem affinePairing_add_normalization {Ω : Type*}
 
 /-- The normalized affine whole-plane field has a base metric equal to a
 positive random multiple of the geometrically dilated original base metric.
-The affine-invariance hypothesis is staged pending source checking. -/
+The affine-invariance hypothesis is explicit. -/
 theorem IsWholePlaneGFF.ae_normalized_affine_baseMetric
     {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {γ ξ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}

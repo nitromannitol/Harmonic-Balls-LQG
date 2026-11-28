@@ -19,7 +19,7 @@ Route:
   functions, using that both measures have no atom at `0`.
 * `Measure.ext_of_integral_eq_on_compactlySupported` gives equality of measures.
 Measurability of the approximating densities in `z` is derived from the almost-sure joint continuity of the
-circle averages (`ae_measurable_dyadic_circleAverage`); the former frozen input is retired.
+circle averages (`ae_measurable_dyadic_circleAverage`).
 -/
 
 namespace HarmonicBalls.SingularWeyl
@@ -89,7 +89,7 @@ lemma measurable_fieldCircleAverage {α : ℝ} {hc : ℝ → ℂ → ℝ} {r : �
 /-- **Dyadic circle averages are almost surely measurable in the centre (derived).** Under `IsWholePlaneGFF`,
 almost surely the circle averages are jointly continuous on `(0, ∞) × ℂ` (`IsWholePlaneGFF.ae_continuousOn_circle`,
 Duplantier-Sheffield 2011, Prop. 3.1). For each dyadic radius `2^{-k} > 0` the map `z ↦ hcirc ω (2^{-k}) z` is then
-continuous, hence measurable. This replaces the retired frozen input `CircleAverageVersionMeasurableStmt`. -/
+continuous, hence measurable. -/
 lemma ae_measurable_dyadic_circleAverage {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} (hGFF : IsWholePlaneGFF P hC hcirc) :
     ∀ᵐ ω ∂P, ∀ k : ℕ, Measurable (fun z : ℂ => hcirc ω (dyadicScale k) z) := by
@@ -408,7 +408,7 @@ theorem measure_eq_weyl {γ α : ℝ} {hg hh : ℝ → ℂ → ℝ} {m0 mα : Me
 
 /-- **Singular Weyl change of measure, almost surely (write-up Step 12, identity (1)).** For `0 < γ < 2`,
 `α < Q_γ`, almost surely `μ_α = |z|^{-γα} μ_0` on `ℂ` (the same conull event for all of `ℂ`).
-Inputs: the two nonatomicity statements (HB Fact 2.1 I, p. 9; `LQGMeasureNonatomic`, pending source-check); the
+Inputs: the two nonatomicity statements (HB Fact 2.1 I, p. 9; `LQGMeasureNonatomic`); the
 measurability in `z` of the circle averages is derived from `hGFF` (`ae_measurable_dyadic_circleAverage`). -/
 theorem singular_weyl_measure_ae {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) {γ α : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} (hGFF : IsWholePlaneGFF P hC hcirc)

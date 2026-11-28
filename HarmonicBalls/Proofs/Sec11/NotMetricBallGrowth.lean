@@ -52,7 +52,7 @@ theorem harmonicBallNotMetricBall_of_comparison_pinch_and_volumeGrowth
 /-- The frozen statement of Proposition 11.11 follows from the annulus
 comparison, pinch scales, volume growth, and metric-field axioms at the
 actual field parameters. The metric-field axioms are staged literature
-inputs and remain subject to source checking. -/
+inputs. -/
 theorem harmonicBallNotMetricBallStmt_of_comparison_pinch_and_volumeGrowth
     (hbound : AnnulusMassBoundByHarmonicChainStmt.{u})
     (hmany : ManyPinchScalesStmt.{u})

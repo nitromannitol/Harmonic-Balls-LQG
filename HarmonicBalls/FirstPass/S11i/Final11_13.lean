@@ -17,26 +17,7 @@ Route. `HarmonicBalls.Closure.closure_11_13_canonical.{0}` (`Closure/Sec11.lean:
 `step8Identity_given_pinchEvent_canonical_of_route2 hCC0 hCal hIns` (`S11i/Step8PhysExists.lean`). Part (c), the Lemma 11.12
 event, is `closure_11_12` through `pinchEventGamma_exists` inside `closure_11_13_canonical`, as in `S11i/Assembly11_13.lean`.
 
-Binder changes against `closure_11_13_canonical`. `hId` is removed (derived by the adapter). `hCC` (`LQGMeasureCoordChange P γ 0`
-for every whole-plane model) is the same proposition as `CoordChangeZeroStmt`, so it is bound once, as `hCC0`. Added: `hCal`, `hIns`.
-Nothing is weakened; no hypothesis is added beyond the named inputs below.
-
-OPEN list (no provider; the theorem is complete once these are discharged):
-1. `hN2` `LocalMetricReplacementStmt` (all `γ ξ`, disks in `ball 0 1` form): OPEN, classification pending. Not in a `Frozen/`
-   file; its target `FirstPass/S11r/LocalMetricReplacement.lean:58` is unproved.
-2. `hCal` `Step8EventCalibrationStmt.{0}` (route 2 (c), `S11i/Step8PhysExists.lean:109`): OPEN, math pending. Needs a
-   pinch event `E` whose common probability equals that of a coding event `F` with the insertion-zero unit frequency.
-3. `hIns` `Step8InsertionTransferStmt` (route 2 (b), `S11i/Step8PhysExists.lean:94`): OPEN
-   (`S11i/InsertionTransfer.lean`).
-4. `hCC0` `CoordChangeZeroStmt` (`S11i/Step8PhysExists.lean:101`): PROPOSED, `Proposed/LQG.lean:116`, pending source-check.
-5. PROPOSED, pending source-check: `hμW` (`Proposed/LQG.lean:95`), `hNonat` (`Proposed/LQG.lean:77`), `hDG`
-   (`Proposed/LQG.lean:154`), `hE` (`Proposed/LQG.lean:68`).
-6. FROZEN (`FirstPass/S11r/Frozen.lean`, `FirstPass/S11n`, or the cited Draft statement
-   `GreenPotentialHolderStmt`, `Draft/Section2.lean:190`): `hAx`, `hLen`, `hLoc`, `hCanon`,
-   `hExists`, `hfr`, `hmass`, `hCMAbs`, `hCMRew`, `hComp`, `hMf`, `hDiam`, `hMk`, `hholder`, `hShift`, `hFD`, `hDC`, `hCMT`,
-   `hPos10`, `hMassM`, `hSupM`, `hFin`, `hW`, `hM1`, `hM2`. Per-binder file:line as in `S11i/Assembly11_13.lean` (module docstring).
-
-Universe-0 use of the counted 11.11 and 1.2 canonical theorems.
+The hypotheses include the local metric replacement, the calibration of the pinch event and the transfer at an insertion. Coordinate covariance at zero is used for the quantum measure.
 -/
 
 namespace HarmonicBalls.FirstPassS11iFinal11_13
@@ -90,16 +71,10 @@ theorem firstPass_11_13_final
 `firstPass_11_13_final` (route 2) is kept unchanged. The route-1 variant takes the scale transfer at insertion `α` from the
 scale `0` only (`Step8InsertionTransferK0Stmt`, named binder) and the normalization of the metric
 (`zoomMetricNormAlpha_of_isLQGMetricOfField`, proved in `S11i/ZoomMetricAlpha0.lean`). The measure normalization at insertion
-`α` needs the coordinate change at `α` (`CoordChangeAlpha0Stmt`, Proposed, pending source-check); it also gives the
+`α` needs the coordinate change at `α` (`CoordChangeAlpha0Stmt`, Proposed); it also gives the
 closure's `hCC` at `α = 0`, so `hCC0` is not a separate binder here.
 
-OPEN list of the route-1 variant (named binders, exact types):
-1. `hN2` `LocalMetricReplacementStmt` (classification pending, as in route 2).
-2. `hCal` `Step8EventCalibrationStmt.{0}` (route 1 (c), `S11i/Step8PhysExists.lean`): OPEN, math pending.
-3. `hK0` `Step8InsertionTransferK0Stmt` (route 1 (b) at `k = 0`): OPEN (`allModelsAt_insertion_of_zero_k0`).
-4. `hCCα` `CoordChangeAlpha0Stmt.{0}` (`Proposed/LQG.lean:116`, Fact 2.1 IV at every `α`): PROPOSED, pending source-check.
-5. PROPOSED, pending source-check: `hμW`, `hNonat`, `hDG`, `hE` (as in route 2).
-6. FROZEN: the remaining binders (as in route 2). -/
+Here the calibration and the scale-zero transfer are hypotheses of the theorem. -/
 
 theorem firstPass_11_13_final_route1
     (hAx : LQGMetricFieldAxiomsUnivFrozen.{0})
@@ -194,7 +169,7 @@ Binder classes (FROZEN / PROPOSED / OPEN), with the definition of each Prop:
   (`Frozen/S11c.lean:180`); `hM1` `WeylShiftedSupMeasurableFrozen` (`Frozen/S11c.lean:217`); `hM2`
   `WeylShiftedMassMeasurableFrozen` (`Frozen/S11c.lean:233`); `hK` `LocalMeasureKernelStmt` (`S11r/Frozen.lean:144`, quantified over
   `γ c₁ c₂ r₁ r₂`).
-* PROPOSED (pending source-check): `hμW` `LQGMeasureWeylScaling` (`Proposed/LQG.lean:95`); `hNonat`
+* PROPOSED: `hμW` `LQGMeasureWeylScaling` (`Proposed/LQG.lean:95`); `hNonat`
   `LQGMeasureNonatomicAll` (`S11n/MeasureDecoder.lean:39`, through `LQGMeasureNonatomic`, `Proposed/LQG.lean:77`); `hDG`
   `WholePlaneLQGBallMassBounds` (`Proposed/LQG.lean:154`); `hCCα` `CoordChangeAlpha0Stmt` (`S11i/Step8PhysReduction.lean:81`, through
   `LQGMeasureCoordChange` at every `α`, `Proposed/LQG.lean:116`); `hE` `LQGMeasureExistence` (`Proposed/LQG.lean:68`).

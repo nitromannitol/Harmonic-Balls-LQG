@@ -127,7 +127,7 @@ theorem ae_cluster_mass_and_deficit_left_continuity
   exact ⟨tendsto_measure_cluster_nhdsLT ht hm, tendsto_cluster_mass_deficit_nhdsLT ht hm hfinite⟩
 
 /-- Any right-continuity failure is preceded by a left neighbourhood of
-strict mass deficit. The affine inputs are staged pending source review. -/
+strict mass deficit. The affine inputs are explicit hypotheses. -/
 theorem ae_cluster_right_discontinuity_has_earlier_mass_deficit
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

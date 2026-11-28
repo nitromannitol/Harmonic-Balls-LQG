@@ -11,7 +11,7 @@ universe u
 
 /-- Any exact containment horizon admits a field-local representative of the
 regularized family at every positive time up to and including the horizon.
-The locality input is proposed and awaits source review. -/
+The locality input is proposed. -/
 theorem exists_fieldLocal_regularizedFamily_through_horizon
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}
@@ -145,7 +145,7 @@ theorem exists_fieldLocal_open_family_through_contact
 /-- For a bounded open domain, the field determines the whole regularized
 family through its positive finite first-contact time, simultaneously for all
 centres. The locality, affine invariance and coordinate change inputs are
-proposed and await source review. -/
+proposed. -/
 theorem exists_fieldLocal_bounded_open_family_through_contact
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

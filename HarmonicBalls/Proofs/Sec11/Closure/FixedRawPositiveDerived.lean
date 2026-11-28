@@ -22,7 +22,7 @@ both producers, so both credits apply here.
 
 Kept explicit, not derived here:
 
-* `hDG`, `hCC`, `hE`: the staged literature inputs (`Proposed/LQG.lean`), pending source check. `hE` is
+* `hDG`, `hCC`, `hE`: the staged literature inputs (`Proposed/LQG.lean`). `hE` is
   quantified over all `α`.
 * `hdata`: the square dyadic tail input `SquareDyadicTailInput`, and the applicability of the source metric `𝔇`
   (`h𝔇`) to it.

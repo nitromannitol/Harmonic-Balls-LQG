@@ -23,7 +23,7 @@ Binder classes. Abbreviation `FirstPass/` = `HarmonicBalls/FirstPass/`.
 * FROZEN: a frozen axiom (`FirstPass/Frozen/*.lean`, `FirstPass/S11r/Frozen.lean`), or a cited Draft statement
  (`GreenPotentialHolderStmt`, `Draft/Section2.lean:190`, Proposition 2.5, Green clause).
   No repository theorem concludes any of these Props.
-* PROPOSED: a literature input staged in `HarmonicBalls/Proposed/LQG.lean`, pending source-check.
+* PROPOSED: a literature input staged in `HarmonicBalls/Proposed/LQG.lean`.
 * OPEN: no provider, not frozen.
 
 The 32 binders, in order:

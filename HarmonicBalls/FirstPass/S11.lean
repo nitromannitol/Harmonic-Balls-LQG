@@ -17,7 +17,7 @@ cited Draft statements).
 
 Results:
 * Lemma 11.14 (`PinchEventMetricBallConsequenceStmt`): `firstPass_11_14`, from the staged input
-  `LQGMetricFieldAxioms` (Proposed/LQG.lean; Fact 2.2 I-IV for the field, PENDING TRUTH CHECK).
+  `LQGMetricFieldAxioms` (Proposed/LQG.lean; Fact 2.2 I-IV for the field).
 * Definitions 11.1, 11.3, 11.4 are in `Defs/Geometry.lean` (no theorem; Draft "-").
 -/
 
@@ -89,8 +89,7 @@ theorem firstPass_11_6.{u} (hI2 : LQGVolumeGrowthAllScalesStmt.{u})
 
 /-- Lemma 11.8 (lemma:positive-probability, paper line 2903), for `ConeBadEventProbabilityStmt`
 (`Draft/Section11.lean:186`), from the staged whole-plane ball-mass estimate `WholePlaneLQGBallMassBounds`, the
-coordinate change `LQGMeasureCoordChange` and the existence `LQGMeasureExistence` (all `Proposed/LQG.lean`, pending
-operator source-check). -/
+coordinate change `LQGMeasureCoordChange` and the existence `LQGMeasureExistence` (all `Proposed/LQG.lean`). -/
 theorem firstPass_11_8.{u}
     (hDG : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω) (γ : ℝ)
       (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ),

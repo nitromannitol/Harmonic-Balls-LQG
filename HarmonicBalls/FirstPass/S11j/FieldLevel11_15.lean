@@ -205,7 +205,7 @@ theorem aemeasurable_internalDiam {Ω : Type u} [MeasurableSpace Ω] {P : Measur
   exact hmeas.aemeasurable.congr hX.symm
 
 /-- The four threshold variables of the base metric (paper line 3659-3667) are almost everywhere measurable, positive
-(`p₁`, `p₃`, from the length-metric property of `D`) and finite (`M2`, pending input); hence the thresholds
+(`p₁`, `p₃`, from the length-metric property of `D`) and finite (the finiteness hypothesis `M2`); hence the thresholds
 `n, k, m, l` exist with positive probability (`exists_thresholds_measure_pos_of_aemeasurable`). -/
 theorem exists_thresholds_fieldLevel {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]
     {Φ : Set ℂ → ℂ → ℂ → ((ℂ → ℝ) → ℝ) → ℝ≥0∞} {hC : Ω → (ℂ → ℝ) → ℝ} {D : Ω → ℂ → ℂ → ℝ}

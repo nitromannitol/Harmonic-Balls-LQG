@@ -11,7 +11,7 @@ import HarmonicBalls.FirstPass.Frozen.S1S10
 
 Composition of the committed `firstPass_<sec>_<num>` theorems into one theorem per main result
 (Theorem 1.1, Theorem 1.2, Proposition 1.3). Each `firstPassMain_<sec>_<num>` has as hypotheses only:
-* EXTERNAL Props: the staged literature inputs of `Proposed/LQG.lean` (pending source-check),
+* EXTERNAL Props: the staged literature inputs of `Proposed/LQG.lean`,
   the cited input I2 `LQGVolumeGrowthAllScalesStmt`, the FROZEN `TorhorstSimpleLoopFrozen`;
 * the Draft statements of the numbered results not yet PROVED-FP: `TypicalPointManyGoodScalesStmt` (Lemma 8.2),
   `ManyConeBadScalesStmt` (Lemma 11.7), `ManyPinchScalesStmt` (Lemma 11.13).

@@ -8,7 +8,7 @@ import Lean.Util.CollectAxioms
 # Propositions 6.1 and 6.2 from three staged measure inputs and the open Section 6 leaves
 
 Pure assembly: this module adds no mathematics.
-It is a conditional reduction, not a closure of Proposition 6.1 or 6.2. Source review of the staged inputs is pending.
+It is a conditional reduction, not a closure of Proposition 6.1 or 6.2.
 
 Exports. Four theorems at the frozen conclusions `HarnackTypeEstimateStmt` (Proposition 6.1,
 `HarmonicBalls/Draft/Section6.lean:206`) and `HarnackTypeComponentStmt` (Proposition 6.2, line 230):

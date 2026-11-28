@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
 
 The countable-centre iteration uses Leonardo Bonanno's proof in
 `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The cofinal existence
-assumptions are staged literature inputs pending source review.
+assumptions are explicit hypotheses.
 -/
 
 namespace HarmonicBalls.Section6

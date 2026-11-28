@@ -39,7 +39,6 @@ import HarmonicBalls.FirstPass.Phase2.DerivedInputs39
 #print axioms HarmonicBalls.firstPass_9_4_derivedInputs39
 #print axioms HarmonicBalls.Closure.closure_10_7_derivedInputs39
 #print axioms HarmonicBalls.Closure.closure_11_6_derivedInputs39
-#print axioms HarmonicBalls.firstPass_11_7_derivedInputs39
 #print axioms HarmonicBalls.Closure.closure_11_8_derivedInputs39
 #print axioms HarmonicBalls.Closure.closure_9_2_derivedInputs39
 #print axioms HarmonicBalls.firstPass_9_2_corrected_derivedInputs39

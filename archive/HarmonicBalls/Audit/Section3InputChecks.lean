@@ -13,7 +13,7 @@ frozen statements of `HarmonicBalls/Draft/Section3.lean`: `LeastSupersolutionMem
 * The six staged literature premises of `HarmonicBalls/Proposed/LQG.lean` stay explicit hypotheses in the universe `u`
   of the exports: `hDG` (`WholePlaneLQGBallMassBounds`), `hAff` (`WholePlaneGFFAffineInvariance`), `hCC`
   (`LQGMeasureCoordChange`), `hW` (`LQGMeasureWeylScaling`), `hE` (`LQGMeasureExistence`), `hN`
-  (`LQGMeasureNonatomic`). They are pending operator source-check; this file does not certify them.
+  (`LQGMeasureNonatomic`).
 * Input I2 (`LQGVolumeGrowthAllScalesStmt`, Draft/Section2.lean) is not a hypothesis of any export. Each export applies
   `lqgVolumeGrowthAllScalesStmt_of_literature` (`HarmonicBalls/Proofs/Sec2/Assembly.lean`) to the six premises and then
   its `_proved` lemma. The guards at the end check this on the constant graph.

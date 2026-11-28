@@ -13,8 +13,7 @@ universe u
 /-- Along an increasing open exhaustion, the field in each domain determines
 its stopped regularized family through first contact. The horizons increase
 to the horizon in the union, and every family member compactly contained in
-the union is eventually recovered. The locality input is proposed and awaits
-source review. -/
+the union is eventually recovered. The locality input is proposed. -/
 theorem exists_fieldLocal_families_of_open_exhaustion
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}
@@ -91,7 +90,7 @@ theorem exists_fieldLocal_families_of_open_exhaustion
 
 /-- If the exhaustion covers the plane, the local stopped families eventually
 recover every positive-time member, simultaneously for all centres and times.
-The locality input is proposed and awaits source review. -/
+The locality input is proposed. -/
 theorem exists_fieldLocal_families_of_plane_exhaustion
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

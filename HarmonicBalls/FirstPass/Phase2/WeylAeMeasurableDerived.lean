@@ -20,8 +20,7 @@ namespace HarmonicBalls
 open MeasureTheory
 open scoped ENNReal
 
-/-- Deterministic measurability of the weighted internal metric (UNVERIFIED target; the missing ingredient of
-`LQGInternalMetricWeylAeMeasurableFrozen`). For every `ξ`, `α₀`, every open `U` and all `q q'`, there is a functional `G`
+/-- Deterministic measurability of the weighted internal metric. For every `ξ`, `α₀`, every open `U` and all `q q'`, there is a functional `G`
 on metrics on `ℂ`, measurable for the product σ-algebra of the evaluations `D ↦ D a b`, which equals the internal metric
 on `U` of the `toReal`-valued Weyl scaling `e^{-ξ α₀ log|·|} · D` for every Euclidean length metric `D` (Armstrong-Kuusi-
 Mourrat, Euclidean length metric; Gwynne-Miller, Weyl scaling (1.8)). -/

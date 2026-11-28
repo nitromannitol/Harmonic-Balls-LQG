@@ -9,7 +9,7 @@ import HarmonicBalls.Proofs.Sec9.VolumeGrowthAssembly
 
 This conditional assembly retains volume growth, the Harnack and compact-boundary
 estimates, and the staged general-α coordinate-change and locality predicates as
-explicit hypotheses. The staged predicates await source review. The
+explicit hypotheses. The staged predicates are explicit hypotheses. The
 potential-theoretic infrastructure uses work of Leonardo Bonanno.
 -/
 

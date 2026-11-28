@@ -3,7 +3,7 @@ import HarmonicBalls.Steps.Sec11.WeylScalingOrder
 
 /-! # Forward Weyl identity for the logarithmically singular field
 
-This uses the staged metric-field axioms; their source check is pending.
+This uses the staged metric-field axioms.
 It does not assert finiteness or the length property of the shifted metric.
 -/
 

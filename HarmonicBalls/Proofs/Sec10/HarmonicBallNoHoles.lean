@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec10.ScalingAssembly
 
 The no-hole consequence of Lemma 10.5 transfers to harmonic-ball families
 using cluster scaling, existence and uniqueness. The affine field invariance
-and coordinate-change inputs are staged and await source review.
+and coordinate-change inputs are explicit hypotheses.
 -/
 
 namespace HarmonicBalls
@@ -95,7 +95,7 @@ theorem ae_cluster_compl_connected_of_crossing_scaled
     Ω P hC hcirc μ hGFF hμ k hk] with ω hu hs
   exact cluster_compl_connected_of_normalized_scale γ α₀ k hk (hcirc ω) (μ ω) hu hs
 
-/-- Under the frozen Lemma 10.5, every harmonic ball and its closure have connected complements. The two field inputs are staged pending review;
+/-- Under the frozen Lemma 10.5, every harmonic ball and its closure have connected complements. The two field inputs are explicit hypotheses;
 existence is also an explicit hypothesis. -/
 theorem ae_harmonicBall_compl_closure_connected_of_crossing
     (hI2 : LQGVolumeGrowthAllScalesStmt.{u})

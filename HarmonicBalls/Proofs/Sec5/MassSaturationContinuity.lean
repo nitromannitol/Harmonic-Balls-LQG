@@ -70,7 +70,7 @@ theorem cluster_right_continuity_of_larger_disc_closure_eq
   linarith
 
 /-- At every positive time with the prescribed cluster mass, the cluster is
-right-continuous. The two field inputs are staged pending source review. -/
+right-continuous. The two field inputs are explicit hypotheses. -/
 theorem ae_cluster_right_continuity_of_mass_eq
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

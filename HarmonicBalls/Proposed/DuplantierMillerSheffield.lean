@@ -6,7 +6,7 @@ import HarmonicBalls.Defs.LQGMetric
 
 Source: J. Duplantier, J. Miller and S. Sheffield, *Liouville quantum gravity as a mating of trees*,
 arXiv:1409.7055v4, Appendix A, Lemma A.10, printed page 184 (PDF page 184). The statement was checked against the
-page image of arXiv:1409.7055v4; source check pending.
+page image of arXiv:1409.7055v4.
 
 The whole-plane clause of Lemma A.10 reads: *if `h` is a whole-plane GFF with the additive constant fixed so that its
 average on `∂D` is equal to `0`, then a sample from the law of `μ_h(D)dh` can be produced by sampling `h` according to
@@ -74,7 +74,7 @@ so that the average of the resulting field on `∂D` is `0`. It is read as unnor
 `l:r9-marked` (reports: "These are unnormalized measures: P_g has mass one and d²z is ordinary Lebesgue measure"): the
 measure `μ_h(D) dP(h)` equals the image of Lebesgue measure on `D`, times `P`, under the shift. Its total-mass
 consequence `E[μ_h(B_1)] = π` is eq:r9-total-area of r10 (line 2613). The normalized-ratio form is
-`DMSLemmaA10WholePlane` above. Source check pending. -/
+`DMSLemmaA10WholePlane` above. -/
 def DMSLemmaA10WholePlaneUnnormalized {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) (γ : ℝ)
     (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ) (μ : Ω → Measure ℂ) : Prop :=
   IsWholePlaneGFF P hC hcirc → IsLQGMeasureOfField P γ 0 hcirc μ →

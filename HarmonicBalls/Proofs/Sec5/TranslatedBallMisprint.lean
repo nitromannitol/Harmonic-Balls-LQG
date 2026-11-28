@@ -47,8 +47,7 @@ theorem cluster_translated_ball_inclusion_fails
   exists_small_ball_not_containing_closure_add ⟨z, self_mem_cluster hz⟩
     (isBounded_ball.subset cluster_subset_ball) hz0
 
-/-- The right-continuity formula printed in Proposition 5.2 is false at
-any nonzero interior pole and any reference time, already for `s = t`. -/
+/-- At a nonzero interior pole the translated neighbourhood misses part of the cluster at the reference time `s = t`. See [C56]. -/
 theorem cluster_printed_right_continuity_false
     (μ : Measure ℂ) {r : ℝ} {z : ℂ} (hz : z ∈ ball (0 : ℂ) r)
     (hz0 : z ≠ 0) (t : ℝ) :

@@ -7,7 +7,7 @@ import HarmonicBalls.Proofs.Sec3.OpenLaplacian
 
 The same universal constant works simultaneously at every positive integer
 radius. The affine field invariance and coordinate-change inputs are staged
-in `HarmonicBalls.Proposed.LQG` and remain pending source review.
+in `HarmonicBalls.Proposed.LQG` as explicit hypotheses.
 -/
 
 namespace HarmonicBalls

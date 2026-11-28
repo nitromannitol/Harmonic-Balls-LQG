@@ -150,7 +150,7 @@ theorem isLQGMeasureOfField_normalizedPullback_dyadic
 
 /-- The unit-disc boundary theorem transfers to all dyadic radii using GFF
 affine invariance, without an LQG coordinate-change input. The affine
-invariance hypothesis remains staged pending source review. -/
+invariance hypothesis is explicit. -/
 theorem clusterBoundaryNullDyadicRadii_of_affine
     (h8 : BoundaryMeasureZeroOfCompactClusterStmt.{u})
     (hAff : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω)

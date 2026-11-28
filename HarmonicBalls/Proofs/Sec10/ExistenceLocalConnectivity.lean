@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
 /-! # Local connectivity from volume growth and LQG existence
 
 The Section 6 prevalence argument supplies the component Harnack estimate.
-Zero-strength LQG existence is a staged input pending source review; the
+Zero-strength LQG existence is an explicit hypothesis; the
 Section 6 dependency chain also awaits audit. Crossing containment remains
 an explicit hypothesis.
 -/

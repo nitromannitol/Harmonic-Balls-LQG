@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec11.PinchShiftLaw
 
 The pointwise ergodic theorem used through the fixed-point bridge is due to
 Leonardo Bonanno, `LatticeProb.Prob.Birkhoff`. The LQG metric, measure Weyl
-scaling, and locality inputs are staged and await source check.
+scaling, and locality inputs are explicit hypotheses.
 -/
 
 namespace HarmonicBalls

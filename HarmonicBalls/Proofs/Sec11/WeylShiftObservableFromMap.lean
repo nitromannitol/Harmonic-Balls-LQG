@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
 
 The field shift and its metric identity remain explicit. The measure Weyl
 identity is obtained from the LQG construction, and the singular metric-field
-axioms are staged pending source review.
+axioms are explicit hypotheses.
 -/
 
 namespace HarmonicBalls

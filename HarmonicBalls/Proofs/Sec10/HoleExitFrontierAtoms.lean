@@ -94,7 +94,7 @@ theorem ae_cluster_holeExitTime_pushforward_noAtoms_of_frontier
   tauto
 
 /-- Three staged LQG inputs and Lemma 8.2 give the pathwise non-atomic
-exit-time distribution. The staged inputs await source review. -/
+exit-time distribution. The staged inputs are explicit hypotheses. -/
 theorem ae_cluster_holeExitTime_pushforward_noAtoms_of_existence
     (hDG : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω) (γ : ℝ)
       (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ),

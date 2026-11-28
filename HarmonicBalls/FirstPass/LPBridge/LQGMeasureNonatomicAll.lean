@@ -15,8 +15,7 @@ existing equivalences of the bridges: `isWholePlaneGFF_iff` (`LPBridge/M1.lean`)
 (`LPBridge/M4.lean`), as in `LPBridge/LQGWeylScaling.lean`.
 
 The LP literature inputs `WholePlaneLQGBallMassBoundsLP`, `LQGMeasureCoordChangeLP` (at `α₀ = 0`) and `LQGMeasureExistenceLP`
-are hypotheses of the bridge; they are not proved here and remain pending the operator's source check of their Proposed
-counterparts. The HB definitions are kept and no counted declaration is changed.
+are hypotheses of the bridge. The HB definitions are kept and no counted declaration is changed.
 -/
 
 universe u

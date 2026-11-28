@@ -11,7 +11,7 @@ open scoped ENNReal
 open Classical in
 /-- Transfer the buffered pinch event through the canonical metric-measure
 observable law. The shift-law comparison and buffered-event positivity remain
-explicit hypotheses; the metric-field axioms are staged for source review. -/
+explicit hypotheses; the metric-field axioms are explicit hypotheses. -/
 theorem IsPinchPointProofConfiguration.positive_singular_internal_pinch_of_canonicalLaw
     {U V W T Q' Q : Set ℂ} {δ ξ q b : ℝ}
     (h : IsPinchPointProofConfiguration U V W T Q' Q δ)

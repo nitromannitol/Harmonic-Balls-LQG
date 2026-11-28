@@ -16,10 +16,8 @@ namespace HarmonicBalls.S11aj
 open MeasureTheory Set Metric
 open scoped ENNReal
 
-/-- DERIVED INTERFACE. "The Radon–Nikodym/reweighting
-identity is standard, but the exact normalization and arbitrary-carrier Lean interface must be derived."
-FROZEN. Cameron-Martin reweighting of the whole-plane GFF (Miller-Sheffield, Imaginary Geometry IV,
-arXiv:1302.4738v2, Proposition 2.9, printed p. 49; Gaussian tilting). Truth check TRUE exactly as typed, including the
+/-- Cameron-Martin reweighting of the whole-plane GFF (Miller-Sheffield, Imaginary Geometry IV,
+arXiv:1302.4738v2, Proposition 2.9, printed p. 49; Gaussian tilting), including the
 joint law with the circle averages `hcirc`.
 The Cameron-Martin theorem for the whole-plane GFF: for every whole-plane GFF `(P, hC, hcirc)` and every smooth compactly
 supported `f` with zero unit-circle average, there is a measure `P'` equivalent to `P` under which the shifted pairings

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "HarmonicBallsAudit.Section2.Challenge",
+  "solution_module": "HarmonicBallsAudit.Section2.Solution",
+  "theorem_names": [
+    "HarmonicBallsAudit.Section2.area_measure",
+    "HarmonicBallsAudit.Section2.metric"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

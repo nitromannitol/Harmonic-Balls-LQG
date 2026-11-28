@@ -368,7 +368,7 @@ theorem pinchLocalCertificate_of_inputs
     exact (hex ⟨𝔇, h𝔇⟩).elim
 
 /-- **Lemma 11.12 (corrected), `CorrectedLemma11_12Stmt`, from external inputs only.** The local certificate is
-`pinchLocalCertificate_of_inputs`; the length axioms and the exponent positivity `LQGMetricExponentPositive` (truth check TRUE) enter as in `firstPass_11_12_corrected` (`S11m/Corrected11_12.lean`). The hypotheses are exactly the
+`pinchLocalCertificate_of_inputs`; the length axioms and the exponent positivity `LQGMetricExponentPositive` enter as in `firstPass_11_12_corrected` (`S11m/Corrected11_12.lean`). The hypotheses are exactly the
 named inputs of `pinchLocalCertificate_of_inputs` together with `hXi`; there is no other hypothesis. -/
 theorem firstPass_11_12_corrected_of_inputs
     (hAx : LQGMetricFieldAxiomsUnivFrozen.{u}) (hXi : LQGMetricExponentPositive)

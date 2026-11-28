@@ -2,38 +2,10 @@ import HarmonicBalls.Defs.GFF
 import HarmonicBalls.Defs.LQG
 import HarmonicBalls.Defs.Obstacle
 
-/-!
-# Section 7: statements of Propositions 7.1 and 7.2
+/-! # Bounds on cluster growth and continuity in time
 
-Statements of the numbered results of Section 7 (sec:upper-bound, lines 1950-2118 of the corrected draft): the
-clusters do not immediately exit the unit ball (Proposition 7.1), and they are Hölder continuous from the right in
-the mass parameter `t` (Proposition 7.2).
-
-## Random setting
-
-As in `Draft/Section3.lean`: each statement quantifies over `0 < γ < 2`, `α₀ < Q = lqgQ γ`, a probability space
-`(Ω, P)`, a whole-plane GFF `h^ℂ` (`IsWholePlaneGFF P hC hcirc`) and a random measure `μ` with `μ ω = μ_h`
-(`IsLQGMeasureOfField P γ α₀ hcirc μ`). Deterministic constants are chosen before the probability space.
-
-## Objects
-
-* `Λ_t^z` (`\cluster{z}{t}`) is the cluster `Λ_{B_1;z}(t)` of the unit ball (eq:non-co-set, line 592; convention of
-  line 601): `cluster (μ ω) 1 z t` of `Defs/Obstacle.lean`. The mass parameter is `t > 0` throughout the paper; the
-  statements are made for `t > 0` only.
-* `A ⋐ B` (line 329) is `closure A ⊆ B`. The Minkowski sum `Λ + B_δ` is `Λ + ball 0 δ` (pointwise addition), the open
-  `δ`-neighbourhood of `Λ`.
-* "With polynomially high probability as `T → 0`" (line 336) is `PolyHighProb` of `Defs/Notation.lean`.
-
-## Corrections and readings
-
-* Proposition 7.2 (line 2025) prints `Λ_t^z + B_δ(z)`; the proof (eq:boundary-inside, line 2046; eq:zero-on-shell,
-  line 2078) works with the neighbourhood `Λ_t^z + B_δ` (slip S 2025, `docs/campaign/GRAPH.md`).
-* Proposition 7.2: `β⁻` "is from Lemma 2.4" (line 2026). Lemma 2.4 is in force with correction [C1], so `β⁻` ranges
-  over its corrected range `β⁻ > max((2+γ)²/2, γ(Q-α₀))`. The proof applies Lemma 2.4 at grid points of all of `B_1`,
-  near the origin included (Issue G27: `0` may lie on `∂Λ_t^z`).
-* The repairs of the proofs (Issues G26, G27 for the covers near the origin; G29: the mass identity at line 2058 needs
-  Proposition 8.1; G1) do not change the statements.
--/
+Before a cluster meets the boundary of the unit disk, its increase over a short time is contained
+in a Euclidean neighbourhood of the earlier cluster. -/
 
 namespace HarmonicBalls
 

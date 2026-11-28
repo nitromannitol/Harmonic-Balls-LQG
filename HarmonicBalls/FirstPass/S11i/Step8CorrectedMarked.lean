@@ -12,10 +12,9 @@ import HarmonicBalls.FirstPass.S11i.AnnularWeylAbsCont
 * The DMS test set is the pullback `dmsLocalGood α₀ D Bad` of a measurable LOCAL failure set `Bad` of marked
   observations (`campbellMarkedObs`), not the global `canonicalFailure` complement.
 * The shifted raw pairing is identified with the reference observation by the exact mean-zero identity
-  `campbellMarkedObs_dmsShiftedPairing` (S11r/MarkedObs.lean, NOT YET LANDED). It enters here as the
+  `campbellMarkedObs_dmsShiftedPairing` (`S11r/MarkedObs.lean`). It enters here as the
   hypothesis `hDshift`.
-* The transfer `μ0 → μα` on the unit ball uses the annular Weyl-scaling absolute continuity (NOT YET
-  LANDED). It enters here as the hypothesis `hac`.
+* The transfer `μ0 → μα` on the unit ball uses the annular Weyl-scaling absolute continuity. It enters here as the hypothesis `hac`.
 
 No new frozen input; the file is placeholder-free. The Tonelli step is `ae_ae_ball_of_marked_of_ae_volume'`
 (`Step8TransferMarked.lean`, hypothesis-free form).
@@ -100,8 +99,8 @@ theorem ae_marked_local_transfer {Ω : Type u} [MeasurableSpace Ω] {P : Measure
   rw [ae_restrict_iff' measurableSet_ball] at h2
   exact h2
 
-/-- **Corrected marked transfer with the landed inputs (Step 8).** Same conclusion as
-`ae_marked_local_transfer`; its two named inputs are discharged by landed lemmas:
+/-- **Corrected marked transfer on the unit ball (Step 8).** Same conclusion as
+`ae_marked_local_transfer`; it uses two identities:
 * the mean-zero identity `hDshift` is `campbellMarkedObs_dmsShiftedPairing` (`S11r/MarkedObs.lean`);
 * the absolute continuity `hac` is `insertedMeasure_ac_zeroInsertion_on_unitBall` (`S11i/AnnularWeylAbsCont.lean`),
   which uses the frozen Weyl relation `hWeyl` (`Frozen/S8c.lean:73`).

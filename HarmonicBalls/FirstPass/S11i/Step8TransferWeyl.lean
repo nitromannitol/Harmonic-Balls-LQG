@@ -15,7 +15,7 @@ holds `μ`-almost everywhere, provided the origin is an atom-free point of `μ`.
 
 The origin is removed by non-atomicity: `μ ω {0} = 0` almost surely. This is the Proposed input
 `HarmonicBalls.LQGMeasureNonatomic` (Proposed/LQG.lean:77, Fact 2.1 I of Bou-Rabee-Gwynne, arXiv:2208.11795, p. 9) at
-exponent `α₀`, pending source-check; the first theorem keeps `μ ω {0} = 0` as a separate hypothesis.
+exponent `α₀`; the first theorem keeps `μ ω {0} = 0` as a separate hypothesis.
 -/
 
 open MeasureTheory

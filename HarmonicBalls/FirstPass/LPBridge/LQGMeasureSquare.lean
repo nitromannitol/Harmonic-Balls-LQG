@@ -15,8 +15,7 @@ equivalences of `FirstPass/LPBridge/M1.lean` and `M4.lean`.
 
 The only input is the locality of the γ-LQG measure, the Proposed input `LQGMeasureLocality` (Fact 2.1 II,
 `Proposed/LQG.lean:97`), taken in its universally quantified form exactly as in
-`HarmonicBalls.lqgMeasureSquareMeasurable_derived` (`FirstPass/Phase2/SquareMeasurableDerived.lean`). The Proposed input
-remains pending operator source-check.
+`HarmonicBalls.lqgMeasureSquareMeasurable_derived` (`FirstPass/Phase2/SquareMeasurableDerived.lean`).
 -/
 
 namespace HarmonicBalls

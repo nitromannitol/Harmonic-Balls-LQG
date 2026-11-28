@@ -322,7 +322,7 @@ theorem dMSJointPos_of_finiteTiltPos (hFin : DMSFiniteTiltPosStmt.{u}) :
   exact lintegral_joint_eq_of_measures_eq hρ hfin hρμ hG hGs hLR Ψ hΨ
 
 /-- **The joint identity from the subcritical pairing input.** `dMSFiniteTiltPos_of_sub` gives the finite
-family identity from `DMSLemmaA10WholePlaneMarkedSub`, which is the pending input `hSub` (its source-check is open). -/
+family identity from `DMSLemmaA10WholePlaneMarkedSub`, the hypothesis `hSub`. -/
 theorem dMSJointPos_of_sub
     (hSub : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω) (γ : ℝ) (hC : Ω → (ℂ → ℝ) → ℝ)
       (hcirc : Ω → ℝ → ℂ → ℝ) (μ : Ω → Measure ℂ), DMSLemmaA10WholePlaneMarkedSub P γ hC hcirc μ) :

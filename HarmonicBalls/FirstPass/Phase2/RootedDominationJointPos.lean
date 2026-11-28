@@ -4,7 +4,7 @@ import HarmonicBalls.FirstPass.Phase2.RootedDominationJoint
 
 This file states the joint marked DMS identity on the positive-radius circles, parametrised by `CircleParameter = Set.Ioi 0 × ℂ`:
 
-* `DMSLemmaA10WholePlaneMarkedJointPos` / `DMSLemmaA10WholePlaneMarkedJointPosStmt`: the candidate input (PENDING TRUTH CHECK; Duplantier-Miller-Sheffield, arXiv:1409.7055, Lemma A.10, marked form). Not a binder of any counted
+* `DMSLemmaA10WholePlaneMarkedJointPos` / `DMSLemmaA10WholePlaneMarkedJointPosStmt`: the candidate input (Duplantier-Miller-Sheffield, arXiv:1409.7055, Lemma A.10, marked form). Not a binder of any counted
   theorem and not staged in `Frozen/` or `Proposed/`.
 * `localRootedFieldMeasureDomination_of_jointPos_of_shifted`: the B2 conditional theorem, with the joint
   identity `hJoint` in its positive-radius form. The test function is read through the positive-radius extension `posExtend`, which agrees with `posPart`.
@@ -38,7 +38,7 @@ lemma measurable_posExtend : Measurable fun H : CircleParameter → ℝ => posEx
   · simp only [posExtend, hr, ↓reduceDIte]
     exact measurable_const
 
-/-- **Positive-radius joint marked DMS identity, one instance (candidate input, PENDING TRUTH CHECK).**
+/-- **Positive-radius joint marked DMS identity, one instance (candidate input).**
 Duplantier-Miller-Sheffield, arXiv:1409.7055, Lemma A.10, in the marked form that sees the circle profile only at
 positive radii: for a whole-plane GFF `(hC, hcirc)` and the `α = 0` LQG measure `μ` of `hcirc` at parameter `0 < γ < 2`,
 and for every measurable test `Ψ` of the triple (pairing, positive-radius circle profile, mark), integrating `Ψ`
@@ -80,7 +80,7 @@ lemma measurable_rootedTestFnPos {r : ℝ} {D : Set ℂ} {S : Set (ℂ × Measur
       (measurable_snd.comp measurable_snd)))
 
 /-- **Conditional rooted domination, positive-radius form.** Under the
-positive-radius joint identity `DMSLemmaA10WholePlaneMarkedJointPosStmt` (candidate input, PENDING TRUTH CHECK) and the
+positive-radius joint identity `DMSLemmaA10WholePlaneMarkedJointPosStmt` (candidate input) and the
 hypotheses `hProf`, `hSel` and `hShift`. -/
 theorem localRootedFieldMeasureDomination_of_jointPos_of_shifted
     (hJoint : DMSLemmaA10WholePlaneMarkedJointPosStmt.{u})

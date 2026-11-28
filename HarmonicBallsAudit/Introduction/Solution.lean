@@ -5,7 +5,7 @@ import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
 # Theorems 1.1 and 1.2 and Proposition 1.3: comparator solution
 
 Proves the three statements of `HarmonicBallsAudit/Introduction/Challenge.lean` from their counted
-declarations (`docs/campaign/COUNTED-MANIFEST.md`), none of which takes a hypothesis:
+declarations (`CORRESPONDENCE.md`), none of which takes a hypothesis:
 `HarmonicBalls.firstPass_1_1_derivedInputs43` and `HarmonicBalls.Closure.closure_1_3_derivedInputs43`
 (`HarmonicBalls/FirstPass/Phase2/DerivedInputs43.lean`), and the every-`ξ` form of Theorem 1.2,
 `HarmonicBalls.firstPass_1_2_forallXi_derived` (`HarmonicBalls/FirstPass/Phase2/WeylExponentOfDG20.lean`).

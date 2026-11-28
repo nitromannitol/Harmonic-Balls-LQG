@@ -228,6 +228,10 @@ theorem isLQGMetric_xi_pos : ∀ (γ ξ : ℝ) (𝔇 : ((ℂ → ℝ) → ℝ) �
     rwa [tsub_add_cancel_of_le hk.le] at h3
   exact absurd (hEle n) (not_le.2 h2)
 
+/-- Every subcritical LQG metric has positive Weyl exponent. -/
+theorem lqgMetricExponentPositive_holds : LQGMetricExponentPositive :=
+  isLQGMetric_xi_pos
+
 /-- Draft Lemma 11.17 (`PinchThirdEventPositiveStmt`, every real `ξ`) from the metric inputs of the corrected
 Lemma 11.17 (`hDC hFin hAx`); the positivity of `ξ` is `isLQGMetric_xi_pos`. -/
 theorem pinchThirdEventPositiveStmt_derivedInputsMetric (hDC : DyadicCellDiamSmallFrozen.{u})

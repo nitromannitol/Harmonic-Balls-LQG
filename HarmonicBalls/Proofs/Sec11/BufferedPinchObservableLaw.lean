@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.SingularBufferedPinchShift
 
 A shift of the underlying sample space is not required. The absolute
 continuity and the shared metric-measure observable are explicit hypotheses;
-the singular metric-field axioms are staged pending source review. -/
+the singular metric-field axioms are explicit hypotheses. -/
 
 namespace HarmonicBalls
 

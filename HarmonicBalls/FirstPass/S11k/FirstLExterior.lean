@@ -12,8 +12,7 @@ import HarmonicBalls.FirstPass.S11u
 Proves `BundleParts.PinchFirstLExteriorStep` (the zero-mean exterior version of
 `L = ⨆ x ∈ ∂B₅, internalMetric D (B_{2δ}(Q ∪ W))ᶜ 0 x`) from
 
-* the FROZEN closed-domain identity `InternalMetricClosedEqIInfThickeningFrozen` (`FirstPass/Frozen/S11g.lean`,
-  truth check TRUE), which writes the internal metric of a closed set as an infimum of suprema of internal metrics of
+* the FROZEN closed-domain identity `InternalMetricClosedEqIInfThickeningFrozen` (`FirstPass/Frozen/S11g.lean`), which writes the internal metric of a closed set as an infimum of suprema of internal metrics of
   open thickenings;
 * item II (locality) of `LQGMetricFieldAxiomsUnivFrozen` on the open thickenings.
 
@@ -256,7 +255,7 @@ parts are now proved: `PinchFirstLExteriorStep` (`FirstLExterior.pinchFirstLExte
 closed-domain identity `hK1`) and `PinchSecondAnnulusStep` (`PinchSecondAnnulusS11t.pinchSecondAnnulusStep_of_N2_inputs`,
 from its named inputs). Explicit hypotheses: the frozen inputs `hAx`, `hK1`, `hM`, `hDiam`, `hMk`; the Draft
 statements `hPos` (Lemma 11.15) and `hD`; the N2 named inputs `hholder` (cited, Bou-Rabee-Gwynne Prop 2.5) and the
-Proposed `hEx`, `hWeyl`, `hNa0`, `hNa`, pending operator source-check. -/
+Proposed `hEx`, `hWeyl`, `hNa0`, `hNa`. -/
 theorem firstPass_11_16_corrected (hAx : LQGMetricFieldAxiomsUnivFrozen.{u})
     (hK1 : InternalMetricClosedEqIInfThickeningFrozen)
     (hholder : GreenPotentialHolderStmt.{u})

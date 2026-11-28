@@ -1,16 +1,7 @@
 import HarmonicBalls.LPStage.LocalMeasureKernel3
 import HarmonicBalls.LPStage.MassFunctional
 
-/-!
-# LP stage: local decoder, rooted clauses (rows 51 and 15, piece 4)
-
-Worker z4, task `fp-lpstage-row27-then-rows51-15`, item (2), piece 4 (budget decision R62). LP copy of the rooted
-clause A of `FirstPass/Phase2/LocalDecoderCommonDerived.lean` lines 1212-1561: the rooted shift `rootShift`, the
-rooted observables `rootedObs`, `rootedHc` and their a.s. limits, and `clauseA_rooted`, with the observables
-`campbellReferenceObs` (`FirstPass/Frozen/S11c.lean:251`), `rootedCircleAverage` (:330) and `rootedMeanZeroObs` (:335)
-copied as definitions with the LP names. Statements and proofs are those of the HB file, with the LP names of
-`LocalMeasureKernel2` and `LocalMeasureKernel3`. Imports: LPStage modules only (LP import rule R41).
--/
+/-! # Local measure reconstruction under a logarithmic insertion -/
 
 open MeasureTheory Set Metric Filter Topology
 open scoped ENNReal

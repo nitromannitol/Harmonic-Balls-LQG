@@ -51,7 +51,7 @@ theorem IsWholePlaneGFF.nullMeasurableSet_unitClusterContainmentUntil
 
 /-- Failure probabilities tend to zero as the positive time horizon tends to
 zero, uniformly over all positive scaling factors. The two field scaling
-inputs are proposed and await source review. -/
+inputs are proposed. -/
 theorem uniformScale_containmentFailure_smallTime
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

@@ -72,16 +72,6 @@ theorem firstPass_9_4_derivedInputs39
   have d2 := HarmonicBalls.lqgMeasureFullSupportStmt_of_existence.{u} (hDG := hDG) (hCC := hCC) (hE := d1)
   exact HarmonicBalls.regularOpenEqOfAEEq.{u} (hI1 := d2)
 
-/-- `ManyConeBadScalesStmt` from the hypotheses `h8`, `hFreq`, `hTr` of `firstPass_11_7` alone:
-the hypothesis `hE` of that declaration is not used. -/
-theorem firstPass_11_7_derivedInputs39
-    (h8 : ConeBadEventProbabilityStmt.{u})
-    (hFreq : OriginRootedConeFrequencyFrozen.{u})
-    (hTr : RootedConeFrequencyTransferFrozen.{u}) :
-    ManyConeBadScalesStmt.{u} := by
-  have d1 := HarmonicBalls.lqgMeasureExistence_forall_field.{u}
-  exact HarmonicBalls.firstPass_11_7.{u} (h8 := h8) (hE := d1) (hFreq := hFreq) (hTr := hTr)
-
 /-- `SubharmonicBallUniquenessWeakStmt` from the hypotheses `hDG`, `hCC`, `h82` of `firstPass_9_2_corrected` alone:
 the hypotheses `hW`, `hE`, `hN` of that declaration are not used. -/
 theorem firstPass_9_2_corrected_derivedInputs39

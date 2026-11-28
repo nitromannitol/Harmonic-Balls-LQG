@@ -5,8 +5,7 @@ import HarmonicBalls.Proofs.Sec6.SingularityOriginNonatomic
 
 The non-atomicity and Weyl-scaling inputs in the earlier assembly follow
 from the multiscale mass estimate and existence at every subcritical
-singularity. The three remaining literature inputs are staged and await
-source review; the good-scale and subrange estimates remain explicit.
+singularity. The three remaining literature inputs are staged; the good-scale and subrange estimates remain explicit.
 -/
 
 namespace HarmonicBalls

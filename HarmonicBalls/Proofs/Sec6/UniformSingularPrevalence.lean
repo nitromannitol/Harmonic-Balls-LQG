@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.CanonicalSingularMeasures
 
 The imported annulus iteration uses Leonardo Bonanno's proof in
 `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The cofinal existence
-hypotheses below are staged literature inputs pending operator source review.
+hypotheses below are staged literature inputs.
 -/
 
 namespace HarmonicBalls.Section6

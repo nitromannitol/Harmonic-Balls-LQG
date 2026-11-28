@@ -3,7 +3,7 @@ import HarmonicBalls.Steps.Sec11.SingularFieldWeylForward
 
 /-! # Strengthened pinch event for a singular-field Weyl shift
 
-The metric-field axioms are staged and pending source check. Positivity of the
+The metric-field axioms are explicit hypotheses. Positivity of the
 initial constrained event, and the shifted metric's length, zero-weight and
 inverse identities, remain explicit hypotheses. No change of law is asserted.
 -/

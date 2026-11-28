@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec6.SingularRootAnnulusRegularity
 
 The underlying fine-support argument uses Leonardo Bonanno's proof in
 `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The imported zero-strength
-existence input is staged pending source review.
+existence input is an explicit hypothesis.
 -/
 
 namespace HarmonicBalls.Section6

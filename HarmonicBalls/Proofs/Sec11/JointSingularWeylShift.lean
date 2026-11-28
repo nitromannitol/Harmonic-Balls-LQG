@@ -4,8 +4,7 @@ import HarmonicBalls.Proofs.Sec11.SingularCutoffWeylComparison
 /-! # Joint singular-measure and singular-metric Weyl shifts
 
 The Cameron–Martin argument uses Leonardo Bonanno's LatticeProb formalization.
-The metric-field axioms used for the singular length properties are staged
-and await source check.
+The metric-field axioms used for the singular length properties are staged.
 -/
 
 noncomputable section

@@ -10,7 +10,7 @@ conditions as hypotheses: `hfin` (the ball mass is almost surely finite) and `hm
 almost surely measurable). Both are discharged here:
 * `hfin` is `S11w.ae_measure_ball_ne_top` (`S11w/BallFinite.lean`): local finiteness of the LQG measure, no input;
 * `hmeas` is `S11w.aemeasurable_campbellMarked_mass` (`S11w/MarkedKernel.lean`), which uses the named existence input
-  `LQGMeasureExistence` (`HarmonicBalls/Proposed/LQG.lean`, pending operator source-check) at the subcritical insertions
+  `LQGMeasureExistence` (`HarmonicBalls/Proposed/LQG.lean`) at the subcritical insertions
   `Q - 1/(n+1)`, and nothing else.
 The frozen input `LocalCampbellMarkedRestrictionFrozen` and the reference-null hypothesis `href` are unchanged.
 -/

@@ -1,14 +1,6 @@
 import HarmonicBalls.LPStage.LocalMeasureKernel2
 
-/-!
-# LP stage: local decoder, approximants and kernel (rows 51 and 15, piece 3)
-
-Worker z4, task `fp-lpstage-row27-then-rows51-15`, item (2), piece 3. Split off `LocalMeasureKernel2.lean` to respect the
-file-size guideline (about 700 lines). LP copy of the generic countable determination on a locally compact metric space
-(MQ-lh-12 step 6, ported from `ProfileDecoderDerived`) and of the approximants `approxX`, the decoders `discDecoder` and
-`kernelMeas` of `FirstPass/Phase2/LocalDecoderCommonDerived.lean`. Statements and proofs are those of piece 2, moved verbatim
-(lines 557-1012 of the piece-2 file before the split).
--/
+/-! # Circle-average approximations and the measurable local area kernel -/
 
 open MeasureTheory Set Metric Filter Topology
 open scoped ENNReal

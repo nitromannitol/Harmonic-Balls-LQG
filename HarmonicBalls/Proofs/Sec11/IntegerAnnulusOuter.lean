@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec11.IntegerAnnulusMass
 # Outer odometer estimates at all integer radii
 
 The affine invariance and coordinate-change inputs are staged in
-`HarmonicBalls.Proposed.LQG` and remain pending source review.
+`HarmonicBalls.Proposed.LQG` as explicit hypotheses.
 -/
 
 namespace HarmonicBalls

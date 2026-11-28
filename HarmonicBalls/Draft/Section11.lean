@@ -6,59 +6,10 @@ import HarmonicBalls.Defs.Geometry
 import HarmonicBalls.Defs.Annuli
 import HarmonicBalls.Draft.Section1
 
-/-!
-# Section 11: statements of Propositions 11.2, 11.9, 11.11 and Lemmas 11.5-11.8, 11.10, 11.12-11.17
+/-! # Boundary obstructions and the LQG metric
 
-Statements of the numbered results of Section 11 (sec:novelty, lines 2697-3519 of the corrected draft): harmonic
-balls are not Lipschitz domains (Section 11.1) and not LQG metric balls (Sections 11.2-11.3). Definitions 11.1, 11.3,
-11.4, cones, rescaled sets, dyadic squares and the pinch-point configuration are in `HarmonicBalls/Defs/Geometry.lean`;
-the LQG metric `D_h`, internal metrics and metric balls in `HarmonicBalls/Defs/LQGMetric.lean`.
-
-## Random setting
-
-As in `Draft/Section1.lean`: each statement quantifies over `0 < γ < 2`, `α₀ < Q = lqgQ γ`, a probability space
-`(Ω, P)`, a whole-plane GFF `h^ℂ` (`IsWholePlaneGFF P hC hcirc`), a random measure `μ` with `μ ω = μ_h`
-(`IsLQGMeasureOfField P γ α₀ hcirc μ`) and, when `D_h` enters, a random function `D` with `D ω = D_h`
-(`IsLQGMetricOfField P γ ξ α₀ hC D`, `ξ` universally quantified as in Theorem 1.2). Lemma 11.12 and the auxiliary
-Lemmas 11.15-11.17 of its proof are in the case `α₀ = 0` (line 3137). "With positive probability" and the lower bound
-"`P[E] ≥ p`" are in inner-measure form (operator 2026-11-03 04:45, fix (3); as in the rigidity formalization): the event
-`E` contains a measurable event `A` with `0 < P A` (resp. `p ≤ P A`), `∃ A ⊆ E, MeasurableSet A ∧ 0 < P A`. The events
-need not be shown measurable; the outer measure `P E` would give a weaker statement.
-
-## Objects defined here
-
-* `annulusGreenPotentialSup μ x₀ a b` is `SG_{a,b}(x₀)` (eq:alternate-size-2-full, line 1140), defined in
-  `HarmonicBalls/Defs/Annuli.lean` with the other annulus objects shared with Sections 6 and 8; Section 11 uses
-  `SG_{3r,6r}(z)`.
-* `coneMassEvent` is `G̃_r(z; M, 𝒬)` (eq:mu-h-wild, line 2793), `pinchPointEvent` is `Ĝ_r(z; M)`
-  (eq:pinch-point-event, line 3124), `internalDiam` is `diam^δ_h` (line 3252), `pinchFirstEvent`, `pinchSecondEvent`,
-  `pinchThirdEvent` are `Ẽ₁`, `Ẽ₂(M)`, `Ẽ₃` (eq:first-event, eq:second-event, eq:third-event, lines 3257-3273), and
-  `IsPinchPointProofConfiguration` collects the requirements on `T, U, V, W, Q', Q, δ₀` of lines 3237-3247.
-* `Λ̂_t` (`\regcluster{}{t}`, centred at `0`) is the harmonic ball family of Theorem 5.5 / Theorem 1.1: as in
-  `Draft/Section1.lean`, statements are made for any random family `Λ` which is almost surely a harmonic ball family at
-  `0` (`IsHarmonicBallFamily`, correction [C7]); given the uniqueness of Theorem 1.1 this is the printed statement.
-* `B_δ(A) = A + B_δ` (line 331) is `thickening δ A`; `dist(A, {0})` is `infDist 0 A`; `D_h(A, B)` is `setDist`
-  (eq:set-dist, line 461); `D_h(u, v; W)` is `internalMetric` (eq:internal-metric, line 427); the LQG metric ball
-  `𝓑_u(0; D_h)` is `lqgMetricBall D 0 u` (line 3157). Distances are compared in `[0, ∞]` through `ENNReal.ofReal`
-  (the values of `D_h` are non-negative a.s.).
-
-## The pinch-point configuration (Section 11.3)
-
-The sets `U ⋐ T`, `Q' ⋐ Q` (and `V`, `W`, `δ₀` in the proof of Lemma 11.12) are fixed once for the whole subsection
-"as shown in Figure fig:pinch-point"; the keyhole shape of `T` is not formalized beyond the printed requirements
-(`IsPinchPointConfiguration`). Lemma 11.14 is deterministic and its proof (lines 3170-3196) uses only those
-requirements: it is stated for every configuration. Lemmas 11.12, 11.13 and 11.15-11.17 depend on the shape: they are
-stated as `∃ configuration, requirements ∧ claim`, with the configuration chosen before every other parameter (it is
-fixed independently of `γ`, `α₀`, `M`).
-
-## Corrections and readings
-
-* [C11] (proposed, E13): Lemma 11.12 (line 3137) "`P[G̃_1(0)] > 0`" is read "for each `M > 0`, `P[Ĝ_1(0; M)] > 0`".
-* Lemma 11.6 (line 2764): `t` is unbound and no probability qualifier is printed; read "almost surely, for all
-  `t > 0`" (`Λ̂_t` is defined on an event of probability one).
-* Propositions 11.2, 11.11: "for Lebesgue-a.e. `t`" is `∀ᵐ t, 0 < t → ...` (the family is indexed by `t > 0`).
-* Proposition 11.11 ("not an LQG-metric ball"): any centre and any radius, as in Theorem 1.2 (`Draft/Section1.lean`).
--/
+Cone and pinch events give obstructions to Lipschitz boundaries and metric balls. A positive inner probability
+means that the event contains a measurable subset of positive probability. -/
 
 namespace HarmonicBalls
 

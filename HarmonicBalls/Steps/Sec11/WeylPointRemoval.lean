@@ -3,7 +3,7 @@ import HarmonicBalls.Steps.Sec11.WeylInternalComparison
 /-! # Point removal under nonpositive Weyl shifts
 
 Summable punctured shell bounds transfer to a nonpositive Weyl shift. The
-singular-field result uses staged metric-field axioms awaiting source check.
+singular-field result uses staged metric-field axioms.
 -/
 
 namespace HarmonicBalls

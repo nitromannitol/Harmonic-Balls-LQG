@@ -45,8 +45,7 @@ theorem harmonicBallBoundarySubset_of_volumeGrowth (hI2 : LQGVolumeGrowthAllScal
   exact hA.frontier_subset_closure_of_volumeGrowth hω.1 ((hfam z).2.1 t ht) hS (hω.2 S hS)
     (hAcl.trans (ball_subset_ball hRS)) (hr.trans (ball_subset_ball hrS)) hBmass
 
-/-- Lemma 9.3 from the six literature inputs staged in `HarmonicBalls.Proposed.LQG`,
-pending source review. -/
+/-- Lemma 9.3 from the six hypotheses in `HarmonicBalls.Proposed.LQG`. -/
 theorem harmonicBallBoundarySubset_of_literature
     (hDG : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω) (γ : ℝ)
       (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ), WholePlaneLQGBallMassBounds P γ hC hcirc)

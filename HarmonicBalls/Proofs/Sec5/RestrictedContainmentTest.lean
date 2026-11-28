@@ -134,7 +134,7 @@ universe u
 
 /-- On a bounded open domain the compact-containment predicates of an
 existing regularized family have a field-local measurable representative.
-The locality input is proposed and awaits source review. -/
+The locality input is proposed. -/
 theorem exists_local_lqg_bounded_compactContainmentFamily_representative
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

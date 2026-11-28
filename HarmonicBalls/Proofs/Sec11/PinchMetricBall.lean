@@ -44,8 +44,7 @@ theorem pinchEventMetricBallConsequence_of_metricFieldAxioms
       hconfig hD hnonneg hp hr hw hz⟩
 
 /-- The frozen Lemma 11.14 statement follows from the staged proposition for
-all relevant probability spaces and parameters. This does not assert that the
-staged proposition has been source-checked. -/
+all relevant probability spaces and parameters. -/
 theorem pinchEventMetricBallConsequenceStmt_of_metricFieldAxioms
     (haxioms : ∀ (γ ξ α₀ : ℝ) (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω)
       (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ),

@@ -2,47 +2,10 @@ import Mathlib.Probability.IdentDistrib
 import HarmonicBalls.Draft.Section1
 import HarmonicBalls.Draft.Section4
 
-/-!
-# Section 5: statements of Propositions 5.1-5.4, Theorem 5.5, Proposition 5.6 and Lemmas 5.7-5.8
+/-! # Construction of the growing family
 
-Statements of the numbered results of Section 5 (sec:non-degenerate, lines 805-1047) of the corrected draft: the
-properties of the clusters `Λ^z_t` of the unit ball (Propositions 5.1-5.3, proved in Sections 7-8), the
-regularized clusters `Λ̂^z_t = int(closure Λ^z_t)` (eq:regular-cluster, line 846) and their harmonic ball properties
-up to a time `T` (Proposition 5.4), the whole-plane family of Theorem 5.5 and its uniqueness (Proposition 5.6, proved
-in Section 9), the scale invariance of clusters (Lemma 5.7) and the strong compatibility with clusters of general
-bounded open sets (Lemma 5.8).
-
-## Random setting
-
-As in `Draft/Section3.lean`: each statement quantifies over `0 < γ < 2`, `α₀ < Q = lqgQ γ`, a probability space
-`(Ω, P)`, a whole-plane GFF `h^ℂ` (`IsWholePlaneGFF P hC hcirc`) and a random measure `μ` with `μ ω = μ_h`
-(`IsLQGMeasureOfField P γ α₀ hcirc μ`), where `h = h^ℂ - α₀ log |·|`. "On an event of probability 1" is `∀ᵐ ω ∂P`.
-
-## The family of Theorem 5.5
-
-Proposition 5.6 and Lemma 5.8 speak of "the" family `{Λ̂_t(z)}_{t > 0, z ∈ ℂ}` given by Theorem 5.5. They are stated
-for an arbitrary random family `Λ̂ : Ω → ℂ → ℝ → Set ℂ` which almost surely, for every `z`, has the properties
-asserted by Theorem 5.5 (`IsRegularizedClusterFamily`). The last of these properties,
-`Λ̂_t(z) = int(closure Λ_{B_r;z}(t))` for all `r ≥ s` whenever `closure Λ̂_t(z) ⊆ B_s`, determines `Λ̂_t(z)` (it is
-bounded), so any such family is almost surely the family of Theorem 5.5.
-
-## Conventions
-
-* `Λ^z_t = cluster μ 1 z t`, the cluster of the unit ball (line 601); `B_s` is centred at `0`; `∂B_1 = sphere 0 1`.
-* "`A ⋐ B_s`" (compactly contained) is `closure A ⊆ ball 0 s`.
-* "Satisfying the conditions of Theorem 1.1" (Proposition 5.4, Theorem 5.5) is `SatisfiesHarmonicBallConditions`
-  of `Draft/Section1.lean` (conditions (a)-(b)), restricted to `0 < t < T` in Proposition 5.4
-  (`SatisfiesHarmonicBallConditionsOn`). "Harmonic balls satisfying the assumptions in Theorem 1.1"
-  (Proposition 5.6) is `IsHarmonicBallFamily`.
-
-## Corrections applied
-
-[C58] (Proposition 5.4, lines 853-856: `T = T(z) > 0` depends on `z`; the idle binder "for all `r > 0`" is deleted;
-ESCALATIONS E10, docs/campaign/GRAPH.md F4, G6). [C6], [C7] through `SatisfiesHarmonicBallConditions` and
-`IsHarmonicBallFamily`. Readings of misprints, each flagged in the docstring and reported (not yet in
-`~/paper-fleets/hb/CORRECTIONS-PROPOSED.md`): Proposition 5.2 (line 832, `B_ε(z)` read `B_ε`), Proposition 5.3
-(line 837, `B_r(z)` with `r` free read `B_1`, GRAPH S1).
--/
+Regularizing a cluster means taking the interior of its closure. Clusters that remain compactly inside the disk
+agree across enclosing domains. This gives a family on the plane, continuous in Hausdorff distance. -/
 
 namespace HarmonicBalls
 
@@ -95,11 +58,7 @@ def IsRegularizedClusterFamily (μ : Measure ℂ) (Λ : ℝ → Set ℂ) (z : �
 /-- The supersolutions `S_{U;z}(t)` of the obstacle problem in an open set `U` (line 1015: "the definition of
 `Λ_{B_r;z}(t)` ... extend[s] essentially verbatim to the case when `B_r` is replaced by any bounded open set"):
 eq:super-solutions (line 583) with `B_r` replaced by `U`, i.e. functions continuous on `closure U` with `Δw ≤ μ` in `U`
-and `w ≥ -t G_U(z,·)` on `closure U` off the pole (as in `supersolutions`).
-
-On `∂U` the junk value `greenFunction U z x = 0` (`x ∉ U`) is the boundary value of `G_U(z,·)` at regular boundary
-points, e.g. for Lipschitz `U`; at irregular boundary points the paper's "verbatim" extension is ambiguous
-(docs/campaign/GRAPH.md G9). -/
+and `w ≥ -t G_U(z,·)` on `closure U` off the pole (as in `supersolutions`). -/
 def supersolutionsOn (μ : Measure ℂ) (U : Set ℂ) (z : ℂ) (t : ℝ) : Set (ℂ → ℝ) :=
   {w | ContinuousOn w (closure U) ∧ LaplacianLE w μ U ∧
     ∀ x ∈ closure U, x ≠ z → -t * greenFunction U z x ≤ w x}
@@ -128,15 +87,7 @@ def ClusterUpperBoundStmt : Prop :=
 
 /-- Proposition 5.2 (prop:continuity, line 824). On an event of probability 1, for all `z ∈ B_{1/2}`:
 `⋂_{t > 0} closure Λ^z_t = {z}` (eq:contains-origin, line 826), and for each `t > 0`, for all sufficiently small
-`ε > 0` there is `δ > 0` with `closure Λ^z_{t'} ⊆ Λ^z_t + B_ε` for all `t' ∈ [t, t + δ]` (eq:continuity, line 831).
-
-* "For all `ε > 0` sufficiently small" is `∃ ε₀ > 0, ∀ ε ∈ (0, ε₀)`; `δ = δ(z)` also depends on `t` and `ε`.
-* `Λ^z_t + B_ε` is the Minkowski sum with the ball `B_ε = B_ε(0)`, the `ε`-neighbourhood of `Λ^z_t`. The paper prints
-  `Λ^z_t + B_ε(z)` (line 832), which translates the neighbourhood by `z`. Read literally the claim is false for every
-  `z ≠ 0`: by eq:contains-origin and compactness, `closure Λ^z_t ⊆ B_{|z|/2}(z)` for small `t`, so for
-  `ε < |z|/2` the set `Λ^z_t + B_ε(z) ⊆ B_{|z|}(2z)` misses `z ∈ closure Λ^z_{t'}`. Reported as a misprint.
-* The proof (Proposition 7.2, line 2104) covers only `t` with `Λ^z_t ⋐ B_1`; later `t` are unproved
-  (docs/campaign/GRAPH.md G12). Corrections applied: the reading `B_ε(z) → B_ε` above. -/
+`ε > 0` there is `δ > 0` with `closure Λ^z_{t'} ⊆ Λ^z_t + B_ε` for all `t' ∈ [t, t + δ]` (eq:continuity, line 831). -/
 def ClusterContinuityStmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)
@@ -147,11 +98,7 @@ def ClusterContinuityStmt : Prop :=
       closure (cluster (μ ω) 1 z t') ⊆ cluster (μ ω) 1 z t + ball (0 : ℂ) ε
 
 /-- Proposition 5.3 (prop:boundary-measure, line 836). On an event of probability 1, `μ_h(∂Λ^z_t) = 0` for all
-`z ∈ B_1` and `t > 0` such that `closure Λ^z_t ⊆ B_1`.
-
-The paper prints the hypothesis as `closure Λ^z_t ⊂ B_r(z)` (line 837) with `r` bound nowhere; it is read as
-`closure Λ^z_t ⊆ B_1`, the hypothesis `Λ^z_t ⋐ B_1` of Proposition 8.1 (prop:boundary-measure-zero, line 2125), which
-is the proof of this proposition (docs/campaign/GRAPH.md S1). Corrections applied: this reading. -/
+`z ∈ B_1` and `t > 0` such that `closure Λ^z_t ⊆ B_1`. -/
 def ClusterBoundaryMeasureZeroStmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)
@@ -162,16 +109,7 @@ def ClusterBoundaryMeasureZeroStmt : Prop :=
 /-- Proposition 5.4 (prop:conditional, line 853), with correction [C58]. On an event of probability 1, for all
 `z ∈ B_{1/2}` there is `T = T(z) > 0` such that the regularized clusters `Λ̂^z_t = int(closure Λ^z_t)`
 (eq:regular-cluster, line 846), `0 < t < T`, are compactly contained in `B_1` and satisfy the conditions of
-Theorem 1.1 for `0 < t < T` (`SatisfiesHarmonicBallConditionsOn`), and `closure Λ̂^z_T ∩ ∂B_1 ≠ ∅`.
-
-* [C58] (ESCALATIONS E10, docs/campaign/GRAPH.md F4): the printed statement binds "for all `r > 0`", which occurs
-  nowhere, and leaves `T` unbound. `T` is existentially quantified after `z`: with the uniform `T` of
-  Proposition 5.1 the last claim would force all exit times from `B_1` of centres in `B_{1/2}` to coincide, which
-  fails already for Lebesgue measure (exit time `π(1 - |z|)²`).
-* "Strictly contained in `closure B_1`" (line 855) is read as `Λ̂^z_t ⋐ B_1`, i.e. `closure Λ̂^z_t ⊆ B_1`, the
-  conclusion of Proposition 5.1 from which it is derived (lines 848-850).
-* The text before the statement (lines 848-850) also derives that `Λ̂^z_t` is a subharmonic ball; the printed
-  statement does not include it. -/
+Theorem 1.1 for `0 < t < T` (`SatisfiesHarmonicBallConditionsOn`), and `closure Λ̂^z_T ∩ ∂B_1 ≠ ∅`. -/
 def RegularizedClusterHarmonicBallsStmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)
@@ -184,11 +122,7 @@ def RegularizedClusterHarmonicBallsStmt : Prop :=
 /-- Theorem 5.5 (theorem:full-theorem-minus-uniqueness, line 863). On an event of probability 1, for all `z ∈ ℂ`
 there is a family `{Λ̂_t(z)}_{t > 0}` satisfying the conditions of Theorem 1.1; moreover each `Λ̂_t(z)` is a
 subharmonic ball (centred at `z`), and if `Λ̂_t(z) ⋐ B_s` for some `s > 0`, then
-`Λ̂_t(z) = int(closure Λ_{B_r;z}(t))` for all `r ≥ s` (`IsRegularizedClusterFamily`).
-
-The quantifier order of the paper is kept: `∀ᵐ ω ∂P, ∀ z, ∃ family`. In the last clause `t > 0` is implicit in the
-paper ("each cluster"). Corrections applied: [C6] through `SatisfiesHarmonicBallConditions`. The proof (lines
-951-1009) needs repairs (docs/campaign/GRAPH.md G6, G7). -/
+`Λ̂_t(z) = int(closure Λ_{B_r;z}(t))` for all `r ≥ s` (`IsRegularizedClusterFamily`). -/
 def ExistenceHarmonicBallsStmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)
@@ -212,17 +146,7 @@ def UniquenessHarmonicBallsStmt : Prop :=
 
 /-- Lemma 5.7 (lemma:scale-invariance-flow, line 885). For each `k > 0` and `z ∈ B_1`, the laws of
 `{Λ^z_t}_{t > 0}` and `{k⁻¹ Λ_{B_k;kz}(A_k t)}_{t > 0}` coincide, where `A_k = e^{γ(Q log k + h_k(0))}` and `h_k(0)`
-is the circle average of `h` on `∂B_k(0)` (`fieldCircleAverage`).
-
-* "The laws coincide" (docs/campaign/GRAPH.md G11) is `IdentDistrib` of the two random families
-  `ω ↦ (t ↦ Λ_t)`, indexed by `t ∈ (0, ∞)`, valued in `Ioi 0 → Set ℂ` with Mathlib's product σ-algebra
-  (`Set.instMeasurableSpace`: the events `{x ∈ Λ_t}`, i.e. the finite-dimensional laws of the indicator field
-  `(t, x) ↦ 1{x ∈ Λ_t}`). `IdentDistrib` includes that both families are random variables (a.e. measurable), which
-  "the law" presupposes.
-* The statement is for a fixed centre `z`, as printed. The proof of Theorem 5.5 (lines 952-955) applies it
-  simultaneously to all centres `x ∈ B_{1/2}`; what the proof of Lemma 5.7 establishes (lines 905-938) is the
-  pathwise identity `Λ^z_t(h') = k⁻¹ Λ_{B_k;kz}(A_k t)(h)` for `h' = h(k·) - h_k(0)`, valid for all `z` and `t`
-  at once. -/
+is the circle average of `h` on `∂B_k(0)` (`fieldCircleAverage`). -/
 def ClusterScaleInvarianceStmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)
@@ -234,15 +158,7 @@ def ClusterScaleInvarianceStmt : Prop :=
 
 /-- Lemma 5.8 (lemma:strong-compatibility, line 1019). Let `U` be a deterministic bounded open set and let
 `{Λ̂_t(z)}` be given by Theorem 5.5. On an event of probability 1, for all `t > 0` and `z ∈ U`,
-`closure Λ̂_t(z) = closure Λ_{U;z}(t)` if either `Λ̂_t(z) ⋐ U` or `Λ_{U;z}(t) ⋐ U`.
-
-* `Λ_{U;z}(t)` is `clusterOn μ U z t` (line 1015). "On an event of probability 1" is implicit in the printed
-  statement (both families are random); `U` is fixed before the event, as "deterministic" says.
-* The printed statement has `z ∈ ℂ`; `Λ_{U;z}(t)` is defined only for a pole `z ∈ U` (and `Λ̂_t(z) ⋐ U` forces
-  `z ∈ U`), so `z ∈ U` is a hypothesis.
-* The proof ("essentially verbatim", line 1015) uses continuity of `G_U` and `q_U` up to `∂U`, which holds for
-  regular `U` but not for every bounded open `U` (docs/campaign/GRAPH.md G9). The statement is kept for every
-  bounded open `U`, as printed. -/
+`closure Λ̂_t(z) = closure Λ_{U;z}(t)` if either `Λ̂_t(z) ⋐ U` or `Λ_{U;z}(t) ⋐ U`. -/
 def ClusterStrongCompatibilityStmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)

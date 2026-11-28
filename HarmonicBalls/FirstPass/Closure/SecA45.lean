@@ -11,7 +11,7 @@ For each counted numbered result X.Y of Appendix A, Section 4 and Section 5, a t
 exactly the conclusion of the counted `firstPass_X_Y` theorem. Every paper-owned hypothesis is discharged by its
 `firstPass_*` theorem, recursively (Lemma 6.7 by `FirstPass/S6.lean:56`, Lemma 8.2 by `FirstPass/S8d.lean:32`), and the
 affine-invariance Prop is discharged by its repo proof. What remains as hypotheses is only:
-* Proposed inputs of `HarmonicBalls/Proposed/LQG.lean` (`hDG hCC hE hW hN`, pending source-check);
+* Proposed inputs of `HarmonicBalls/Proposed/LQG.lean` (`hDG hCC hE hW hN`);
 * FROZEN Props `hL1 hWeyl hE1 hE3 hB` (Lemma 8.2 route, `FirstPass/Frozen/S8c.lean`, `FirstPass/Frozen/S8d.lean`),
   taken by `closure_5_2`-`closure_5_5` only.
 No cited input and no OPEN hypothesis. Proof bodies are applications only.

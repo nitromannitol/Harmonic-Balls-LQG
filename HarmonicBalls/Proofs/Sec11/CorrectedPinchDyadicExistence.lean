@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.CorrectedPinchDyadicThresholds
 
 /-! # Dyadic pinch positivity from staged LQG inputs
 
-The three LQG inputs remain subject to source review. The smooth-shift
+The three LQG inputs are explicit hypotheses. The smooth-shift
 argument uses Leonardo Bonanno's `LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. -/
 
 namespace HarmonicBalls

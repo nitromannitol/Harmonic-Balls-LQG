@@ -14,7 +14,7 @@ The only non-elementary input is the FROZEN Weyl relation `LocalLQGInsertionWeyl
 No new hypothesis and no new Prop are introduced.
 
 `localRoot_weyl_ae` (`FirstPass/S8c/WeylOffOrigin.lean:64`) cannot be applied literally: its signature takes the full non-atomicity
-`LQGMeasureNonatomic` (Proposed/LQG.lean:77, pending source-check), but its proof reads only `μ {0} = 0`. The proof below repeats
+`LQGMeasureNonatomic` (Proposed/LQG.lean:77), but its proof reads only `μ {0} = 0`. The proof below repeats
 its body (`absCont_restrict_of_density_off_origin`, WeylOffOrigin.lean:48, with density `|z|^{γα₀}`) with the atom-at-0 hypothesis
 `hNonα`, so the Proposed input is not needed. The binder `hNon0` is kept as `_hNon0`; the proof does not use it.
 -/

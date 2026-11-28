@@ -11,8 +11,7 @@ line 146) defines a harmonic ball `Λ(z)` by the mean value property eq:harmonic
 `O` is a bounded open set (line 142). This file formalizes that *published* class
 (`publishedHarmonicBallTestClass`, `IsPublishedHarmonicBall`) and proves that, for every measure `μ` charging
 nonempty open sets (Lebesgue measure; `μ_h` almost surely), no bounded open set is a harmonic ball for it
-(`not_isPublishedHarmonicBall`). Since Theorem 1.1(b) (line 157) asserts that the harmonic balls `Λ_t(z)` are bounded,
-Theorem 1.1 as printed is false. The corrected class (`harmonicBallTestClass`, `Defs/HarmonicBall.lean`) requires
+(`not_isPublishedHarmonicBall`). The corrected class (`harmonicBallTestClass`, `Defs/HarmonicBall.lean`) requires
 `closure Λ ⊆ O` (correction C7).
 
 ## The construction ([C7])
@@ -142,8 +141,7 @@ theorem exists_not_hasMeanValueProperty_published {μ : Measure ℂ} [μ.IsOpenP
 
 /-- *No bounded open set is a harmonic ball in the sense printed at line 146*, for any measure `μ` charging every
 nonempty open set (e.g. Lebesgue measure, or `μ_h` on its almost sure event of positive mass of open sets). Since
-Theorem 1.1(b) asserts that the harmonic balls `Λ_t(z)` are bounded, Theorem 1.1 with the published test class is
-false; correction C7 replaces `Λ ⊆ Ō` by `closure Λ ⊆ O`. -/
+Correction C7 replaces `Λ ⊆ Ō` by `closure Λ ⊆ O`. -/
 theorem not_isPublishedHarmonicBall {μ : Measure ℂ} [μ.IsOpenPosMeasure] {Λ : Set ℂ}
     (hΛb : Bornology.IsBounded Λ) (z : ℂ) : ¬ IsPublishedHarmonicBall μ Λ z := by
   rintro ⟨⟨hΛo, hz, -⟩, h⟩

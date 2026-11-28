@@ -6,8 +6,7 @@ import HarmonicBalls.Proposed.LQG
 
 The comparison `hW` of `μ(ω)|_{B_1}` with `λ(ω)|_{B_1}`, used by `localRoot_ae_eventually_count_of_weyl`, is derived
 from the FROZEN Weyl relation off the origin `LocalLQGInsertionWeylOffOrigin` (`Frozen/S8c.lean`) and the
-non-atomicity of `μ(ω)` at `0` (`LQGMeasureNonatomic`, Proposed/LQG.lean, an explicit literature input pending
-source-check). No other input is used.
+non-atomicity of `μ(ω)` at `0` (`LQGMeasureNonatomic`, Proposed/LQG.lean, an explicit literature input). No other input is used.
 -/
 
 open MeasureTheory ProbabilityTheory Metric Set Filter

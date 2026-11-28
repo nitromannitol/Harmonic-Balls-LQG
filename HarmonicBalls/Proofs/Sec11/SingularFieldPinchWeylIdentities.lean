@@ -3,7 +3,7 @@ import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
 
 /-! # Singular-field pinch assembly with derived Weyl identities
 
-The metric-field axioms are staged and await source check. Positivity of the
+The metric-field axioms are explicit hypotheses. Positivity of the
 initial constrained event remains an explicit hypothesis.
 -/
 

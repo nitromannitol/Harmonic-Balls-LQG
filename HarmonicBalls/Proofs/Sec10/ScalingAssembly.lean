@@ -4,8 +4,7 @@ import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
 /-!
 # Jordan boundaries with proved cluster scaling
 
-The affine invariance and coordinate-change assumptions are staged inputs
-pending source review; the unit-radius Jordan theorem remains a hypothesis.
+The affine invariance and coordinate-change assumptions are explicit hypotheses; the unit-radius Jordan theorem remains a hypothesis.
 -/
 
 namespace HarmonicBalls

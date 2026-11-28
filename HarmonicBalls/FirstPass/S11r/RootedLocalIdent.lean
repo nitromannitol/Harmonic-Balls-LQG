@@ -447,7 +447,7 @@ Inputs (all named, none proved here): the rooted decoder clause `hκ` (Frozen `L
 conjunct, background `0`); the coordinate change `hCC` and the existence `hνex` of the centred LQG measure
 (Proposed `LQGMeasureCoordChange`, `LQGMeasureExistence`); the canonical identification `hIdγ` at insertion `γ`
 (`LQGCanonicalIdentificationStmt`) with a metric existence `hDex` (the premise of `hIdγ`); and positivity and
-finiteness of the centred LQG mass of the window `hPF` (pending, see the report). -/
+finiteness of the centred LQG mass of the window `hPF`. -/
 theorem ae_rootedMeasureIdent_base {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]
     {γ ξ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {c₁ c₂ : ℂ} {r₁ r₂ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} (hG : IsWholePlaneGFF P hC hcirc)

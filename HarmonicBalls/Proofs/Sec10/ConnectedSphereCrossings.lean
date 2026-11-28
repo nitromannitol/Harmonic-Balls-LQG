@@ -92,7 +92,7 @@ theorem encard_crossingComponents_le_sphere_inter_components
 
 /-- At the selected exact radius, a bound on the number of components of an
 intermediate circular section or pole separation gives the crossing bound.
-The field-scaling inputs are staged pending source review. -/
+The field-scaling inputs are explicit hypotheses. -/
 theorem ae_boundary_free_crossings_of_section_components_or_pole_margin
     (hI2 : LQGVolumeGrowthAllScalesStmt.{u}) (h6 : HarnackTypeComponentStmt.{u})
     (hAff : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω)

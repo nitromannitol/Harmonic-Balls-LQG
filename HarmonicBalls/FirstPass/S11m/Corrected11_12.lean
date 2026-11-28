@@ -16,7 +16,7 @@ the write-up's section 3.3, equation (3.9).
   stronger than Lemma 11.12 needs, and `pinchFirstEvent` is not almost surely `σ(h|_{B₇})`-determined.
 * `LQGMetricFieldAxioms` (`Proposed/LQG.lean:199`, Fact 2.2 I at `α₀ = α`) gives the
   Euclidean length property of the Weyl-shifted metric.
-* `LQGMetricExponentPositive` (`FirstPass/Frozen/S11j.lean:94`, truth check TRUE) makes `ξ ≤ 0`
+* `LQGMetricExponentPositive` (`FirstPass/Frozen/S11j.lean:94`) makes `ξ ≤ 0`
   vacuous, so the statement is proved for every real `ξ`.
 * The inclusion is `pinchPointEvent_of_auxiliary_events` (`FirstPass/S11e/Include.lean:30`), already proved.
 

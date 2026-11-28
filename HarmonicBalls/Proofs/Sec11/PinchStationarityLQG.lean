@@ -10,7 +10,7 @@ open scoped ENNReal
 
 /-- The positive mixture of a GFF and its normalized affine image supplies
 its original singular metric's length property. The mixture metric-field
-hypothesis is staged and remains pending source checking. -/
+hypothesis is explicit. -/
 theorem IsWholePlaneGFF.ae_lengthMetric_of_affine_mixture
     {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {γ ξ α : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
@@ -61,8 +61,7 @@ theorem IsWholePlaneGFF.ae_lengthMetric_of_affine_mixture
 
 open Classical in
 /-- The strengthened pinch indicators are stationary. The affine,
-measure-coordinate and mixture metric hypotheses are staged inputs pending
-source checking. -/
+measure-coordinate and mixture metric hypotheses are explicit. -/
 theorem IsWholePlaneGFF.identDistrib_pinchIndicators_of_normalizedLQG
     {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {γ ξ α : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}

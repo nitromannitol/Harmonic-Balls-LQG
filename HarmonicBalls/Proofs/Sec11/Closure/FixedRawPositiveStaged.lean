@@ -10,7 +10,7 @@ That input is derived here from the three staged literature inputs `hDG`, `hCC`,
 `lqgVolumeGrowthAllScalesStmt_of_staged_inputs` (`Proofs/Sec9/WeakUniquenessDerivedInputs.lean:53`), which
 supplies the affine-invariance premise by the proved provider `wholePlaneGFFAffineInvariance_univ`
 (`Proofs/Sec3/DerivedInputAssembly.lean:55`) and applies `lqgVolumeGrowthAllScalesStmt_of_stronger_singularity`
-(`Proofs/Sec2/SingularAtomAtZero.lean:59`). The staged inputs remain pending source check.
+(`Proofs/Sec2/SingularAtomAtZero.lean:59`). The staged inputs remain.
 
 The measurable clause of `hinside` is kept strict (`MeasurableSet`, as in the chain); the producer gives only
 `NullMeasurableSet`, so that clause remains open. The remaining leftovers are

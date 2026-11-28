@@ -3,7 +3,7 @@ import HarmonicBalls.Steps.Sec11.SingularWeylBumpZero
 
 /-! # Inverse Weyl scaling for singular-field metrics
 
-The metric-field axioms used here are staged and await source check.
+The metric-field axioms used here are explicit hypotheses.
 -/
 
 namespace HarmonicBalls

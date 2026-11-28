@@ -21,7 +21,7 @@ For `g = log ‖· - z‖` the inner average is the logarithmic potential `log m
 circle measure (Armitage-Gardiner potential theory), and for `g = logMaxOne` it is continuous in the centre.
 Both limits are the approximate identity at `y = 0`. No Gaussian event, decoder or literature hypothesis is used.
 `dmsShift` is the Proposed definition in `HarmonicBalls.Proposed.DuplantierMillerSheffield`; this file uses its
-formula only (source review of that definition is pending). The hypotheses `_h_even` and the
+formula only. The hypotheses `_h_even` and the
 smoothness assumption are carried to match the statement; the limit uses only continuity and the support condition.
 -/
 

@@ -1,37 +1,9 @@
 import HarmonicBalls.Defs.Obstacle
 
-/-!
-# Appendix A: statements of Lemmas A.1-A.6 (obstacle problem for Radon measures)
+/-! # The deterministic obstacle problem
 
-Statements of the numbered results of Appendix A (sec:obstacle-appendix, lines 3522-3900) of the corrected draft of
-Bou-Rabee and Gwynne, *Harmonic balls in Liouville quantum gravity* (arXiv:2208.11795).
-
-## Setting
-
-A Radon measure `μ` on `ℂ` (`IsLocallyFiniteMeasure μ`) satisfying the volume growth condition (eq:volume-growth,
-line 3526) on `B_R` with exponents `β⁻, β⁺ > 0` (`VolumeGrowth μ R βminus βplus`, with the upper exponent `β⁺` of
-[C2]). Lemmas A.1-A.5 are stated, as in the paper (line 3547), for `R = 1` and the pole `z = 0`; Lemma A.6 concerns
-the balls `B_s`, `s ≤ R`, with pole `0`.
-
-## Conventions
-
-* Lemmas A.1-A.5 concern the shifted obstacle problem of `HarmonicBalls/Defs/Obstacle.lean` with `R = 1`, `z = 0`:
-  the obstacle `β_t = obstacle μ 1 0 t` (eq:obstacle, line 3551), `S̃(t) = shiftedSupersolutions μ 1 0 t`
-  (eq:shifted-supersolutions, line 3556), the least superharmonic majorant `ṽ_t = shiftedLeastSupersolution μ 1 0 t`
-  (eq:appendix-least-supersolution, line 3563), the odometer `v_t = shiftedOdometer μ 1 0 t`
-  (eq:appendix-limit-odometer, line 3567) and the non-coincidence set `Λ_t = nonCoincidenceSet μ 1 0 t`
-  (eq:appendix-non-co-set, line 3572). These are defined (line 3550) for `t > 0`, a hypothesis of every statement.
-* Lemma A.6 concerns the clusters `Λ^{B_s}_t = cluster μ s 0 t` of the (unshifted) obstacle problem of Section 3.1
-  with `μ` in place of `μ_h` (line 3838).
-* "Finite" for `ṽ_t` (an infimum, possibly `-∞` a priori) is the bounded below property of the set of values of
-  elements of `S̃(t)` at every point of the closed ball. Differential identities are distributional (line 325,
-  `HasLaplacian`). "Connected" is `IsConnected`.
-
-## Corrections applied
-
-[C2] (upper exponent `β⁺` in eq:volume-growth, line 3527) through `VolumeGrowth`; [C4] (`μ_h` → `μ` in the
-conclusion of Lemma A.5, line 3789). See `~/paper-fleets/hb/CORRECTIONS-PROPOSED.md`.
--/
+The Radon measure satisfies two-sided volume bounds. Its Green potential defines an obstacle,
+whose least superharmonic majorant describes the growth, mass and compatibility of the clusters. -/
 
 namespace HarmonicBalls
 

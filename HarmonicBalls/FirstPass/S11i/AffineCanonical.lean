@@ -21,7 +21,7 @@ namespace HarmonicBalls
 open MeasureTheory Set
 
 /-- **Canonical law is invariant under deterministic affine maps (write-up (27), code-law part).** Given the
-affine-invariance input `WholePlaneGFFAffineInvariance` (Proposed, pending source-check) and a whole-plane GFF, the
+affine-invariance input `WholePlaneGFFAffineInvariance` (Proposed) and a whole-plane GFF, the
 mean-zero code law of the transformed pairings `|a|^{-2} h_C(φ((·-b)/a)) - h_circ(|a|, b) ∫φ` equals the canonical
 law of `h_C`. -/
 theorem canonicalLaw_affine_invariant {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]

@@ -8,7 +8,7 @@ import HarmonicBalls.Proofs.Sec5.ScalingMeasure
 
 A compact cluster in a larger disc can be rescaled to use unit-disc compact
 right continuity. The field invariance and LQG coordinate change are explicit
-inputs pending source checking.
+inputs.
 -/
 
 namespace HarmonicBalls
@@ -73,8 +73,7 @@ theorem cluster_compact_right_continuity_of_scale
   simpa [smul_add, smul_smul, hk.ne'] using h
 
 /-- At first boundary contact, the unit-disc cluster is right-continuous.
-The affine invariance and coordinate-change inputs are explicit and are
-pending source review. -/
+The affine invariance and coordinate-change inputs are explicit hypotheses. -/
 theorem ae_cluster_right_continuity_at_first_contact
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

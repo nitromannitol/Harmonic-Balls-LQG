@@ -13,8 +13,7 @@ open MeasureTheory Section6
 universe u
 
 /-- The annulus mass comparison with harmonic-ball uniqueness derived from
-volume growth. The affine invariance and coordinate-change hypotheses are
-staged pending source review. -/
+volume growth. The affine invariance and coordinate-change hypotheses are explicit hypotheses. -/
 theorem annulusMassBoundByHarmonicChainStmt_of_volumeGrowth
     (hI2 : LQGVolumeGrowthAllScalesStmt.{u})
     (h68 : AnnulusMassBoundByOdometerStmt.{u})
@@ -34,7 +33,7 @@ theorem annulusMassBoundByHarmonicChainStmt_of_volumeGrowth
 
 /-- Lemma 11.5 from the Section 5 and 6 inputs, Proposition 8.1, volume
 growth, and the cone bad-scales statement. The affine invariance and
-coordinate-change hypotheses are staged pending source review. -/
+coordinate-change hypotheses are explicit hypotheses. -/
 theorem noConeConditionStmt_of_scaledField_and_coneScales
     (hI2 : LQGVolumeGrowthAllScalesStmt.{u})
     (h68 : AnnulusMassBoundByOdometerStmt.{u})
@@ -54,7 +53,7 @@ theorem noConeConditionStmt_of_scaledField_and_coneScales
 
 /-- Proposition 11.2 from the Section 5 and 6 inputs, Proposition 8.1,
 volume growth, and the cone bad-scales statement. The affine invariance and
-coordinate-change hypotheses are staged pending source review. -/
+coordinate-change hypotheses are explicit hypotheses. -/
 theorem harmonicBallNotLipschitzStmt_of_scaledField_and_coneScales
     (hI2 : LQGVolumeGrowthAllScalesStmt.{u})
     (h68 : AnnulusMassBoundByOdometerStmt.{u})

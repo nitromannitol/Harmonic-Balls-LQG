@@ -18,7 +18,7 @@ universe u
 
 /-- At the selected exact radius, either pole separation or an intermediate
 circle avoiding the frontier suffices for the crossing bound. The scaling
-inputs are staged pending source review. -/
+inputs are explicit hypotheses. -/
 theorem ae_boundary_free_crossings_of_frontier_gap_or_pole_margin
     (hI2 : LQGVolumeGrowthAllScalesStmt.{u}) (h6 : HarnackTypeComponentStmt.{u})
     (hAff : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω)

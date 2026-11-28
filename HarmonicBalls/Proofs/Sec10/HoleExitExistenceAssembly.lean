@@ -7,7 +7,7 @@ import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
 
 The Section 2 mass estimate and Section 6 prevalence results supply the
 volume-growth and Harnack assumptions in the pointwise hole-exit theorem.
-The LQG inputs are staged pending source review; the Section 6 chain awaits
+The LQG inputs are explicit hypotheses; the Section 6 chain awaits
 audit. The typical-point good-scale estimate remains explicit.
 -/
 

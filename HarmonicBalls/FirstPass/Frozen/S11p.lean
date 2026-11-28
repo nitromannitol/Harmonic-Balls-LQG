@@ -14,10 +14,9 @@ open MeasureTheory Filter Set Metric Topology
 
 universe u
 
-/-- RETIRED (derived: wholePlaneCircleAverageLimit_derived, FirstPass/S11u.lean). Former FROZEN. Circle averages of the whole-plane GFF are almost sure limits of pairings with unit-mass test
+/-- Circle averages of the whole-plane GFF are almost sure limits of pairings with unit-mass test
 functions concentrating on the circle (EXTERNAL; Duplantier-Sheffield, arXiv:0808.1560v2, Section 3.1 and Proposition
-3.1; Bou-Rabee-Gwynne, arXiv:2208.11795v3, Section 2.1, eq. (2.1), printed p. 8). Truth check: TRUE;
-derivable from `IsWholePlaneGFF` (mixed pairing/circle covariances in `covariance_eq`). Proof idea: take radial unit-mass bumps `ψ_j` around `z` with support shrinking to the circle `sphere z r`; then
+3.1; Bou-Rabee-Gwynne, arXiv:2208.11795v3, Section 2.1, eq. (2.1), printed p. 8). This follows from `IsWholePlaneGFF` (mixed pairing/circle covariances in `covariance_eq`). Proof idea: take radial unit-mass bumps `ψ_j` around `z` with support shrinking to the circle `sphere z r`; then
 `(h^ℂ, ψ_j)` is the average of `h^ℂ_s(z)` over `s` against a unit-mass profile, which tends to `h^ℂ_r(z)` by the a.s. joint
 continuity of `(s, z) ↦ h^ℂ_s(z)`, `IsWholePlaneGFF.ae_continuousOn_circle` (radial-integral identity: section 3).
 

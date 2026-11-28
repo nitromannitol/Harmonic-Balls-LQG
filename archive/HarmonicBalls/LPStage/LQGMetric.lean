@@ -111,8 +111,6 @@ III and IV for `h` follow from those for `h^ℂ` and the composition rule of Wey
 
 Caveat on `ξ`: the Prop quantifies over every `ξ` for which `IsLQGMetric γ ξ 𝔇` holds. The literature constructs γ-LQG
 metrics only for `ξ = γ / d_γ`; if the axioms admitted another exponent, this Prop would assert Fact 2.2 for it as well.
-
-Truth: TRUE as typed (checked 2026-11-10, recorded in the source).
 -/
 def LQGMetricFieldAxioms {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) (γ ξ α₀ : ℝ)
     (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ) : Prop :=

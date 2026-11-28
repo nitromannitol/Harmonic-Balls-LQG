@@ -3,8 +3,7 @@ import HarmonicBalls.Steps.Sec11.WeylLocalEdges
 
 /-! # Zero-weight identity for singular-field metrics
 
-The identity follows from the staged metric-field proposition, whose source
-check remains pending.
+The zero function leaves the field and its metric unchanged under Weyl scaling.
 -/
 
 namespace HarmonicBalls
@@ -12,7 +11,7 @@ namespace HarmonicBalls
 open MeasureTheory Filter
 open scoped ENNReal
 
-/-- The staged metric-field axioms imply that zero-weight Weyl scaling
+/-- The metric-field axioms imply that zero-weight Weyl scaling
 recovers the logarithmically singular field's metric. -/
 theorem ae_weylScaling_zero_of_metricFieldAxioms
     {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) (γ ξ α₀ : ℝ)

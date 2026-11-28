@@ -24,9 +24,7 @@ Corollary `HarmonicBalls.S11an.pinchLocal_events_pos_discharged` of `HarmonicBal
 * `hE3shift` (pair shift clause): `hE3shift_of_frozen`, from `S11aj.metricMeasure_event_shift_iff`, with the measure
   shift `μ_{h+f} = e^{γf} μ_h` from the Proposed `LQGMeasureWeylScaling` (HB Fact 2.1 III, p. 9).
 
-Named hypotheses that remain (all allowed by the task): `CameronMartinGFFMutualAbsCont` (frozen), `S11aj.CameronMartinGFFReweighting`
-(named, filed for a truth check), `WeylScalingCompositionFrozen` (frozen, truth check TRUE), `LQGMeasureWeylScaling` (Proposed,
-pending operator source-check) and the frozen inputs of `S11ad.pinchLocal_events_pos`.
+The argument uses `CameronMartinGFFMutualAbsCont` (frozen), `S11aj.CameronMartinGFFReweighting`, `WeylScalingCompositionFrozen`, `LQGMeasureWeylScaling` (Proposed) and the hypotheses of `S11ad.pinchLocal_events_pos`.
 
 Names follow Armstrong–Kuusi–Mourrat (internal metric, Weyl scaling) and Duplantier–Sheffield (LQG metric and measure).
 -/

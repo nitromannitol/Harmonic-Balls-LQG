@@ -10,7 +10,7 @@ open scoped ENNReal
 
 /-- The singular metric of the normalized affine field is a positive
 multiple of the geometrically dilated original singular metric. The
-affine-invariance hypothesis is staged pending source checking. -/
+affine-invariance hypothesis is explicit. -/
 theorem IsWholePlaneGFF.ae_normalized_affine_singularMetric
     {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {γ ξ α : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}

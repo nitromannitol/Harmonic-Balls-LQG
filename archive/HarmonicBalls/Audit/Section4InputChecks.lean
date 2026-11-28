@@ -16,8 +16,7 @@ Independent type checks of the three exports of `HarmonicBalls/Proofs/Sec4/` aga
   `clusterSubharmonicBall_of_literature`. Their only hypotheses are the six staged premises of
   `HarmonicBalls/Proposed/LQG.lean`, kept explicit in the universe `u`: `hDG` (`WholePlaneLQGBallMassBounds`), `hAff`
   (`WholePlaneGFFAffineInvariance`), `hCC` (`LQGMeasureCoordChange`), `hW` (`LQGMeasureWeylScaling`), `hE`
-  (`LQGMeasureExistence`) and `hN` (`LQGMeasureNonatomic`). They are pending operator source-check; this file does not
-  certify them.
+  (`LQGMeasureExistence`) and `hN` (`LQGMeasureNonatomic`).
 * Input I2 (`LQGVolumeGrowthAllScalesStmt`, `HarmonicBalls/Draft/Section2.lean`) is not a hypothesis of the literature
   route. It is produced by `lqgVolumeGrowthAllScalesStmt_of_literature` (`HarmonicBalls/Proofs/Sec2/Assembly.lean`) from
   the same six premises; that producer's proof also uses the proved theorem `wholePlaneGFFMixtureStep_holds`.

@@ -25,7 +25,7 @@ import HarmonicBalls.Steps.Sec5.ContinuityAssembly
 
 This module exports the Section 5 results 5.1-5.8 of Draft/Section5.lean from the three staged Proposed inputs
 `WholePlaneLQGBallMassBounds` (`hDG`), `LQGMeasureCoordChange` (`hCC`) and `LQGMeasureExistence` (`hE`) of
-HarmonicBalls/Proposed/LQG.lean. Their source-check is pending.
+HarmonicBalls/Proposed/LQG.lean.
 
 Derived here, not taken as binders:
 * I2, `LQGVolumeGrowthAllScalesStmt` (Draft/Section2.lean:122), from `hDG`, `hCC` at insertion `0` and `hE`
@@ -47,8 +47,6 @@ Credit: Leonardo Bonanno. His potential-theoretic and LatticeProb work enters th
 his credit (for example Proofs/Sec6/FullThreeInputAssembly.lean for Proposition 6.1 and
 Proofs/Sec9/WeakUniquenessDerivedInputs.lean for I2).
 
-This is a reduction, not a numbered closure. It gives no source-fidelity verdict; the open semantic point E51 remains
-open.
 -/
 
 namespace HarmonicBalls

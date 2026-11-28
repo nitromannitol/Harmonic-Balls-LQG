@@ -19,11 +19,10 @@ The two instances of cited theorems that the proof of Proposition 2.6 uses are p
 
 So Proposition 2.6 holds with no hypothesis (`reflectedLBMHeatKernelStmt_holds`).
 
-Kigami's Theorem 13.1 is stated for the time change of the reflected process with generator `Δ`,
-whose kernel is `p(t/2, x, y)` in the normalization of reflected Brownian motion used here; and the
-instance used here quantifies over every additive functional with the given Revuz measure and over
-every start of `K₀`, which the expansion above gives directly. The instance of [KLVW] Theorem A.2
-is the finite-measure specialization of the cited theorem.
+In Kigami's convention the reflected process has generator `Δ`. With generator `Δ/2` here,
+the two kernels are related by `p(t,x,y) = k(t/2,x,y)`, where `k` uses Kigami's convention.
+The unit-square proof applies to every additive functional with the specified Revuz measure
+and every starting point in the square.
 -/
 
 open MeasureTheory ProbabilityTheory Set Filter Topology Metric MarkovProcess
@@ -86,21 +85,28 @@ theorem klvwHeatKernelInstanceStmt : KLVWHeatKernelInstanceStmt := by
     exact pos_iff_ne_zero.2 hfne
   · exact mul_ne_zero (hpos x hxK y hy.2).ne' hy.1
 
-/-- **The instance of Kigami's Theorem 13.1 used for Proposition 2.6**, proved. -/
-theorem kigamiLQGInstanceStmt : KigamiLQGInstanceStmt.{u} := by
-  intro γ α₀ hγ hγ2 hα Ω _ P hC hcirc μ hh hμ
-  filter_upwards [ae_forall_closedSquare_kigamiVolumeBounds hγ hγ2 hα hh hμ,
-    ae_forall_closedSquare_unitSquareNormalizedMeasure_ball_inter_pos hγ hγ2 hα hh hμ]
-    with ω hω hpω
-  intro a L hL A hA hRev
-  obtain ⟨hprob, hcarried, c₁, c₂, α₁, α₂, -, hc₂, -, hα₂, -, hb⟩ := hω a L hL
-  have hsupp := hpω a L hL
-  rw [← hRev] at hprob hcarried hb hsupp ⊢
-  have := hprob
+/-- Kigami's heat-kernel continuity conclusion on the unit square, for every probability
+speed measure with two-sided power bounds on balls and every PCAF with that Revuz measure. -/
+theorem kigamiHeatKernelContinuity_unitSquare : kigamiHeatKernelContinuityCited := by
+  intro μ hprob hcarried c₁ c₂ α₁ α₂ hc₁ hc₂ _ hα₂ _ hb A hA hRev
+  subst μ
+  have : IsProbabilityMeasure (unitSquareRevuzMeasure A) := hprob
   have hup := exists_closedBall_le_of_ball_le hc₂ hα₂ fun x hx r hr hr1 => (hb x hx r hr hr1).2
   have hν : IsUpperRegularSpeed (unitSquareRevuzMeasure A) := ⟨hcarried, hup⟩
+  have hsupp : ∀ x ∈ closedSquare (0 : ℂ) 1, ∀ r : ℝ, 0 < r →
+      0 < unitSquareRevuzMeasure A (ball x r ∩ closedSquare 0 1) := by
+    intro x hx r hr
+    rw [measure_inter_conull hcarried]
+    have hsmall : 0 < min r 1 := lt_min hr one_pos
+    exact (ENNReal.ofReal_pos.2 (mul_pos hc₁ (Real.rpow_pos_of_pos hsmall _))).trans_le
+      ((hb x hx (min r 1) hsmall (min_le_right _ _)).1.trans
+        (measure_mono (ball_subset_ball (min_le_left _ _))))
   obtain ⟨E⟩ := hν.nonempty_greenEigenData
   exact ⟨E.eigenKernel, isLBMHeatKernel_eigenKernel E hA hsupp, E.continuousOn_eigenKernel⟩
+
+/-- The heat-kernel continuity conclusion for the normalized LQG measure on every square. -/
+theorem kigamiLQGInstanceStmt : KigamiLQGInstanceStmt.{u} :=
+  kigamiLQGInstanceStmt_of_cited kigamiHeatKernelContinuity_unitSquare
 
 /-- **Proposition 2.6** (prop:lbm-continuity), with no cited input: for every axis-parallel
 closed square `K` and LQG clocks `F` of reflected Brownian motion in `K` from every start, almost

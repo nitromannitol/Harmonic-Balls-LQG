@@ -18,7 +18,7 @@ universe u
 theorem localMetricReplacement_all_derived :
     ∀ γ ξ : ℝ, 0 < γ → γ < 2 → 0 < ξ → ∀ c₁ c₂ : ℂ, ∀ r₁ r₂ : ℝ,
       LocalMetricReplacementStmt.{0} γ ξ c₁ c₂ r₁ r₂ :=
-  fun γ ξ _ _ _ c₁ c₂ r₁ r₂ => localMetricReplacementStmt_derived.{0} γ ξ c₁ c₂ r₁ r₂
+  localMetricReplacementFrozen_derived.{0}
 
 /-- **Lemma 11.13 (canonical exponent, every universe)** without hypotheses. -/
 theorem correctedLemma11_13Canonical_derived : CorrectedLemma11_13CanonicalStmt.{u} :=

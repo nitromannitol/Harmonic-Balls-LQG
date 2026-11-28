@@ -11,7 +11,7 @@ route `HarmonicBalls.Section6ThreeInput` (`Proofs/Sec6/ThreeInputAssembly.lean`)
 
 Premises, in frozen order: `hDG` (whole-plane LQG ball mass bounds, `WholePlaneLQGBallMassBounds`), `hCC`
 (LQG coordinate change at insertion parameter `0`, `LQGMeasureCoordChange`), and `hE` (LQG measure existence
-at every insertion parameter `α`, `LQGMeasureExistence`). These are Proposed inputs (PENDING TRUTH CHECK). The affine invariance and Weyl scaling premises of `section6_of_volumeGrowth` are
+at every insertion parameter `α`, `LQGMeasureExistence`). These are Proposed inputs. The affine invariance and Weyl scaling premises of `section6_of_volumeGrowth` are
 discharged by proved theorems, and the all-scales volume growth input is `lqgVolumeGrowthAllScalesStmt_of_staged_inputs`.
 
 The exports are reductions, not numbered closure. Each typed export keeps one frozen statement by name and the

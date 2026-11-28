@@ -12,8 +12,7 @@ at `z` within `D`, then `d = c · e` on `D`. The constant `c = c(z, ω)` is the 
 
 The cover can be taken to be rational disks (`eq_const_mul_of_rat_disk_agreement`), which is the countable family on
 which (22) and (26) are checked. The decoder's continuity at `z` is part of its statement (continuous on `D × D`). The
-continuity of the physical metric at the insertion, `he_cont`, is the external input DFGPS arXiv:1905.00380v2 Prop 3.17
-(pending; not staged here).
+continuity of the physical metric at the insertion, `he_cont`, is the external input DFGPS arXiv:1905.00380v2 Proposition 3.17.
 -/
 
 namespace HarmonicBalls

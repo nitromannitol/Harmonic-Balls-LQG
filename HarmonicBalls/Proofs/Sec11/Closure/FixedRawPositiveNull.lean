@@ -73,7 +73,7 @@ theorem fixed_raw_positive_outside_null (hgrowth : LQGVolumeGrowthAllScalesStmt.
 /-- Raw strengthened positivity of the fixed corrected configuration for `ξ > 0`, with the volume-growth input derived
 from the staged inputs `hDG`, `hCC`, `hE`, the pinned-σ-algebra premise `hm` proved (`fixedPinnedSigma_le`), and the
 null-measurable inside clause. The leftover premises are `hfront`, `hdata`, `A`, `hA`, `hArep`, `ha`, `hb`
-and `0 < ξ`. The staged inputs remain pending source check. -/
+and `0 < ξ`. The staged inputs remain. -/
 theorem fixed_raw_positive_null_of_staged_volume_growth
     (hDG : ∀ (Ω : Type) [MeasurableSpace Ω] (P : Measure Ω) (γ : ℝ)
       (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ), WholePlaneLQGBallMassBounds P γ hC hcirc)

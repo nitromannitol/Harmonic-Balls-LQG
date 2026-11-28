@@ -203,8 +203,7 @@ theorem localRootedFieldMeasureDomination_canonical
 `localRootedFieldMeasureDomination_canonical` with `hJoint` discharged by `DMSJointPosOfFinite.dMSJointPos_of_sub hSub`
 (Duplantier-Miller-Sheffield Lemma A.10, joint identity from the finite tilt family). The canonical decoder identity is
 the derived `canonicalDecoderIdentityStmt_derived`, and the null transfer is derived. The only remaining input is the
-pending Lemma A.10 subcritical pairing input `hSub` (`DMSLemmaA10WholePlaneMarkedSub`, FirstPass/Frozen/S11i.lean:57,
-source-check open). -/
+subcritical pairing hypothesis in Lemma A.10, `hSub` (`DMSLemmaA10WholePlaneMarkedSub`, FirstPass/Frozen/S11i.lean:57). -/
 theorem localRootedFieldMeasureDomination_of_sub
     (hSub : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω) (γ : ℝ) (hC : Ω → (ℂ → ℝ) → ℝ)
       (hcirc : Ω → ℝ → ℂ → ℝ) (μ : Ω → Measure ℂ), DMSLemmaA10WholePlaneMarkedSub P γ hC hcirc μ) :

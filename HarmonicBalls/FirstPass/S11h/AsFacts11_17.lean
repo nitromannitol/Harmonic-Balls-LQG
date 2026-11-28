@@ -8,7 +8,7 @@ import HarmonicBalls.Steps.Sec11.SingularWeylBumpLength
 The almost-sure hypotheses `hD`, `hE`, `hfin` of `pinchEvents_of_bumpShift` (PairPersistence11_17.lean), obtained
 for every nonpositive weight at once, so that the probabilistic step of Lemma 11.17 may use them uniformly in the
 bump `φ` and in `k ∈ (0, 1]`. The only input is the staged metric field axiom `LQGMetricFieldAxioms` (Proposed/LQG.lean,
-Fact 2.2 I-IV, pending operator source-check), taken as an explicit hypothesis. The three almost-sure facts are the
+Fact 2.2 I-IV), taken as an explicit hypothesis. The three almost-sure facts are the
 Steps lemmas `ae_isEuclideanLengthMetric_of_metricFieldAxioms` (Steps/Sec11/MetricField.lean),
 `ae_singularField_weylBump_lengthMetric_of_metricFieldAxioms` (Steps/Sec11/SingularWeylBumpLength.lean) and
 `ae_singularField_negative_weylScaling_finite` (Steps/Sec11/SingularFieldWeylForward.lean).

@@ -4,23 +4,7 @@ import HarmonicBalls.LPStage.LQGMeasureDerived
 import HarmonicBalls.LPStage.GFF
 import HarmonicBalls.LPStage.GFFAffineInvariance
 
-/-!
-# LP stage: local decoder, layers 1 to 3 (rows 51 and 15, piece 2)
-
-Worker z4, task `fp-lpstage-row27-then-rows51-15`, item (2), piece 2. LP copy of `FirstPass/Phase2/LocalDecoderCommonDerived.lean`
-lines 35-54 (`exists_dense_decode_polish`), 55-380 (the parameter domain `LocalParam`, the bump `bumpRho`, the local tests
-`localTest`, the observation `obsAt`, the circle coordinate `localCoord`, the a.s. limits of the local pairings and
-`exists_localDecoder`). The approximants, the discrete decoder and the kernel (lines 557-1012 of this file before the
-split, HB lines 763-1211) are in `LocalMeasureKernel3.lean`. Four general lemmas have no LP counterpart and are copied with their proofs: `integrable_mul_wholePlaneCov`
-(from `Proofs/Sec8/CircleDensityDoubleLog.lean:222`), `wholePlaneGFFCov_pairing_linear_left/right` and
-`ae_pairing_linear_combination` (from `Steps/Sec11/PairingCovarianceLinearity.lean:55-174`), and
-`tendsto_unitCircleDensity_mul_log` (from `FirstPass/S11at/Producers.lean:1056`). The LP observable `localMeanZeroObs` is
-the copy of `FirstPass/Frozen/S11c.lean:324`. The LP names replace the HarmonicBalls names (`IsTestFunction`, `fieldPairing`,
-`fieldCircleAverage`, `IsWholePlaneGFF`, `wholePlaneGFFCov`, `wholePlaneCov` in `LatticeProb.Gauss`; `circleApprox`,
-`unitCircleDensity`, `integral_circleApprox` in `LatticeProb.Gauss`; `AffineDerived.continuous_wholePlaneCov_potential_general` in
-`LatticeProb.LQG.AffineDerived`; `dyadicScale`, `ProfileDerived.dyadicScale_pos` (`ProfileDerived`), `lqgApprox`, `IsLQGLimit`,
-`IsLQGMeasureOfField` in `LatticeProb.LQG`). No hypothesis is added. Imports: LPStage modules only (LP import rule R41).
--/
+/-! # Local Gaussian field observations and their countable coordinates -/
 
 open MeasureTheory Set Metric Filter Topology
 open scoped ENNReal

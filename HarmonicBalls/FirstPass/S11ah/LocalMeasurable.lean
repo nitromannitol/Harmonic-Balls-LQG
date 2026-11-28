@@ -79,7 +79,7 @@ def localCertSet (c : ℂ) (R : ℝ) (κ : Kernel Ω ℂ) (D : Ω → ℂ → �
       FirstPassS11i.CertificateEvent (κ p.1) (liftMetric c (radialSeq R j) R (D p.1))
         Ostar U V W T Q' Q η M r p.2}
 
-/-- **Named hypothesis (locality; lemma name pending).** Under the buffered containments of `Ostar, U, V, W, T, Q', Q`
+/-- **Locality hypothesis.** Under the buffered containments of `Ostar, U, V, W, T, Q', Q`
 in `B_7`, the certificate event at `(z, r)` depends only on
 the metric on `closedBall z (7 r)`. Taken as a hypothesis, not proved here. -/
 def CertificateEventLocality (Ostar U V W T Q' Q : Set ℂ) (η M : ℝ) : Prop :=

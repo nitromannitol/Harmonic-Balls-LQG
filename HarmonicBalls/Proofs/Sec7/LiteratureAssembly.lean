@@ -11,7 +11,7 @@ import HarmonicBalls.Proofs.Sec8.ClusterBoundary
 
 The Section 6 annulus iteration uses Leonardo Bonanno's proof of the
 Gwynne–Miller lemma in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
-The displayed LQG inputs are staged and await source review.
+The displayed LQG inputs are explicit hypotheses.
 -/
 
 namespace HarmonicBalls

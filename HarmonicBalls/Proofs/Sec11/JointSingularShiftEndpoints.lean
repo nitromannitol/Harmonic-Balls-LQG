@@ -4,7 +4,7 @@ import HarmonicBalls.Steps.Sec11.DenseInternalMetricVersions
 /-! # Joint singular observables at all endpoints
 
 The Cameron–Martin argument uses Leonardo Bonanno's LatticeProb formalization.
-The metric-field axioms are staged and await source check.
+The metric-field axioms are explicit hypotheses.
 -/
 
 noncomputable section

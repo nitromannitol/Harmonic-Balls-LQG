@@ -16,7 +16,7 @@ internally: `lqgMeasureWeylScaling_univ` is `HarmonicBalls.Section6.lqgMeasureWe
 The exports keep every other premise as an explicit hypothesis, at its existing exact Prop:
 
 * `hsub : VeryGoodAnnuliSubRangeStep` (very good annuli; `HarmonicBalls/Steps/Sec6/Prevalence.lean:54`);
-* `hex : LQGMeasureExistence P γ 0` (in `HarmonicBalls/Proposed/LQG.lean`, PENDING TRUTH CHECK);
+* `hex : LQGMeasureExistence P γ 0` (in `HarmonicBalls/Proposed/LQG.lean`);
 * `h32 : ClusterOpenLaplacianStmt` (Lemma 3.2; `HarmonicBalls/Draft/Section3.lean:66`);
 * `h68 : AnnulusMassBoundByOdometerStmt` (Lemma 6.8) and `h610 : OdometerBoundByAnnulusMassStmt` (Lemma 6.10);
 * `h613 : LowMassSmallOdometerStmt` (Lemma 6.13), or in the `_steps` variants its two steps

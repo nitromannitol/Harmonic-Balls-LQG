@@ -1,15 +1,9 @@
 import HarmonicBalls.FirstPass.S11d.SmoothCutoff
 import HarmonicBalls.FirstPass.S11h.Faithful
 
-/-!
-# Smooth pinch bumps and the smooth shift weight
+/-! # Smooth pinch bumps and their shift weight
 
-Route: bumps `φ_Q`, `φ_0`, weight
-`ξ⁻¹ (log b_Q φ_Q + log b φ_0)`) and paper `lem:E1` (`paper/lqg_harmonic_ball-corrected.tex`, lines 3661-3700).
-The bumps of `E1Event.lean` are continuous; the Cameron-Martin transfer
-(`CameronMartinMetricEventTransferMeasurableFrozen`, `FirstPass/Frozen/S11j.lean`) needs smooth, compactly supported
-shifts vanishing on the unit circle. Deterministic.
--/
+The two cutoffs have compact support and give a smooth field shift that vanishes on the unit circle. -/
 
 namespace HarmonicBalls
 

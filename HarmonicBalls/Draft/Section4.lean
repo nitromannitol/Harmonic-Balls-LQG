@@ -3,34 +3,10 @@ import HarmonicBalls.Defs.LQG
 import HarmonicBalls.Defs.Obstacle
 import HarmonicBalls.Defs.HarmonicBall
 
-/-!
-# Section 4: statements of Proposition 4.1 and Lemmas 4.2-4.3 (basic properties of clusters)
+/-! # Subharmonic balls and the obstacle problem
 
-Statements of the numbered results of Section 4 (sec:basic-properties-cluster, lines 663-804) of the corrected draft:
-the lower bound on clusters (Proposition 4.1), the Hölder continuity of the least supersolution (Lemma 4.2), and the
-subharmonic ball property of non-degenerate clusters (Lemma 4.3), together with the definition of a *subharmonic ball*
-(eq:subharmonic-ball, line 742; test functions eq:sub-harmonic-potential, line 746).
-
-## Random setting
-
-As in `Draft/Section3.lean`: each statement quantifies over `0 < γ < 2`, `α₀ < Q = lqgQ γ`, a probability space
-`(Ω, P)`, a whole-plane GFF `h^ℂ` (`IsWholePlaneGFF P hC hcirc`) and a random measure `μ` with `μ ω = μ_h`
-(`IsLQGMeasureOfField P γ α₀ hcirc μ`), where `h = h^ℂ - α₀ log |·|`. "On an event of probability 1" is
-`∀ᵐ ω ∂P`; random quantities (`ε`, `t(δ)`, `t⁺`, `C`) are existentially quantified inside the almost sure event, and
-the deterministic exponent of Lemma 4.2 outside it.
-
-## Conventions
-
-* Objects of the obstacle problem from `HarmonicBalls/Defs/Obstacle.lean`; the paper's `Λ^z_t`, `v^z_t` (no domain
-  in the notation) are those of the unit ball `B_1` (line 601): `cluster μ 1 z t`, `leastSupersolution μ 1 z t`.
-* Balls `B_s` without centre are centred at `0`; `∂B_1 = sphere 0 1`; `∂Λ = frontier Λ`.
-
-## Corrections applied
-
-[C8] (Lemma 4.2, lines 717, 722: the exponent is `α = α(γ, α₀) > 0`, printed `α(γ)`; ESCALATIONS E9,
-docs/campaign/GRAPH.md F3). [C3] (pole `z`) through `cluster`, `leastSupersolution` of `Defs/Obstacle.lean`.
-See `~/paper-fleets/hb/CORRECTIONS-PROPOSED.md`.
--/
+The sub-mean-value inequality relates the mass of a domain to the value of a test function at its centre.
+The section applies this inequality to clusters and controls the Hölder regularity of the least supersolution. -/
 
 namespace HarmonicBalls
 
@@ -85,13 +61,7 @@ def IsSubharmonicBall (μ : Measure ℂ) (Λ : Set ℂ) (z : ℂ) : Prop :=
 /-- Proposition 4.1 (prop:lower-bound, line 673). On an event of probability 1, for each `z ∈ B_1`:
 * for each `t > 0` there is a random `ε = ε(t) > 0` with `B_ε(z) ⊆ Λ^z_t`;
 * for each `δ ∈ (|z|, 1)` there is a random `t(δ) > 0` with `B_{1-δ}(z) ⊆ Λ^z_t` for all `t ≥ t(δ)`;
-* there is a random `t⁺ > 0` with `closure Λ^z_t ∩ ∂B_1 ≠ ∅` for all `t ≥ t⁺`.
-
-Here `Λ^z_t = Λ_{B_1;z}(t)` (`cluster μ 1 z t`). Quantifier scope as printed: `ε` depends on `(t, z)`, `t(δ)` on
-`(δ, z)`, and `t⁺` is introduced in the scope of `z` (the proof takes `t⁺ = μ_h(B_1)`, independent of `z`). The proof
-of the last claim (lines 711-712) uses the equality case of Lemma 3.4, which needs `μ_h(∂Λ^z_t) = 0`; the claim
-itself follows from the mass identity `t = μ_h(Λ) + ν(∂Λ)` (docs/campaign/GRAPH.md G3). Corrections applied: none
-([C3] through `cluster`). -/
+* there is a random `t⁺ > 0` with `closure Λ^z_t ∩ ∂B_1 ≠ ∅` for all `t ≥ t⁺`. -/
 def ClusterLowerBoundStmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)
@@ -105,14 +75,7 @@ def ClusterLowerBoundStmt : Prop :=
 /-- Lemma 4.2 (odometer:cont, line 721). There is a deterministic exponent `α = α(γ, α₀) > 0` such that, on an
 event of probability 1, there is a constant `C > 0` with
 `|v^z_t(x) - v^z_t(y)| ≤ C |x - y|^α` for all `t > 0`, `z ∈ B_1` and `x, y ∈ B_1`,
-where `v^z_t = v_{B_1;z}(t)` is the least supersolution (`leastSupersolution μ 1 z t`, eq:least-super-solution).
-
-The exponent is chosen before the probability space (it depends only on `γ, α₀`); the constant `C` is random and
-uniform in `t, z, x, y`. Corrections applied: [C8] (lines 717, 722: printed `α = α(γ)`; the exponent cannot be
-uniform in `α₀`, since near the origin the oscillation of `v` on `B_s(0)` is of order `μ_h(B_{s/2}(0))`, roughly
-`s^{γ(Q - α₀)}`; ESCALATIONS E9, docs/campaign/GRAPH.md F3). The paper prints no sign condition on `α`; `0 < α`
-is part of [C8] (for `α ≤ 0` the bound is only boundedness). The uniformity of `C` in `t` and `z` needs a
-quantitative form of Proposition 2.5 (GRAPH G4). -/
+where `v^z_t = v_{B_1;z}(t)` is the least supersolution (`leastSupersolution μ 1 z t`, eq:least-super-solution). -/
 def LeastSupersolutionHolderStmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∃ α : ℝ, 0 < α ∧
@@ -124,11 +87,7 @@ def LeastSupersolutionHolderStmt : Prop :=
 
 /-- Lemma 4.3 (lemma:harmonic-ball, line 755). On an event of probability 1, for all `r, t > 0` and `z ∈ B_r`, if
 `closure Λ_{B_r;z}(t) ⊆ B_r` and `μ_h(∂Λ_{B_r;z}(t)) = 0`, then `Λ_{B_r;z}(t)` is a subharmonic ball centred at `z`
-(eq:subharmonic-ball, line 742; `IsSubharmonicBall`, with the test functions of eq:sub-harmonic-potential).
-
-The printed conclusion "is a subharmonic ball" leaves the centre implicit; it is the pole `z` (proof, lines
-764-786). The proof (lines 781-786) needs the identity `t G_O(z,·) - ∫_Λ G_O(y,·) μ_h(dy) = u` on all of `O`
-(docs/campaign/GRAPH.md G5). Corrections applied: none ([C3] through `cluster`). -/
+(eq:subharmonic-ball, line 742; `IsSubharmonicBall`, with the test functions of eq:sub-harmonic-potential). -/
 def ClusterSubharmonicBallStmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)

@@ -17,9 +17,7 @@ point) by the internal dilation-ergodic argument and the local Palm transfer, fr
 the cone-bad event probability (Lemma 11.8, `ConeBadEventProbabilityStmt`), the local Campbell marked restriction,
 the measurability of the LQG measure of a profile, the common local decoder, Cameron-Martin absolute continuity for
 locally Lipschitz shifts, and the coordinate change rule, existence and non-atomicity of the γ-LQG measure at every
-insertion `α₀`. Each of the eight is now a theorem without hypotheses, so Lemma 11.7 holds outright. The counted form
-`firstPass_11_7_derivedInputs43` instead binds the two retired statements `OriginRootedConeFrequencyFrozen` and
-`RootedConeFrequencyTransferFrozen`, which are not used here.
+insertion `α₀`. Each of the eight is now a theorem without hypotheses, so Lemma 11.7 holds outright.
 -/
 
 namespace HarmonicBalls

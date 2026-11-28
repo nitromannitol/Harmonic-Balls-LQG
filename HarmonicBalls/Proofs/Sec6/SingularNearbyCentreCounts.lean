@@ -85,7 +85,7 @@ theorem nearbyCentrePhaseCounts_of_singular_weight
 
 /-- The nearby-centre source counts have a uniform probability bound for a
 singular measure, on separated size annuli. The zero-strength existence input
-is staged pending source review. -/
+is an explicit hypothesis. -/
 theorem exists_universal_singular_nearbyCentre_phaseCounts_probability
     (hgrowth : LQGVolumeGrowthAllScalesStmt.{u})
     {γ α : ℝ} (hγ : 0 < γ) (hγ₂ : γ < 2)

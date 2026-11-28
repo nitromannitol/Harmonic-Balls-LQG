@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec2.Assembly
 # Lemma 9.4 from the staged literature inputs
 
 The full support hypothesis in the deterministic proof is supplied by Section 2. The six explicit
-literature hypotheses below are staged in `HarmonicBalls.Proposed.LQG` pending source review.
+literature hypotheses below are staged in `HarmonicBalls.Proposed.LQG` as explicit hypotheses.
 -/
 
 namespace HarmonicBalls

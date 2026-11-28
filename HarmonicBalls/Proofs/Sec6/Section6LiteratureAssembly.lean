@@ -8,7 +8,7 @@ import HarmonicBalls.Proofs.Sec6.ShellDecomposition
 
 The annulus iteration uses Leonardo Bonanno's proof of the Gwynne–Miller
 lemma in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6` through
-`AnnulusLawTransfer`. The hypotheses remain (PENDING TRUTH CHECK).
+`AnnulusLawTransfer`. The hypotheses are explicit hypotheses.
 -/
 
 namespace HarmonicBalls.Section6

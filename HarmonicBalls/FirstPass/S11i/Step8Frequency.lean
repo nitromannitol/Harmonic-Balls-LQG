@@ -9,7 +9,7 @@ import HarmonicBalls.FirstPass.S11i.CertificateCanonical
 * `step8Frequency_eq_of_isWholePlaneGFF`: two whole-plane GFF models on one probability space give the same `q_F`
   (`S11iCert.prob_ballRestrict_alphaCanon_indep`). So the single `q` of `UnitBallFrequencyModelsStmt` is well defined.
 * `unitBallFrequencyModels_at_step8Frequency`: `UnitBallFrequencyModelsStmt` at `q_F` reduces to the model-level
-  unit-scale identification `hPer` (named input, pending in `HzoomScale`).
+  unit-scale identification `hPer`.
 -/
 
 open MeasureTheory ProbabilityTheory Set Metric
@@ -36,7 +36,7 @@ theorem step8Frequency_eq_of_isWholePlaneGFF {Ω : Type*} [MeasurableSpace Ω] {
 
 /-- **Unit-ball frequency at the Step-8 frequency.** `UnitBallFrequencyModelsStmt` carries one limit `q` for all
 whole-plane models; at `q = q_F` the model dependence disappears (`step8Frequency_eq_of_isWholePlaneGFF`), so the
-statement reduces to the model-level unit-scale identification `hPer` at the model's own `q_F` (named input, pending). -/
+statement reduces to the model-level unit-scale identification `hPer` at the model's own `q_F`. -/
 theorem unitBallFrequencyModels_at_step8Frequency {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
     [IsProbabilityMeasure P] {γ ξ : ℝ} {hC₀ : Ω → (ℂ → ℝ) → ℝ} {hcirc₀ : Ω → ℝ → ℂ → ℝ}
     (hh₀ : IsWholePlaneGFF P hC₀ hcirc₀)

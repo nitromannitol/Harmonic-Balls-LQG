@@ -22,7 +22,7 @@ universe u
 noncomputable def rootWeight (γ α₀ : ℝ) (z : ℂ) : ℝ≥0∞ :=
   ENNReal.ofReal (Real.exp (-γ * α₀ * Real.log ‖z‖ + γ ^ 2 * Real.log (max ‖z‖ 1)))
 
-/-- FROZEN, EXTERNAL. Truth check TRUE. The marked rooting identity with the root density
+/-- FROZEN, EXTERNAL. The marked rooting identity with the root density
 (for arbitrary disks away from zero). For `h = h^ℂ - α₀ log|·|` with
 `IsLQGMeasureOfField P γ α₀ hcirc μ`, disks `U = ball c₁ r₁` and `D = ball c₂ r₂` with `closedBall c₁ r₁ ⊆ D`,
 `0 ∉ closedBall c₂ r₂`, and every measurable set `S` of marked observations `(z, obs_D)`,

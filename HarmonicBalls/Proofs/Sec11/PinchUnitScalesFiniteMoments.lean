@@ -8,7 +8,7 @@ import HarmonicBalls.Steps.Sec11.ScalePowerBounds
 The Section 8 ergodic theorem and Section 6 assembly used here include
 Leonardo Bonanno's LatticeProb formalization. The whole-plane mass bound,
 measure existence and coordinate-change inputs, and the mixture metric-field
-axioms are staged and remain subject to source review. -/
+axioms are staged and are explicit hypotheses. -/
 
 namespace HarmonicBalls
 

@@ -29,8 +29,7 @@ theorem exact_containment_horizon_mono
 
 /-- Field-local stopped families for nested open domains can be chosen to
 agree at every positive time through the smaller horizon, simultaneously for
-all centres in the smaller domain. The locality input is proposed and awaits
-source review. -/
+all centres in the smaller domain. The locality input is proposed. -/
 theorem exists_fieldLocal_nested_open_families_through_contact
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}
@@ -76,7 +75,7 @@ theorem exists_fieldLocal_nested_open_families_through_contact
 /-- If the smaller domain is bounded, its stopped family agrees after contact
 with the larger-domain family evaluated at the smaller contact time. The
 locality, affine invariance and coordinate change inputs are proposed and
-await source review. -/
+are explicit hypotheses. -/
 theorem exists_fieldLocal_nested_bounded_open_families
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

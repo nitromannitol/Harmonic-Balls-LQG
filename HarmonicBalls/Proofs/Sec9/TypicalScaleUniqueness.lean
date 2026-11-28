@@ -7,7 +7,7 @@ import HarmonicBalls.Proofs.Sec6.Assembly
 
 Proposition 8.1 follows from typical-point good scales and the very-good
 annulus Harnack estimate. The field-scaling assumptions remain explicit staged
-literature inputs pending source review.
+literature inputs as explicit hypotheses.
 -/
 
 namespace HarmonicBalls

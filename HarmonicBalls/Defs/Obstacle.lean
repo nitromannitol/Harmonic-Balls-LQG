@@ -30,7 +30,7 @@ All definitions are total: they make sense for every `r`, `z`, `t`; the paper's 
 On the sphere `∂B_r` the junk value `greenFunction (ball 0 r) z x = 0` for `x ∉ ball 0 r` is the true boundary value
 of the Green function, so the constraint there is `w ≥ 0`, as in the paper.
 
-## Paper typos followed in corrected form (ESCALATIONS E2, E3)
+## Paper typos followed in corrected form ([C3] and [C65] in CORRECTIONS.md)
 
 * eq:volume-growth (line 3526) prints `r^{β⁻} ≤ μ(B_r(z)) ≤ r^{β⁻}`; we use the upper exponent `β⁺`, as in
   Lemma 2.4 (lemma:volume-growth, eq:ball-volume, line 500), from which the condition is derived (line 3529).
@@ -71,7 +71,7 @@ def cluster (μ : Measure ℂ) (r : ℝ) (z : ℂ) (t : ℝ) : Set ℂ :=
     x = z ∨ -t * greenFunction (ball 0 r) z x < leastSupersolution μ r z t x}
 
 /-- The *odometer* `u_{B_r;z}(t) = v_{B_r;z}(t) + t G_{B_r}(z,·)` (eq:limit-odometer, line 596, with the pole `z` in
-place of the printed `0`, ESCALATIONS E3). At the pole it takes the junk value `v_{B_r;z}(t)(z)`; the paper's value is
+place of the printed `0`, [C3]). At the pole it takes the junk value `v_{B_r;z}(t)(z)`; the paper's value is
 `+∞`. -/
 noncomputable def odometer (μ : Measure ℂ) (r : ℝ) (z : ℂ) (t : ℝ) (x : ℂ) : ℝ :=
   leastSupersolution μ r z t x + t * greenFunction (ball 0 r) z x
@@ -80,7 +80,7 @@ noncomputable def odometer (μ : Measure ℂ) (r : ℝ) (z : ℂ) (t : ℝ) (x :
 
 /-- The *volume growth condition* (eq:volume-growth, line 3526) on `B_R`: the exponents `β⁻, β⁺` are positive and,
 for all sufficiently small `r > 0` and all `z ∈ B_R`, `r^{β⁻} ≤ μ(B_r(z)) ≤ r^{β⁺}`. The printed upper bound
-`r^{β⁻}` is a typo for `r^{β⁺}` (ESCALATIONS E2; cf. eq:ball-volume, line 500). The paper also assumes `μ` Radon
+`r^{β⁻}` is a typo for `r^{β⁺}` ([C65], cf. eq:ball-volume, line 500). The paper also assumes `μ` Radon
 (line 3525); on `ℂ` this is `IsLocallyFiniteMeasure μ`, a separate hypothesis of the statements. -/
 def VolumeGrowth (μ : Measure ℂ) (R βminus βplus : ℝ) : Prop :=
   0 < βminus ∧ 0 < βplus ∧

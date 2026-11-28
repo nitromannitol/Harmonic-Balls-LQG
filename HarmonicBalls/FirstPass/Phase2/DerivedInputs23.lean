@@ -13,7 +13,7 @@ wrapper supplies it from a binder it keeps or from a named lemma:
 * `_hWCont` is discharged by `weylMetricCompositionContinuousOuter_derived` (Phase2/WeylCompositionOuterDerived.lean);
 * `hfull` (`LQGMeasureFullSupportStmt`) is discharged by `lqgMeasureFullSupportStmt_of_existence`
   (Proofs/Sec9/LQGExistenceConsequences.lean:46), whose section variables are `hDG`, `hCC` (at α₀ = 0), `hE`.
-`GreenPotentialHolderStmt` (`hholder`) and `hDsm` are not discharged here (see COUNTED-MANIFEST.md). -/
+`GreenPotentialHolderStmt` (`hholder`) and `hDsm` are not discharged here (see CORRESPONDENCE.md). -/
 
 universe u
 

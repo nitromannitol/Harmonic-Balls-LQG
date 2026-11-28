@@ -51,7 +51,7 @@ theorem exact_containment_horizon_iSup
 /-- For an increasing open exhaustion, one can choose a horizon measurable
 in each exhausting domain, extended by zero outside it, whose values increase
 to the field-local horizon in the union. The assertion holds simultaneously
-for all centres. The locality input is proposed and awaits source review. -/
+for all centres. The locality input is proposed. -/
 theorem exists_fieldLocal_horizons_of_open_exhaustion
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}
@@ -126,7 +126,7 @@ theorem exact_containment_horizon_univ {A : ℝ → Set ℂ} {K : ℝ≥0∞}
 
 /-- Along any increasing open exhaustion of the plane, the field-local exact
 horizons tend to infinity simultaneously for all centres. The locality input
-is proposed and awaits source review. -/
+is proposed. -/
 theorem exists_fieldLocal_horizons_diverging_of_open_exhaustion
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

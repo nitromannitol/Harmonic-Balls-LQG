@@ -20,7 +20,7 @@ open scoped ENNReal
 
 namespace HarmonicBalls
 
-/-- `ManyConeBadScalesStmt` with no hypothesis; the hypotheses `hFreq`, `hTr` of `firstPass_11_7_derivedInputs43` are not used. -/
+/-- Lemma 11.7 on the frequency of bad cone scales at a typical point. -/
 theorem firstPass_11_7_derivedInputs45 :
     ManyConeBadScalesStmt.{u} := by
   exact HarmonicBalls.manyConeBadScalesStmt_holds.{u}

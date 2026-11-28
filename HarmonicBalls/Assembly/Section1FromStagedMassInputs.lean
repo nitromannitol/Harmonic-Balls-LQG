@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
 /-! # Section 1 from staged mass inputs
 
 These conditional assemblies retain Propositions 6.1 and 8.1 as hypotheses.
-The staged LQG predicates await source review. The potential-theoretic
+The staged LQG predicates are explicit hypotheses. The potential-theoretic
 infrastructure uses work of Leonardo Bonanno.
 -/
 

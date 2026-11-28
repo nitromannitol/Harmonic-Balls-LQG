@@ -4,8 +4,7 @@ import HarmonicBalls.Proofs.Sec9.ScalingAssembly
 /-! # Global almost-everywhere uniqueness of subharmonic balls
 
 All-radius boundary nullity extends the local comparison to bounded
-subharmonic balls in the whole plane. The scaling inputs used below are
-staged and remain pending source review.
+subharmonic balls in the whole plane. The scaling inputs used below are explicit hypotheses.
 -/
 
 namespace HarmonicBalls

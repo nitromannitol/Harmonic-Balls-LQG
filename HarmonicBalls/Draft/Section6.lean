@@ -4,86 +4,10 @@ import HarmonicBalls.Defs.Obstacle
 import HarmonicBalls.Defs.Brownian
 import HarmonicBalls.Draft.Section11
 
-/-!
-# Section 6: statements of Propositions 6.1, 6.2 and Lemmas 6.3-6.13
+/-! # Harnack estimates on annuli
 
-Statements of the numbered results of Section 6 (sec:harnack-type-estimate, lines 1048-1955 of the corrected draft):
-the Harnack-type estimate for clusters at very good annuli (Propositions 6.1, 6.2), the prevalence of good and very
-good annuli (Lemmas 6.3-6.7, with the cited annulus iteration Lemma 6.5 of Gwynne-Miller), the harmonic comparison
-between the odometer and the Liouville mass of the cluster (Lemmas 6.8-6.10), and the induction over shells
-(Lemmas 6.11-6.13).
-
-## Random setting
-
-As in `Draft/Section3.lean`: each statement quantifies over `0 < γ < 2`, `α₀ < Q = lqgQ γ`, a probability space
-`(Ω, P)`, a whole-plane GFF `h^ℂ` (`IsWholePlaneGFF P hC hcirc`) and a random measure `μ` with `μ ω = μ_h`
-(`IsLQGMeasureOfField P γ α₀ hcirc μ`), `h = h^ℂ - α₀ log |·|`. The cluster is `Λ^z_t = cluster (μ ω) 1 z t` and the
-odometer `v^z_t = odometer (μ ω) 1 z t` (the macro `\odometer` of the paper is `u` of eq:limit-odometer, line 596).
-Deterministic constants are chosen before the probability space. The results stated "given `h`" (Lemmas 6.8-6.13)
-hold on one event of probability one for all `z`, `t` and all annuli, the event of Lemmas 3.1-3.2 on which their
-proofs run (GRAPH.md, entries 6.8-6.13).
-
-## Objects used from `Defs/Annuli.lean` (namespace `HarmonicBalls`)
-
-* `IsGoodAnnulus μ r z a b`: the good annulus event `E_r(z; a, b)` (eq:good-annulus-harmonic, lines 1115-1123);
-* `annulusBallMassSize μ β⁻ ρ x₀`: the size `M_ρ(x₀)` (eq:alternate-size, line 1129); `SG_ρ(x₀; s₁, s₂)`
-  (eq:alternate-size-2(-full), lines 1134, 1140) is `annulusGreenPotentialSup μ x₀ (s₁ρ) (s₂ρ)`;
-* `IsVeryGoodAnnulus`: the very good annulus event `Ē_ρ(x₀; N₀, a, b, C₁^±, C₂^±, C₃)` (lines 1144-1157).
-
-These are shared with Sections 7, 8 and 11. Earlier versions of this file carried copies in namespace
-`HarmonicBalls.Section6`; the copies of `IsGoodAnnulus` and `annulusBallMassSize` were definitionally equal (`rfl`) to
-the shared ones and the copy of `IsVeryGoodAnnulus` differed only in the packaging of (VG-iii), see
-`Section6.isVeryGoodAnnulus_iff`.
-
-## Objects defined here (namespace `HarmonicBalls.Section6`)
-
-* `scaledLattice`, `VeryGoodCriterionThree`: the lattice `δ ℤ²` and criterion (VG-iii) of the very good annulus event;
-  `isVeryGoodAnnulus_iff` splits `IsVeryGoodAnnulus` into (VG-i), (VG-ii) and `VeryGoodCriterionThree`;
-* `fieldSigmaAlgebraModConst`, `IsFieldMeasurableModConst`: `σ(h|_U)` modulo additive constant (lines 1123, 1263;
-  GRAPH D9);
-* `shellWidth`, `shellRadius`, `shellOuterRadius`, `shellScale`, `shell`: the shell decomposition of Lemma 6.12;
-* `odometerExt`: the odometer with its paper value `+∞` at the pole, valued in `[0, ∞]`.
-
-## Corrections and readings
-
-* [C64] (Lemma 6.13, lines 1710-1712; ESCALATIONS E16): "an annulus `𝔸_{ρ/2,ρ}(x₀)` not containing `z`" is replaced by
-  `closure B_ρ(x₀) ⊂ B_1 \ {z}`, as in Lemma 6.11. As printed the lemma is false for `z = x₀`.
-* eq:good-annulus-harmonic (line 1120, GRAPH slip list): "`𝓑^u` exits `𝔸_{3r,5r}(z)` before exiting `Y`" is
-  impossible for `Y ⊆ 𝔸` (so the printed event always holds); the intended event (lines 1090-1091) is
-  `τ_𝔸 ≤ τ_Y`: `𝓑^u` stays in `Y` until it exits the annulus.
-* Constants and `α₀`, `β⁻` (GRAPH G19(iii), D10; operator E31, 2026-11-03 04:20 and fix (4) of 04:45). The statements
-  follow the PRINTED quantifier order. In Propositions 6.1, 6.2 and Lemmas 6.3, 6.6 the constants printed as depending
-  only on `γ` (and the listed parameters: `α(γ)`, `a(b, γ)`, `C^±(a, γ)`, `N₁(b, γ)`) are chosen before `α₀` and before
-  the probability space; so are `b = b(γ)`, `N₁` and `α` of Lemma 6.11 (operator decision E33(b), 2026-11-03 12:40).
-  In Lemmas 6.6 and 6.11 the exponent `β⁻ > (2+γ)²/2` of `M_ρ` is quantified with `γ` before them (the
-  paper treats it as a function of `γ`, line 1911: "`b` depends only on `γ` (through `β⁻`)"). These `α₀`-uniform forms
-  are true by localization (operator verdict on E22, 2026-11-03 04:35; docs/campaign/cex/AlphaUniformity.md §3). In the other statements of this section `α₀` and `β⁻` are quantified with `γ` before the constants, which may
-  depend on them; for Lemma 6.4 ([C25]) and Lemma 6.7 ([C26]) this is required. A constant uniform in `α₀` is false
-  already for Lemma 6.4: at `z = 0` (admissible, `dist(𝔸_{3r,5r}(0), 0) = 3r`) and `α₀ → -∞`, the density
-  `|x|^{-γα₀}` puts all but a vanishing fraction of `μ_h(𝔸_{3r,5r}(0))` in `𝔸_{4.9r,5r}(0)`, while `Y = 𝔸_{3r,4.9r}(0)`
-  is crossed (inner circle first) with probability `log(4.9/4)/log(4.9/3) > 0.4`.
-* "Universal" constants (`c` in Lemmas 6.3, 6.6 and Proposition 6.1, `C₃` in Lemmas 6.6, 6.7, `C'` in Lemma 6.13)
-  are chosen before `γ`; constants "depending only on `s₁, …, s₄`" (Lemmas 6.8, 6.10) are chosen before `γ`.
-* Quantifier on `C₃` (GRAPH G18, G28). Lemma 6.11 prints "there exists a universal `C₃` and `b = b(γ)`"; its proof
-  takes `C₃` as given (line 1830) and sets `b` from it (eq:choice-of-b, line 1916), and the assembly with Lemma 6.6
-  (line 1594) needs the `C₃` of Lemma 6.6. Lemmas 6.11 and 6.13 are stated for every `C₃ > 0` (stronger than printed),
-  with `b = b(γ, β⁻, C₃)` chosen before `α₀` in Lemma 6.11 (printed order, E33(b)) and `b = b(γ, α₀, β⁻, C₃)` in
-  Lemma 6.13. The printed dependences "`N₁` depending only on `a, γ, C₁⁻, C₂⁺`" and "`α` depending
-  on `a, N₀, γ, C₁⁻`" are encoded by functions `N₁ a C₁⁻ C₂⁺` and `α a N₀ C₁⁻`.
-* Probabilities of events not shown measurable (GRAPH G16) are outer measures. "`P[E] ≥ p`" (Lemmas 6.4, 6.7) is
-  stated as `P[Eᶜ] ≤ 1 - p` (outer measure of the complement), the stronger form, as in `PolyHighProb`.
-* Propositions 6.1, 6.2 (lines 1067, 1079): `t` is unbound; read "for all `t > 0`" (line 1053). The events `Ē_ρ(x₀)`
-  are existential; Proposition 6.2 carries its own `α`, events and the prevalence clause of Proposition 6.1
-  (GRAPH 6.2), so that it does not refer to Proposition 6.1.
-* Lemma 6.9 (line 1459), new slip: for `A = B_1 \ {z}` (open, in `B_1`, not containing `z`) and `t` small
-  (`closure Λ^z_t ⊂ B_1`), the probability is `0` (the path meets `B_1 \ Λ^z_t` before `∂B_1`) while the supremum is
-  `+∞` (`z ∈ ∂A ∩ closure Λ^x_t`), and `v^z_t(x) > 0`: with `∞ · 0 = 0` the printed inequality is false. The
-  statement assumes the supremum finite (automatic when `z ∉ closure A`, as in its only use, Lemma 6.13); when it is
-  infinite and the probability positive the printed bound is trivial. The event "exits `A` before hitting
-  `A \ Λ^x_t`" is `τ_A ≤ τ^{A \ Λ^x_t}` (non-strict, the path does not visit `A \ Λ^x_t` on `[0, τ_A]`).
-* Lemma 6.5 (line 1262) is cited from GM20b `gwynne2020local`, Lemma 3.1 (line 1259); its statement here is the input to
-  be admitted. Lemma 6.13: the sup over "`z ∈ B_1`" (line 1713) has dummy `w` (clash with the centre `z`).
--/
+The estimates compare quantum area, harmonic measure and the odometer on a sequence of annular shells.
+The logarithmic singularity and the volume-growth exponents enter the choices of constants. See CORRECTIONS.md. -/
 
 namespace HarmonicBalls
 
@@ -107,7 +31,7 @@ theorem mem_scaledLattice {δ : ℝ} {w : ℂ} :
 
 /-- Criterion (VG-iii) (line 1157): for each `ε ∈ {2^{-n}}_{n ≥ N₀}` and each `w ∈ (ερ/100) ℤ² ∩ 𝔸_{ρ/2,ρ}(x₀)`
 there are at least `C₃ log₇ ε^{-1/2}` radii `r ∈ [ερ, ε^{1/2} ρ] ∩ {ρ 7^{-k}}_{k ≥ 1}` for which `E_r(w; a, b)`
-occurs. The lattice is not centred at `x₀`, as printed (GRAPH G21). -/
+occurs. The lattice is not centred at `x₀`, as printed. -/
 def VeryGoodCriterionThree (μ : Measure ℂ) (ρ : ℝ) (x₀ : ℂ) (N₀ : ℕ) (a b C₃ : ℝ) : Prop :=
   ∀ n : ℕ, N₀ ≤ n → ∀ w ∈ scaledLattice (dyadicScale n * ρ / 100) ∩ annulus x₀ (ρ / 2) ρ,
     C₃ * Real.logb 7 (dyadicScale n ^ (-(1 / 2 : ℝ))) ≤
@@ -263,10 +187,7 @@ def ManyGoodAnnuliStmt : Prop :=
       ({r : ℝ | r ∈ Icc ε (Real.sqrt ε) ∧ (∃ n : ℕ, r = (7 : ℝ)⁻¹ ^ n) ∧ IsGoodAnnulus (μ ω) r z a b}.ncard : ℝ)}
 
 /-- Lemma 6.4 (lemma:annulus-hit, line 1185). Let `b, p ∈ (0,1)`. There is `a = a(b, p, γ) ∈ (0,1)` such that
-`P[E_r(z; a, b)] ≥ p` for all `r > 0` and all `z` with `dist(𝔸_{3r,5r}(z), {0}) ≥ r/100`.
-
-`a` may depend on `α₀` (GRAPH G19(iii); a uniform choice is false, module docstring); the probability bound is stated
-for the complement (G16). -/
+`P[E_r(z; a, b)] ≥ p` for all `r > 0` and all `z` with `dist(𝔸_{3r,5r}(z), {0}) ≥ r/100`. -/
 def GoodAnnulusProbabilityStmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∀ b ∈ Ioo (0 : ℝ) 1, ∀ p ∈ Ioo (0 : ℝ) 1, ∃ a ∈ Ioo (0 : ℝ) 1,
@@ -324,10 +245,7 @@ def ManyVeryGoodAnnuliStmt : Prop :=
 
 /-- Lemma 6.7 (lemma:very-good-annuli-hit, line 1307). Let `b, p ∈ (0,1)`. There are `a = a(b, p, γ) ∈ (0,1)`,
 `C₁^±, C₂^±` depending on `a, γ, p`, a universal `C₃ > 0` and `N₁ = N₁(b, p, γ) ≥ 1` such that for all `N₀ ≥ N₁`,
-`P[Ē_ρ(x₀)] ≥ p` for all `ρ > 0` and all `x₀` with `dist(𝔸_{ρ/4,2ρ}(x₀), {0}) ≥ ρ/100`.
-
-The universal `C₃` is chosen first (GRAPH G28: `C₃` before `b`); the probability bound is stated for the complement
-(G16). The constants may depend on `α₀` and `β⁻` (module docstring). -/
+`P[Ē_ρ(x₀)] ≥ p` for all `ρ > 0` and all `x₀` with `dist(𝔸_{ρ/4,2ρ}(x₀), {0}) ≥ ρ/100`. -/
 def VeryGoodAnnulusProbabilityStmt : Prop :=
   ∃ C₃ : ℝ, 0 < C₃ ∧
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
@@ -363,11 +281,7 @@ def AnnulusMassBoundByOdometerStmt : Prop :=
 
 /-- Lemma 6.9 (lemma:harmonic-odometer-comparison, line 1459). Let `z ∈ B_1` and `A ⊆ B_1` open with `z ∉ A`. For all
 `x ∈ A ∩ Λ^z_t`, `v^z_t(x) ≤ (sup_{∂A ∩ closure Λ^x_t} v^z_t) P[𝓑^x exits A before hitting A \ Λ^x_t | h]`, where
-`Λ^x_t` is the connected component of `A ∩ Λ^z_t` containing `x` and `𝓑^x` is a Brownian motion independent of `h`.
-
-Readings (module docstring): the supremum is assumed finite (the printed inequality is false for `A = B_1 \ {z}`,
-where the supremum is `+∞` and the probability `0`); "exits `A` before hitting `A \ Λ^x_t`" is
-`τ_A ≤ τ^{A \ Λ^x_t}`. -/
+`Λ^x_t` is the connected component of `A ∩ Λ^z_t` containing `x` and `𝓑^x` is a Brownian motion independent of `h`. -/
 def OdometerHarmonicMeasureBoundStmt : Prop :=
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →
   ∀ (Ω : Type*) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)
@@ -404,14 +318,7 @@ def OdometerBoundByAnnulusMassStmt : Prop :=
 `N₁ ≥ 200` depending only on `a, γ, C₁⁻, C₂⁺` and, for each `N₀ ≥ N₁`, `α ∈ (0,1)` depending on `a, N₀, γ, C₁⁻`,
 with the property: if `ρ ∈ (0,1)`, `x₀ ∈ B_1`, `closure B_ρ(x₀) ⊂ B_1 \ {z}`, `Ē_ρ(x₀)` occurs and `Λ̃_t` is a connected
 component of `Λ^z_t ∩ B_ρ(x₀)` with `μ_h(Λ̃_t ∩ 𝔸_{ρ/2,ρ}(x₀)) ≤ α μ_h(𝔸_{ρ/2,ρ}(x₀))`, then
-`Λ̃_t ∩ closure B_{ρ/2}(x₀) = ∅`.
-
-Stated for every `C₃ > 0` with `b = b(γ, β⁻, C₃)` (GRAPH G18, G28; stronger than the printed existential `C₃`);
-`N₁ a C₁⁻ C₂⁺` and `α a N₀ C₁⁻` are functions, encoding the printed dependences; they may also depend on the
-quantities fixed before them (`γ, β⁻, C₃`; G23 needs `N₁` to depend on `C₃`). As printed, `b`, `N₁` and `α` do not
-depend on `α₀`: they are chosen before `α₀` and the probability space (operator decision E33(b), 2026-11-03 12:40;
-true by localization, E22; `β⁻` is quantified with `γ`, line 1911). One event of probability one
-serves all parameters, `z`, `t` and annuli (the proof is deterministic on the event of Lemmas 3.1-3.2). -/
+`Λ̃_t ∩ closure B_{ρ/2}(x₀) = ∅`. -/
 def VeryGoodAnnulusHarnackTypeStmt : Prop :=
   ∀ γ : ℝ, 0 < γ → γ < 2 →
   ∀ βminus : ℝ, (2 + γ) ^ 2 / 2 < βminus →
@@ -449,16 +356,12 @@ def ShellDecompositionStmt : Prop :=
       annulus x₀ (ρ / 2) (shellOuterRadius ρ j) ⊆ annulus x₀ (ρ / 2) ρ
 
 /-- Lemma 6.13 (lemma:low-mass-implies-small-odometer, line 1710), corrected by [C64]. Let `z ∈ B_1` and
-`closure B_ρ(x₀) ⊂ B_1 \ {z}` (printed: "`𝔸_{ρ/2,ρ}(x₀)` not containing `z`", false for `z = x₀`, E16), such that
+`closure B_ρ(x₀) ⊂ B_1 \ {z}`, such that
 (VG-iii) occurs with parameters `a, b ∈ (0,1)`, `N₀ ≥ 200` and `C₃ > 0`. Let `{S_j, d^+_j}` be the shell decomposition of
 Lemma 6.12, `Λ̃_t` a connected component of `Λ^z_t ∩ B_ρ(x₀)` and `K_j = a M_ρ(x₀) ε_j^{β⁻}`. Then for each `j ≥ 0`:
 if `μ_h(Λ̃_t ∩ 𝔸_{3r,5r}(w)) ≤ K_j` for all `r > 0`, `w ∈ B_1` with `𝔸_{r,7r}(w) ⊂ 𝔸_{ρ/2,d^+_j}(x₀)`, then
 `sup_{Λ̃_t ∩ 𝔸_{ρ/2,d^+_{j+1}}(x₀)} v^z_t ≤ b^{C' C₃ (N₀+j)} sup_{Λ̃_t ∩ 𝔸_{ρ/2,d^+_j}(x₀)} v^z_t`, where `C' > 0` is
-universal.
-
-Stated for every `C₃ > 0` (GRAPH G18; the printed `C₃` is the universal constant of Lemma 6.6). The printed proof
-gives the factor `b^{N-1}` with `N` good radii, which needs `N₀` large depending on `C₃` (G23, proof gap); counting all
-`N ≥ C₃ log₇ ε_j^{-1/2}` radii gives `b^N`, which suffices for every `C₃ > 0`. -/
+universal. -/
 def LowMassSmallOdometerStmt : Prop :=
   ∃ C' : ℝ, 0 < C' ∧
   ∀ γ α₀ : ℝ, 0 < γ → γ < 2 → α₀ < lqgQ γ →

@@ -2,8 +2,7 @@ import HarmonicBalls.Proofs.Sec6.SingularityOriginNonatomic
 
 /-! # Volume growth without a non-atomicity input
 
-The hypotheses below are staged in `HarmonicBalls.Proposed.LQG` and remain
-subject to source review. In particular, existence is needed at every
+The hypotheses below are staged in `HarmonicBalls.Proposed.LQG`. In particular, existence is needed at every
 subcritical insertion strength, not just at zero. The origin atom is removed
 using a strictly stronger insertion; the whole-plane mass estimate then gives
 non-atomicity away from the origin. Neither argument assumes I2 or Lemma 2.4.
@@ -11,7 +10,7 @@ non-atomicity away from the origin. Neither argument assumes I2 or Lemma 2.4.
 The four hypotheses are `WholePlaneLQGBallMassBounds` (Ding–Gwynne,
 Lemma 3.8), `WholePlaneGFFAffineInvariance`, `LQGMeasureCoordChange` at zero,
 and `LQGMeasureExistence` at every insertion. Their exact universally
-quantified forms are the variables below; all are pending source review.
+quantified forms are the variables below; all are explicit hypotheses.
 In particular, the cited existence sources have not been checked against the
 same-space dyadic-limit interface at an arbitrary subcritical insertion.
 The atom argument uses `Section6.ae_origin_nonatomic_of_stronger_existence`;

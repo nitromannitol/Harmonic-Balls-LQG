@@ -15,7 +15,7 @@ Route, per `k` with `R = 2^k`:
   `a = R`, `b = 0` (`WholePlaneGFFAffineInvariance`, derived in `S11v/Affine.lean`). They are a whole-plane GFF
   (`isWholePlaneGFF_normalized`, no input). The LQG measure of the normalized field is
   `normMeasure γ μ hcirc k ω = e^{-γ C_k(ω)} · zoomMeasure (μ ω) k`, with `C_k = hcirc ω R 0 + Q log R`. Its limit property
-  comes from the Proposed input `LQGMeasureCoordChange` (`Proposed/LQG.lean`, pending source-check) and the constant
+  comes from the Proposed input `LQGMeasureCoordChange` (`Proposed/LQG.lean`) and the constant
   shift `isLQGLimit_add_const` (proved here).
 * 4.2 scale transfer. `hzoom_all_of_unit_models`: the constants are `a = e^{-γ C_k}` and `b = B⁻¹`, where `B` is the metric
   constant of the zoom.
@@ -84,7 +84,7 @@ noncomputable def normMeasure (γ : ℝ) (μ : Ω → Measure ℂ) (hcirc : Ω �
     zoomMeasure (μ ω) k
 
 /-- The normalized LQG measure is the LQG measure of the normalized field. The input is the coordinate change `LQGMeasureCoordChange`
-(`Proposed/LQG.lean`, Fact 2.1 IV, pending source-check), applied at `a = 2^k`, `b = 0`, and the constant shift above. -/
+(`Proposed/LQG.lean`, Fact 2.1 IV), applied at `a = 2^k`, `b = 0`, and the constant shift above. -/
 theorem isLQGMeasureOfField_normMeasure {P : Measure Ω} {γ : ℝ} {hC : Ω → (ℂ → ℝ) → ℝ}
     {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ} (hγ0 : 0 < γ) (hγ2 : γ < 2)
     (hG : IsWholePlaneGFF P hC hcirc) (hμ : IsLQGMeasureOfField P γ 0 hcirc μ)
@@ -115,7 +115,7 @@ def UnitBallFrequencyStmt (P : Measure Ω) (q : ℝ) (U V W T Q' Q : Set ℂ) (�
       CertificateEvent (μ ω) (D ω) (pinchOmegaGeom W Q δ) U V W T Q' Q δ M ((2 : ℝ)⁻¹ ^ n) w}.ncard : ℕ) : ℝ) /
         (N : ℝ)) atTop (𝓝 q)
 
-/-- **INPUT (pending): unit-ball frequency for every whole-plane LQG model.** For every whole-plane GFF `hC'`, LQG measure
+/-- **Unit-ball frequency for every whole-plane LQG model.** For every whole-plane GFF `hC'`, LQG measure
 `μ'` of `hcirc'` and LQG metric `D'` of `hC'` (`IsLQGMetricOfField`, `α₀ = 0`), the unit-ball frequency statement holds. This is
 the unit-scale output of Lemma 11.13 (paper, Step 8) obtained from the frozen marked identity `DMSLemmaA10WholePlaneMarked`
 (DMS Lemma A.10, arXiv:1409.7055 Appendix A p. 184) together with the unit-scale hFit/hCov/hFdef argument. Not proved in this

@@ -4,7 +4,7 @@ import HarmonicBalls.Steps.Sec11.SingularFieldWeylForward
 
 /-! # Length metric after a singular-field Weyl bump
 
-The metric-field axioms are staged and await source check. The zero and
+The metric-field axioms are explicit hypotheses. The zero and
 inverse Weyl identities for the shifted metric remain separate steps.
 -/
 

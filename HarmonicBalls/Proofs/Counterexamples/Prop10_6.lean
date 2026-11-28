@@ -1,7 +1,7 @@
 import HarmonicBalls.Draft.Section10
 
 /-!
-# Proposition 10.6 as printed is false (correction C16)
+# The outer complementary component in a disk ([C49])
 
 Bou-Rabee and Gwynne, *Harmonic balls in Liouville quantum gravity* (arXiv:2208.11795), Proposition 10.6
 (prop:boundary-simple-loop, lines 2622-2624). The printed statement reads: almost surely, for all `t > 0` and
@@ -9,7 +9,7 @@ Bou-Rabee and Gwynne, *Harmonic balls in Liouville quantum gravity* (arXiv:2208.
 simple loop. This file formalizes that *published* statement (`PublishedComplementComponentBoundarySimpleLoopStmt`)
 and proves that it fails whenever its hypothesis holds: it is equivalent to the assertion that almost surely no
 cluster `Λ_t(z)`, `t > 0`, `z ∈ B_1`, is compactly contained in `B_1`
-(`publishedComplementComponentBoundarySimpleLoopStmt_iff`), i.e. the printed statement is vacuous or false. Since
+(`publishedComplementComponentBoundarySimpleLoopStmt_iff`). Since
 `⋂_{t>0} closure Λ_t(z) = {z}` for `z ∈ B_{1/2}` (eq:contains-origin, Proposition 5.2) and the clusters increase
 in `t` (Lemma A.3), small clusters are compactly contained in `B_1`, so the printed statement contradicts
 Proposition 5.2. The draft
@@ -198,7 +198,7 @@ def PublishedComplementComponentBoundarySimpleLoopStmt : Prop :=
   ∀ᵐ ω ∂P, ∀ t : ℝ, 0 < t → ∀ z ∈ ball (0 : ℂ) 1, closure (cluster (μ ω) 1 z t) ⊆ ball 0 1 →
     ∀ C ∈ connectedComponentsIn (ball (0 : ℂ) 1 \ closure (cluster (μ ω) 1 z t)), IsSimpleLoop (frontier C)
 
-/-- **The printed Proposition 10.6 is vacuous or false.** It holds if and only if, almost surely, no cluster
+/-- The boundary conclusion for components taken in the open unit disk holds if and only if, almost surely, no cluster
 `Λ_t(z)` with `t > 0` and `z ∈ B_1` is compactly contained in `B_1`; that is, its conclusion fails for every
 `(t, z)` satisfying its hypothesis. -/
 theorem publishedComplementComponentBoundarySimpleLoopStmt_iff :

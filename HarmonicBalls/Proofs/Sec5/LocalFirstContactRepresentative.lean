@@ -46,7 +46,7 @@ theorem closure_eq_closure_iUnion_earlier_rat_of_hausdorffContinuousOn
   · exact closure_mono hsub
 
 /-- First-contact family members have a field-local representative on an
-arbitrary open domain. The locality input is proposed and awaits source review.
+arbitrary open domain. The locality input is proposed.
 The identification holds simultaneously for all centres with positive finite
 contact horizon. -/
 theorem exists_fieldLocal_open_firstContact_family
@@ -130,7 +130,7 @@ theorem exists_fieldLocal_open_firstContact_family
 /-- On a bounded open domain, the field determines the regularized family
 at the positive finite boundary-contact horizon, simultaneously for all
 centres. The locality, affine invariance and coordinate change inputs are
-proposed and await source review. -/
+proposed. -/
 theorem exists_fieldLocal_bounded_open_firstContact_family
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

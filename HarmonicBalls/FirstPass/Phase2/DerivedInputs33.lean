@@ -2,17 +2,10 @@ import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
 import HarmonicBalls.FirstPass.Phase2.DerivedInputs23
 import HarmonicBalls.FirstPass.Phase2.RootedDominationCanonical
 
-/-! # Counted wrappers with the row-8 input traded (fp-phase2-di33-row8-trade)
+/-! # Consequences of the marked whole-plane identity
 
-Ledger row 8 is `LocalRootedFieldMeasureDomination` (FirstPass/Frozen/S8c.lean:55). The counted
-declarations below bind it as a hypothesis `hL1`. Each wrapper has the same conclusion as its
-counted declaration, drops `hL1`, and takes instead the Lemma A.10 input `hSub`
-(`DMSLemmaA10WholePlaneMarkedSub`, FirstPass/Frozen/S11i.lean:57). The row-8 input is then
-`localRootedFieldMeasureDomination_of_sub hSub` (RootedDominationCanonical.lean).
-
-The binder count of each wrapper equals that of its counted declaration (`hL1` replaced by `hSub`).
-None of the four counted declarations binds ledger row 17 or row 23, so no wrapper of
-DerivedInputs32 is needed. -/
+The marked version of Duplantier–Miller–Sheffield Lemma A.10 gives local rooted field and measure domination.
+These declarations apply it to cluster continuity and regularity. -/
 
 universe u
 

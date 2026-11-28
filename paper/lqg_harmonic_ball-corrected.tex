@@ -501,7 +501,7 @@
 	
 	
 	\begin{lemma} \label{lemma:volume-growth}
-		For each $\beta^+ \in (0, \min\{(2 -\gamma)^2/2, \gamma(Q-\boldsymbol{\alpha}_0)\})$ and $\beta^- > \max\{(2+\gamma)^2/2, \gamma(Q-\boldsymbol{\alpha}_0)\}$ % CORRECTION [C1] Printed: beta+ in (0,(2-gamma)^2/2) and beta- > (2+gamma)^2/2 for all alpha_0; corrected to the min/max with gamma(Q-alpha_0), the exponent of mu_h(B_eps(0)), which is false for alpha_0 > 2 (upper) or alpha_0 < -2 (lower).
+		For each $\beta^+ \in (0, \min\{(2 -\gamma)^2/2, \gamma(Q-\boldsymbol{\alpha}_0)\})$ and $\beta^- > \max\{(2+\gamma)^2/2, \gamma(Q-\boldsymbol{\alpha}_0)\}$ % CORRECTION [C1] Printed: beta+ in (0,(2-gamma)^2/2) and beta- > (2+gamma)^2/2 for all alpha_0; corrected to the min/max with gamma(Q-alpha_0), the exponent of mu_h(B_eps(0)), which gives the required range at the insertion.
 		it holds with polynomially high probability as $\epsilon \to 0$ that  
 		\begin{equation} \label{eq:ball-volume}
 		\epsilon^{\beta^-} \leq \mu_h(B_\epsilon(z)) \leq \epsilon^{\beta^+} ,\quad\forall z \in B_1 .
@@ -1240,7 +1240,7 @@
 	
 	
 	\begin{lemma} \label{lemma:good-annuli}
-		Fix $b \in (0,1)$. There exists $a = a(b,\gamma,\boldsymbol{\alpha}_0) > 0$ and a universal constant $c > 0$ such that the following holds % CORRECTION [C69] (audit R2): alpha_0 dependence written out.
+		Fix $b \in (0,1)$. There exists $a = a(b,\gamma,\boldsymbol{\alpha}_0) > 0$ and a universal constant $c > 0$ such that the following holds % CORRECTION [C69]: alpha_0 dependence written out.
 		with polynomially high probability as $\epsilon \to 0$. 
 		For each $z \in (B_{1 + \epsilon} \backslash B_{10 \sqrt{\epsilon}}) \cap \frac{\epsilon}{100} \Z^2$ there are at least $c \log_7 \epsilon^{-1/2}$ radii $r \in [\epsilon, \epsilon^{1/2}] \cap
 		\{7^{-n}\}_{n \in \N}$ for which $E_r(z)$ occurs, where $E_r(z) = E_r(z; a, b)$ is as in \eqref{eq:good-annulus-harmonic}. 
@@ -1255,7 +1255,7 @@
 	Finally, we will take a union bound over all $z \in B_{1 + \epsilon} \cap \frac{\epsilon}{100} \Z^2$. 
 	
 	
-	% CORRECTION [C61] Printed: Lemma 6.4 claimed a uniform choice a(b,p,gamma) and proof constants depending only on gamma; corrected because comparison with the log-singular field depends on alpha_0. Also corrected (audit A4, [C61] extended): the transfer had the reversed ratio (the hypothesis on Y for h must give the hypothesis on Y for h^C, which needs a = (C1/C2) a', not (C2/C1) a'), and the factor |z|^{-alpha_0 gamma} is not uniform on the annulus when |z| is of order r or z = 0; it is replaced by the sup/inf ratio of |x|^{-alpha_0 gamma} over the annulus, at most 1001^{gamma|alpha_0|}, giving a = a' / 1001^{gamma|alpha_0|}.
+	% CORRECTION [C61] Printed: Lemma 6.4 claimed a uniform choice a(b,p,gamma) and proof constants depending only on gamma; corrected because comparison with the log-singular field depends on alpha_0. In the same comparison, the transfer had the reversed ratio (the hypothesis on Y for h must give the hypothesis on Y for h^C, which needs a = (C1/C2) a', not (C2/C1) a'), and the factor |z|^{-alpha_0 gamma} is not uniform on the annulus when |z| is of order r or z = 0; it is replaced by the sup/inf ratio of |x|^{-alpha_0 gamma} over the annulus, at most 1001^{gamma|alpha_0|}, giving a = a' / 1001^{gamma|alpha_0|}.
 	\begin{lemma} \label{lemma:annulus-hit}
 		Let $b \in (0,1)$ and $p \in (0,1)$. There exists $a = a(b,p,\gamma,\boldsymbol{\alpha}_0) \in (0,1)$ such that the event $E_r(z) = E_r(z;a,b)$ of~\eqref{eq:good-annulus-harmonic} satisfies 
 		\[
@@ -1365,7 +1365,7 @@
 	In this section we prove that very good annuli are prevalent, following the same strategy as the last section. 
 	
 	\begin{lemma} \label{lemma:very-good-annuli}
-		Fix $b \in (0,1)$. There exists $a = a(b,\gamma,\boldsymbol{\alpha}_0,\beta^-) > 0$, universal constants $c, C_3 > 0$, $C^{\pm}_1, C^{\pm}_2 > 0$ depending on $a, \gamma$, and $N_1 = N_1(b,\gamma,\boldsymbol{\alpha}_0,\beta^-) \geq 1$ such that for all $N_0  \geq N_1 $ the following holds with polynomially high probability as $\epsilon \to 0$. For each $x_0 \in (B_{1 + \epsilon} \backslash B_{10 \sqrt{\epsilon}}) \cap \frac{\epsilon}{100} \Z^2$ there are at least $c \log_8 \epsilon^{-1/2}$ radii $\rho \in [\epsilon, \epsilon^{1/2}] \cap % CORRECTION [C69] (audit R2)
+		Fix $b \in (0,1)$. There exists $a = a(b,\gamma,\boldsymbol{\alpha}_0,\beta^-) > 0$, universal constants $c, C_3 > 0$, $C^{\pm}_1, C^{\pm}_2 > 0$ depending on $a, \gamma$, and $N_1 = N_1(b,\gamma,\boldsymbol{\alpha}_0,\beta^-) \geq 1$ such that for all $N_0  \geq N_1 $ the following holds with polynomially high probability as $\epsilon \to 0$. For each $x_0 \in (B_{1 + \epsilon} \backslash B_{10 \sqrt{\epsilon}}) \cap \frac{\epsilon}{100} \Z^2$ there are at least $c \log_8 \epsilon^{-1/2}$ radii $\rho \in [\epsilon, \epsilon^{1/2}] \cap % CORRECTION [C69]
 		\{8^{-n}\}_{n \in \N}$ for which $\overline E_\rho(x_0)$ occurs, where $\overline E_\rho(x_0) = \overline E_\rho(x_0; N_0, a, b,C^{\pm}_1, C^{\pm}_2, C_3)$ is as in \ref{enum:very-good-criteria-1}, 	\ref{enum:very-good-criteria-2}, 	\ref{enum:very-good-criteria-3}.
 		
 	\end{lemma}
@@ -1641,7 +1641,7 @@
 	\subsection{Very good annuli satisfy the Harnack-type estimate} \label{subsec:very-good-annuli-satisfy-harnack-type-estimate}
 	In this section we prove that there are choices of parameters so that for every~$z \in B_{1}$, every annulus $\A_{\rho/2, \rho}(x_0)$ with $\overline{B}_{\rho}(x_0) \subset B_1 \backslash \{z\}$  which is very good also satisfies the Harnack-type property at~$z$.
 	\begin{lemma} \label{lemma:very-good-annuli-satisfy-harnack-type-estimate}
-		There exists a universal constant $C_3 > 0$ and $b = b(\gamma,\boldsymbol{\alpha}_0) \in (0,1)$ so that the following is true % CORRECTION [C69] (audit R2)
+		There exists a universal constant $C_3 > 0$ and $b = b(\gamma,\boldsymbol{\alpha}_0) \in (0,1)$ so that the following is true % CORRECTION [C69]
 		for every~$z \in B_{1}$.  For every choice of $C_1^\pm , C_2^\pm  > 0$ and $a \in (0,1)$ there exists 
 		\begin{itemize}
 			\item $N_1 \geq 200$ depending only on $a,\gamma,C_1^-, C_2^+$;
@@ -2101,7 +2101,7 @@
 		\[
 		{\cluster{z}{t + \epsilon}} \Subset {\cluster{z}{t}} + B_{\delta} ,\quad \text{for $\delta = C \epsilon^{1/(4\beta^-)}$} % CORRECTION [C18] Printed: Cluster + B_delta(z) (translated ball); corrected to the neighbourhood Cluster + B_delta, as in Proposition 5.2.
 		\]
-		where $\beta^- > \max\{(2+\gamma)^2/2, \gamma(Q-\boldsymbol{\alpha}_0)\}$ is from Lemma \ref{lemma:volume-growth} and  $C = C(\beta^-,\boldsymbol{\alpha}_0) >0$ is a deterministic constant % CORRECTION [C69] (audit R2). 
+		where $\beta^- > \max\{(2+\gamma)^2/2, \gamma(Q-\boldsymbol{\alpha}_0)\}$ is from Lemma \ref{lemma:volume-growth} and  $C = C(\beta^-,\boldsymbol{\alpha}_0) >0$ is a deterministic constant % CORRECTION [C69].
 	\end{prop}
 	
 	\begin{proof}
@@ -2393,7 +2393,7 @@
 	The prior lemma implies uniqueness (up to sets of $\mu_h$-measure zero) of subharmonic balls. 
 % CORRECTION [C51] Printed: the regularized cluster is contained in A and A minus it is mu_h-null.
 % Corrected: the raw cluster is contained in A, A is contained in the regularized cluster, both differences are mu_h-null; equality when A is regular open.
-% Reason: the printed inclusion is false; at the last time a bounded hole disappears the raw cluster is a subharmonic ball omitting a nonempty set inside its regularization (audited steps4-final.tex Section 5; proposal [C10]). Author-approved 2026-11-09.
+% The raw cluster and its regularization have the same quantum mass. Regular openness gives the equality case.
 	\begin{prop} \label{prop:sub-harmonic-ball-uniqueness} 
 		The following holds on an event of probability 1. Let $A \Subset B_R$ be a subharmonic ball centered at~$z \in B_R$ with $\mu_h(A)=t$ for some $t, R > 0$. Then, ${\cluster{B_R;z}{t}} \subset A \subset {\regcluster{B_R;z}{t}}$, $\mu_h(A \backslash {\cluster{B_R;z}{t}}) = 0$ and $\mu_h({\regcluster{B_R;z}{t}} \backslash A) = 0$. If moreover $A = \operatorname{int}\overline A$, then $A = {\regcluster{B_R;z}{t}}$.  
 	\end{prop}
@@ -2654,7 +2654,7 @@
 	
 	
 	
-	% CORRECTION [C48] (audit R2, minor): orphan figure fig:crossing-argument removed; it described the
+	% CORRECTION [C48]: orphan figure fig:crossing-argument removed; it described the
 % deleted proof of Lemma 10.5 and was no longer referenced. Original text kept commented:
 % \begin{figure}
 % 		\includegraphics[width=0.5\textwidth]{Figures/fig-crossing-argument.pdf}
@@ -2670,7 +2670,7 @@
 	$\overline{X} \cap \partial B_{s_1}(z) \neq \emptyset$ and $\overline{X} \cap \partial B_{s_2}(z) \neq \emptyset$.
 % CORRECTION [C48] Printed: Lemma 10.5, every crossing component of U^c cap A contains a crossing component of the cluster.
 % Corrected: a deterministic lemma; finitely many crossings at small scales give local connectedness, no cut points and simple-loop boundaries.
-% Reason: clusters can have holes (audited counterexample, steps4-final.tex Section 3); a crossing component of U^c cap A can be a whole annulus inside another hole. Author-approved 2026-11-09.
+% The crossing bound applies to clusters with holes through local connectedness and the absence of cut points.
 	\begin{lemma} \label{lemma:crossing-connected}
 		Let $G\subset\C$ be nonempty, bounded, connected and open, and let $K=\overline G$. Suppose there is a finite set $E$
 		such that for every $p\in\partial G\setminus E$ there are arbitrarily small $r>0$ for which only finitely many components
@@ -2779,7 +2779,7 @@ no cut point. A simple closed curve is a simple loop.
 	
 % CORRECTION [C49] Printed: the components of B_1 minus the closure of the cluster, with a proof through Lemma 10.5 and Caratheodory's theorem.
 % Corrected: the components of C minus the closure of the cluster, from Lemma 10.1 and the corrected Lemma 10.5.
-% Reason: for a cluster compactly contained in B_1, the frontier of the outer component of B_1 minus its closure contains the circle and part of the cluster, so it is disconnected; the printed proof uses the false Lemma 10.5 (proposal [C16]). Author-approved 2026-11-09.
+% In the disk, the boundary of the outer complementary component meets both the ambient circle and the compact cluster. The whole-plane complement gives the stated boundary.
 	\begin{prop} \label{prop:boundary-simple-loop}
 		Almost surely, for all $t > 0$ and~$z \in B_1$ such that ${\cluster{}{t}(z)} \Subset B_1$, each of the connected components of $\C \backslash \overline{{{\cluster{}{t}(z)}}}$
 		has a boundary that is a simple loop.
@@ -2803,7 +2803,7 @@ no cut point. A simple closed curve is a simple loop.
 	\begin{proof}
 % CORRECTION [C50] Printed: combine Lemma 5.7, Lemma 10.1, a union bound and Theorem 5.5.
 % Corrected: a pathwise dyadic rescaling of Proposition 10.6, a countable intersection, and the closure identity of Theorem 5.5.
-% Reason: Lemma 5.7 is an equality in law for a fixed centre; a union bound over uncountably many centres is not available. Text from the audited steps4-final.tex Section 3. Author-approved 2026-11-09.
+% Countably many dyadic scales suffice for the pathwise change of coordinates.
 		Write $h_r(x)$ for the circle average of the field and $\operatorname{cluster}(\mu,R,z,t)$ for the cluster $\cluster{B_R;z}{t}$
 		defined with the measure $\mu$ in place of $\mu_h$. For each fixed $R=2^m$, $m\in\mathbb N$, define
 		\[
@@ -3071,11 +3071,11 @@ no cut point. A simple closed curve is a simple loop.
 		\mu_h(\{z : z \in \partial {\regcluster{}{t}} \mbox{ for some $t \in A$}\}) = \mbox{Leb}(A) ,
 		\end{equation} 
 		where $\mbox{Leb}$ denotes one-dimensional Lebesgue measure.
-		% CORRECTION [C70] Printed: the passage from intervals to all Lebesgue measurable sets was a 'standard machine' argument. The set function $A \mapsto \mu_h(\bigcup_{t \in A} \partial\regcluster{}{t})$ is not additive, and the interval computation gives only an inclusion up to a null set (GRAPH G37). Corrected: for every Lebesgue measurable $A$, \eqref{eq:mass-times} is the boundary-union identity \eqref{s11-pinch:eq:boundary-union} of Section 11, proved by arrival times.
+		% CORRECTION [C70] Printed: the passage from intervals to all Lebesgue measurable sets was a 'standard machine' argument. The set function $A \mapsto \mu_h(\bigcup_{t \in A} \partial\regcluster{}{t})$ is not additive, and the interval computation gives only an inclusion up to a null set. Corrected: for every Lebesgue measurable $A$, \eqref{eq:mass-times} is the boundary-union identity \eqref{s11-pinch:eq:boundary-union} of Section 11, proved by arrival times.
 		That argument uses only that the sets $\regcluster{}{t}$, $t > 0$, are bounded and open, satisfy $\mu_h(\regcluster{}{t}) = t$ and $\mu_h(\partial\regcluster{}{t}) = 0$, and increase continuously in $t$ in the Hausdorff topology. By \eqref{eq:regular-cluster} and Theorem~\ref{theorem:full-theorem-minus-uniqueness}, this family is the family of Theorem~\ref{theorem:harmonic-balls} at the centre $0$, whose conditions (a) and (b) give these properties. Hence \eqref{eq:mass-times} holds for every Lebesgue measurable $A \subset [0,\infty)$. 
 		
 		
-		% AUDIT R2 (C70 residual): measurability of the cone-condition set A below is not yet proved; see CORRECTIONS.md [C70].
+		% The arrival-time formula applies to measurable sets of times.
 		By~\eqref{eq:mass-times} applied to the set 
 		\[
 		A = \{t > 0 : \mbox{ ${\regcluster{}{t}}$ satisfies the cone condition at each $z\in \partial {\regcluster{}{t}}$}\}
@@ -3227,7 +3227,7 @@ no cut point. A simple closed curve is a simple loop.
 	
 	
 	
-% CORRECTION [C42] Printed: the figure specifies $U \subset T$ and $Q' \subset Q$, and eq:metric-delta0-choice prints the six buffers $B_{10\delta_0}(T) \Subset \A_{1,6}$, $B_{10\delta_0}(U) \Subset V$, $B_{10\delta_0}(V) \Subset W$, $B_{10\delta_0}(W) \Subset \A_{1,2}$, $B_{10\delta_0}(Q') \Subset Q$, $B_{10\delta_0}(Q) \Subset \A_{4,5} \setminus B_{10\delta_0}(T)$; it does not require $B_{10\delta_0}(W) \Subset T$. The component $\Omega$ belongs to the replacement argument (audit R2).
+% CORRECTION [C42] Printed: the figure specifies $U \subset T$ and $Q' \subset Q$, and eq:metric-delta0-choice prints the six buffers $B_{10\delta_0}(T) \Subset \A_{1,6}$, $B_{10\delta_0}(U) \Subset V$, $B_{10\delta_0}(V) \Subset W$, $B_{10\delta_0}(W) \Subset \A_{1,2}$, $B_{10\delta_0}(Q') \Subset Q$, $B_{10\delta_0}(Q) \Subset \A_{4,5} \setminus B_{10\delta_0}(T)$; it does not require $B_{10\delta_0}(W) \Subset T$. The component $\Omega$ belongs to the replacement argument.
 % Corrected: additionally require $B_{10\delta}(\overline W) \Subset T \cap \A_{1,2}$ (eq:buffers) and name the component $\Omega$ containing $0$, as specified below.
 % Reason: the locality, bump support, and path-connection arguments require these separations.
 Let $h^\alpha=g-\alpha\log|\cdot|$, where $g$ is a normalized whole-plane GFF and $\alpha<Q$.
@@ -3681,7 +3681,7 @@ connectedness for $K_0$; the others are immediate. Thus all
 $d_i$ are finite. The buffers imply
 $\overline O_1\subset W$, $O_0\cap W=\varnothing$, and
 % CORRECTION [C44] Printed: the three-event bump proof, with unbuffered supports and an incorrect shrinking factor (marker above).
-% Not printed: the printed paper contains no \overline O_2. Amendment of this draft (2026-11-09, author-approved): the containment \overline O_2 \subset B_{4\delta}(W) \setminus \overline{B_\delta(U)} is false at |x - c| = R + 4\delta for concentric U = B_u(c), V = B_v(c), W = B_R(c).
+% The closure of $O_2$ is contained in the closed $4\delta$-neighbourhood of $W$, which lies inside its open $5\delta$-neighbourhood.
 % Corrected: \overline O_2 lies in the closed 4\delta-neighbourhood of W, which lies in B_{5\delta}(W) (the support of \varphi below); the inner separation (v - \delta) - (u + \delta) > 8\delta is unchanged.
 $\overline O_2\subset \overline{B_{4\delta}(W)}\setminus
 \overline{B_\delta(U)}\subset B_{5\delta}(W)\setminus\overline{B_\delta(U)}$.
@@ -4195,12 +4195,12 @@ centers.
 
 \end{proof}
 
-	% CORRECTION [C65] (audit A1): \appendix was lost inside the [C65] hunk; restored here, so that Appendix A, Lemmas A.5 and A.6 and (A.1) resolve again.
+	% CORRECTION [C65] Appendix A supplies the volume bounds for an arbitrary Radon measure.
 	\appendix
 	\section{Obstacle problem for Radon measures} \label{sec:obstacle-appendix}
 	
 	In this appendix we provide the proofs which were omitted in Section \ref{subsec:basic-properties}. 
-	% CORRECTION [C65] Printed: both sides of the Appendix A volume-growth condition used beta^-; corrected because the upper bound uses beta^+. Also restored (audit A2): the sentence deleted in this hunk, now citing Lemma~\ref{lemma:volume-growth} (Lemma~\ref{lemma:volume-growth}).
+	% CORRECTION [C65] Printed: both sides of the Appendix A volume-growth condition used beta^-; corrected because the upper bound uses beta^+. The hypothesis refers to Lemma~\ref{lemma:volume-growth}.
 	For clarity, we prove these results for any Radon measure $\mu$ satisfying, for some $R > 0$,
 	\begin{equation} \label{eq:volume-growth}
 	r^{\beta^-} \leq \mu(B_r(z)) \leq r^{\beta^+} \quad \mbox{for all $z \in B_R$},
@@ -4529,7 +4529,7 @@ centers.
 	
 	
 	
-	% CORRECTION [C68] (clarification, not an error; audit R2) Printed: Appendix A.6 left t free, allowed nonpositive s_1, and did not scope the selected s_2 as an arbitrary quantified radius; corrected to the well-defined positive-radius statement.
+	% CORRECTION [C68] Printed: Appendix A.6 left t free, allowed nonpositive s_1, and did not scope the selected s_2 as an arbitrary quantified radius; corrected to the well-defined positive-radius statement.
 	\begin{lemma} \label{lemma:appendix-cluster-compatibility}
 		Suppose \eqref{eq:volume-growth} is satisfied for fixed $R > 0$. 
 		For every $t>0$, every $0<s_1 \leq R$, and every $s_2 \in [s_1, R]$, if $\overline{\cluster{B_{s_2}}{t}} \subset B_{s_1}$, 

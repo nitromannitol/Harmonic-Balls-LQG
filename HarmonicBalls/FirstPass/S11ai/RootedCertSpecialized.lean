@@ -56,7 +56,7 @@ def RootedCertificateTermwiseIdentificationStmt {Ω : Type u} [MeasurableSpace �
 /-- **Specialized termwise identity `hT` with the decoded rooted pair.** The rooted pair is the decoded
 pair `(rootedMeasDec, rootedMetricDec)` of `RootedInstance.lean`, so the fitting clause holds by reflexivity and is not an
 input. The sequence is the Step 8 local certificate `localCertSeq` (`hSeq` holds by definition). Named input: `hCov`,
-`RootedCertificateEventualCovarianceStmt` for the decoded pair (pending). `hFdef` says
+`RootedCertificateEventualCovarianceStmt` for the decoded pair. `hFdef` says
 that the coding event `F` is the scale-one certificate event (defining identity of `F`), so `hG` holds pointwise. The proof is
 `ae_termwise_of_identification`. -/
 theorem rootedCertTermwise_of_decoded {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]

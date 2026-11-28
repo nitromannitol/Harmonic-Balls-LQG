@@ -133,7 +133,7 @@ theorem localRoot_ae_ae_eventually_count (hL1 : LocalRootedFieldMeasureDominatio
 
 
 /-- The almost-sure statement for the measure `μ(ω)` on the unit ball, from the comparison `hW` of `μ(ω)|_{B_1}` with
-`λ(ω)|_{B_1}` (NEW input, pending source; Weyl relation off the origin) and the non-atomicity `hN0` of `μ(ω)` at `0`. -/
+`λ(ω)|_{B_1}` (NEW input; Weyl relation off the origin) and the non-atomicity `hN0` of `μ(ω)` at `0`. -/
 theorem localRoot_ae_eventually_count_of_weyl (hL1 : LocalRootedFieldMeasureDomination.{u})
     (hfull : LQGMeasureFullSupportStmt.{u})
     {Ω : Type u} [MeasurableSpace Ω] (P : Measure Ω) (γ α₀ : ℝ) (hC : Ω → (ℂ → ℝ) → ℝ)

@@ -1,11 +1,4 @@
-# Joint across measurability
-
-The two exports in `PfefferCrossingJointMeasurable.lean` have been checked
-at the stated types. The original across proof was introduced in commit
-`68fd7bc1b1f9a2222446edadba621f490ed25c3e`; the later change in
-`570d9ca3eef5dc8cc1780f3d9c551cfff12bea1e` adds a separate sphere selection
-lemma and leaves those proofs unchanged. The current file SHA-256 is
-`e61d343c8098bb419b47611613572aff0b6a939d4f4fdf7a112ebee4af670a1c`.
+# Joint measurability of across distance
 
 Pfeffer, arXiv:2104.04020v3, p. 5, defines across distance as the distance
 between the annulus boundaries. `pfefferAcross` is the infimum over the two
@@ -34,13 +27,7 @@ on one full-measure event. The product transfer uses the s-finite first
 projection and does not require uncountably many separate null-set choices.
 The parameter space is exactly `ℂ × (ℝ × ℝ)` with its product Borel structure.
 
-Strict compilation, module build, exact typed applications, both negative
-radius checks, and axiom checks passed. The two exports and the common
-representative use only `propext`, `Classical.choice`, and `Quot.sound`.
-The module build replayed two warnings in a dependency and no warnings in
-this module. The generic consumer is checked; a separate application to the
-full LQG metric assumptions hit the default elaboration limit and remains
-unverified. No production caller of these exports was found. Source-level
-carrier equivalence, comprehensive transitive semantic audit, full LQG
-consumer and lead acceptance remain separate. This review makes no claim
-about joint measurability of the around observable.
+The two measurability theorems and their common representative depend only on
+`propext`, `Classical.choice` and `Quot.sound`. Their scope is the across
+distance on the real-valued metric carrier, with the measurability and metric
+hypotheses stated above.

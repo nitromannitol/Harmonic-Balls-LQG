@@ -107,8 +107,7 @@ theorem insertionZeroUnit_of_seed_fixedMetric {γ δ M : ℝ} {U V W T Q' Q : Se
     fun c₁ c₂ r₁ r₂ => LocalDecoderCommon.localMeasureKernelStmt_derived γ c₁ c₂ r₁ r₂
   exact unitBallFrequency_of_href_fixedMetric hγ0 hγ2 hgeo hK hR hfr lqgMeasureSquarePositiveFrozen_holds.{0} h𝔇₀
     hG hμ hD (lqgMeasureNonatomic_holds.{0} Ω P γ 0 hC hcirc)
-    (HarmonicBalls.dmsA10Marked_of_sub P γ hC hcirc μ
-      (dmsLemmaA10WholePlaneMarkedSub_forall.{0} Ω P γ hC hcirc μ) hγ0 hγ2)
+    (dmsLemmaA10WholePlaneMarked_holds P hγ0 hγ2 hC hcirc μ)
     (fun p hp => hHref_of_seed_fixedMetric hγ0 hγ2 hgeo hK hR hfr hAx h𝔇₀ hE hEq Ω P q hq hC hcirc μ hG hμ p hp)
 
 end HarmonicBalls.FirstPassPhase2Step8InsertionZeroUnitFixedMetric

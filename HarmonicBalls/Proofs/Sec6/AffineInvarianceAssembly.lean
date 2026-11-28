@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
 
 The annulus iteration uses Leonardo Bonanno's proof in
 `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The remaining LQG
-hypotheses are explicit (PENDING TRUTH CHECK).
+hypotheses are explicit.
 -/
 
 namespace HarmonicBalls.Section6

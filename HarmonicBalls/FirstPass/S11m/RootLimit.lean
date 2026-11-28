@@ -1,15 +1,10 @@
 import HarmonicBalls.FirstPass.S11m.RootCut
 import HarmonicBalls.FirstPass.S11m.ChainMetric
 
-/-!
-# The circle supremum of the internal metric tends to zero (route Step 3.5)
+/-! # Internal metric near the insertion
 
-Route Step 3.5 uses the limit
-`s → 0` of `sup_{y ∈ ∂B_s} D(0, y; O)`, which `RootCut.lean` (`internalMetric_root_le_sup_add_iInf`) leaves open.
-Here it follows from continuity of `(z, w) ↦ D(z, w; O)` on `O × O` (a deterministic hypothesis; its almost sure form is the
-frozen input `LQGInternalMetricContinuousAlphaGFFFrozen`, FirstPass/Frozen/S11g.lean:96, used in the final assembly),
-with `D(0, 0; O) = 0`.
--/
+Continuity at the diagonal and zero self-distance imply that the supremum of the internal distance
+from the origin to a circle tends to zero with its radius. -/
 
 namespace HarmonicBalls.S11m
 

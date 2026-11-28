@@ -3,7 +3,7 @@ import HarmonicBalls.Steps.Sec11.WeylFieldZero
 
 /-! # Topology of a singular-field metric after a Weyl bump
 
-The staged metric-field axioms are explicit and await source check. This
+The staged metric-field axioms are explicit. This
 does not assert that the shifted distance satisfies the remaining metric or
 length axioms, or an inverse Weyl identity.
 -/

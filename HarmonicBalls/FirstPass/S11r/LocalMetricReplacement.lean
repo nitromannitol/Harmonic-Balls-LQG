@@ -12,8 +12,8 @@ the metric of `h^α` is `weylScaling (𝔇 (hC ω)) ξ (-α log|·|)` for an LQG
 `f_z = h^ℂ - α log|·| - γ log|· - z| + γ log max(1, |·|)` (`campbellReferenceObs`). The identities are on `D × D`
 with the internal metric `internalMetric · D`, equality up to a positive constant `b`.
 
-Status: FROZEN, EXTERNAL (docstring only, no statement change). DERIVED BRIDGE, not printed: plausibly true; proof architecture
-l.142-172 (five steps); phase-2 obligation. Closest printed statements: Gwynne-Miller, arXiv:1905.00383,
+The local metric replacement is proved in `FirstPass/Phase2/LocalMetricReplacementR4Derived.lean`.
+Related results include Gwynne-Miller, arXiv:1905.00383,
 Axiom II, Theorem 1.2, Remark 1.5; Dubédat-Falconet-Gwynne-Pfeffer-Sun, arXiv:1905.00380, Theorem 1.10, Proposition 3.17.
 The bridge theorem is to be proved in phase 2 by the route of section 1 (normalize, Axiom II, Doob-Dynkin factorization, ...).
 Its proof needs (i) the fixed-metric decoder of the normalized frozen input

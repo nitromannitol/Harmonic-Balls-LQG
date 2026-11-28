@@ -13,8 +13,7 @@ import HarmonicBalls.FirstPass.S11h.PinchCertificate11_17
 - `h16`: the faithful Lemma 11.16, `PinchSecondEventFaithfulStmt`. It is taken as a hypothesis
 (the Draft 11.16 is not used). It must come from the corrected Lemma 11.16 (`firstPass_11_16_corrected_*`,
   FirstPass/S11k.lean), never from the older `firstPass_11_16_of_11_17` (using it here would be a cycle).
-- `hAx`: the staged metric field axioms `LQGMetricFieldAxioms` (Proposed/LQG.lean:199, Fact 2.2 I-IV), pending the
-  operator's source-check; used only through the almost-sure facts of AsFacts11_17.lean.
+- `hAx`: the staged metric field axioms `LQGMetricFieldAxioms` (Proposed/LQG.lean:199, Fact 2.2 I-IV); used only through the almost-sure facts of AsFacts11_17.lean.
 - `hCMGFF`: the frozen `CameronMartinGFFMutualAbsCont` (Frozen/S11d). Step 17.6 is proved from it through
   `pinchPair_transfer_of_certificate` (PinchCertificate11_17.lean).
 - `hCert`: `PinchCertificateStmt`, the field-level certificate of Step 17.6 for the bump shift (one measurable field

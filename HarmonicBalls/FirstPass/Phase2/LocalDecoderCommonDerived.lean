@@ -852,8 +852,8 @@ theorem approxDens_nonneg (γ : ℝ) (c : ℂ) (R : ℝ) (F : C(LocalParam c R, 
     exact le_refl 0
 
 instance sFinite_ballVol (c : ℂ) (R : ℝ) : SFinite (ballVol c R) := by
-  haveI := isLocallyFiniteMeasure_ballVol c R
-  haveI : LocallyCompactSpace (ball c R) := isOpen_ball.locallyCompactSpace
+  have := isLocallyFiniteMeasure_ballVol c R
+  have : LocallyCompactSpace (ball c R) := isOpen_ball.locallyCompactSpace
   infer_instance
 
 /-- The dyadic approximant `ε^{γ²/2} e^{γ F(ε,z)} dz` on the disc `X = ball c R` (the Lebesgue measure of `X`
@@ -879,7 +879,7 @@ theorem integral_approxX (γ : ℝ) (c : ℂ) (R : ℝ) (F : C(LocalParam c R, �
 
 theorem isLocallyFiniteMeasure_approxX (γ : ℝ) (c : ℂ) (R : ℝ) (F : C(LocalParam c R, ℝ)) (k : ℕ) :
     IsLocallyFiniteMeasure (approxX γ c R F k) := by
-  haveI := isLocallyFiniteMeasure_ballVol c R
+  have := isLocallyFiniteMeasure_ballVol c R
   unfold approxX
   exact IsLocallyFiniteMeasure.withDensity_ofReal (continuous_approxDens_X γ c R F k)
 
@@ -915,7 +915,7 @@ theorem exists_extend_zero_ball {c : ℂ} {R : ℝ} (g : C_c(ball c R, ℝ)) :
       exact image_eq_zero_of_notMem_tsupport hnot
     · simp only [f, hzb, ↓reduceDIte]
   have hcontOn : ContinuousOn f (ball c R) := by
-    rw [continuousOn_iff_continuous_restrict]
+    rw [continuousOn_iff_continuous_domRestrict]
     have hres : (ball c R).domRestrict f = ⇑g := funext fun x => hfx x
     rw [hres]
     exact g.continuous
@@ -1104,7 +1104,7 @@ instance isLocallyFiniteMeasure_ofReal_smul (μ : Measure ℂ) [IsLocallyFiniteM
 theorem ball_exhaustion (c : ℂ) (R : ℝ) :
     ∃ K : ℕ → Set (ball c R), (∀ n, IsCompact (K n)) ∧
       (∀ s : Set (ball c R), IsCompact s → ∃ n, s ⊆ K n) := by
-  haveI : LocallyCompactSpace (ball c R) := isOpen_ball.locallyCompactSpace
+  have : LocallyCompactSpace (ball c R) := isOpen_ball.locallyCompactSpace
   let E : CompactExhaustion (ball c R) := CompactExhaustion.choice (ball c R)
   exact ⟨fun n => E n, fun n => E.isCompact n, fun s hs => E.exists_superset_of_isCompact hs⟩
 
@@ -1126,14 +1126,14 @@ theorem discDecoder_eq_comap {Y : Type*} [MeasurableSpace Y] (γ α P : ℝ) {c 
     (hF : ∀ p : LocalParam c R, decodeF y p = fieldCircleAverage α hc p.1.1 p.1.2 - P) :
     discDecoder (γ := γ) hKs T decodeF y =
       Measure.comap (Subtype.val : ball c R → ℂ) (ENNReal.ofReal (Real.exp (-(γ * P))) • μ) := by
-  haveI : IsLocallyFiniteMeasure μ := hμ.isLocallyFiniteMeasure
-  haveI : LocallyCompactSpace (ball c R) := isOpen_ball.locallyCompactSpace
-  haveI : (discDecoder (γ := γ) hKs T decodeF y).Regular := by
+  have : IsLocallyFiniteMeasure μ := hμ.isLocallyFiniteMeasure
+  have : LocallyCompactSpace (ball c R) := isOpen_ball.locallyCompactSpace
+  have : (discDecoder (γ := γ) hKs T decodeF y).Regular := by
     unfold discDecoder decoderX
     infer_instance
-  haveI : IsLocallyFiniteMeasure (ENNReal.ofReal (Real.exp (-(γ * P))) • μ) := inferInstance
-  haveI := isLocallyFiniteMeasure_comap_ball (ENNReal.ofReal (Real.exp (-(γ * P))) • μ) c R
-  haveI : (Measure.comap (Subtype.val : ball c R → ℂ)
+  have : IsLocallyFiniteMeasure (ENNReal.ofReal (Real.exp (-(γ * P))) • μ) := inferInstance
+  have := isLocallyFiniteMeasure_comap_ball (ENNReal.ofReal (Real.exp (-(γ * P))) • μ) c R
+  have : (Measure.comap (Subtype.val : ball c R → ℂ)
       (ENNReal.ofReal (Real.exp (-(γ * P))) • μ)).Regular := inferInstance
   apply Measure.ext_of_integral_eq_on_compactlySupported
   intro g
@@ -1290,7 +1290,7 @@ theorem circleAverage_rootShift (γ : ℝ) {r : ℝ} (hr : 0 < r) (z x : ℂ) :
 
 /-- The logarithm of the local modulus `log max(1,|w|)` is continuous. -/
 theorem continuous_log_max_one : Continuous fun w : ℂ => Real.log (max 1 ‖w‖) :=
-  (continuous_const.max continuous_norm).log fun w => (lt_max_of_lt_left one_pos).ne'
+  (continuous_const.max continuous_norm).log fun _ => (lt_max_of_lt_left one_pos).ne'
 
 /-- Step 8 (deterministic limit): the annular averages `∫ ψ_{j+N} f_z` of the rooted shift converge to the circle
 average of `f_z` (the log singularity at `z` is handled by `tendsto_unitCircleDensity_mul_log`, the continuous part by
@@ -1866,7 +1866,7 @@ theorem localLQGDecoderCommonFrozen_derived : LocalLQGDecoderCommonFrozen := by
     hdm.comp (measurable_pi_iff.mpr fun n => measurable_localCoord c₂ hr₂ (d n))
   have hmK := measurable_kernelMeas γ hKs T (fun y => decode (fun n => localCoord c₂ hr₂ (d n) y)) hdm'
   refine ⟨⟨kernelMeas (γ := γ) hKs T (fun y => decode (fun n => localCoord c₂ hr₂ (d n) y)), hmK⟩, ?_, ?_, ?_⟩
-  · haveI : ProbabilityTheory.IsFiniteKernel
+  · have : ProbabilityTheory.IsFiniteKernel
         (⟨kernelMeas (γ := γ) hKs T (fun y => decode (fun n => localCoord c₂ hr₂ (d n) y)), hmK⟩ :
           ProbabilityTheory.Kernel _ ℂ) :=
       ⟨⟨1, ENNReal.one_lt_top, fun y => kernelMeas_univ_le γ hKs T

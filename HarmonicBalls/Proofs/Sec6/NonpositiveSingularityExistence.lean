@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.SingularityParameterContinuity
 
 The imported Section 6 annulus iteration uses Leonardo Bonanno's proof in
 `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. Zero-strength existence
-is a literature input (PENDING TRUTH CHECK).
+is a literature input.
 -/
 
 namespace HarmonicBalls.Section6

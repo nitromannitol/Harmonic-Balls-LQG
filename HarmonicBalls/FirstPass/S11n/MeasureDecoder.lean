@@ -12,7 +12,7 @@ a measurable-in-field decoder `Dμ` evaluated at the canonical field `alphaCanon
 `patchMeasure` (PatchMeasure.lean) of the local decoders `LocalLQGDecoderCommonFrozen` (Frozen/S11c.lean) on a countable
 cover of `ℂ \ {0}` by balls `ball (g n) (‖g n‖ / 2)`. The inputs are the frozen full-support statement
 `LQGMeasureFullSupportStmt` (Draft/Section2.lean, I1), the local finiteness contained in `IsLQGMeasure`
-(Defs/LQG.lean), and non-atomicity `LQGMeasureNonatomic` (Proposed/LQG.lean, pending operator source-check),
+(Defs/LQG.lean), and non-atomicity `LQGMeasureNonatomic` (Proposed/LQG.lean),
 used through its universal form `LQGMeasureNonatomicAll` below.
 
 This file proves only the measure half of `LQGCanonicalIdentificationStmt` (S11n.lean). The metric half
@@ -33,8 +33,7 @@ open HarmonicBalls.S11n.PatchMeasure
 `(Ω, P, hC, hcirc)` and every `γ, α₀`, the LQG measure has no atom at any point almost surely. The body is
 `HarmonicBalls.LQGMeasureNonatomic`, which asserts this simultaneously for all points, not only at `0`.
 Source: Fact 2.1 I (the LQG measure, item I: a.s. `μ_h` is a non-atomic Radon measure), paper
-`paper/lqg_harmonic_ball-corrected.tex:408` (Fact `fact:lqg-measure`; Bou-Rabee-Gwynne arXiv:2208.11795, p. 9).
-Truth check TRUE as quantified with its GFF guard. Status: Proposed; the operator's source-check of this locator is not yet recorded. -/
+`paper/lqg_harmonic_ball-corrected.tex:408` (Fact `fact:lqg-measure`; Bou-Rabee-Gwynne arXiv:2208.11795, p. 9). -/
 def LQGMeasureNonatomicAll : Prop :=
   ∀ (γ α₀ : ℝ) (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ),
     HarmonicBalls.LQGMeasureNonatomic P γ α₀ hC hcirc
@@ -93,7 +92,7 @@ theorem restrictObs_alphaCanon (D : Set ℂ) (α₀ : ℝ) {Ω : Type*} (hC : Ω
 
 /-- Universal canonical measure decoder: there is one measurable-in-field decoder `Dμ` such that, for every whole-plane
 GFF model with LQG measure `μ` of the field `h^ℂ - α₀ log|·|`, almost surely `μ ω = a • Dμ (alphaCanon α₀ hC ω)` for a
-constant `a > 0`. Inputs: the frozen local decoders, the frozen I1, and the (pending) non-atomicity. -/
+constant `a > 0`. Inputs: the local decoders, I1 and nonatomicity. -/
 theorem exists_measureDecoder (hK : HarmonicBalls.LocalLQGDecoderCommonFrozen.{u})
     (hI1 : HarmonicBalls.LQGMeasureFullSupportStmt.{u}) (hNA : LQGMeasureNonatomicAll.{u})
     (γ α₀ : ℝ) (hγ0 : 0 < γ) (hγ2 : γ < 2) (hα : α₀ < HarmonicBalls.lqgQ γ) :

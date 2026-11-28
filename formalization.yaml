@@ -1,0 +1,72 @@
+version: "v0.4"
+
+project:
+  name: "Harmonic balls in Liouville quantum gravity"
+  description: >-
+    A Lean 4 and Mathlib formalization of harmonic balls for subcritical Liouville
+    quantum gravity. The main theorems give existence and uniqueness at every centre,
+    the geometry of the boundaries and locality with respect to the field.
+  authors:
+    - "Ahmed Bou-Rabee"
+  responsible_maintainers:
+    - "Ahmed Bou-Rabee"
+  affiliations:
+    - "Ahmed Bou-Rabee: Department of Mathematics, University of Pennsylvania"
+
+classification:
+  arxiv: ["math.PR"]
+
+sources:
+  - title: "Harmonic balls in Liouville quantum gravity"
+    authors: ["Ahmed Bou-Rabee", "Ewain Gwynne"]
+    type: "paper"
+    relationship: "formalizes"
+    location: "paper/lqg_harmonic_ball-corrected.tex"
+    note: "Proceedings of the London Mathematical Society (2025), doi:10.1112/plms.70018. The arXiv source is paper/lqg_harmonic_ball.tex."
+
+status:
+  scope: >-
+    Theorems 1.1 and 1.2 and Proposition 1.3 hold under the hypotheses of the model.
+    The numbered statements and their proofs are indexed in docs/INVENTORY.tsv.
+    ASSUMPTIONS.md describes the precise scope of Facts 2.1 and 2.2.
+  main_results:
+    - declaration: "HarmonicBalls.firstPass_1_1_derivedInputs43"
+      file: "HarmonicBalls/FirstPass/Phase2/DerivedInputs43.lean"
+      statement: "Theorem 1.1"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "HarmonicBallsAudit/Introduction/comparator.json"
+      literature_dependencies: []
+    - declaration: "HarmonicBalls.firstPass_1_2_forallXi_derived"
+      file: "HarmonicBalls/FirstPass/Phase2/WeylExponentOfDG20.lean"
+      statement: "Theorem 1.2"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "HarmonicBallsAudit/Introduction/comparator.json"
+      literature_dependencies: []
+    - declaration: "HarmonicBalls.Closure.closure_1_3_derivedInputs43"
+      file: "HarmonicBalls/FirstPass/Phase2/DerivedInputs43.lean"
+      statement: "Proposition 1.3"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "HarmonicBallsAudit/Introduction/comparator.json"
+      literature_dependencies: []
+  sorry_count: 0
+  sorry_count_scope: "HarmonicBalls/ and HarmonicBalls.lean"
+  comparator_challenge_sorry_count: 5
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  notes: >-
+    The Lean code was written with AI assistance using models from Anthropic and OpenAI,
+    under the direction of Ahmed Bou-Rabee.
+
+review:
+  notes: >-
+    The axiom audit covers the numbered declarations. The comparator checks the main
+    theorems and the scoped measure and metric facts with the Lean and nanoda kernels.
+
+acknowledgements: >-
+  The Lattice-Probability dependency includes LQG and Gaussian free field
+  constructions adapted from Leonardo Bonanno's lean-formalizations.

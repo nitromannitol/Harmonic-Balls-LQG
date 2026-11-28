@@ -2,21 +2,7 @@ import HarmonicBalls.Defs.GFF
 import HarmonicBalls.Defs.LQGMetric
 import HarmonicBalls.Proposed.LQG
 
-/-!
-# Frozen input for Lemmas 11.15 and 11.16
-
-FROZEN input (EXTERNAL; truth check pending). A `def ... : Prop`, never an axiom.
-
-Cameron-Martin transfer for the LQG metric event of the first pinch event (paper `lemma:first-event-proof`, corrected paper lines 3659-3696): the shifted
-field `h + f` for a smooth compactly supported `f` vanishing on the unit circle has a law mutually absolutely
-continuous with that of the whole-plane GFF `h`, and the metric of `h + f` is the Weyl scaling `e^{ξ f} D_h`.
-Hence a metric event of positive probability for `h + f` has positive probability for `h`.
-
-Source: Miller-Sheffield, Imaginary Geometry IV, arXiv:1302.4738v2, Proposition 2.9 (printed p. 49), for the
-Cameron-Martin equivalence; Weyl scaling of the LQG metric under the field shift (Dubedat-Falconet-Gwynne-Pfeffer-Sun,
-arXiv:1905.00380v2, Axiom III, and Proposition 3.17 at the insertion). The same Cameron-Martin pattern as
-`CameronMartinEventTransferFrozen` (FirstPass/Frozen/S11c.lean:150), specialised to a single metric event.
--/
+/-! # Weyl scaling, positivity of the exponent and the field axioms -/
 
 universe u
 
@@ -25,27 +11,7 @@ namespace HarmonicBalls
 open MeasureTheory
 
 
-/-- RETIRED: superseded by `cameronMartinFieldCertificateTransfer` (proved, FirstPass/S11j/
-CertificateTransfer.lean); not used by any proof; kept, never deleted.
-
-FROZEN (EXTERNAL). Cameron-Martin transfer of a metric event under a smooth shift. For `0 < γ < 2`,
-`α₀ < Q_γ`, a smooth compactly supported `f` vanishing on the unit circle, and a predicate `B` on metrics, measurable for
-the product σ-algebra on metrics: if the event that the Weyl-shifted metric `e^{ξ f} D_h` lies in `B` has positive
-probability, and both events are null-measurable, then the event that `D_h` lies in `B` has positive probability. The
-Cameron-Martin absolute continuity `Law(e^{ξ f} D_h) ≪ Law(D_h)` gives this direction. Source: Miller-Sheffield
-arXiv:1302.4738v2, Proposition 2.9, p. 49, equation (2.8), proof p. 50. Acceptance is pending. -/
-def CameronMartinMetricEventTransferMeasurableFrozen : Prop :=
-  ∀ (γ α₀ ξ : ℝ) (f : ℂ → ℝ), 0 < γ → γ < 2 → α₀ < lqgQ γ →
-  ContDiff ℝ (⊤ : ℕ∞) f → HasCompactSupport f → (∀ z : ℂ, ‖z‖ = 1 → f z = 0) →
-  ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ)
-    (D : Ω → ℂ → ℂ → ℝ) (B : (ℂ → ℂ → ℝ) → Prop),
-  MeasurableSet {d : ℂ → ℂ → ℝ | B d} →
-  IsWholePlaneGFF P hC hcirc → IsLQGMetricOfField P γ ξ α₀ hC D →
-  NullMeasurableSet {ω | B (fun x y => (weylScaling (D ω) ξ f x y).toReal)} P →
-  NullMeasurableSet {ω | B (D ω)} P →
-  0 < P {ω | B (fun x y => (weylScaling (D ω) ξ f x y).toReal)} → 0 < P {ω | B (D ω)}
-
-/-- FROZEN (EXTERNAL; truth check TRUE). The Weyl exponent
+/-- The Weyl exponent
 of an LQG metric is positive: `ξ > 0` for `IsLQGMetric γ ξ 𝔇`, `0 < γ < 2`, the only range used. The statement is TRUE.
 Its source is the positivity argument, not Ding-Gwynne Theorem 1.9 (which assumes `ξ > 0`): normalized whole-plane GFF
 scaling, constant Weyl scaling, coordinate change and the Euclidean topology (Bou-Rabee-Gwynne arXiv:2208.11795, Section
@@ -55,7 +21,7 @@ derived: lqgMetricExponentPositive_of_inputs (FirstPass/S11x.lean) -/
 def LQGMetricExponentPositive : Prop :=
   ∀ (γ ξ : ℝ) (𝔇 : ((ℂ → ℝ) → ℝ) → ℂ → ℂ → ℝ), 0 < γ → γ < 2 → IsLQGMetric γ ξ 𝔇 → 0 < ξ
 
-/-- FROZEN (EXTERNAL, truth check TRUE). Metric-level Weyl composition with a CONTINUOUS outer shift: for `ξ > 0`, an Euclidean
+/-- Metric-level Weyl composition with a CONTINUOUS outer shift: for `ξ > 0`, an Euclidean
 length metric `D`, a weight `g` continuous on `ℂ ∖ {0}` (the log singularity is continuous there) with finite inner
 scaling, and a continuous weight `f`, scaling by `g` and then by `f` is scaling by `g + f`. Here `weylScaling D ξ g` is
 the infimum of `∫ e^{ξ g}` over `D`-length parametrized paths (`Defs/LQGMetric.lean`), the inner metric enters via `toReal`.
@@ -69,7 +35,7 @@ def WeylMetricCompositionContinuousOuterFrozen : Prop :=
     ∀ x y, weylScaling (fun u v => (weylScaling D ξ g u v).toReal) ξ f x y =
       weylScaling D ξ (fun z => g z + f z) x y
 
-/-- FROZEN (EXTERNAL; truth check TRUE; a universe-`u`
+/-- FROZEN (EXTERNAL; a universe-`u`
 restatement of the axiom clause used). For `0 < γ < 2`, every γ-LQG metric `𝔇` (`IsLQGMetric γ ξ 𝔇`) and every
 whole-plane GFF `h^ℂ` on a probability space `Ω : Type u`, the metric `𝔇(h^ℂ)` is almost surely a Euclidean length metric
 (`IsEuclideanLengthMetric`, axiom I of Fact 2.2 at `h^ℂ`, with no insertion). Source: the axioms of `IsLQGMetric`
@@ -83,8 +49,8 @@ def LQGMetricLengthUnivFrozen : Prop :=
   ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ),
     IsWholePlaneGFF P hC hcirc → ∀ᵐ ω ∂P, IsEuclideanLengthMetric (𝔇 (hC ω))
 
-/-- FROZEN (PROPOSED input `LQGMetricFieldAxioms`, `Proposed/LQG.lean:201` (docstring l.183-200), PENDING source-check for the universal wrapper;
-universal form). Truth check TRUE: the universe wrapper preserves the proposed statement; its content
+/-- FROZEN (PROPOSED input `LQGMetricFieldAxioms`, `Proposed/LQG.lean:201` (docstring l.183-200);
+universal form). The universe wrapper preserves the proposed statement; its content
 includes the singular-insertion theorem and the free-`ξ` reduction (section 3). The Fact 2.2 axioms I-IV for the field `h^ℂ - α₀ log|·|` hold on every probability space `Ω : Type u`,
 for all `γ`, `ξ`, `α₀`, every whole-plane GFF `hC`, and all `P`.
 Published sources (copied from the docstring of `LQGMetricFieldAxioms`, `Proposed/LQG.lean:183-200`): Bou-Rabee-Gwynne

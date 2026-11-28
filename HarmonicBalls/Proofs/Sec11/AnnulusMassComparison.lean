@@ -8,7 +8,7 @@ import HarmonicBalls.Draft.Section11
 The proof uses the Section 5 existence and uniqueness statements, the unit
 comparison statements from Section 6, integer-radius boundary nullity and
 volume growth. The affine invariance and coordinate-change assumptions are
-staged in `HarmonicBalls.Proposed.LQG` and remain pending source review.
+staged in `HarmonicBalls.Proposed.LQG` as explicit hypotheses.
 -/
 
 namespace HarmonicBalls

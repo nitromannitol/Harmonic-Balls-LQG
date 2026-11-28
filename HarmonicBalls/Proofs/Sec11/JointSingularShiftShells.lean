@@ -4,7 +4,7 @@ import HarmonicBalls.Steps.Sec11.WeylPointRemoval
 /-! # Joint singular observables under shell bounds
 
 The Cameron–Martin argument uses Leonardo Bonanno's LatticeProb formalization.
-The metric-field axioms are staged and await source check. The summable shell
+The metric-field axioms are explicit hypotheses. The summable shell
 bounds are explicit geometric hypotheses, not established here.
 -/
 

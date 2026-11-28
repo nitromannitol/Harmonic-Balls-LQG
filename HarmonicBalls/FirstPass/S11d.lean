@@ -12,7 +12,7 @@ import HarmonicBalls.FirstPass.Frozen.S11d
 * FROZEN inputs: `LQGMetricContinuousShiftFactI`, `WeylScalingCompositionFrozen`,
   `CameronMartinGFFMutualAbsCont`, `PlaneDomainMinusConvexCompactPreconnectedFrozen`,
   `LQGInternalMetricWeylAeMeasurableFrozen`, `LQGMassFunctionalMeasurableFrozen`;
-* the Proposed input `LQGMetricFieldAxioms` (pending operator source-check), taken as a hypothesis.
+* the Proposed input `LQGMetricFieldAxioms`, taken as a hypothesis.
 
 Proof. `shifted_event_exists` gives the shifted event for
 `h̃ = h^ℂ + g - α₀ log|·|`. The Cameron-Martin transfer `cm_transfer_pos` moves it to `h^ℂ` along a set `B` of fields.

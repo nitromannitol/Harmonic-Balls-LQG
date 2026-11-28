@@ -19,7 +19,7 @@ two premises that have proved providers and keeps four explicit:
   (`HarmonicBalls/Proofs/Sec6/LQGWeylScaling.lean`), derived from literal vague convergence.
 * Explicit: `hDG` (`WholePlaneLQGBallMassBounds`, Ding-Gwynne 2020, Lemma 3.8), `hCC` (`LQGMeasureCoordChange`, Fact 2.1 IV),
   `hE` (`LQGMeasureExistence`, Section 2.2 of the paper) and `hN` (`LQGMeasureNonatomic`, Fact 2.1 I). They are staged in
-  `HarmonicBalls/Proposed/LQG.lean` and remain pending source-check; this file does not certify them.
+  `HarmonicBalls/Proposed/LQG.lean` as explicit hypotheses; this file does not certify them.
 
 Both providers are instantiated universally at the carrier universe `u` (`wholePlaneGFFAffineInvariance_univ`,
 `lqgMeasureWeylScaling_univ`) and passed to the existing exports. Input I2 (`LQGVolumeGrowthAllScalesStmt`) is produced

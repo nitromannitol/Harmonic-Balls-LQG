@@ -1,16 +1,6 @@
 import Mathlib
 
-/-!
-# LP stage: general measure-theory core of the local decoder (rows 51 and 15, piece 1)
-
-Worker z4, task `fp-lpstage-row27-then-rows51-15`, item (2), piece 1. LP copy of the section `Vague` of
-`HarmonicBalls.LocalDecoderCommon` (`FirstPass/Phase2/LocalDecoderCommonDerived.lean:381-756`). For a locally compact,
-second countable metric space `X` and a compact exhaustion `K`, it gives the countable test family `TestFamilyX K`
-(Urysohn cut-offs, uniform approximation of compactly supported continuous functions), the limit functional
-`limFunctionalX`, the decoder `decoderX` (values on the test family), and their measurability lemmas.
-The declarations keep the names of the source with the suffix `X`; no hypothesis is added. This module imports only
-Mathlib and reuses no HarmonicBalls declaration (LP import rule R41).
--/
+/-! # A measurable decoder of Radon measures from countably many compactly supported tests -/
 
 open MeasureTheory Set Metric Filter Topology
 open scoped ENNReal

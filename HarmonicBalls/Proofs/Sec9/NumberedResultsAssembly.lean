@@ -7,8 +7,7 @@ import HarmonicBalls.Proofs.Sec10.DyadicCrossingAssembly
 
 The affine invariance previously included among the staged assumptions follows
 from the covariance characterization of the whole-plane GFF. The remaining
-five LQG inputs below are staged in `HarmonicBalls.Proposed.LQG` and await
-source review. The typical-scale and subrange prevalence estimates are explicit.
+five LQG inputs below are staged in `HarmonicBalls.Proposed.LQG`. The typical-scale and subrange prevalence estimates are explicit.
 -/
 
 namespace HarmonicBalls

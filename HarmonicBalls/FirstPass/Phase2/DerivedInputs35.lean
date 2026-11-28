@@ -2,22 +2,9 @@ import HarmonicBalls.FirstPass.Phase2.DerivedInputs34
 import HarmonicBalls.FirstPass.Closure.Sec78910
 import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
 
-/-! # Counted wrappers with the row-5 input traded (fp-phase2-di35-derived-sweep)
+/-! # Consequences of insertion Weyl scaling
 
-Ledger row 5 is `LQGMeasureWeylScaling` (Proposed/LQG.lean:107), a literature input in universal form.
-The derived theorem `HarmonicBalls.Section6.lqgMeasureWeylScaling` (Proofs/Sec6/LQGWeylScaling.lean:124)
-supplies it without any further hypothesis.
-
-Counted declarations of COUNTED-MANIFEST.md whose signature binds row 5 (grepped at this round):
-- result 8.3, `closure_8_3` (FirstPass/Closure/Sec78910.lean:150), binder `hW`;
-- result 11.16, `firstPass_11_16_corrected_derivedInputs34` (FirstPass/Phase2/DerivedInputs34.lean:35), binder `hWeyl`.
-
-No counted declaration binds ledger rows 11, 26, 29, 37 or 42 (LocalLQGInsertionWeylOffOrigin,
-WeylInternalClosedFrozen, WholePlaneGFFExistsFrozen, CameronMartinGFFReweighting,
-LQGMetricLengthUnivFrozen), so no wrapper is written for them in this file.
-
-Each wrapper has the same conclusion as its counted declaration and drops the row-5 binder; the
-binder count is strictly lower. -/
+The local Weyl identity supplies the insertion hypothesis for Lemmas 8.3 and 11.16. -/
 
 universe u
 

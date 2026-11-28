@@ -17,7 +17,7 @@ universe u
 /-- DERIVED INTERFACE. "Canonical simultaneous
 measure/metric decoders are assembled from construction, measurability, locality, and uniqueness. There is no single printed
 theorem with this exact Lean type."
-FROZEN, EXTERNAL (truth check TRUE, Verdict and section 1). For every `γ ∈ (0, 2)`, every `ξ ∈ ℝ` and
+FROZEN, EXTERNAL. For every `γ ∈ (0, 2)`, every `ξ ∈ ℝ` and
 every `α₀ < Q_γ`, there are common canonical decoders `Dμ : CanonSpace → Measure ℂ` and `Dd : CanonSpace → ℂ → ℂ → ℝ`
 for which `LQGCanonicalIdentificationStmt` holds: for every whole-plane GFF model, every LQG measure `μ` and every LQG
 metric `D` of the field `h^ℂ - α₀ log|·|`, almost surely `μ = a • Dμ (alphaCanon α₀ hC)` and
@@ -34,7 +34,7 @@ def LQGCanonicalDecodersExistStmt : Prop :=
     ∃ (Dμ : S11n.CanonSpace → Measure ℂ) (Dd : S11n.CanonSpace → ℂ → ℂ → ℝ),
       S11n.LQGCanonicalIdentificationStmt.{u} γ ξ α₀ Dμ Dd
 
-/-- FROZEN, EXTERNAL (truth check TRUE).
+/-- FROZEN, EXTERNAL.
 The measurable strengthening of `LQGCanonicalDecodersExistStmt`, which
 is kept unchanged. For every `γ ∈ (0, 2)`, every `ξ ∈ ℝ` and every `α₀ < Q_γ` there are
 

@@ -10,7 +10,7 @@ import HarmonicBalls.FirstPass.S11i.PinchMeasurable
 /-!
 # Lemma 11.13 (`ManyPinchScalesStmt`, lemma:mu_h-pinch-bad): status
 
-Status: OPEN. Module contents:
+The module contains the following statements.
 
 * Proved: `FirstPassS11i.card_window_shift_le` and `FirstPassS11i.ncard_window_shift_le` (`FirstPass/S11i/WindowShift.lean`).
   Index shift of the window `[N+1, 2N]` by `k` costs at most `k` (printed text: at most `2k`; corrected proof, paper

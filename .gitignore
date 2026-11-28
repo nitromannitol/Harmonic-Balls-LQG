@@ -1,7 +1,7 @@
 .lake/
 *.olean
 
-# Scratch areas of the development workers (never committed)
+# Local scratch directories
 scratch/
 scratch-*/
 

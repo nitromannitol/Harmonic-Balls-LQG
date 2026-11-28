@@ -4,7 +4,7 @@ import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
 
 /-! # Buffered pinch shift for logarithmically singular fields
 
-The metric-field axioms are staged and await source check. The simultaneous
+The metric-field axioms are explicit hypotheses. The simultaneous
 positive-measure hypothesis on the two margins is explicit, and no change of
 law for the shift is asserted.
 -/

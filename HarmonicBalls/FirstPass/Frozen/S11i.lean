@@ -2,30 +2,17 @@ import HarmonicBalls.Defs.LQG
 import HarmonicBalls.Defs.LQGMetric
 import HarmonicBalls.Proposed.DuplantierMillerSheffield
 
-/-!
-# Frozen inputs of the S11i chain (Lemma 11.13)
+/-! # The marked whole-plane field and its Palm law
 
-Each `def` below is an EXTERNAL fact (general GFF / LQG background, not a statement about the clusters,
-odometers or harmonic balls of this paper), stated in the weakest form the proofs use.
-
-`DMSLemmaA10WholePlaneMarked` imports the formula `dmsShiftedPairing` (the shift `z ↦ -γ log|· - z| + γ log max(|·|,1)`
-and its circle-average constant) from `Proposed/DuplantierMillerSheffield.lean`. That file is a definition only; the
-frozen Prop does not depend on the pending source-check of the unmarked Proposed Prop `DMSLemmaA10WholePlaneUnnormalized`.
--/
+The pairing shift adds a logarithmic singularity at the mark and normalizes the unit-circle average.
+The marked version of Duplantier–Miller–Sheffield Lemma A.10 is used at insertion zero. -/
 
 namespace HarmonicBalls
 
 open MeasureTheory Metric
 open scoped ENNReal
 
-/-- RETIRED (derived), not an input. Formerly a frozen input: measurability of the dyadic circle
-averages in the centre variable. It is now derived from `IsWholePlaneGFF.ae_continuousOn_circle`
-(`HarmonicBalls.SingularWeyl.ae_measurable_dyadic_circleAverage`, S11i/SingularWeyl.lean); no proof uses this `def`. -/
-def CircleAverageVersionMeasurableStmt {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
-    (hcirc : Ω → ℝ → ℂ → ℝ) : Prop :=
-  ∀ᵐ ω ∂P, ∀ k : ℕ, Measurable (fun z : ℂ => hcirc ω (dyadicScale k) z)
-
-/-- FROZEN (marked DMS). Truth check TRUE, assuming the normalization encoded by
+/-- Marked DMS identity with the normalization encoded by
 `dmsShiftedPairing` (whole-plane GFF with unit-circle average zero; no factor `π⁻¹`: both sides have total mass `π`).
 Marked whole-plane form of Duplantier-Miller-Sheffield Lemma A.10 for `D = B₁`, unnormalized, with `ℝ≥0∞`-valued
 marked test functions `Ψ(h, z)`. Under `P(dω) μ_ω(dz)` restricted to `z ∈ B₁`, the marked pair `(h, z)` has the same
@@ -35,7 +22,7 @@ regularized weighting `ε^{γ²/2} e^{γ h_ε(u)} du dh` and conditions on the c
 arXiv:0808.1560, §3.3 (rooted random measures; the rooted measure Θ on pairs `(z, h)`).
 NOT verbatim: the printed lemma states the field marginal only, as `DMSLemmaA10WholePlaneUnnormalized`
 (Proposed/DuplantierMillerSheffield.lean:73), which discards the mark `z`; the marked identity is read off the proof.
-Truth check: TRUE for `0 < γ < 2`, the range of the paper.
+The parameter range is `0 < γ < 2`, the range of the paper.
 At a fixed `0 < γ < 2` it follows from `DMSLemmaA10WholePlaneMarkedSub` by
 `dmsA10Marked_of_sub`; top-level theorems take the Sub form. -/
 def DMSLemmaA10WholePlaneMarked {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) (γ : ℝ)
@@ -46,9 +33,9 @@ def DMSLemmaA10WholePlaneMarked {Ω : Type*} [MeasurableSpace Ω] (P : Measure �
         ∫⁻ ω, ∫⁻ z in ball (0 : ℂ) 1, Ψ (hC ω, z) ∂(μ ω) ∂P
           = ∫⁻ z in ball (0 : ℂ) 1, ∫⁻ ω, Ψ (dmsShiftedPairing γ z (hC ω) (hcirc ω 1 0), z) ∂P ∂volume
 
-/-- FROZEN. Same parameters and body as `DMSLemmaA10WholePlaneMarked`; the subcritical
+/-- Same parameters and body as `DMSLemmaA10WholePlaneMarked`; the subcritical
 range `0 < γ` and `γ < 2` is inserted after the two old antecedents, so call sites keep their argument order.
-Truth check: TRUE. The subcritical range `0 < γ` and `γ < 2` is part of this statement, and the identity holds for
+The subcritical range `0 < γ` and `γ < 2` is part of this statement, and the identity holds for
 each such `γ`.
 The identity is unnormalized; no factor `π⁻¹`; both sides have total mass `π`.
 Marked whole-plane form of Duplantier-Miller-Sheffield Lemma A.10 for `D = B₁`, unnormalized, with `ℝ≥0∞`-valued

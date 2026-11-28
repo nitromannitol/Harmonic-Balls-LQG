@@ -11,7 +11,7 @@ of the singular LQG measure. This discharges the named hypothesis `hBase` of `Fi
 (Bou-Rabee-Gwynne, arXiv:2208.11795v3, Proposition 2.5; the annular potential is `SG_{3,6}`, Section 2).
 
 Inputs: the whole-plane GFF `hGFF`; the exponent-`0` LQG measure `h₀ : IsLQGMeasureOfField P γ 0 hcirc μ₀`; the
-non-atomicity `hNa0 : LQGMeasureNonatomic P γ 0 hC hcirc` (Proposed, pending source-check). Non-atomicity is used only
+non-atomicity `hNa0 : LQGMeasureNonatomic P γ 0 hC hcirc` (Proposed). Non-atomicity is used only
 to discard the diagonal `y = x`, where `annulusGreenPotentialSup` takes the value `+∞` while the Lean junk value of
 `greenFunction` is not controlled by Proposition 2.5.
 
@@ -53,7 +53,7 @@ theorem isSmoothBoundedOpen_ball_S11p (c : ℂ) {r : ℝ} (hr : 0 < r) : IsSmoot
 
 /-- **Base finiteness (HB Proposition 2.5, Green clause).** For the exponent-`0` LQG measure `μ₀` of a whole-plane GFF,
 almost surely `SG_{3,6}(μ₀) = annulusGreenPotentialSup (μ₀ ω) 0 3 6 ≠ ∞`. Inputs: `GreenPotentialHolderStmt` (cited,
-Proposition 2.5), `LQGMeasureNonatomic` (Proposed, pending source-check). -/
+Proposition 2.5), `LQGMeasureNonatomic` (Proposed). -/
 theorem ae_annulusGreenPotentialSup_ne_top_base {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω}
     {γ : ℝ} {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} (hGFF : IsWholePlaneGFF P hC hcirc)
     (hγ0 : 0 < γ) (hγ2 : γ < 2) {μ₀ : Ω → Measure ℂ} (h₀ : IsLQGMeasureOfField P γ 0 hcirc μ₀)

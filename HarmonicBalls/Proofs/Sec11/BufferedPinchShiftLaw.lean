@@ -4,8 +4,7 @@ import HarmonicBalls.Proofs.Sec11.PinchShiftLaw
 /-! # Transfer of a buffered pinch event through a field shift
 
 The simultaneous strict margins and the shift realization are explicit
-hypotheses. The metric and measure Weyl-scaling inputs are staged and await
-source checking.
+hypotheses. The metric and measure Weyl-scaling inputs are staged.
 -/
 
 namespace HarmonicBalls

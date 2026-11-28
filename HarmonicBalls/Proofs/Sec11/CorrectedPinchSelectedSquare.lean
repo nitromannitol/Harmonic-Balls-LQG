@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.CorrectedPinchSquareContinuity
 
 /-! # Dyadic pinch positivity for a selected continuity square
 
-The three LQG inputs remain subject to source review. The smooth-shift
+The three LQG inputs are explicit hypotheses. The smooth-shift
 argument uses Leonardo Bonanno's `LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. -/
 
 namespace HarmonicBalls

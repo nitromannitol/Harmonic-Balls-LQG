@@ -13,8 +13,8 @@ import HarmonicBalls.FirstPass.S11r.MarkedObs
 * `ae_forall_of_cover`: a countable exhaustion of almost-sure statements over the cover, with the atom at `0` removed.
 * `ae_marked_local_transfer_on`: the corrected marked transfer (`Step8CorrectedMarked.lean`) on a measurable `U ⊆ ball 0 1`.
   The good set is enlarged by `{p | p.2 ∉ U}`, so the DMS hypothesis `hleb` holds on all of `ball 0 1`. The identity is
-  `campbellMarkedObs_dmsShiftedPairing` (`S11r/MarkedObs.lean`, landed); the absolute continuity is
-  `insertedMeasure_ac_zeroInsertion_on_unitBall` (z7, `S11i/AnnularWeylAbsCont.lean`, landed).
+  `campbellMarkedObs_dmsShiftedPairing` (`S11r/MarkedObs.lean`); the absolute continuity is
+  `insertedMeasure_ac_zeroInsertion_on_unitBall` (`S11i/AnnularWeylAbsCont.lean`).
 * `ae_unitScale_of_ball`: one local ball (chain output `href`, measurability `hBad`, fitting `hfit`).
 * `unitBallFrequencyStmt_of_cover`: the exhaustion gives `UnitBallFrequencyStmt` from the per-ball statements `hloc`.
 
@@ -108,7 +108,7 @@ def dmsGoodOn (α₀ : ℝ) (D U : Set ℂ)
   {p | p.2 ∉ U} ∪ dmsLocalGood α₀ D Bad
 
 /-- **Corrected marked transfer on `U`.** Same as `ae_marked_local_transfer` (Step8CorrectedMarked.lean), with the DMS
-identity `campbellMarkedObs_dmsShiftedPairing` (landed) and the reference statement needed only on `U ⊆ ball 0 1`. -/
+identity `campbellMarkedObs_dmsShiftedPairing` and the reference statement needed only on `U ⊆ ball 0 1`. -/
 theorem ae_marked_local_transfer_on {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω}
     (γ α₀ : ℝ) (D : Set ℂ) {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
     (μ0 μα : Ω → Measure ℂ)

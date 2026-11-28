@@ -13,7 +13,7 @@ import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
 The marked-root and dilation arguments must establish the named typical-point
 block-density property below. It is a proof obligation, not a literature input.
 The only staged literature hypothesis used in the reduction is the metric-field
-proposition, which remains subject to source review.
+proposition.
 -/
 
 namespace HarmonicBalls

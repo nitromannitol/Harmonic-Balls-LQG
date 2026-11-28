@@ -3,7 +3,7 @@ import HarmonicBalls.Steps.Sec11.SingularWeylBumpTopology
 
 /-! # Symmetry of the singular-field Weyl bump
 
-The metric-field axioms are staged and await source check. Triangle,
+The metric-field axioms are explicit hypotheses. Triangle,
 length and the zero and inverse Weyl identities remain separate steps.
 -/
 

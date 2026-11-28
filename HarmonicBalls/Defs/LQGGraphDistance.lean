@@ -106,7 +106,7 @@ Reading: the value is `Classical.choose` of a witness of `IsWholePlaneLQGDimensi
 arbitrary chosen witness rather than a canonical number. Non-vacuity rests on the input `WholePlaneLQGGraphDimension`
 (Proposed/LQGDimension.lean:19), taken as the binder `_hDim` of the wrappers (for example
 `DerivedInputsSec11A.lean:106`); that binder is unused in the proofs. The almost-sure dyadic form of the characterization
-(`IsWholePlaneLQGDimension`, in this file) is pending source-check. -/
+(`IsWholePlaneLQGDimension`, in this file) is an explicit hypothesis. -/
 noncomputable def lqgGraphDimension (γ : ℝ) : ℝ := by
   classical
   exact if h : ∃ dimension, IsWholePlaneLQGDimension γ dimension then Classical.choose h else 1

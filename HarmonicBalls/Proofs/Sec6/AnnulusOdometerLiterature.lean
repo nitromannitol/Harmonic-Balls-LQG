@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec2.Assembly
 
 /-! # Lemma 6.10 from LQG inputs
 
-The inputs below remain explicit (PENDING TRUTH CHECK).
+The inputs below remain explicit.
 -/
 
 namespace HarmonicBalls.Section6

@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec9.BoundaryScaleField
 
 The simultaneous unit-disc event transfers to any fixed radius by the
 pathwise cluster scaling identity. The field invariance and coordinate
-change assumptions are staged inputs pending source review.
+change assumptions are explicit hypotheses.
 -/
 
 namespace HarmonicBalls

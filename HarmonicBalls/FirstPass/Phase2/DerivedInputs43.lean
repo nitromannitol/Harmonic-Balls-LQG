@@ -129,16 +129,6 @@ theorem firstPass_11_5_derivedInputs43 :
   have d6 := HarmonicBalls.wholePlaneLQGBallMassBounds_holds.{u}
   exact HarmonicBalls.Closure.closure_11_5_derivedInputs36.{u} (hDG := d6) (hCC := d4) (hE := d5) (hL1 := d3) (hCamp := d2) (hCM := d1)
 
-/-- `ManyConeBadScalesStmt` from the hypotheses `hFreq`, `hTr` of `firstPass_11_7_derivedInputs39` alone:
-the hypothesis `h8` of that declaration is not used. -/
-theorem firstPass_11_7_derivedInputs43
-    (hFreq : OriginRootedConeFrequencyFrozen.{u})
-    (hTr : RootedConeFrequencyTransferFrozen.{u}) :
-    ManyConeBadScalesStmt.{u} := by
-  have d1 := HarmonicBalls.wholePlaneLQGBallMassBounds_holds.{u}
-  have d2 := HarmonicBalls.Closure.closure_11_8_derivedInputs40.{u} (hDG := d1)
-  exact HarmonicBalls.firstPass_11_7_derivedInputs39.{u} (h8 := d2) (hFreq := hFreq) (hTr := hTr)
-
 /-- `HarmonicBallNotMetricBallStmt` from the hypotheses `h13`, `hmetricAxioms` of `firstPass_11_11` alone:
 the hypotheses `h6`, `hI2` of that declaration are not used. -/
 theorem firstPass_11_11_derivedInputs43

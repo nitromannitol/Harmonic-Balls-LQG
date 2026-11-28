@@ -11,7 +11,7 @@ import LatticeProb.LQG.LocalMeasureKernel5
 (`FirstPass/S11r/Frozen.lean:144`), with the binders of `localMeasureKernelStmt_derived` (`γ c₁ c₂ r₁ r₂`).
 `HarmonicBalls.localLQGDecoderCommonFrozen_of_lpStage` is the HB statement `LocalLQGDecoderCommonFrozen`
 (`FirstPass/Frozen/S11c.lean:388`), binder-free. Both are obtained from the unconditional LP statements
-`localMeasureKernelStmt_lp` and `localLQGDecoderCommonFrozen_lp` (`LatticeProb/LQG/LocalMeasureKernel5.lean`) through the bridge
+`localMeasureKernelStmt_lp` and `localLQGDecoderCommon` (`LatticeProb/LQG/LocalMeasureKernel5.lean`) through the bridge
 equivalences `isWholePlaneGFF_iff` (M1), `isLQGMeasureOfField_iff` and `isLQGMeasure_iff` (M4). The HB and LP definitions of
 the observables (`localMeanZeroObs`, `campbellReferenceObs`, `rootedCircleAverage`, `rootedMeanZeroObs`, `addCircleAverage`)
 have the same bodies, so they agree by unfolding.
@@ -43,7 +43,7 @@ theorem localMeasureKernelStmt_of_lpStage (γ : ℝ) (c₁ c₂ : ℂ) (r₁ r�
 theorem localLQGDecoderCommonFrozen_of_lpStage : LocalLQGDecoderCommonFrozen.{u} := by
   intro γ hγ0 hγ2 c₂ r₂ hr₂ h0
   obtain ⟨K, hK, h1, h2⟩ :=
-    LatticeProb.LocalMeasureKernel.LocalDecoderCommon.localLQGDecoderCommonFrozen_lp γ hγ0 hγ2 c₂ r₂ hr₂ h0
+    LatticeProb.LocalMeasureKernel.LocalDecoderCommon.localLQGDecoderCommon γ hγ0 hγ2 c₂ r₂ hr₂ h0
   refine ⟨K, hK, ?_, ?_⟩
   · intro α₀ hα₀ Ω _ P _ hC hcirc μ hW hμ
     exact h1 α₀ hα₀ Ω P hC hcirc μ ((isWholePlaneGFF_iff P hC hcirc).1 hW)

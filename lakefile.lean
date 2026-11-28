@@ -21,8 +21,7 @@ require «lattice-probability» from git
 lean_lib «HarmonicBalls» where
   globs := #[.andSubmodules `HarmonicBalls]
 
-/-- The comparator pair `HarmonicBallsAudit/Introduction/` (Theorems 1.1, 1.2 and Proposition 1.3).
-Not a default target: it builds only on demand (`lake build HarmonicBallsAudit`); the challenge
-elaborates with its intentional `sorry`s. -/
+/-- Comparator challenges and solutions for the introduction and the scoped forms of Facts 2.1 and 2.2.
+Build on demand with `lake build HarmonicBallsAudit`. -/
 lean_lib HarmonicBallsAudit where
   globs := #[.submodules `HarmonicBallsAudit]

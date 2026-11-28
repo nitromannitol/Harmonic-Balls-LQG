@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
 
 /-! # Radial product-gap event and singular-field shift
 
-The metric-field axioms are staged and pending source review. The existence
+The metric-field axioms are explicit hypotheses. The existence
 of the compatible field shift and the positive joint product-gap event remain
 explicit hypotheses. Measure Weyl scaling follows from the LQG limit. -/
 

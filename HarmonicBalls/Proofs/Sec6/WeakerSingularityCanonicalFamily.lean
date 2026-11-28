@@ -4,8 +4,7 @@ import HarmonicBalls.Proofs.Sec6.SingularMassContinuity
 /-! # Existence at weaker logarithmic singularities
 
 The imported Section 6 annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. Existence at the stronger singularity is a staged literature input
-pending operator source review.
+`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. Existence at the stronger singularity is an explicit hypothesis.
 -/
 
 namespace HarmonicBalls.Section6

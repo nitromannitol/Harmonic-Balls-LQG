@@ -6,8 +6,7 @@ import HarmonicBalls.Proofs.Sec11.PinchMetricBall
 
 The frequency hypothesis below remains to be established from positive
 probability, scaling, locality and the typical-point change of measure. The
-metric-field axioms are staged in `HarmonicBalls.Proposed.LQG` and remain
-pending source review.
+metric-field axioms are staged in `HarmonicBalls.Proposed.LQG` as explicit hypotheses.
 -/
 
 namespace HarmonicBalls

@@ -13,7 +13,7 @@ Corrected paper, Step 8 of `lemma:mu_h-pinch-bad` (lines 3848-3930), dilation pa
 `α₀ = 0` only):
 * zoom at `2^k`: the normalized model `(normField 2^k, normCirc 2^k, normMeasureAlpha, Dk)` is an insertion-`α₀` model.
   The measure part is `isLQGMeasureOfField_normMeasure_alpha` (proved here, from `LQGMeasureCoordChange` at `α₀`, a
-  Proposed input, Fact 2.1 IV, pending source-check). The metric part is `ZoomMetricNormAlpha0Stmt`.
+  Proposed input, Fact 2.1 IV). The metric part is `ZoomMetricNormAlpha0Stmt`.
 * transfer to the physical frequency: `hphys_of_zoom_const_family` (existing, proved).
 
 The identification `F = E` is definitional at the level of the frequency (`step8Frequency_eq_localModConst`). The
@@ -47,7 +47,7 @@ def ZoomMetricNormAlpha0Stmt.{v} : Prop :=
     (hcirc : Ω → ℝ → ℂ → ℝ) (D : Ω → ℂ → ℂ → ℝ),
     IsWholePlaneGFF P hC hcirc → IsLQGMetricOfField P γ ξ α₀ hC D → ZoomMetricNormAlphaFor P γ ξ α₀ hC hcirc D
 
-/-- **Input (Proposed, pending source-check): coordinate change of the LQG measure at `α₀`** (Fact 2.1 IV,
+/-- **Input (Proposed): coordinate change of the LQG measure at `α₀`** (Fact 2.1 IV,
 `LQGMeasureCoordChange`, `Proposed/LQG.lean:116`), for every whole-plane model. -/
 def CoordChangeAlpha0Stmt.{v} : Prop :=
   ∀ (γ α₀ : ℝ) (Ω : Type v) [MeasurableSpace Ω] (P : Measure Ω) (hC : Ω → (ℂ → ℝ) → ℝ)

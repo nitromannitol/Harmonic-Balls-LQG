@@ -29,6 +29,12 @@ theorem dmsLemmaA10WholePlaneMarkedSub_forall :
       (hcirc : Ω → ℝ → ℂ → ℝ) (μ : Ω → Measure ℂ), DMSLemmaA10WholePlaneMarkedSub P γ hC hcirc μ :=
   fun _ _ P γ hC hcirc μ => dmsLemmaA10WholePlaneMarkedSub_holds P γ hC hcirc μ
 
+/-- The marked whole-plane identity of DMS, Lemma A.10, at each subcritical parameter. -/
+theorem dmsLemmaA10WholePlaneMarked_holds {Ω : Type u} [MeasurableSpace Ω] (P : Measure Ω)
+    {γ : ℝ} (hγ : 0 < γ) (hγ2 : γ < 2) (hC : Ω → (ℂ → ℝ) → ℝ)
+    (hcirc : Ω → ℝ → ℂ → ℝ) (μ : Ω → Measure ℂ) : DMSLemmaA10WholePlaneMarked P γ hC hcirc μ :=
+  dmsA10Marked_of_sub P γ hC hcirc μ (dmsLemmaA10WholePlaneMarkedSub_holds P γ hC hcirc μ) hγ hγ2
+
 /-- **The finite-family marked tilt identity.** `DMSFiniteTiltPosStmt` holds: it follows from the marked Campbell
 identity by `DMSFiniteTiltPosDerived.dMSFiniteTiltPos_of_sub`. -/
 theorem dmsFiniteTiltPos_holds : DMSFiniteTiltPosStmt.{u} :=

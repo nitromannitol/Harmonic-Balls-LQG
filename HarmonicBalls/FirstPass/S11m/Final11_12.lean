@@ -31,7 +31,7 @@ The remaining named hypotheses, with their class:
   (`Frozen/S11aj.lean:31`); `hComp` `WeylScalingCompositionFrozen` (`Frozen/S11d.lean:89`); `hMf`
   `LQGMassInnerMeasurableFrozen` (`Frozen/S11k.lean:58`); `hDiam` `LQGInternalDiamInnerMeasurableFrozen`
   (`Frozen/S11k.lean:74`); `hMk` `DomainMarkovConditionalPositiveFrozen` (`Frozen/S11k.lean:43`).
-* PROPOSED, universal forms, PENDING source-check: `hμW` `LQGMeasureWeylScaling` (`Proposed/LQG.lean:95`);
+* PROPOSED, universal forms: `hμW` `LQGMeasureWeylScaling` (`Proposed/LQG.lean:95`);
   `hNonat` `LQGMeasureNonatomicAll` (`S11n/MeasureDecoder.lean:34`, of `Proposed/LQG.lean:77`); `hEx`
   `LQGMeasureExistence` at `α₀ = 0` (`Proposed/LQG.lean:68`); `hAff` `WholePlaneGFFAffineInvariance`
   (`Proposed/LQG.lean:53`).

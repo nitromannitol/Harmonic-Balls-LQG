@@ -5,7 +5,7 @@ import Lean.Util.CollectAxioms
 /-! # Audit: the full thirteen-result Section 6 conjunction from three staged inputs
 
 Credit: Leonardo Bonanno (annulus iteration, `annulusIterationStmt_proved`, through the
-`LatticeProb.Bonanno` modules). Source-review status of the staged Proposed inputs remains pending.
+`LatticeProb.Bonanno` modules).
 The guard below checks printed constants, the frozen conclusion order, the premise domains against the
 staged I2 export and the volume-growth producer, consumption of each premise, and the closure reach with
 the closure producers of every reached Prop head and of every frozen statement.

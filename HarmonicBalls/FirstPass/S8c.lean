@@ -8,10 +8,10 @@ import HarmonicBalls.Proposed.LQG
 
 `firstPass_8_2` proves the Draft statement `TypicalPointManyGoodScalesStmt` from:
 * the FROZEN local joint field-measure identification `LocalRootedFieldMeasureDomination` (L1, DMS A.10 local form);
-* the FROZEN Weyl relation off the origin `LocalLQGInsertionWeylOffOrigin` (standard; locator pending);
+* the Weyl relation off the origin `LocalLQGInsertionWeylOffOrigin`;
 * the Draft full-support statement `LQGMeasureFullSupportStmt` (Draft/Section2);
 * the Proposed existence and non-atomicity of LQG measures (`LQGMeasureExistence`, `LQGMeasureNonatomic`,
-  Proposed/LQG.lean; explicit literature inputs pending source-check);
+  Proposed/LQG.lean; explicit literature inputs);
 * the NEW, OPEN phase tail `LocalPhaseTailStep` (G-8-2 section 3, eq. (7)-(8)); it is an input and is NOT proved here.
 
 L2 (the unit good-annulus measurability) is discharged by `GoodEventPointPolarity.lean`; the Weyl comparison off the

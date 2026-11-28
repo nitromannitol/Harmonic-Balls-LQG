@@ -11,8 +11,7 @@ universe u
 
 /-- Compact containment and the corresponding regularized family member have
 field-local representatives on any open set, simultaneously over all centres
-in the set and positive times. The field locality input is proposed and awaits
-source review. -/
+in the set and positive times. The field locality input is proposed. -/
 theorem exists_local_lqg_open_stoppedFamily_representative
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

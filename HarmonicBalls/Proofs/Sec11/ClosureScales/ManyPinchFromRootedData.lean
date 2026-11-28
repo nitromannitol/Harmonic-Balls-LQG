@@ -19,7 +19,7 @@ The consumer `manyPinchScalesStmt_of_rootedDataStep` proves the frozen statement
 * the fixed geometry `exists_isPinchPointConfiguration` (`Closure/FixedGeometry.lean`);
 * the measurable modification of the metric `exists_measurable_metric_modification_of_metricFieldAxioms`;
 * the staged metric-field axioms `LQGMetricFieldAxioms` (`Proposed/LQG.lean`), passed as the explicit hypothesis
-  `hmetricAxioms` exactly as in `harmonicBallNotMetricBallStmt_of_stagedInputs` (pending source check).
+  `hmetricAxioms` exactly as in `harmonicBallNotMetricBallStmt_of_stagedInputs`.
 
 Nothing here is a literature input staged by this file. `PinchRootedDataStep` is an open proof obligation; the frozen
 statement is not closed until it is discharged. The pointwise ergodic theorem is LatticeProb's (Leonardo Bonanno).

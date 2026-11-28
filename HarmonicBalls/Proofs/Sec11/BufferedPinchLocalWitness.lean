@@ -14,7 +14,7 @@ open scoped ENNReal
 /-- A joint buffered event and its metric-measure decoder supply the
 positive internal-pinch event required for the local witness. The joint event,
 shift-law domination, full support and positive diameter moments remain
-explicit obligations; the metric-field axiom is staged for source review. -/
+explicit obligations; the metric-field axiom is explicit. -/
 theorem IsPinchPointProofConfiguration.local_witness_of_buffered_event
     {U V W T Q' Q : Set ℂ} {δ ξ q b : ℝ}
     (h : IsPinchPointProofConfiguration U V W T Q' Q δ)

@@ -13,7 +13,7 @@ universe u
 
 /-- The first-contact family is field-local and finite using compact cluster
 continuity, without assuming the regularized harmonic-ball theorem or any
-field scaling law. The proposed field-locality input awaits source review. -/
+field scaling law. The proposed field-locality input is an explicit hypothesis. -/
 theorem exists_fieldLocal_firstContact_of_compact_continuity
     {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {γ α₀ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {μ : Ω → Measure ℂ}

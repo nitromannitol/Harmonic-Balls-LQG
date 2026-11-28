@@ -16,8 +16,7 @@ fed by the LP scaled step `WholePlaneScaledBallMassStepLP` (derived from the inp
 `rescaledBallMassUniformStep_lp`, `wholePlaneScaledBallMassStep_of_uniform_lp`, `circleAverageDyadicTailStep_lp`),
 the non-atomicity `lqgMeasureNonatomic_lp` and the existence `LQGMeasureExistenceLP` at `α₀ = 0`. The three LP
 literature inputs `WholePlaneLQGBallMassBoundsLP`, `LQGMeasureCoordChangeLP` and `LQGMeasureExistenceLP` are
-hypotheses of the bridge: they are not proved here and remain pending the operator's source check of their
-Proposed counterparts.
+hypotheses of the bridge.
 -/
 
 namespace HarmonicBalls

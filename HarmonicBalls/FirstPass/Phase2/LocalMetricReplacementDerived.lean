@@ -12,7 +12,7 @@ This file derives the unrooted clause (18) for each fixed LQG metric `𝔇` from
 (`FirstPass/S11r/UnrootedFixed.lean`), which is proved in Lean from its binders. The binders of this theorem are:
 
 * `hFA`: `LQGMetricFieldAxioms`, the Proposed literature input (`HarmonicBalls/Proposed/LQG.lean:225`, Gwynne-Miller 2021,
-  Section 1.2, with the logarithmic-singularity sources; pending operator source-check);
+  Section 1.2, with the logarithmic-singularity sources);
 * `hB1`: `LocalLQGMetricNormalizedMeasurableFixedMetricFrozen`, the fixed-metric normalized decoder. It is NOT a printed statement: it is an unprinted frozen input;
 * `hCM`: `CameronMartinGFFMutualAbsCont` (`FirstPass/Frozen/S11d.lean:74`), mutual absolute continuity of shifted GFF laws
   (Cameron-Martin / Feldman-Hajek; cited in prose only). NOT a printed numbered statement;

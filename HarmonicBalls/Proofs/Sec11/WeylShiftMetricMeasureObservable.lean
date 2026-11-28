@@ -5,7 +5,7 @@ import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
 /-! # The metric-measure observable after a Weyl shift
 
 The shifted metric modification is an explicit hypothesis. The metric-field
-axioms used below are staged and await source review.
+axioms used below are explicit hypotheses.
 -/
 
 namespace HarmonicBalls

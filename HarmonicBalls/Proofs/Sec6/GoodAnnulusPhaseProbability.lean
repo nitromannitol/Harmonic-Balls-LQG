@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.GoodAnnulusProbabilityZeroExistence
 
 The imported fine-support and annulus iteration arguments use Leonardo Bonanno's
 proof in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. Zero-strength
-LQG existence is an input (PENDING TRUTH CHECK).
+LQG existence is an input.
 -/
 
 namespace HarmonicBalls.Section6

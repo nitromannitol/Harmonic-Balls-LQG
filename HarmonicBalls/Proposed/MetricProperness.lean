@@ -3,7 +3,7 @@ import HarmonicBalls.Defs.LQGMetric
 /-!
 # Bounded compactness of the whole-plane LQG metric
 
-This is a staged literature input, pending operator source-check. It is stated
+This is a staged literature input. It is stated
 only for the normalized whole-plane GFF. In particular, it does not assert
 properness for a field with a logarithmic singularity.
 -/

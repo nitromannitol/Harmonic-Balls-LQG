@@ -8,7 +8,7 @@ import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
 The affine GFF invariance, Weyl scaling, and nonatomicity replacements used
 through the imported assemblies include the Bonanno Cameron–Martin port,
 consumed through Lattice-Probability. The LQG inputs below are staged and
-await source review. Existence and Proposition 10.6 remain hypotheses.
+are explicit hypotheses. Existence and Proposition 10.6 remain hypotheses.
 -/
 
 namespace HarmonicBalls

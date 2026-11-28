@@ -45,7 +45,6 @@ import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
 #print axioms HarmonicBalls.firstPass_11_2_derivedInputs43
 #print axioms HarmonicBalls.firstPass_11_5_derivedInputs43
 #print axioms HarmonicBalls.Closure.closure_11_6_derivedInputs43
-#print axioms HarmonicBalls.firstPass_11_7_derivedInputs43
 #print axioms HarmonicBalls.Closure.closure_11_8_derivedInputs43
 #print axioms HarmonicBalls.firstPass_11_11_derivedInputs43
 #print axioms HarmonicBalls.liouvilleVolumeGrowthStmt_of_ballMass_derivedInputs43

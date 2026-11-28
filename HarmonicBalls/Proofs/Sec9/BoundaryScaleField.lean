@@ -7,7 +7,7 @@ import HarmonicBalls.Proofs.Sec5.ScalingMeasure
 Proposition 8.1 applies directly to the normalized rescaled field. This avoids
 requiring measurability of the event quantified over all centres and masses.
 The affine invariance and coordinate change assumptions below are staged in
-`HarmonicBalls.Proposed.LQG` and remain pending source review.
+`HarmonicBalls.Proposed.LQG` as explicit hypotheses.
 -/
 
 namespace HarmonicBalls

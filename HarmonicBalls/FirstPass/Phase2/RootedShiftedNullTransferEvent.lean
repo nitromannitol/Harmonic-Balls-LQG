@@ -22,7 +22,7 @@ Items (a), (b) and (c) of the probability-one event `E_z` for a whole-plane GFF 
   vanishes; the dyadic-scale comparison `isLQGLimit_congr_of_pos` transfers the LQG limit to `y`; and the convergence
   membership is read off from the LQG limit, as in the proof of `lqgMeasureOfProfileMeasurable_derived`.
 
-The joint identity `DMSLemmaA10WholePlaneMarkedJointPosStmt` (candidate, pending truth check) is not used: this route needs only the subcritical marked input `DMSLemmaA10WholePlaneMarkedSub`
+The joint identity `DMSLemmaA10WholePlaneMarkedJointPosStmt` is not used: this route needs only the subcritical marked input `DMSLemmaA10WholePlaneMarkedSub`
 (`FirstPass/Frozen/S11i.lean:59`, range `0 < γ < 2`), through the producer `shifted_rootedLQGMeasure_ae_exists_sub`
 (`B2ShiftedProfileDecoder2.lean`). The marked form `DMSLemmaA10WholePlaneMarked` (for `0 < γ < 2` a consequence of the Sub form) is not used.
 

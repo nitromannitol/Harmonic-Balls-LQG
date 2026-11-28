@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Measure.NullMeasurable
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
-import Mathlib.Data.ENNReal.Inv
+import Mathlib.Basic.ENNReal.Inv
 
 /-!
 # Section 11 thresholds for the third pinch event
