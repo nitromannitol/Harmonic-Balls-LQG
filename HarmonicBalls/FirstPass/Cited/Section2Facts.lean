@@ -43,8 +43,8 @@ end Section2Cited
 
 /-- Fact 2.1 for the subcritical whole-plane field with a logarithmic insertion. The measure
 exists as a locally finite vague limit along all radii, has no atoms and is local.
-Weyl scaling by continuous functions and simultaneous covariance under complex affine changes
-of coordinates use the dyadic approximations for the transformed measure. -/
+Weyl scaling by every continuous function holds along all radii on a common event.
+Covariance under all invertible complex affine maps holds for the dyadic approximations. -/
 def LQGMeasureFact : Prop :=
   ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω) (γ α : ℝ)
     (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ),
@@ -53,7 +53,10 @@ def LQGMeasureFact : Prop :=
     LQGMeasureCoordChange P γ α hC hcirc ∧
     (IsWholePlaneGFF P hC hcirc → 0 < γ → γ < 2 → α < lqgQ γ →
       ∀ μ : Ω → Measure ℂ, IsLQGMeasureOfField P γ α hcirc μ →
-        ∀ᵐ ω ∂P, TendstoLQGApproxOn γ (fieldCircleAverage α (hcirc ω)) univ (μ ω))
+        ∀ᵐ ω ∂P, TendstoLQGApproxOn γ (fieldCircleAverage α (hcirc ω)) univ (μ ω) ∧
+          ∀ f : ℂ → ℝ, Continuous f →
+            TendstoLQGApproxOn γ (addCircleAverage (fieldCircleAverage α (hcirc ω)) f) univ
+              ((μ ω).withDensity fun z => ENNReal.ofReal (Real.exp (γ * f z))))
 
 /-- Fact 2.2 for the subcritical metric. It exists, is unique up to a deterministic positive
 constant and satisfies I–IV for every admissible exponent and insertion. Every such exponent

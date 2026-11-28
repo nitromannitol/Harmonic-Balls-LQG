@@ -7,8 +7,9 @@ $α_0<Q=2/γ+γ/2$. The library proves the existence of these objects and the au
 results used by the three proofs.
 
 Fact 2.1 includes existence of the nonatomic, locally finite measure, vague convergence through all
-positive radii, and locality. The transformed measures in the Weyl-scaling and coordinate-change
-clauses use dyadic approximations. The latter clause holds simultaneously for all invertible complex
+positive radii, and locality. On a single event of probability one, adding any continuous
+function $f$ to the field multiplies the limiting measure by $e^{γ f}$, again along all radii.
+The coordinate-change clause holds along dyadic radii simultaneously for all invertible complex
 affine maps. General conformal maps are outside its scope.
 
 Fact 2.2 includes existence, uniqueness up to deterministic positive scaling, and properties I–IV
