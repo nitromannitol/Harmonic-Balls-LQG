@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.RootedCircleSamplingComparison
 /-! # Rooted frequency from an unnormalized joint comparison
 
 The phase-frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The unnormalized comparison is an
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The unnormalized comparison is an
 explicit hypothesis.
 -/
 

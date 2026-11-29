@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec6.SizeRatioTranslationLaw
 /-! # Translation covariance of LQG limits
 
 The imported Section 6 assembly uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 Translations preserve the dyadic approximation scales, so their covariance
 follows directly from the definition of the LQG limit.
 -/

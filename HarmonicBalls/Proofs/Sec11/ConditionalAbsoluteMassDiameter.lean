@@ -5,7 +5,7 @@ import HarmonicBalls.Steps.Sec11.InternalDiameterDecoder
 /-! # Conditional positivity of absolute mass and diameter
 
 The Cameron–Martin input is Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization.
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization.
 -/
 
 noncomputable section

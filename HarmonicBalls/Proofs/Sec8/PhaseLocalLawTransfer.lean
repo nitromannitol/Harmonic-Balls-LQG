@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.PhaseTorusLawTransfer
 /-! # Transfer of phase frequency from local normalized laws
 
 The imported ergodic theorem is due to Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. Local law domination is an
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. Local law domination is an
 explicit hypothesis, not a field-law input.
 -/
 

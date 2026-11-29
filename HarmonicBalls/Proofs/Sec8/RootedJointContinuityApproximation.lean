@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
 /-! # Shared continuity systems for rooted mass approximations
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The rooted joint comparison is an
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The rooted joint comparison is an
 explicit hypothesis.
 -/
 

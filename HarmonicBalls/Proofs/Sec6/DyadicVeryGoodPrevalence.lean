@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec6.GoodPrevalenceAffine
 /-! # Very-good annulus prevalence without coordinate change
 
 The annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. Translation covariance and
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. Translation covariance and
 inverse dyadic scaling control the phase of the absolute lattice.
 -/
 

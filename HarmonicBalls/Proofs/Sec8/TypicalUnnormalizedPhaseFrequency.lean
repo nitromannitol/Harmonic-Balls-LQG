@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.RootedSamplingEquivalence
 /-! # Typical-point frequency from unnormalized rooted observations
 
 The imported phase-frequency development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. -/
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric
 open scoped ENNReal Topology

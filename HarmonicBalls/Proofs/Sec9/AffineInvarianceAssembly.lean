@@ -7,7 +7,7 @@ The affine-invariance input follows from the covariance characterization of
 the whole-plane field. The Section 6 and Section 8 inputs remain explicit.
 
 Credit: this module imports infrastructure of Leonardo Bonanno through the
-Lattice-Probability lean-v4.35 dependency (LatticeProb.Bonanno).
+Lattice-Probability lean-v4.35 dependency (LatticeProb.LQG).
 -/
 
 namespace HarmonicBalls

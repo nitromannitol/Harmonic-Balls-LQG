@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.VeryGoodSizeBorel
 /-! # Borel representatives for fixed phase
 
 The imported locality development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization of the ergodic theorem.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization of the ergodic theorem.
 -/
 
 namespace HarmonicBalls.Section6

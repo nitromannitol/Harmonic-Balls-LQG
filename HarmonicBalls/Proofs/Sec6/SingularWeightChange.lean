@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec6.CanonicalSingularMeasures
 /-! # Change of logarithmic singularity
 
 The imported Section 6 assembly uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The cofinal existence
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The cofinal existence
 hypotheses below are staged literature inputs.
 -/
 

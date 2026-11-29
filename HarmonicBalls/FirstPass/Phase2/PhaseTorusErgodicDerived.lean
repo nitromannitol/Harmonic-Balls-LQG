@@ -22,7 +22,7 @@ is `S`-invariant because multiplication by `n` preserves the Haar measure. By th
 section is null or almost every section is conull, and Tonelli's theorem concludes. The torus statement follows by
 applying the circle statement twice and conjugating by the associativity of the product.
 
-The two general lemmas are also in Lattice-Probability (`LatticeProb.Prob.PhaseTorusErgodic`, with the library form
+The two general lemmas are also in Lattice-Probability (`LatticeProb.Prob.TotalVariationAndPhaseConvergence.PhaseTorusErgodic`, with the library form
 `LatticeProb.Prob.phaseTorusDoublingProductErgodic`); this file states them again on the definitions of this
 repository, so that it does not depend on the library revision.
 -/

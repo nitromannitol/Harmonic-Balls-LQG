@@ -13,7 +13,7 @@ invariant under adding a constant, is contained in the pinch event `Ĝ₁(0; M)`
 * `pinchEventPositiveProbabilityStmt_of_localCertificate` shows that the certificate implies the frozen target
   `PinchEventPositiveProbabilityStmt` (Lemma 11.12, `HarmonicBalls/Draft/Section11.lean:246`), at `α₀ = 0`.
 
-The upstream Section 11 modules use code by Leonardo Bonanno (`LatticeProb.Bonanno`), including the potential-theoretic
+The upstream Section 11 modules use code by Leonardo Bonanno (`LatticeProb.LQG`), including the potential-theoretic
 infrastructure behind the metric-field consumers.
 -/
 

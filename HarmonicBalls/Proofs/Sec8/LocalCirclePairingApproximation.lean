@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
 /-! # Local test approximations of centered circles
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric

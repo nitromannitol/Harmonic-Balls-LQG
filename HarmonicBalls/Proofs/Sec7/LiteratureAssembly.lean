@@ -10,7 +10,7 @@ import HarmonicBalls.Proofs.Sec8.ClusterBoundary
 /-! # Section 7 from Green-potential regularity and LQG inputs
 
 The Section 6 annulus iteration uses Leonardo Bonanno's proof of the
-Gwynne–Miller lemma in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+Gwynne–Miller lemma in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 The displayed LQG inputs are explicit hypotheses.
 -/
 

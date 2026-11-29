@@ -22,7 +22,7 @@ conditional raw positivity, not a closure of Lemma 11.12. The fixed configuratio
 exported as an existential witness, as in `exists_pinchEvent_typeZero_fixed_of_raw`.
 
 Credit: the import closure of this module contains code by Leonardo Bonanno. It reaches the external LatticeProb module
-`LatticeProb.Prob.Birkhoff` (his LatticeProb formalization of the ergodic theorem, as credited in
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` (his LatticeProb formalization of the ergodic theorem, as credited in
 `Steps/Sec11/CountableCoordinateObservables.lean`), and `Proofs/Sec11/WholePlaneMetricLocality.lean`, which states that its
 Section 8 inputs use his LatticeProb code, through `Closure/MetricBridgeZero.lean`. This module uses no LatticeProb
 declaration directly and adds none.

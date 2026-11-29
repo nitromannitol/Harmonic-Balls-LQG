@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.VeryGoodStationarityAE
 /-! # Measurable stationary versions of good-scale indicators
 
 The pointwise ergodic theorem used through `AEIndicatorFrequency` is from
-Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory ProbabilityTheory Filter

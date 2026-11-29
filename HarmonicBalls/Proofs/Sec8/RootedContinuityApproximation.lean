@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
 /-! # Reference approximations on rooted continuity sets
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The rooted convergence of the
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The rooted convergence of the
 approximations remains a separate condition. -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric

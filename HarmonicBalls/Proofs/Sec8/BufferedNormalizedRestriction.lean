@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec8.PhaseLocalizedFrequency
 /-! # Buffered local normalized LQG restrictions
 
 The imported Section 8 path argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization of the ergodic theorem.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization of the ergodic theorem.
 -/
 
 open MeasureTheory Metric Set Filter

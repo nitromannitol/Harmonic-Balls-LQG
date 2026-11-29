@@ -25,7 +25,7 @@ representative chosen by choice, and no statement about poles on the boundary of
 
 The local volume estimate and the potential-theoretic infrastructure behind the scalar theorem use
 work of Leonardo Bonanno, reached through the pinned Lattice-Probability lean-v4.35 port (module
-`LatticeProb.Prob.Birkhoff` in the import closure of `GreenPoleL1Continuity`).
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` in the import closure of `GreenPoleL1Continuity`).
 -/
 
 namespace HarmonicBalls

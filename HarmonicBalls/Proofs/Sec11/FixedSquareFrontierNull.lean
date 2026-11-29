@@ -26,7 +26,7 @@ The square frontier `frontier (closedSquare a L)` is compact and Lebesgue-null (
 zero-charge LQG-null almost surely.
 
 Credit: the import closure of this module contains code by Leonardo Bonanno. It reaches the external LatticeProb
-module `LatticeProb.Prob.Birkhoff` (his LatticeProb formalization of the ergodic theorem) through
+module `LatticeProb.Prob.ErgodicTheorems.Birkhoff` (his LatticeProb formalization of the ergodic theorem) through
 `HarmonicBalls/Proofs/Sec8/BirkhoffPort.lean`; this module does not cite that code directly.
 -/
 

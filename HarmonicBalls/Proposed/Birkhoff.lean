@@ -4,7 +4,7 @@ import LatticeProb.Prob.ErgodicTheorems.Birkhoff
 # Pointwise ergodic theorem (Birkhoff)
 
 This proposition records the exact statement of `LatticeProb.ae_tendsto_bAvg`
-from `LatticeProb/Prob/Birkhoff.lean` (Leonardo Bonanno's LatticeProb formalization).
+from `LatticeProb/Prob/ErgodicTheorems/Birkhoff.lean` (Leonardo Bonanno's LatticeProb formalization).
 The named proposition is proved below from the pinned LatticeProb module;
 it is not a literature assumption.
 -/

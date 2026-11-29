@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec6.TranslatedCircleNull
 /-! # Relative collars for a singular reference field
 
 The imported Section 6 development uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The scaling law uses the
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The scaling law uses the
 staged affine and coordinate-change hypotheses. -/
 
 namespace HarmonicBalls.Section6

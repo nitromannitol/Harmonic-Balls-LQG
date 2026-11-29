@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec6.CountableNearbyAnnulusIteration
 /-! # Radius-dependent selectors of nearby annuli
 
 The annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

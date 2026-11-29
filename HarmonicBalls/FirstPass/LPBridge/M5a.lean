@@ -7,7 +7,7 @@ import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylInternalClosed
 /-!
 # Bridge to the staged length-metric definitions (module M5, deterministic half)
 
-Each definition of `LatticeProb.LQG` in `LatticeProb/LQG/LengthMetric.lean` is the same object as the corresponding
+Each definition of `LatticeProb.LQG` in `LatticeProb/LQG/WeylScalingAndLengthMetrics/LengthMetric.lean` is the same object as the corresponding
 `HarmonicBalls` definition. The copies have the same bodies, so the bridges are `rfl`:
 `curveLength`, `pathLength`, `internalMetric`, `internalDiam`, `IsLengthParametrized`, `weylScaling`, `weylShiftPair`.
 
@@ -48,8 +48,8 @@ theorem isEuclideanLengthMetric_iff (D : ℂ → ℂ → ℝ) :
   mpr h := ⟨h.self_eq_zero, h.eq_of_eq_zero, h.symm, h.triangle, h.isOpen_iff, h.ofReal_eq_internalMetric⟩
 
 /-- The closed-set Weyl comparison: the frozen statement `HarmonicBalls.WeylInternalClosedFrozen`
-(`FirstPass/Frozen/S11c.lean`) and the staged statement `LatticeProb.LQG.WeylInternalClosed`
-(`LatticeProb/LQG/WeylInternalClosed.lean`) are equivalent. The two statements differ only in the length-metric structure in their
+(`FirstPass/Frozen/S11c.lean`) and the staged statement `LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylInternalClosed`
+(`LatticeProb/LQG/WeylScalingAndLengthMetrics/WeylInternalClosed.lean`) are equivalent. The two statements differ only in the length-metric structure in their
 hypotheses, so the bridge transports that hypothesis by `isEuclideanLengthMetric_iff`. -/
 theorem weylInternalClosed_iff :
     HarmonicBalls.WeylInternalClosedFrozen ↔ LatticeProb.LQG.WeylInternalClosed := by

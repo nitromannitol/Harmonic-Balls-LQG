@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.SingularSmoothShiftPairing
 /-! # Conditional positivity from shifted field observables
 
 The Cameron–Martin input is Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 namespace HarmonicBalls
 open MeasureTheory Set Filter

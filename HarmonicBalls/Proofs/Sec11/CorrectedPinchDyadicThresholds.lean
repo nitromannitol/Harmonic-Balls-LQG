@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstSecondNull
 /-! # Dyadic conditional thresholds in the corrected pinch geometry
 
 The dyadic core argument uses Leonardo Bonanno's smooth-shift formalization
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin`. -/
 
 namespace HarmonicBalls
 open MeasureTheory Set Filter Metric

@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
 /-! # Section 6 assembly from explicit LQG inputs
 
 The annulus iteration uses Leonardo Bonanno's proof of Gwynne–Miller's lemma
-in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

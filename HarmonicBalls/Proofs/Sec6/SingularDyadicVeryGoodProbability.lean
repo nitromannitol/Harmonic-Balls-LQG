@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec8.SingularPhaseCriterionComparison
 /-! # Very-good annuli for singular fields at dyadic scales
 
 The annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The logarithmic singularity
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The logarithmic singularity
 is handled by comparison on annuli separated from the origin.
 -/
 

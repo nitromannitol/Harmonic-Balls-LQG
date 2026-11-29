@@ -5,7 +5,7 @@ import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
 /-! # Radial circle-average differences from zero-integral tests
 
 The Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization.
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization.
 -/
 
 noncomputable section

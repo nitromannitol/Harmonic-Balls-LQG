@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.AnnularCircleDensity
 /-! # Local circle averages from the outside field
 
 The circle-density approximation uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 namespace HarmonicBalls
 open MeasureTheory Set Metric Filter

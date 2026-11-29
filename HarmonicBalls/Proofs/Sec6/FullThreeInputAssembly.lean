@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
 
 Credit: Leonardo Bonanno. The annulus iteration of `HarmonicBalls.Section6.section6_of_volumeGrowth` is the
 proved `HarmonicBalls.Section6.annulusIterationStmt_proved`, which uses his proof of the Gwynne–Miller lemma in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. This route is distinct from the Bonanno-free conditional
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. This route is distinct from the Bonanno-free conditional
 route `HarmonicBalls.Section6ThreeInput` (`Proofs/Sec6/ThreeInputAssembly.lean`), which is left unchanged.
 
 Premises, in frozen order: `hDG` (whole-plane LQG ball mass bounds, `WholePlaneLQGBallMassBounds`), `hCC`
@@ -36,7 +36,7 @@ variable (hDG : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω) (γ : �
 include hDG hCC hE
 
 /-- The thirteen frozen Section 6 statements in frozen order, from `hDG`, `hCC` and every-insertion `hE`.
-Credit: Leonardo Bonanno (annulus iteration, `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`).
+Credit: Leonardo Bonanno (annulus iteration, `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`).
 Reduction, not closure. -/
 theorem section6Full_of_three_inputs :
     HarnackTypeEstimateStmt.{u} ∧ HarnackTypeComponentStmt.{u} ∧
@@ -68,7 +68,7 @@ theorem goodAnnulusProbabilityStmt_of_three_inputs : GoodAnnulusProbabilityStmt.
   (section6Full_of_three_inputs hDG hCC hE).2.2.2.1
 
 /-- Frozen `AnnulusIterationStmt` from `hDG`, `hCC`, `hE`. Credit: Leonardo Bonanno (Gwynne–Miller lemma,
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`). -/
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`). -/
 theorem annulusIterationStmt_of_three_inputs : AnnulusIterationStmt.{u} :=
   (section6Full_of_three_inputs hDG hCC hE).2.2.2.2.1
 

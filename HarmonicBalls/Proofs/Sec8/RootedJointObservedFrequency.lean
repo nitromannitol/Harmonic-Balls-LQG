@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.ObservedFrequencyApproximation
 /-! # Observable rooted frequency under a joint field comparison
 
 The phase-frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The joint comparison remains an
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The joint comparison remains an
 explicit hypothesis.
 -/
 

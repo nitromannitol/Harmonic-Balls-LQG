@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec8.JointGoodScaleMean
 /-! # Phase-torus block frequencies
 
 The ergodic average used here is based on Leonardo Bonanno's LatticeProb
-formalization, `LatticeProb.Prob.Birkhoff`.
+formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory Filter Finset

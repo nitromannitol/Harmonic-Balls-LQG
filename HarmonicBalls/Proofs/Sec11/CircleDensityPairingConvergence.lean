@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.CirclePairingCovariance
 /-! # Circle averages as limits of annular field pairings
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization.+-/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization.+-/
 
 noncomputable section
 open MeasureTheory ProbabilityTheory Filter Set Metric

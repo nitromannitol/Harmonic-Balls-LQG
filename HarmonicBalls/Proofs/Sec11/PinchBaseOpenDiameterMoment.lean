@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.PinchBaseInternalMoment
 /-! # Base pinch positivity from open-square diameter moments
 
 The conditional smooth-shift argument uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. The moment estimate
+`LatticeProb.LQG.Metric.Field.CameronMartin`. The moment estimate
 remains an explicit hypothesis. -/
 
 namespace HarmonicBalls

@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.UniformRootedPrevalenceAssembly
 /-! # Rooted frequency from centered ambient measure laws
 
 The imported ergodic theorem is due to Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization.
 -/
 
 open MeasureTheory Metric Set Filter ProbabilityTheory

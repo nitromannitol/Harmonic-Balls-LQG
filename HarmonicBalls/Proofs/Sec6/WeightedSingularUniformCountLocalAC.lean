@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.RescaledRootCollarFrequencyLocalAC
 /-! # Singular good-annulus counts for a finite window
 
 The imported Section 6 iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

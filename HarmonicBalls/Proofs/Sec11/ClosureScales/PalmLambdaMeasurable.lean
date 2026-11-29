@@ -13,7 +13,7 @@ kernel; the kernel `F ↦ (circleProfileMeasure γ 0 F).restrict B_1` is only po
 The canonical-profile λ-form `eq_r6_palm_lambda_of_stepM_rawToProfile` takes Step B (`RawToProfileStep`) in
 addition; it uses the helpers `profileMeasureBall` and `measurable_profile_palm_lintegral`.
 
-Credit (Leonardo Bonanno): the Lattice-Probability LQG field modules `LatticeProb.Bonanno.LQGMetric.Field.*` (pinned
+Credit (Leonardo Bonanno): the Lattice-Probability LQG field modules `LatticeProb.LQG.Metric.Field.*` (pinned
 lean-v4.35 port) reach this file through `PalmStepM`; see the credit line in PalmStepM.lean.
 -/
 

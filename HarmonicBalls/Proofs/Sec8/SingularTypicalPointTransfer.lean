@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
 The local Weyl identity transfers almost-everywhere properties from an
 existing regular LQG measure to an existing singular one, away from the
 origin. The volume-growth input removes the exceptional origin. The imported
-Section 8 development uses Leonardo Bonanno's `LatticeProb.Prob.Birkhoff`.
+Section 8 development uses Leonardo Bonanno's `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 namespace HarmonicBalls

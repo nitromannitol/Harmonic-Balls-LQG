@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.BirkhoffPort
 /-! # Fixed-point pinch-scale density via Birkhoff's theorem
 
 The pointwise ergodic theorem used here is from Leonardo Bonanno's
-LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 namespace HarmonicBalls

@@ -16,7 +16,7 @@ committed producers now supply. This module removes them from the exported state
   `h𝔇 : IsLQGMetric γ ξ 𝔇` and `hγ : 0 < γ`. Its binders are `(h𝔇) (hγ)`.
 
 Credit: Leonardo Bonanno. The import closure of `FixedSquareFrontierNull.lean` contains his LatticeProb code (the
-ergodic theorem `LatticeProb.Prob.Birkhoff`, reached through `Proofs/Sec8/BirkhoffPort.lean`), and the Weyl exponent
+ergodic theorem `LatticeProb.Prob.ErgodicTheorems.Birkhoff`, reached through `Proofs/Sec8/BirkhoffPort.lean`), and the Weyl exponent
 positivity uses his GFF construction for its realization (`Proofs/GFF/MetricXiSign.lean:359`). This module consumes
 both producers, so both credits apply here.
 

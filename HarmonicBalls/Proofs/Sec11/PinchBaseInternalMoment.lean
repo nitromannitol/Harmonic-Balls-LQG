@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.SquareDiameterMomentTail
 /-! # Base-metric pinch positivity from a square-diameter moment bound
 
 The conditional smooth-shift argument uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. The uniform moment
+`LatticeProb.LQG.Metric.Field.CameronMartin`. The uniform moment
 estimate below is a hypothesis, not an assertion about the LQG metric. -/
 
 namespace HarmonicBalls

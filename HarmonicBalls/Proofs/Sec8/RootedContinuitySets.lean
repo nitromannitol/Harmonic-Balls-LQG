@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec8.BufferedBallMassApproximation
 /-! # Continuity sets for recentered random measures
 
 The phase-frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The results here apply to any
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The results here apply to any
 probability law on a random measure and its root.
 -/
 

@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.CommonCircleApproximation
 /-! # Transfer of centered-circle decoders
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The joint observation-law
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The joint observation-law
 domination below is an explicit hypothesis, not a literature input.
 -/
 

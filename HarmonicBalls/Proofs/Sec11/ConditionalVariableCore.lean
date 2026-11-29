@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.ConditionalMassDiameterCore
 /-! # Conditional mass and diameter with varying protected cores
 
 The smooth-shift transfer uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 noncomputable section
 open MeasureTheory Filter Set Metric

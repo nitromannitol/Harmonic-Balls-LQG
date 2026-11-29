@@ -11,10 +11,10 @@ import LatticeProb.Prob.HittingAndExitTimes.RandomMeasureIntensityCylinder
 
 `HarmonicBalls.LocalMarkedRootingIdentityWeightedFrozen` is proved from two library results:
 
-* `LatticeProb.Gauss.IsWholePlaneGFF.lintegral_lqgMeasureOfField_marked_ball` (`LatticeProb/LQG/MarkedRootingSingular.lean`):
+* `LatticeProb.Gauss.IsWholePlaneGFF.lintegral_lqgMeasureOfField_marked_ball` (`LatticeProb/LQG/RadialSplicesAndMarkedRooting/MarkedRootingSingular.lean`):
   the marked rooting identity for the whole-plane field with a logarithmic singularity on a ball `B(0, 2^j)`, for
   finitely many mean-zero test functions and a measurable set `U` of roots avoiding the origin;
-* `LatticeProb.aemeasurable_and_lintegral_eq_of_cylinders` (`LatticeProb/Prob/RandomMeasureIntensityCylinder.lean`):
+* `LatticeProb.aemeasurable_and_lintegral_eq_of_cylinders` (`LatticeProb/Prob/HittingAndExitTimes/RandomMeasureIntensityCylinder.lean`):
   the passage from rectangles `A × T`, `T` a measurable cylinder, to all measurable sets of
   `ℂ × (MarkedTest D → ℝ)` (the index set is uncountable).
 

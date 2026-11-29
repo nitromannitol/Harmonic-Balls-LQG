@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.PinchOutsideRadialTests
 /-! # Absolute local field pairings outside the pinch core
 
 The circle-density approximation uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 namespace HarmonicBalls
 open MeasureTheory Set Metric Filter

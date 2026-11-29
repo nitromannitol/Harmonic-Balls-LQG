@@ -30,7 +30,7 @@ Stage 2 (lines 1230-1253): compactness of the complement of an `ε`-neighbourhoo
 
 Credit: Leonardo Bonanno. The small-cluster event `SmallAuxiliaryClusterEvent.lean` consumes his
 Lattice-Probability formalization on the pinned lean-v4.35 line (`lakefile.lean`, commit 3912597a70dcc6c9b73042abd884a26989341c8d),
-through the import closure of `LatticeProb.Prob.Birkhoff`; those modules carry his credit.
+through the import closure of `LatticeProb.Prob.ErgodicTheorems.Birkhoff`; those modules carry his credit.
 -/
 
 namespace HarmonicBalls

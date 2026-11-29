@@ -15,7 +15,7 @@ compact containment of an old cluster is assumed; the only inputs are the explic
 
 Credit: Leonardo Bonanno. His Lattice-Probability formalization, on the pinned lean-v4.35 line
 (`lakefile.lean`, commit 3912597a70dcc6c9b73042abd884a26989341c8d), is consumed here through the imports:
-`LatticeProb.Prob.Birkhoff` lies in the import closure of this module, and those modules carry his credit.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` lies in the import closure of this module, and those modules carry his credit.
 -/
 
 namespace HarmonicBalls

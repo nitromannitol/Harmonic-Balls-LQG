@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.PositiveThresholdOriginAssembly
 /-! # Origin good scales from local mass-ratio versions
 
 The pointwise ergodic theorem used through `PositiveThresholdOriginAssembly`
-is from Leonardo Bonanno's `LatticeProb.Prob.Birkhoff`.
+is from Leonardo Bonanno's `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric

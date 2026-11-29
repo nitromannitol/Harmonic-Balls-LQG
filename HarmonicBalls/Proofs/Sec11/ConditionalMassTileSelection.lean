@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec11.MassDiameterScaleSelection
 /-! # Selecting tiles from conditional mass positivity
 
 The conditional mass result uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 noncomputable section
 open MeasureTheory Filter Set Metric

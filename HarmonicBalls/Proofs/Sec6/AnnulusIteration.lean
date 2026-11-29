@@ -5,7 +5,7 @@ import LatticeProb.LQG.Metric.Papers.LM.L3_4M6
 # Annulus iteration for a distribution-valued GFF
 
 Leonardo Bonanno proved Gwynne–Miller's annulus iteration lemma in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. This file converts its indexing to the
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. This file converts its indexing to the
 zero-based convention used in Section 6. The law transfer from the pairing-valued GFF remains
 separate.
 -/

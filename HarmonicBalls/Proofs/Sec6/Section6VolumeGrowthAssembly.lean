@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.GoodPrevalenceVolumeGrowth
 /-! # Section 6 from LQG inputs
 
 The annulus iteration uses Leonardo Bonanno's proof of the Gwynne–Miller lemma
-in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The hypotheses
+in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The hypotheses
 are explicit hypotheses.
 -/
 

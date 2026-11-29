@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec8.BlockFrequency
 /-! # Frequencies from stationary local paths
 
 The pointwise ergodic theorem used below is from Leonardo Bonanno's
-LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory Filter Finset

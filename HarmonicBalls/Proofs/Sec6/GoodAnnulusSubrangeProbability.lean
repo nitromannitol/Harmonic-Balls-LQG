@@ -5,10 +5,10 @@ import HarmonicBalls.Proofs.Sec6.ExponentialScaleDecay
 
 The annulus iteration bound uses Leonardo Bonanno's proof of Gwynne–Miller's
 lemma through `HarmonicBalls.Proofs.Sec6.GeometricAnnulusIteration`, based on
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`,
-`LatticeProb.Bonanno.LQGMetric.Field.GFFLaw`,
-`LatticeProb.Bonanno.LQGMetric.Field.CircleAvgRate`, and
-`LatticeProb.Bonanno.LQGMetric.Field.ExistGFF`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`,
+`LatticeProb.LQG.Metric.Field.GFFLaw`,
+`LatticeProb.LQG.Metric.Field.CircleAvgRate`, and
+`LatticeProb.LQG.Metric.Field.ExistGFF`.
 -/
 
 namespace HarmonicBalls.Section6

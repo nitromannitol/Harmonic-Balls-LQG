@@ -9,7 +9,7 @@ import HarmonicBalls.Steps.Sec11.MetricField
 The normalized crossing estimate retains the scale factor and the circle
 average needed to compare the metric with a logarithmic Weyl scaling.
 The annulus comparison adapts the crossing argument in
-`LatticeProb.LQG.WeylScalingAnnulusCrossing`.
+`LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylScalingAnnulusCrossing`.
 -/
 
 noncomputable section

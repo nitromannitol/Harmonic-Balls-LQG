@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodLocality
 /-! # Locality of phase-shifted block frequency
 
 The imported Section 8 path development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization.
 -/
 
 open MeasureTheory Metric Set Filter

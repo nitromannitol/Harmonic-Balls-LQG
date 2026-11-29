@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec11.MeasurableCenteredBaseLocality
 /-! # Absolute base-metric locality outside the core
 
 The centered metric decoder uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 namespace HarmonicBalls
 open MeasureTheory Filter Set Metric

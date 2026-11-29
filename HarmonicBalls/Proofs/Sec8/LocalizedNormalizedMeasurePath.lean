@@ -8,7 +8,7 @@ import HarmonicBalls.Proofs.Sec8.GermPathErgodic
 A fixed observation window is pulled back to each dyadic scale, then its mass
 is normalized. The normalization removes the scalar in the LQG scaling law.
 The imported Section 8 ergodic development uses Leonardo Bonanno's
-LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory Metric Set Filter ProbabilityTheory

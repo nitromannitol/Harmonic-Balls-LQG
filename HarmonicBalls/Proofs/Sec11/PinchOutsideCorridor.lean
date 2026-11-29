@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstRepresentative
 /-! # Outside locality of the pinch corridor crossing
 
 The local metric decoder uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 namespace HarmonicBalls
 open MeasureTheory Filter Set Metric

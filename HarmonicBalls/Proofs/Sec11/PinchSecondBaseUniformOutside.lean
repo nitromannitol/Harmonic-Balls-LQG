@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.PinchSecondBaseSelectedSquare
 /-! # A single continuity square for every outside event
 
 The conditional dyadic-core argument uses Leonardo Bonanno's smooth-shift
-formalization `LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. -/
+formalization `LatticeProb.LQG.Metric.Field.CameronMartin`. -/
 
 namespace HarmonicBalls
 open MeasureTheory Filter Set Metric

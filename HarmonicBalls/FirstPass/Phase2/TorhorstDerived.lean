@@ -9,7 +9,7 @@ arXiv:1411.6776v1, Theorem 3.1) is a theorem: the frontier of every complementar
 locally connected plane continuum without cut points is a simple closed curve.
 
 The proof is `LatticeProb.Topology.torhorstSimpleLoop` (Lattice-Probability,
-LatticeProb/Topology/BoundaryAccessRay.lean). The plane-topology definitions of this repository
+LatticeProb/Topology/PolygonalChainsAndDisks/BoundaryAccessRay.lean). The plane-topology definitions of this repository
 (`IsSimpleLoop`, `IsLocallyConnectedSet`, `IsCutPoint`, `connectedComponentsIn`; Definitions 10.1-10.4, file
 Defs/Geometry.lean) have the same bodies as those of Lattice-Probability, so each bridge below is definitional.
 -/

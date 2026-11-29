@@ -6,7 +6,7 @@ import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
 /-! Transfer of the first pinch certificate under a smooth field shift.
 
 The Cameron–Martin input uses Leonardo Bonanno’s
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 namespace HarmonicBalls
 open MeasureTheory Filter Set Metric

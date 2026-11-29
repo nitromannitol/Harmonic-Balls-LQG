@@ -18,7 +18,7 @@ Green row in its pole (`tendsto_integral_abs_greenFunction_sub_nhdsWithin`, `Gre
 transported to the integral against `f` by the comparison estimate.
 
 Credit: the local volume estimate behind the scalar input uses work of Leonardo Bonanno, reached through
-the pinned Lattice-Probability lean-v4.35 port (module `LatticeProb.Prob.Birkhoff` in the import closure
+the pinned Lattice-Probability lean-v4.35 port (module `LatticeProb.Prob.ErgodicTheorems.Birkhoff` in the import closure
 of `GreenPoleL1Continuity`).
 -/
 

@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.CommonApproximationLaw
 /-! # Frequency events from observed mass approximations
 
 The phase-frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. Convergence of the approximations
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. Convergence of the approximations
 under the rooted law remains an explicit hypothesis.
 -/
 

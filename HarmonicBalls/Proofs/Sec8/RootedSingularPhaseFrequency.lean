@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.RootedPhaseFrequencyAssembly
 /-! # Rooted phase frequency with a logarithmic singularity
 
 The imported ergodic theorem is due to Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The uniform one-scale estimate,
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The uniform one-scale estimate,
 rooted law, and recentered law comparisons remain explicit hypotheses.
 -/
 

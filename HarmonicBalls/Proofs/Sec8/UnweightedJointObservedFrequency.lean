@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.RootedCircleWeightDomination
 /-! # Rooted frequency from an unweighted joint comparison
 
 The phase-frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The unweighted comparison is an
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The unweighted comparison is an
 explicit hypothesis.
 -/
 

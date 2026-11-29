@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.RootedNearbyAnnulusCounts
 /-! # Nearby annulus masses for LQG
 
 The imported good-annulus development uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 The mass envelope is a step toward centre stability; it does not bound the
 Brownian avoidance probability in the definition of a good annulus.
 -/

@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
 /-! # Locality of phase-shifted very-good annuli on the size annulus
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization of the ergodic theorem.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization of the ergodic theorem.
 -/
 
 namespace HarmonicBalls.Section6
