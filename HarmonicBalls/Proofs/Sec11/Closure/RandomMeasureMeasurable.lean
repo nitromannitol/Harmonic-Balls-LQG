@@ -13,7 +13,7 @@ many evaluations on `piQ` agree with measurable versions.
 
 Applied to the LQG measure, this discharges `haem` of `PinchEventTypeZero.lean` from the staged input
 `LQGMeasureLocality` (Fact 2.1 II, `Proposed/LQG.lean`). The original theorem is not
-changed. No LatticeProb.Bonanno code is used.
+changed. No LatticeProb.LQG code is used.
 -/
 
 namespace HarmonicBalls

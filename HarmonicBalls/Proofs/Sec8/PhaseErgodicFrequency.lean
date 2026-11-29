@@ -5,7 +5,7 @@ import Mathlib.Dynamics.Ergodic.Function
 /-! # Ergodic averages for phase-shifted scales
 
 The pointwise ergodic theorem and its invariant limit are from Leonardo
-Bonanno's LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+Bonanno's LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory Filter Finset

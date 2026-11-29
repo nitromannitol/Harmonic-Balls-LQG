@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.PinchWholePlaneSmoothTransfer
 /-! # Base-metric strengthened pinch event from closed-square tails
 
 The conditional smooth-shift argument uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. The closed-square tail
+`LatticeProb.LQG.Metric.Field.CameronMartin`. The closed-square tail
 estimate remains an explicit hypothesis. -/
 
 namespace HarmonicBalls

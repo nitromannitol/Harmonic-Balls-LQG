@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.PhaseErgodicFrequency
 /-! # Ergodic factors for the phase-shifted scale process
 
 The pointwise ergodic theorem used by the imported frequency result is from
-Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory

@@ -7,7 +7,7 @@ import HarmonicBalls.Proofs.Sec6.RelativeCollarScaling
 A first-moment estimate for the number of failures. It requires no independence
 and applies to any measurable family of events under any measure.
 The imported Section 6 iteration uses Leonardo Bonanno’s proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.DyadicMeasureScalingLaw
 /-! # Fine support along dyadic scales
 
 The imported Section 6 assembly uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. Disc continuity follows from
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. Disc continuity follows from
 volume growth and dyadic coordinate change follows from the LQG limit.
 -/
 

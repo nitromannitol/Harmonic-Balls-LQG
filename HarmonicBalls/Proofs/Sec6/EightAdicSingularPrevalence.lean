@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.AlmostSureSingularPrevalence
 /-! # Eight-adic prevalence for logarithmic singularities
 
 The annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The cofinal existence
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The cofinal existence
 hypotheses are literature inputs.
 -/
 

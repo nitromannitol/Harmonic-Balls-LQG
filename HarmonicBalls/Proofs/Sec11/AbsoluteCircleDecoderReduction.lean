@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.JointSmoothShiftCircle
 
 Spatially centered decoders reconstruct all centers once the circle average
 at the origin is reconstructed at each radius. The imported Section 8
-development uses Leonardo Bonanno's `LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`
+development uses Leonardo Bonanno's `LatticeProb.LQG.Metric.Field.CameronMartin`
 formalization.
 -/
 

@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.DyadicClosedSquareTail
 /-! # Pinch positivity from a selected-square diameter estimate
 
 The smooth-shift argument uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. The
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. The
 closed-square estimate remains an explicit hypothesis. -/
 
 namespace HarmonicBalls

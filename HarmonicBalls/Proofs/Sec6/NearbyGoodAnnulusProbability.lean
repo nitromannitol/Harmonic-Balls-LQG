@@ -6,7 +6,7 @@ import Mathlib.MeasureTheory.Integral.Indicator
 /-! # Probability of good-annulus transfer along convergent centres
 
 The imported LQG regularity development uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. -/
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. -/
 
 namespace HarmonicBalls.Section6
 

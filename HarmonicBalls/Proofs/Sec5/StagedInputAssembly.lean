@@ -79,7 +79,7 @@ theorem liouvilleVolumeGrowth_of_staged_inputs : LiouvilleVolumeGrowthStmt.{u} :
   liouvilleVolumeGrowthStmt_of_existence hDG hCC hE
 
 /-- Proposition 6.1 (`HarnackTypeEstimateStmt`, Draft/Section6.lean:206), derived from the staged inputs through the
-full Section 6 chain. Credit: Leonardo Bonanno (annulus iteration, `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`). -/
+full Section 6 chain. Credit: Leonardo Bonanno (annulus iteration, `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`). -/
 theorem harnackTypeEstimate_of_staged_inputs : HarnackTypeEstimateStmt.{u} :=
   Section6Full.harnackTypeEstimateStmt_of_three_inputs hDG hCC hE
 

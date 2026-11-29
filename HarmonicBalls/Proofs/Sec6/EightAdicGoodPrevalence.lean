@@ -6,10 +6,10 @@ import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
 /-! # Eight-adic good-annulus prevalence
 
 The annulus iteration uses Leonardo Bonanno's proof of the Gwynne–Miller
-lemma in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`, with the GFF law
-bridge in `LatticeProb.Bonanno.LQGMetric.Field.GFFLaw`,
-`LatticeProb.Bonanno.LQGMetric.Field.CircleAvgRate`, and
-`LatticeProb.Bonanno.LQGMetric.Field.ExistGFF`.
+lemma in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`, with the GFF law
+bridge in `LatticeProb.LQG.Metric.Field.GFFLaw`,
+`LatticeProb.LQG.Metric.Field.CircleAvgRate`, and
+`LatticeProb.LQG.Metric.Field.ExistGFF`.
 -/
 
 namespace HarmonicBalls.Section6

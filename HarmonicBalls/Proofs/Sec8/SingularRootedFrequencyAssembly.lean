@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.SingularPhaseProbability
 /-! # Good-scale frequency at rooted points
 
 The imported ergodic theorem is due to Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. Rooted and recentered law
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. Rooted and recentered law
 comparisons and the singular Weyl identity remain explicit hypotheses.
 -/
 

@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec8.FiniteMeasureApproximationLaw
 Common measurable mass approximations transfer the joint law of the
 observation and its local measure, preserving any dependence on the root.
 The Section 8 phase-frequency argument uses Leonardo Bonanno’s
-`LatticeProb.Prob.Birkhoff` formalization.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization.
 -/
 
 open MeasureTheory Filter Set

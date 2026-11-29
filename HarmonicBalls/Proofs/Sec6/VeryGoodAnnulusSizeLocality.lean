@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.CriterionThreeLocalComparison
 /-! # Size-annulus locality of very-good annuli
 
 The imported Section 8 locality development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization of the ergodic theorem.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization of the ergodic theorem.
 -/
 
 namespace HarmonicBalls.Section6

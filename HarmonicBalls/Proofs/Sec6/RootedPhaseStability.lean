@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.UniformFixedCentreCover
 /-! # Rooted phase estimates conditional on displacement stability
 
 The finite phase-cover estimates use Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. -/
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. -/
 
 namespace HarmonicBalls.Section6
 

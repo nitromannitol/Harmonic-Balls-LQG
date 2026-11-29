@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.InsertedPhaseFrequencyEvent
 /-! # A shared local phase-frequency certificate
 
 The imported frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The joint rooted comparison and
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The joint rooted comparison and
 common approximations are explicit hypotheses.
 -/
 

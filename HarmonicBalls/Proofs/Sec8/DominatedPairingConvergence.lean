@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.JointCircleLawFromDecoder
 /-! # Pairing convergence under dominated local field laws
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric

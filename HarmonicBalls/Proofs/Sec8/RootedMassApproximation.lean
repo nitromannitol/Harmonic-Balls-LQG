@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
 /-! # Rooted normalized mass approximations
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. A common decoder's identity for
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. A common decoder's identity for
 translated circle-average approximations remains an explicit condition.
 -/
 

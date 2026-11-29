@@ -7,7 +7,7 @@ import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
 /-! # A local phase-frequency event for the origin insertion
 
 The imported frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. -/
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. -/
 
 open MeasureTheory Metric Set Filter ProbabilityTheory
 open scoped ENNReal Topology

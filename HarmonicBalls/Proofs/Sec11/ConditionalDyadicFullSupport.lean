@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec11.OutsideLogShiftSigma
 /-! # Dyadic core contraction under full support
 
 The smooth-shift transfer uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 noncomputable section
 open MeasureTheory Filter Set Metric

@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.RadialCirclePairingApproximation
 /-! # Absolute test-function pairings of the pinned field
 
 The Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization.
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization.
 -/
 
 noncomputable section

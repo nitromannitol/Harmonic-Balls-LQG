@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.RootedCircleApproximation
 /-! # Shared rooted normalized mass approximations
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. Joint domination is an explicit
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. Joint domination is an explicit
 hypothesis.
 -/
 

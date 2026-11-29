@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec6.DyadicMeasureScalingLaw
 /-! # Singular-field size windows at dyadic scales
 
 The imported Section 6 assembly uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The logarithmic singularity
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The logarithmic singularity
 is controlled by deterministic weight comparisons on annuli away from zero.
 -/
 

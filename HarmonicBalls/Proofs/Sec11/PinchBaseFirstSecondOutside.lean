@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.PinchSecondBaseUniformOutside
 /-! # Joint base-metric pinch certificates
 
 The conditional core and positive first-certificate proofs use Leonardo
-Bonanno's `LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. -/
+Bonanno's `LatticeProb.LQG.Metric.Field.CameronMartin`. -/
 
 namespace HarmonicBalls
 open MeasureTheory Filter Set Metric

@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.PinchOutsideOpenMetric
 /-! # Outside locality of the buffered internal diameter
 
 The local metric decoder uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 namespace HarmonicBalls
 open MeasureTheory Filter Set Metric

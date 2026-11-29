@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec8.AEPiSystemRatioRepresentatives
 /-! # Frequency events observed through local measure versions
 
 The phase-frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. A local measure version is an
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. A local measure version is an
 explicit hypothesis.
 -/
 

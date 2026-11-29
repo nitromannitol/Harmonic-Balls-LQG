@@ -5,7 +5,7 @@ import HarmonicBalls.Steps.Sec2.VolumeGrowth
 /-! # Origin good scales from explicit Section 6 inputs
 
 The imported Section 8 proof uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization of the ergodic theorem.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization of the ergodic theorem.
 -/
 
 namespace HarmonicBalls

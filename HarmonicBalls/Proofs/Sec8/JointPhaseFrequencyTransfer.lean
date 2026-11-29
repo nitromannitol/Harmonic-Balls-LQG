@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
 /-! # Phase frequency from joint local laws
 
 The phase-frequency development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. -/
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric
 open scoped ENNReal Topology

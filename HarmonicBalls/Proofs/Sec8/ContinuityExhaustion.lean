@@ -12,7 +12,7 @@ Choose deterministic radii with almost surely null frontiers to exhaust a
 reference ball strictly inside a given neighborhood.
 
 The pointwise ergodic theorem used through `LQGFrequencyFromRatios` is from
-Leonardo Bonanno’s LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+Leonardo Bonanno’s LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory Filter Set Metric

@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.SingularRootAnnulusRegularity
 /-! # Comparison of singular and zero-strength root laws
 
 The imported Section 6 development uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

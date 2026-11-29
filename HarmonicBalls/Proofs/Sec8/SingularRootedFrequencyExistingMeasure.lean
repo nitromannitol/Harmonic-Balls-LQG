@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
 The weight relating the two existing limits follows from regularity of the
 whole-plane GFF circle averages.
 The rooted-law and recentering comparisons remain explicit. The imported
-Section 8 development uses Leonardo Bonanno's `LatticeProb.Prob.Birkhoff`.
+Section 8 development uses Leonardo Bonanno's `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory Metric Set Filter ProbabilityTheory

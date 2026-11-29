@@ -5,7 +5,7 @@ import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
 /-! # Core shifts retaining an outside event
 
 The whole-plane Weyl shift uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 namespace HarmonicBalls
 open MeasureTheory Set Metric Filter

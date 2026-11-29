@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec8.PhaseTorusLebesgue
 /-! # Phase frequency for localized LQG measures
 
 The pointwise ergodic theorem used by the imported path results is due to
-Leonardo Bonanno's `LatticeProb.Prob.Birkhoff` formalization.
+Leonardo Bonanno's `LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization.
 -/
 
 open MeasureTheory Metric Set Filter ProbabilityTheory

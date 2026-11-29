@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureVersion
 /-! # Borel representation on a size annulus
 
 The imported locality development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization of the ergodic theorem.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization of the ergodic theorem.
 -/
 
 namespace HarmonicBalls.Section6

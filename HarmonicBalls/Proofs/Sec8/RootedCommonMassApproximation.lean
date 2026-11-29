@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.RootedMassApproximation
 /-! # Common reference and rooted mass approximations
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The identity of the decoder under
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The identity of the decoder under
 the rooted law is retained as a hypothesis.
 -/
 

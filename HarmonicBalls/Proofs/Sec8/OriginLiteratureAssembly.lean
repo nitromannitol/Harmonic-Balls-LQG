@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec2.Assembly
 /-! # Lemma 8.3 from Proposition 2.5 and explicit LQG inputs
 
 The imported Section 8 proof uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization of the ergodic theorem.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization of the ergodic theorem.
 -/
 
 namespace HarmonicBalls

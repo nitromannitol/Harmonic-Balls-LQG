@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec8.OrdinaryFieldNormalizedRestriction
 /-! # Recentered annular normalized restrictions
 
 The imported annulus iteration uses Leonardo Bonanno's proof of the
-Gwynne–Miller lemma in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+Gwynne–Miller lemma in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 The affine GFF and LQG coordinate-change laws are explicit hypotheses.
 -/
 

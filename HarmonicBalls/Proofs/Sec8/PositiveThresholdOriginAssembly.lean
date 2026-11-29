@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.AEOriginScaleAssembly
 /-! # Uniform origin good-scale parameters at positive thresholds
 
 The pointwise ergodic theorem used through `PositiveThresholdFrequency` is from
-Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric

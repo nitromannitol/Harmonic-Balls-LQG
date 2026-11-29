@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.RootedSamplingEquivalence
 /-! # Observable frequency under an unnormalized rooted law
 
 The imported phase-frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. -/
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric
 open scoped ENNReal Topology

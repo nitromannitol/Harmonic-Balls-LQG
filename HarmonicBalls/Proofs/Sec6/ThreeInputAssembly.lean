@@ -47,12 +47,12 @@ statements. They obtain the four leaves from all-scales volume growth through th
 neither the affine premise nor the non-atomicity premise `hN`, and they take the four leaves as hypotheses instead. The
 guard below checks that their closure does not reach `HarmonicBalls.Section6.annulusIterationStmt_proved`.
 
-Credit: Leonardo Bonanno. Two modules of his `LatticeProb` library, `LatticeProb.Prob.MaximalErgodic` and
-`LatticeProb.Prob.Birkhoff`, lie in the import closure of this module, through
+Credit: Leonardo Bonanno. Two modules of his `LatticeProb` library, `LatticeProb.Prob.ErgodicTheorems.MaximalErgodic` and
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff`, lie in the import closure of this module, through
 `HarmonicBalls/Proofs/Sec6/LQGWeylScaling.lean` (the provider of the Weyl premise), as recorded in
 `HarmonicBalls/Proofs/Sec6/DerivedInputAssembly.lean`. The constant closure of the four exports reaches no LatticeProb
 declaration (guard: no LatticeProb module reached). By contrast, `section6_of_volumeGrowth` applied to I2 reaches the annulus
-iteration and about 194 LatticeProb modules, among them `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`, which holds the
+iteration and about 194 LatticeProb modules, among them `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`, which holds the
 proof of the Gwynne–Miller lemma. These
 exports do not use that route.
 -/

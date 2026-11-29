@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec8.CenteredMeasureLaw
 /-! # Local phase law from common normalized mass approximations
 
 The imported Section 8 phase argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization of the ergodic theorem.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization of the ergodic theorem.
 -/
 
 open MeasureTheory Filter Set

@@ -3,10 +3,10 @@ import HarmonicBalls.Proofs.Sec6.SevenAdicProbabilityReduction
 /-! # Good-annulus probability on dyadic phases
 
 The imported annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`, with the GFF law bridge
-in `LatticeProb.Bonanno.LQGMetric.Field.GFFLaw`,
-`LatticeProb.Bonanno.LQGMetric.Field.CircleAvgRate`, and
-`LatticeProb.Bonanno.LQGMetric.Field.ExistGFF`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`, with the GFF law bridge
+in `LatticeProb.LQG.Metric.Field.GFFLaw`,
+`LatticeProb.LQG.Metric.Field.CircleAvgRate`, and
+`LatticeProb.LQG.Metric.Field.ExistGFF`.
 -/
 
 namespace HarmonicBalls.Section6

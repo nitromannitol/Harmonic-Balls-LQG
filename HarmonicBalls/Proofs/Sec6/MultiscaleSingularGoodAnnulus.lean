@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec6.UniformSingularGoodAnnulus
 /-! # Multiscale good annuli for bounded singularity strengths
 
 The underlying fine-support argument uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The zero-strength existence
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The zero-strength existence
 input is an explicit hypothesis.
 -/
 

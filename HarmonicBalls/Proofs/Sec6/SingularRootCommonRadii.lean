@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.SingularRootPolynomialOrigin
 /-! # Common good radii for a singular LQG root and a fine-grid centre
 
 The annulus count uses Leonardo Bonanno's iteration in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

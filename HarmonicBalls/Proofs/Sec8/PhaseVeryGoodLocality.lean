@@ -9,7 +9,7 @@ import HarmonicBalls.Proofs.Sec8.GermPathFrequency
 
 The shifted lattice affects the centers inspected, but not the region on which
 the event depends. The imported path development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization.
 -/
 
 open MeasureTheory Metric Set Filter

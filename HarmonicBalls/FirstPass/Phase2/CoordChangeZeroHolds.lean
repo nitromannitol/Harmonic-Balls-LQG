@@ -12,7 +12,7 @@ import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCRatioLimitMeasure
 arXiv:1605.06171, Theorems 1.1 and 1.4).
 
 The library proves the same statement in its own definitions (`LatticeProb.LQG.lqgMeasureCoordChangeLP_zero`, module
-`LatticeProb.LQG.GMCRatioLimitMeasure`: the circle-average approximations along every ratio sequence `r 2^{-k}`
+`LatticeProb.LQG.GaussianMultiplicativeChaos.GMCRatioLimitMeasure`: the circle-average approximations along every ratio sequence `r 2^{-k}`
 converge to the same γ-LQG measure). The definitions match through `LPBridge.isWholePlaneGFF_iff`,
 `LPBridge.isLQGMeasureOfField_iff` and `LPBridge.isLQGLimit_iff`; `lqgMeasureCoordChangeLP_of_HB`
 (`Phase2/DerivedInputs30.lean`) is the converse transport.

@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec6.TranslatedCircleNull
 /-! # Second pinch under LQG volume growth
 
 The imported Section 6 annulus-mass theorem uses the iteration formalized by
-Leonardo Bonanno in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. -/
+Leonardo Bonanno in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. -/
 
 namespace HarmonicBalls
 open MeasureTheory Filter Set Metric

@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.ObservedFrequencyApproximation
 /-! # Observable frequency under a normalized rooted law
 
 The phase-frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. Convergence of the local mass
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. Convergence of the local mass
 approximations under the rooted law remains an explicit hypothesis.
 -/
 

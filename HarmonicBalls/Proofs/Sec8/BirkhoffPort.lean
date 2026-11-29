@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec8.AEGermTriviality
 /-! # Pointwise ergodic theorem for good-scale frequencies
 
 The Birkhoff theorem used here is from Leonardo Bonanno's LatticeProb
-formalization, `LatticeProb.Prob.Birkhoff`.
+formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory Filter

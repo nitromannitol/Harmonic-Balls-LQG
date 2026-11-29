@@ -6,7 +6,7 @@ import LatticeProb.LQG.MeasureConstruction.LQGMeasureInputs
 # LP bridge for the ball-mass bounds of the whole-plane LQG measure
 
 `HarmonicBalls.wholePlaneLQGBallMassBounds_of_LP` transports the LP statement
-`LatticeProb.LQG.WholePlaneLQGBallMassBoundsLP` (LatticeProb/LQG/LQGMeasureInputs.lean) to the HB statement
+`LatticeProb.LQG.WholePlaneLQGBallMassBoundsLP` (LatticeProb/LQG/MeasureConstruction/LQGMeasureInputs.lean) to the HB statement
 `WholePlaneLQGBallMassBounds` (Proposed/LQG.lean:172; Ding-Gwynne 2019, Lemma 3.8). It is the reverse of
 `wholePlaneLQGBallMassBoundsLP_of_HB` (FirstPass/Phase2/DerivedInputs30.lean:35): `PolyHighProb` has identical bodies
 in both copies, and `IsWholePlaneGFF`, `IsLQGMeasureOfField` are transported by the bridge equivalences

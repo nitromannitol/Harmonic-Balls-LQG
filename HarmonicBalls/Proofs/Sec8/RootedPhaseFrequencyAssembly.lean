@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
 /-! # Rooted frequency from phase frequency
 
 The imported ergodic theorem is due to Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. All rooted and recentered law
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. All rooted and recentered law
 comparisons remain explicit hypotheses.
 -/
 

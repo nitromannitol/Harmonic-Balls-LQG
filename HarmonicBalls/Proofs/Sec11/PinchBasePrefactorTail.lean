@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.PinchBaseInternalAffine
 /-! # Base pinch positivity from diameter tails with a prefactor
 
 The smooth-shift argument uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. The uniform tail
+`LatticeProb.LQG.Metric.Field.CameronMartin`. The uniform tail
 estimate is an explicit hypothesis. -/
 
 namespace HarmonicBalls

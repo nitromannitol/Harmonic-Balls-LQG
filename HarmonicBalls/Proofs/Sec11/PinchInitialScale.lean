@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.PinchFixedPointBirkhoff
 /-! # From unit-scale positivity to fixed-point pinch frequency
 
 The pointwise ergodic theorem used through the fixed-point bridge is due to
-Leonardo Bonanno, `LatticeProb.Prob.Birkhoff`. Stationarity and germ
+Leonardo Bonanno, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`. Stationarity and germ
 triviality remain explicit assumptions, as do the staged locality inputs.
 -/
 

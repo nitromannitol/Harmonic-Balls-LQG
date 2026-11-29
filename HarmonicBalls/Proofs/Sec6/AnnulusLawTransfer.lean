@@ -7,10 +7,10 @@ import LatticeProb.LQG.Metric.Field.ExistGFF
 # Law transfer for the whole-plane GFF modulo constants
 
 This bridge uses Leonardo Bonanno's formalization in
-`LatticeProb.Bonanno.LQGMetric.Field.GFFLaw` and
-`LatticeProb.Bonanno.LQGMetric.Field.CircleAvgRate` and
-`LatticeProb.Bonanno.LQGMetric.Field.ExistGFF`, together with his annulus iteration theorem
-in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Field.GFFLaw` and
+`LatticeProb.LQG.Metric.Field.CircleAvgRate` and
+`LatticeProb.LQG.Metric.Field.ExistGFF`, together with his annulus iteration theorem
+in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 noncomputable section

@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.CorrectedPinchSquareContinuity
 /-! # A continuity square for the conditional second pinch
 
 The conditional dyadic-core argument uses Leonardo Bonanno's smooth-shift
-formalization `LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. -/
+formalization `LatticeProb.LQG.Metric.Field.CameronMartin`. -/
 
 namespace HarmonicBalls
 open MeasureTheory Filter Set Metric

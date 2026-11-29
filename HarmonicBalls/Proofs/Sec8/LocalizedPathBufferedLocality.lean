@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.LocalizedNormalizedMeasurePath
 /-! # Buffered locality for normalized dyadic paths
 
 The imported Section 8 ergodic development uses Leonardo Bonanno's
-LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory Metric Set Filter

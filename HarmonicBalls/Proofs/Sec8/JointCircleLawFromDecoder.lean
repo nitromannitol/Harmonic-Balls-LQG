@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
 /-! # Joint circle laws from a local field decoder
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization.
 -/
 
 open MeasureTheory Filter Set Metric

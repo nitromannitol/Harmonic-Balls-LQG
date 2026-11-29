@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.SingularDyadicSizeWindows
 /-! # Singular good-annulus probabilities at dyadic scales
 
 The imported Section 6 assembly uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The singularity is
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The singularity is
 handled by comparison of its deterministic weight away from zero.
 -/
 

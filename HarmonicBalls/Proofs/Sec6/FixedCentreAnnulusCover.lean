@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.PhaseApproximationTransfer
 
 This geometric reduction does not provide separation from a singularity or
 stability of good annuli under centre displacement. The probability estimate
-uses Leonardo Bonanno's proof in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+uses Leonardo Bonanno's proof in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

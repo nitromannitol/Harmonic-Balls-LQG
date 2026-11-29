@@ -6,10 +6,10 @@ import HarmonicBalls.Steps.Sec6.Prevalence
 /-! # Whole-plane good-annulus prevalence
 
 The annulus iteration uses Leonardo Bonanno's proof of Gwynne–Miller's lemma,
-via `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`,
-`LatticeProb.Bonanno.LQGMetric.Field.GFFLaw`,
-`LatticeProb.Bonanno.LQGMetric.Field.CircleAvgRate`, and
-`LatticeProb.Bonanno.LQGMetric.Field.ExistGFF`.
+via `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`,
+`LatticeProb.LQG.Metric.Field.GFFLaw`,
+`LatticeProb.LQG.Metric.Field.CircleAvgRate`, and
+`LatticeProb.LQG.Metric.Field.ExistGFF`.
 -/
 
 namespace HarmonicBalls.Section6

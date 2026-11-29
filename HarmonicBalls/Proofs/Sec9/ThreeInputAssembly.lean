@@ -30,7 +30,7 @@ orientation (`greenFunction (ball 0 R) x z`) and the physical-dimension range (`
 of the frozen statements.
 
 Credit: this module imports infrastructure of Leonardo Bonanno through the Lattice-Probability lean-v4.35 dependency
-(LatticeProb.Bonanno), reached through `HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly` and
+(LatticeProb.LQG), reached through `HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly` and
 `HarmonicBalls.Proofs.Sec6.LQGWeylScaling`.
 -/
 

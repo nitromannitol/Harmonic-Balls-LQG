@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec8.LQGFrequencyFromRatios
 /-! # Positive-threshold good-scale frequency
 
 The pointwise ergodic theorem used through `LQGFrequencyFromRatios` is from
-Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric

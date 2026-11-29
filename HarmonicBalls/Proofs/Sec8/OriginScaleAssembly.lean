@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.LQGFrequencyFromRatios
 /-! # Uniform parameters for good scales at the origin
 
 The pointwise ergodic theorem used through `LQGFrequencyFromRatios` is from
-Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory Filter Set Metric

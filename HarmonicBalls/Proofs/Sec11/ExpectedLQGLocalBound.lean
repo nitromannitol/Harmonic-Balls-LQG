@@ -36,7 +36,7 @@ Argument.
   Each such `ν K` is at most `zeroChargeLocalConst γ R * volume K ≤ zeroChargeLocalConst γ R * volume A`.
 
 Credit: the import closure of this module contains code by Leonardo Bonanno. It reaches the external LatticeProb
-module `LatticeProb.Prob.Birkhoff` (his LatticeProb formalization of the ergodic theorem) through
+module `LatticeProb.Prob.ErgodicTheorems.Birkhoff` (his LatticeProb formalization of the ergodic theorem) through
 `HarmonicBalls/Proofs/Sec8/BirkhoffPort.lean`; this module does not cite that code directly.
 -/
 

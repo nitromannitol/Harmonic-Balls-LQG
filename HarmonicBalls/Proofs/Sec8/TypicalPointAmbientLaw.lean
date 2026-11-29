@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.RootedAmbientMeasureLaw
 /-! # Typical-point frequency with a γ-log singular reference
 
 The imported ergodic theorem is due to Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The rooted and centered law
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The rooted and centered law
 comparisons are explicit assumptions, not established field laws.
 -/
 

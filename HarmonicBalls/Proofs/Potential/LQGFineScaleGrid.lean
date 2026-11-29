@@ -528,7 +528,7 @@ open LatticeProb LatticeProb.Gauss LatticeProb.LQG LatticeProb.LQG.GMCScaleSandw
 
 /-- A grid comparison in one dyadic band controls the ball mass at every
 nearby scale by the mass at that band's upper endpoint. The proof adapts
-LatticeProb.LQG.GMCContinuumMaximal.lqgApprox_ball_le_of_grid. -/
+LatticeProb.LQG.GaussianMultiplicativeChaos.GMCContinuumMaximal.lqgApprox_ball_le_of_grid. -/
 theorem lqgApprox_ball_le_of_band_grid {γ E t s : ℝ} {n : ℕ}
     {H : ℝ → ℂ → ℝ} (hγ : 0 < γ)
     (hcont : ∀ r, 0 < r → Continuous (H r))

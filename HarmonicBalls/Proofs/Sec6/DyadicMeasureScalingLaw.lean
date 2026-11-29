@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec6.FixedScaleUniversalSizeWindows
 The dyadic coordinate change follows from the circle-average limit itself.
 The affine invariance of the whole-plane GFF remains an explicit assumption.
 The imported Section 6 assembly uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

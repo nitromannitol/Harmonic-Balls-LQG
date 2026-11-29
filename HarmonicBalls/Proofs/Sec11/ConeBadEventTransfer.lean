@@ -10,7 +10,7 @@ probability for the original field.
 
 The smooth-shift law `IsWholePlaneGFF.local_smooth_shift_pairing_law` (module
 `HarmonicBalls.Proofs.Sec8.WholePlaneSmoothShift`, commit 854fb81, by h3) rests on Leonardo Bonanno's Gaussian
-Cameron-Martin theorem (`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`). This file uses it, so the credit is
+Cameron-Martin theorem (`LatticeProb.LQG.Metric.Field.CameronMartin`). This file uses it, so the credit is
 Leonardo Bonanno's.
 
 Not established here: the a.s. representation of the cone events by the local pairing processes (the LQG measure is

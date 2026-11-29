@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
 /-! # Origin good scales and Brownian point polarity
 
 The imported Section 8 argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization of the ergodic theorem.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization of the ergodic theorem.
 -/
 
 open MeasureTheory

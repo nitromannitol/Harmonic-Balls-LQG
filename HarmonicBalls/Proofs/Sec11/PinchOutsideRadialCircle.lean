@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.PinchOutsideRadialTests
 /-! # The pinned reference circle from the outside field
 
 The circle-density pairing approximation uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization.
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization.
 -/
 
 namespace HarmonicBalls

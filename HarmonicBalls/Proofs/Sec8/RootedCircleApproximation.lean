@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec8.RootedCircleDecoderTransfer
 /-! # Normalized approximations under a rooted comparison
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The comparison of joint rooted
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The comparison of joint rooted
 observations remains an explicit hypothesis.
 -/
 

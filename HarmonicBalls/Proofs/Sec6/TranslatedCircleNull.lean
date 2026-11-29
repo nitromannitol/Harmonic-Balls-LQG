@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.AnnulusFrontierAffine
 /-! # Deterministic circles are null under translation invariance
 
 The imported Section 6 assembly uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 A finite average and Fubini's theorem give one null circle of a prescribed
 radius; translation invariance transfers this to every deterministic centre.
 -/

@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
 /-! # Translation invariance of disc potential ratios
 
 The imported Section 6 assembly uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 Volume growth gives the continuity required to transfer the law of the
 translated measure to the Green-potential ratio.
 -/

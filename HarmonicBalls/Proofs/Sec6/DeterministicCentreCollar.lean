@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.RootedCollarRescaling
 
 The fixed-centre estimate uses the affine and coordinate-change
 hypotheses and Leonardo Bonanno's Section 6 iteration in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

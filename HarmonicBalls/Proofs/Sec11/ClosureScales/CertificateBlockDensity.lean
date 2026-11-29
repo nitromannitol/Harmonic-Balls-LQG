@@ -22,7 +22,7 @@ Explicit hypotheses (open steps of the written argument, not literature inputs):
 sufficiency for the frozen event, the germ-measurability (locality) of `E n` (`hXgerm`), the germ triviality
 (`htrivial`, draft 515-534) and the stationarity of the indicator law (`hstat`, draft 515-530).
 
-The pointwise ergodic theorem is LatticeProb's `LatticeProb.Prob.Birkhoff` (Leonardo Bonanno), used through
+The pointwise ergodic theorem is LatticeProb's `LatticeProb.Prob.ErgodicTheorems.Birkhoff` (Leonardo Bonanno), used through
 `HarmonicBalls.Proposed.Birkhoff` (`pointwiseBirkhoff_of_latticeProb`, a theorem, not an assumption).
 -/
 

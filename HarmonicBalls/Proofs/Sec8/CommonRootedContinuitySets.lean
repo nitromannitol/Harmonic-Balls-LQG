@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.RootedContinuitySets
 /-! # Common continuity sets for two random measures
 
 The imported phase-frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization.
 -/
 
 open MeasureTheory Filter Set Metric

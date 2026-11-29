@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.RecenteredLocalityTranslation
 /-! # Recentered very-good annulus locality from translation
 
 The imported annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The phase records the
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The phase records the
 translation of the absolute lattice.
 -/
 

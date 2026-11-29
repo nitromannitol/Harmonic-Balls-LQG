@@ -12,7 +12,7 @@ under `x ↦ (x - b)/a` is the γ-LQG limit of the circle averages
 over all complex affine maps as in Sheffield-Wang, arXiv:1605.06171, Theorems 1.1 and 1.4).
 
 The library proves the same statement in its own definitions for every `α₀`
-(`LatticeProb.LQG.coordChangeLP_of_isWholePlaneGFF`, module `LatticeProb.LQG.GMCContinuumMaximal`: the circle-average
+(`LatticeProb.LQG.coordChangeLP_of_isWholePlaneGFF`, module `LatticeProb.LQG.GaussianMultiplicativeChaos.GMCContinuumMaximal`: the circle-average
 approximations along every ratio sequence `r 2^{-k}` converge to the same γ-LQG measure, the logarithmic insertion
 being controlled by the maximal continuum masses at the origin). `lqgMeasureCoordChange_of_lpForm`
 (`Phase2/CoordChangeZeroHolds.lean`) transports it to the HB definitions. This supersedes

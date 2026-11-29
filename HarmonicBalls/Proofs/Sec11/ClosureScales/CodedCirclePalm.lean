@@ -28,7 +28,7 @@ functions on the positive-radius domain `CircleDomain = {p : ℝ × ℂ // 0 < p
   unchanged from PalmLambdaMeasurable.lean, so that both the canonical and the actual-carrier consumers use them.
 
 Credit (Leonardo Bonanno): `LQGProfileMeasurable` and `LQGProfileMeasureAE` import the LQG field modules
-`LatticeProb.Bonanno.LQGMetric.Field.*` of the Lattice-Probability port pinned for Lean v4.35. This file reaches them only
+`LatticeProb.LQG.Metric.Field.*` of the Lattice-Probability port pinned for Lean v4.35. This file reaches them only
 through those imports.
 -/
 

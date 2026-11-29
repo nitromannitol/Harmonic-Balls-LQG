@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.PinchShiftLaw
 /-! # Fixed-point pinch frequency after a singular-field Weyl shift
 
 The pointwise ergodic theorem used through the fixed-point bridge is due to
-Leonardo Bonanno, `LatticeProb.Prob.Birkhoff`. The LQG metric, measure Weyl
+Leonardo Bonanno, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`. The LQG metric, measure Weyl
 scaling, and locality inputs are explicit hypotheses.
 -/
 

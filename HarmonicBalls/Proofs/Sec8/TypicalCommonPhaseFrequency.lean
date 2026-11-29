@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.RootedCommonPhaseFrequency
 /-! # Typical-point frequency from common local approximations
 
 The phase-frequency development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. -/
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric
 open scoped ENNReal Topology

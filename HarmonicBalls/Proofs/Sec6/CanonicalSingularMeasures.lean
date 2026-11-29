@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
 /-! # Canonical subcritical singular LQG measures
 
 The Section 6 assemblies imported here use Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The existence assumptions
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The existence assumptions
 below are literature inputs.
 -/
 

@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec8.JointGoodScaleProbability
 /-! # Good-scale frequencies from normalized local masses
 
 The pointwise ergodic theorem used through `AEStationaryFrequency` is from
-Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+Leonardo Bonanno's LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric

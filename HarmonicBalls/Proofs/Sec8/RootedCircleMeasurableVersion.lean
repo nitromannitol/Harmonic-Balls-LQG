@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.RootedMassApproximation
 /-! # Measurable translated circle averages
 
 The imported Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization.
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Metric

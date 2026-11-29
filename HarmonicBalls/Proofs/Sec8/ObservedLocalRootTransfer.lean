@@ -5,7 +5,7 @@ import Mathlib.MeasureTheory.Measure.Support
 /-! # Rooted transfer through a local observable
 
 The phase-frequency argument uses Leonardo Bonanno's
-`LatticeProb.Prob.Birkhoff` formalization. The local decoder and the observed
+`LatticeProb.Prob.ErgodicTheorems.Birkhoff` formalization. The local decoder and the observed
 rooted-law domination remain explicit hypotheses.
 -/
 

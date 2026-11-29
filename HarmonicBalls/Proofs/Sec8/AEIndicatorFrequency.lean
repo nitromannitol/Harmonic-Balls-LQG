@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec8.BirkhoffPort
 /-! # Good-scale frequencies from almost-everywhere indicator versions
 
 The pointwise ergodic theorem used through `BirkhoffPort` is from Leonardo
-Bonanno's LatticeProb formalization, `LatticeProb.Prob.Birkhoff`.
+Bonanno's LatticeProb formalization, `LatticeProb.Prob.ErgodicTheorems.Birkhoff`.
 -/
 
 open Filter MeasureTheory Finset
