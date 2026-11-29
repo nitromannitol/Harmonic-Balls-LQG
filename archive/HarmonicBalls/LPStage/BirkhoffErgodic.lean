@@ -1,5 +1,5 @@
 import Mathlib
-import LatticeProb.Prob.Birkhoff
+import LatticeProb.Prob.ErgodicTheorems.Birkhoff
 
 /-!
 # Birkhoff's pointwise ergodic theorem, with the limit identified

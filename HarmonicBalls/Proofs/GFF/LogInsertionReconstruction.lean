@@ -1,6 +1,6 @@
 import HarmonicBalls.Proofs.GFF.DistributionReconstructionShift
 import HarmonicBalls.Proofs.Sec8.RootedLogarithmicShift
-import LatticeProb.Bonanno.LQGMetric.Field.Measurable
+import LatticeProb.LQG.Metric.Field.Measurable
 
 /-! # Logarithmic insertions and full-test reconstruction
 

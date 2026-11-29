@@ -1,10 +1,10 @@
 import HarmonicBalls.Defs.GFF
-import LatticeProb.Bonanno.LQGMetric.Field.MarkovNorm
-import LatticeProb.Bonanno.LQGMetric.Field.MarkovGermVerPot
-import LatticeProb.Bonanno.LQGMetric.Field.CircleAvgGP
-import LatticeProb.Bonanno.LQGMetric.Field.CircleAvgKolm
-import LatticeProb.Bonanno.LQGMetric.Field.CircleAvgBridge
-import LatticeProb.Bonanno.LQGMetric.Field.ExistGFF
+import LatticeProb.LQG.Metric.Field.MarkovNorm
+import LatticeProb.LQG.Metric.Field.MarkovGermVerPot
+import LatticeProb.LQG.Metric.Field.CircleAvgGP
+import LatticeProb.LQG.Metric.Field.CircleAvgKolm
+import LatticeProb.LQG.Metric.Field.CircleAvgBridge
+import LatticeProb.LQG.Metric.Field.ExistGFF
 
 /-! # Coordinatewise modifications of the whole-plane GFF
 

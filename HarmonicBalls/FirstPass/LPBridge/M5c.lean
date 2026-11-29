@@ -1,6 +1,6 @@
 import HarmonicBalls.Defs.LQGMetric
 import HarmonicBalls.FirstPass.Frozen.S11g
-import LatticeProb.LQG.LengthMetricDerived
+import LatticeProb.LQG.WeylScalingAndLengthMetrics.LengthMetricDerived
 
 /-!
 # Bridge: the staged LP derived length-metric statements give the frozen HB statements (module M5c)

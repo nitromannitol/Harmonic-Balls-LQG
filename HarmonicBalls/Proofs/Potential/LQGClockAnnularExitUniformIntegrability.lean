@@ -2,7 +2,7 @@ import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformIntegrability
 import HarmonicBalls.Proofs.Potential.BrownianExpectedExitGreen
 import MarkovProcess.Trajectory.ExitTimeExponentialMoment
 import MarkovProcess.Path.ExitTimeShift
-import LatticeProb.LQG.LQGCircleMoments
+import LatticeProb.LQG.MassMoments.LQGCircleMoments
 import HarmonicBalls.Proofs.Potential.BrownianIncrementRieszMoment
 
 /-! # Annular clock integrability at Brownian exit

@@ -1,5 +1,5 @@
 import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
-import LatticeProb.LQG.LQGPieceDecouplingGMC
+import LatticeProb.LQG.MassMoments.LQGPieceDecouplingGMC
 
 /-! # Two-point estimates for Liouville clock densities
 

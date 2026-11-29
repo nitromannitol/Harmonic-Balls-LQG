@@ -1,5 +1,5 @@
 import HarmonicBalls.Proofs.Potential.LQGClockSingularPairExponents
-import LatticeProb.LQG.GMCL1Rate
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCL1Rate
 
 /-! # Singularly weighted clock increments
 

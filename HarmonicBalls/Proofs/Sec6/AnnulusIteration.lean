@@ -1,5 +1,5 @@
 import HarmonicBalls.Draft.Section6
-import LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6
+import LatticeProb.LQG.Metric.Papers.LM.L3_4M6
 
 /-!
 # Annulus iteration for a distribution-valued GFF

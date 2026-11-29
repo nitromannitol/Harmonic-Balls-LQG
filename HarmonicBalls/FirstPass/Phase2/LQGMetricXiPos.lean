@@ -3,12 +3,12 @@ import HarmonicBalls.FirstPass.Phase2.CameronMartinMutualDerived
 import HarmonicBalls.FirstPass.Phase2.GFFExistsConstructed
 import HarmonicBalls.FirstPass.LPBridge.M5b
 import HarmonicBalls.FirstPass.LPBridge.M1
-import LatticeProb.LQG.LQGMetricPointScaling
-import LatticeProb.LQG.InternalMetricSquareTail
-import LatticeProb.LQG.LQGMetricMeasurable
-import LatticeProb.LQG.LQGMeasureExistenceNonpos
+import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricPointScaling
+import LatticeProb.LQG.InternalMetric.InternalMetricSquareTail
+import LatticeProb.LQG.InternalMetric.LQGMetricMeasurable
+import LatticeProb.LQG.MeasureConstruction.LQGMeasureExistenceNonpos
 import LatticeProb.Gauss.GFFCovPSD7
-import LatticeProb.LQG.LQGMetricUniv
+import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricUniv
 
 /-! # The Weyl scaling exponent of a γ-LQG metric is positive
 

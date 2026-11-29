@@ -1,7 +1,7 @@
 import HarmonicBalls.FirstPass.Phase2.ConnectedSquareUnionDiamDerived
 import HarmonicBalls.FirstPass.Phase2.LQGMetricAxiomsUniv
 import HarmonicBalls.FirstPass.LPBridge.M5b
-import LatticeProb.LQG.InternalMetricSquareTailWeyl
+import LatticeProb.LQG.InternalMetric.InternalMetricSquareTailWeyl
 
 /-!
 # Finite internal diameter of closed squares avoiding the singularity

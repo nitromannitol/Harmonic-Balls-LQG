@@ -1,5 +1,5 @@
 import HarmonicBalls.FirstPass.Phase2.WeylExponentOfWeakMetric
-import LatticeProb.Probability.WeakLQGMetricExponentDG20
+import LatticeProb.LQG.Estimates.WeakLQGMetricExponentDG20
 
 /-!
 # The Weyl exponent identification, unconditionally

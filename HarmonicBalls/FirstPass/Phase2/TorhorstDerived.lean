@@ -1,5 +1,5 @@
 import HarmonicBalls.FirstPass.Frozen.S1S10
-import LatticeProb.Topology.BoundaryAccessRay
+import LatticeProb.Topology.PolygonalChainsAndDisks.BoundaryAccessRay
 
 /-!
 # Torhorst's theorem, derived

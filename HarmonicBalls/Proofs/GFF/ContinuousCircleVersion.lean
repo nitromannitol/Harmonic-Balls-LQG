@@ -1,5 +1,5 @@
 import HarmonicBalls.Proofs.GFF.BonannoNormalizedVersion
-import LatticeProb.Bonanno.LQGMetric.Field.CircleAvgKolm
+import LatticeProb.LQG.Metric.Field.CircleAvgKolm
 
 /-! # Continuous versions of circle averages
 

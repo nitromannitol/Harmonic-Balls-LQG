@@ -2,8 +2,8 @@ import HarmonicBalls.FirstPass.Frozen.S11j
 import HarmonicBalls.FirstPass.Frozen.S11c
 import HarmonicBalls.FirstPass.LPBridge.M5a
 import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
-import LatticeProb.LQG.InternalDiamRectangleUnion
-import LatticeProb.LQG.InternalMetricClosure
+import LatticeProb.LQG.InternalMetric.InternalDiamRectangleUnion
+import LatticeProb.LQG.InternalMetric.InternalMetricClosure
 
 /-!
 # Finite internal diameters of connected unions of rectangles for the singular LQG metric

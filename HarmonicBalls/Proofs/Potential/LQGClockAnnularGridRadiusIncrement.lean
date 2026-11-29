@@ -1,5 +1,5 @@
 import HarmonicBalls.Proofs.Potential.LQGClockAnnularContinuumSmoothing
-import LatticeProb.Prob.ExpFamily
+import LatticeProb.Prob.UpcrossingsAndWilliamsDecomposition.ExpFamily
 
 /-! # Nearby-radius annular clock densities
 

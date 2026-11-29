@@ -1,4 +1,4 @@
-import LatticeProb.Analysis.MonotoneGridApprox
+import LatticeProb.Analysis.LipschitzApproximation.MonotoneGridApprox
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Real

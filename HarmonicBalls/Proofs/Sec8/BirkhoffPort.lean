@@ -1,4 +1,4 @@
-import LatticeProb.Prob.Birkhoff
+import LatticeProb.Prob.ErgodicTheorems.Birkhoff
 import HarmonicBalls.Proofs.Sec8.JointGoodScaleMean
 import HarmonicBalls.Proofs.Sec8.AEGermTriviality
 

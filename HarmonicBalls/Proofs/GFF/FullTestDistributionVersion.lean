@@ -1,6 +1,6 @@
 import HarmonicBalls.Proofs.GFF.AdmissibleObservationLaw
 import HarmonicBalls.Proofs.GFF.CoordinateModification
-import LatticeProb.Bonanno.LQGMetric.Field.RandomDistVersion
+import LatticeProb.LQG.Metric.Field.RandomDistVersion
 
 /-! # Full test distribution-valued versions
 

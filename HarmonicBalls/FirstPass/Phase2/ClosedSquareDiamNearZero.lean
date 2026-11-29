@@ -1,5 +1,5 @@
 import HarmonicBalls.FirstPass.Phase2.ClosedSquareDiamAwayFromZero
-import LatticeProb.LQG.SquareWeylDiameter
+import LatticeProb.LQG.InternalMetric.SquareWeylDiameter
 
 /-!
 # Finite internal diameter of closed squares containing the singularity

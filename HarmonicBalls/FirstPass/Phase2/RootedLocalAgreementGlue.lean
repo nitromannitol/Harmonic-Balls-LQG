@@ -7,7 +7,7 @@ import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementTransfer
 import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementNear
 import HarmonicBalls.FirstPass.Frozen.S11j
 import HarmonicBalls.FirstPass.S11r.Frozen
-import LatticeProb.Topology.LocalAgreementDense
+import LatticeProb.Topology.UnboundedRayCurveClasses.LocalAgreementDense
 
 /-!
 # Gluing a measurable decoder to the rooted internal metric of a disk

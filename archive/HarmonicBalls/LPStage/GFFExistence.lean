@@ -1,6 +1,6 @@
 import Mathlib
 import HarmonicBalls.LPStage.GFF
-import LatticeProb.Prob.ChentsovPiModification
+import LatticeProb.Prob.KolmogorovChentsovContinuity.ChentsovPiModification
 import HarmonicBalls.LPStage.KolmogorovExtension
 
 /-!

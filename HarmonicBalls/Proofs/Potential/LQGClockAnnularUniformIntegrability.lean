@@ -1,6 +1,6 @@
 import HarmonicBalls.Proofs.Potential.LQGClockAnnularTimeIdentity
-import LatticeProb.LQG.GMCDyadicLimit
-import LatticeProb.Prob.UniformIntegrableDominated
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCDyadicLimit
+import LatticeProb.Prob.WeakConvergenceAndTightness.UniformIntegrableDominated
 
 /-! # Uniform integrability of bounded-time annular clocks
 

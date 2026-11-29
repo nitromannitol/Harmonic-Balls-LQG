@@ -1,5 +1,5 @@
 import HarmonicBalls.Proofs.Sec11.IntermediateSquareCore
-import LatticeProb.Topology.ConnectedThickening
+import LatticeProb.Topology.ComponentsOfCompactSets.ConnectedThickening
 
 /-! # Connected neighborhoods of compact cores -/
 

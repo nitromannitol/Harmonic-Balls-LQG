@@ -3,8 +3,8 @@ import HarmonicBalls.Defs.Green
 import HarmonicBalls.Draft.Section2
 import HarmonicBalls.FirstPass.Frozen.S11c
 import HarmonicBalls.FirstPass.Frozen.S1S10
-import LatticeProb.Topology.PlaneTopology
-import LatticeProb.Analysis.PlanarGreen
+import LatticeProb.Topology.CrosscutsAndCutPoints.PlaneTopology
+import LatticeProb.Analysis.HessianAndViscosityEstimates.PlanarGreen
 
 /-!
 # Bridge to the staged plane-topology and planar-Green definitions

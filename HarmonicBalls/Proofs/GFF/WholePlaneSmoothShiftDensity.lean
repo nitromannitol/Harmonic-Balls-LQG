@@ -1,6 +1,6 @@
 import HarmonicBalls.Proofs.Sec8.WholePlaneSmoothShift
-import LatticeProb.Bonanno.LQGMetric.Field.CameronMartin
-import LatticeProb.Bonanno.QuantumZipper.Proofs.GFF.K3.Polar
+import LatticeProb.LQG.Metric.Field.CameronMartin
+import LatticeProb.LQG.QuantumZipper.Proofs.GFF.K3.Polar
 
 /-! # Radon–Nikodym density of smooth shifts of the whole-plane GFF
 

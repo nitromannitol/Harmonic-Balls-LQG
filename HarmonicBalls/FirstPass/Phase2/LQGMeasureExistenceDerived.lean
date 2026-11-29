@@ -1,6 +1,6 @@
 import HarmonicBalls.FirstPass.LPBridge.M1
 import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.LQGMeasureExistenceProved
+import LatticeProb.LQG.MeasureConstruction.LQGMeasureExistenceProved
 
 /-!
 # Existence of the γ-LQG measure with an `α₀`-log singularity, derived

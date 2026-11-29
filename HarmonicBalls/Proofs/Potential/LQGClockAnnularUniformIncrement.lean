@@ -1,6 +1,6 @@
 import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
-import LatticeProb.Analysis.MonotoneGridApprox
-import LatticeProb.LQG.LQGMassAlgebra
+import LatticeProb.Analysis.LipschitzApproximation.MonotoneGridApprox
+import LatticeProb.LQG.MassMoments.LQGMassAlgebra
 
 /-! # Expected uniform increments of monotone clocks
 

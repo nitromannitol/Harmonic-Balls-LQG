@@ -1,7 +1,7 @@
 import HarmonicBalls.Proofs.Potential.BrownianPairOccupationBound
 import HarmonicBalls.Proofs.Sec6.PlanarIncrementBlocks
 import Mathlib.Data.Fin.Tuple.Sort
-import LatticeProb.Analysis.RieszKernelHolder
+import LatticeProb.Analysis.HessianAndViscosityEstimates.RieszKernelHolder
 
 /-! # Uniform-centre Brownian occupation estimates
 
