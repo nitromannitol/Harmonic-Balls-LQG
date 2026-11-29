@@ -1,7 +1,7 @@
 import HarmonicBalls.FirstPass.Phase2.ForallXiWeylExponentDerived
 import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
 import HarmonicBalls.Proofs.GFF.DistributionMetricAxioms
-import LatticeProb.LQG.ContMetricStrongWeak
+import LatticeProb.LQG.ContinuousMetrics.ContMetricStrongWeak
 
 /-!
 # The Weyl exponent of a γ-LQG metric from the scaling exponent of weak LQG metrics

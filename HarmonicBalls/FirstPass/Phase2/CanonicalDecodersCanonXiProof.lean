@@ -3,9 +3,9 @@ import HarmonicBalls.FirstPass.Phase2.CanonicalMeasureKernelSupport
 import HarmonicBalls.FirstPass.Phase2.AlphaCanonLaw
 import HarmonicBalls.FirstPass.Phase2.CanonicalDecodersCanonXi
 import HarmonicBalls.Proofs.GFF.LQGMetricExistence
-import LatticeProb.Bonanno.LQGMetric.Papers.LM.C1_8Len
-import LatticeProb.Bonanno.LQGMetric.Papers.GM.S1.StrongWeak
-import LatticeProb.LQG.ContMetricLength2
+import LatticeProb.LQG.Metric.Papers.LM.C1_8Len
+import LatticeProb.LQG.Metric.Papers.GM.S1.StrongWeak
+import LatticeProb.LQG.ContinuousMetrics.ContMetricLength2
 
 /-!
 # The measurable canonical decoders at the canonical exponent

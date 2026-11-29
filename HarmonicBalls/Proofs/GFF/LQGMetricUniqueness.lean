@@ -1,7 +1,7 @@
 import HarmonicBalls.Proofs.GFF.DistributionMetricUniqueness
 import HarmonicBalls.Proofs.GFF.LQGMetricExistence
 import HarmonicBalls.Proposed.LQG
-import LatticeProb.LQG.ContMetricLength2
+import LatticeProb.LQG.ContinuousMetrics.ContMetricLength2
 
 /-! # Existence and uniqueness of the γ-LQG metric on pairing functionals
 

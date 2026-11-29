@@ -1,5 +1,5 @@
 import HarmonicBalls.Defs.LQGGraphDistance
-import LatticeProb.Bonanno.LQGMetric.Dimension.LGDScale
+import LatticeProb.LQG.Metric.Dimension.LGDScale
 
 /-!
 # The Liouville graph distance at mass `δ²` and the Ding-Zeitouni-Zhang distance

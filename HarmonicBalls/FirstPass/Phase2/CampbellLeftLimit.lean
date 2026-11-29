@@ -4,7 +4,7 @@ import HarmonicBalls.FirstPass.LPBridge.M1
 import HarmonicBalls.FirstPass.LPBridge.M4
 import HarmonicBalls.Proofs.Sec2.AffineField
 import HarmonicBalls.Proofs.Sec5.CircleAverageMeasurability
-import LatticeProb.LQG.GMCL1Convergence
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCL1Convergence
 
 /-!
 # The rooted side of the Campbell identity in the limit (Duplantier-Miller-Sheffield Lemma A.10)

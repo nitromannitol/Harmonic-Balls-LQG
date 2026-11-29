@@ -1,7 +1,7 @@
 import HarmonicBalls.Proofs.Potential.LQGClockAnnularGridOccupationIncrement
 import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveUniformL1
-import LatticeProb.LQG.GMCRatioLimit
-import LatticeProb.LQG.LQGBallMassGrid2
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCRatioLimit
+import LatticeProb.LQG.MassMoments.LQGBallMassGrid2
 
 /-! # Radial regularity of inserted circle averages
 

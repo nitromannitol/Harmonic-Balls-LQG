@@ -2,8 +2,8 @@ import HarmonicBalls.Proposed.PfefferMetricScaling
 import Mathlib.Topology.Maps.Proper.Basic
 import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
 import HarmonicBalls.Steps.Sec11.CurveLengthReparam
-import LatticeProb.Bonanno.LQGMetric.Meas.UM
-import LatticeProb.Bonanno.LQGMetric.Prob.PolishContinuousMap
+import LatticeProb.LQG.Metric.Meas.UM
+import LatticeProb.LQG.Metric.Prob.PolishContinuousMap
 
 /-! # Measurability of distances around annuli
 

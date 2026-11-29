@@ -1,5 +1,5 @@
 import HarmonicBalls.Proofs.Potential.LQGClockBrownianRadiusIncrement
-import LatticeProb.LQG.GMCDyadicLimit
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCDyadicLimit
 import LatticeProb.Gauss.RegressionDualCauchy
 
 /-! # Dyadic Brownian occupation increments

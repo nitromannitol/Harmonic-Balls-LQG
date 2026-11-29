@@ -1,6 +1,6 @@
 import HarmonicBalls.Proofs.GFF.DistMetricPairingPullback
-import LatticeProb.Bonanno.LQGMetric.Prob.CondLaw
-import LatticeProb.Bonanno.LQGMetric.Field.GFFInvariance
+import LatticeProb.LQG.Metric.Prob.CondLaw
+import LatticeProb.LQG.Metric.Field.GFFInvariance
 
 /-! # A Borel metric assignment on distributions from a metric assignment on pairing functionals
 

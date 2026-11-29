@@ -4,7 +4,7 @@ import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
 import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
 import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
 import HarmonicBalls.Proofs.GFF.DistributionMetricDecoder
-import LatticeProb.Bonanno.LQGMetric.Metric.WeylScaling
+import LatticeProb.LQG.Metric.Metric.WeylScaling
 
 /-!
 # The singular LQG metric as a measurable functional of the canonical field

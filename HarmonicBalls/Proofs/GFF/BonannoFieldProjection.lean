@@ -1,8 +1,8 @@
 import HarmonicBalls.Proofs.GFF.CoordinateModification
-import LatticeProb.Bonanno.LQGMetric.Field.GFFInvariance
-import LatticeProb.Bonanno.LQGMetric.Field.CircleAvgRate
-import LatticeProb.Bonanno.LQGMetric.Field.MeasurableAvg
-import LatticeProb.Bonanno.LQGMetric.Field.Measurable
+import LatticeProb.LQG.Metric.Field.GFFInvariance
+import LatticeProb.LQG.Metric.Field.CircleAvgRate
+import LatticeProb.LQG.Metric.Field.MeasurableAvg
+import LatticeProb.LQG.Metric.Field.Measurable
 import HarmonicBalls.Proofs.GFF.FullTestDistributionVersion
 import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
 

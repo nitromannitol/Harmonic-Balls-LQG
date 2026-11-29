@@ -3,9 +3,9 @@ import HarmonicBalls.Defs.LQGMetric
 import HarmonicBalls.Defs.Notation
 import HarmonicBalls.Proposed.LQG
 import LatticeProb.Gauss.GFF
-import LatticeProb.LQG.LQGMeasure
-import LatticeProb.LQG.LengthMetric
-import LatticeProb.LQG.LQGMetric
+import LatticeProb.LQG.MeasureConstruction.LQGMeasure
+import LatticeProb.LQG.WeylScalingAndLengthMetrics.LengthMetric
+import LatticeProb.LQG.MetricAndGraphDistance.LQGMetric
 import HarmonicBalls.FirstPass.LPBridge.M1
 import HarmonicBalls.FirstPass.LPBridge.M5a
 

@@ -1,5 +1,5 @@
 import HarmonicBalls.Proofs.Potential.LQGClockOneStart
-import LatticeProb.LQG.GMCL1Rate
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCL1Rate
 
 /-! # The `L¹` rate of the dyadic clock increments along a path
 

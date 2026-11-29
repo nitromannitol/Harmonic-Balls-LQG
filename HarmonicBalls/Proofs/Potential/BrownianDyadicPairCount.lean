@@ -1,5 +1,5 @@
 import HarmonicBalls.Proofs.Sec6.BrownianScaling
-import LatticeProb.Prob.BrownianModulus
+import LatticeProb.Prob.BrownianPathLaws.BrownianModulus
 
 /-! # Brownian modulus estimates
 

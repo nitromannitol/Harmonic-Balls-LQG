@@ -1,5 +1,5 @@
 import HarmonicBalls.Proofs.GFF.CircleAverageRadialIncrements
-import LatticeProb.Prob.BrownianMomentsCore
+import LatticeProb.Prob.BrownianPathLaws.BrownianMomentsCore
 
 /-! # Fourth moments of log-radius circle-average increments
 

@@ -1,7 +1,7 @@
 import HarmonicBalls.Defs.GFF
 import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
 import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
-import LatticeProb.Bonanno.LQGMetric.Field.MarkovGermVer2S
+import LatticeProb.LQG.Metric.Field.MarkovGermVer2S
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Topology.Order.LiminfLimsup

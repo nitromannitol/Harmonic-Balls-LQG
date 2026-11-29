@@ -1,7 +1,7 @@
 import HarmonicBalls.Proposed.DuplantierMillerSheffield
 import HarmonicBalls.FirstPass.LPBridge.M1
 import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.MarkedRootingCircle
+import LatticeProb.LQG.RadialSplicesAndMarkedRooting.MarkedRootingCircle
 import LatticeProb.Gauss.GFFAffineInvariance
 
 /-!

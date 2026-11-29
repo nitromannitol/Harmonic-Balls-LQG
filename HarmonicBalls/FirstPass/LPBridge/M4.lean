@@ -2,7 +2,7 @@ import HarmonicBalls.Defs.GFF
 import HarmonicBalls.Defs.LQG
 import HarmonicBalls.Defs.Notation
 import LatticeProb.Gauss.GFF
-import LatticeProb.LQG.LQGMeasure
+import LatticeProb.LQG.MeasureConstruction.LQGMeasure
 
 /-!
 # Bridge to the staged γ-LQG area measure definitions (module M4)

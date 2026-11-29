@@ -1,4 +1,4 @@
-import LatticeProb.LQG.GMCDilationField
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCDilationField
 
 /-!
 # Comparison of approximation masses away from the insertion

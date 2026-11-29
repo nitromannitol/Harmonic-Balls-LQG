@@ -1,6 +1,6 @@
 import HarmonicBalls.FirstPass.Phase2.CoordChangeZeroHolds
 import HarmonicBalls.FirstPass.S11i.Step8PhysReduction
-import LatticeProb.LQG.GMCContinuumMaximal
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCContinuumMaximal
 
 /-!
 # Row 2 at every `α₀`: the coordinate change rule of the γ-LQG measure of a whole-plane GFF

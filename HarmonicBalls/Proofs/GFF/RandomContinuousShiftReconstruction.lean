@@ -1,5 +1,5 @@
 import HarmonicBalls.Proofs.GFF.DistributionReconstructionShift
-import LatticeProb.Bonanno.LQGMetric.Field.Measurable
+import LatticeProb.LQG.Metric.Field.Measurable
 
 /-! # Reconstruction under a random continuous shift
 

@@ -1,6 +1,6 @@
 import HarmonicBalls.Proofs.Potential.LQGClockIncrementL1Rate
 import LatticeProb.Prob.SummableIncrementsL1
-import LatticeProb.LQG.GMCDyadicLimit
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCDyadicLimit
 
 /-! # Positivity of the clock increments from one start for `0 < γ < 2`
 

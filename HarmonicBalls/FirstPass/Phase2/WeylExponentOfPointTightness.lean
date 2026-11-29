@@ -1,5 +1,5 @@
 import HarmonicBalls.FirstPass.Phase2.WeylExponentOfWeakMetric
-import LatticeProb.Probability.WeakLQGMetricExponent
+import LatticeProb.LQG.Estimates.WeakLQGMetricExponent
 
 /-!
 # The Weyl exponent identification from the comparison of scales and point-to-point tightness

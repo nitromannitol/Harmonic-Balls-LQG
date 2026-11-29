@@ -1,7 +1,7 @@
 import HarmonicBalls.FirstPass.Phase2.DomainMarkovGramSchmidt
 import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
-import LatticeProb.Prob.CondExpPositive
-import LatticeProb.Prob.CountableCoordinates
+import LatticeProb.Prob.MarkovAndConditionalLaws.CondExpPositive
+import LatticeProb.Prob.ProductMeasuresAndResampling.CountableCoordinates
 
 /-!
 # Reduction of the conditional positivity of inner events to countably many coordinates

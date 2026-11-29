@@ -1,6 +1,6 @@
 import HarmonicBalls.FirstPass.Phase2.UnitTailCountedForms
 import HarmonicBalls.Proofs.GFF.BonannoNormalizedVersion
-import LatticeProb.LQG.InternalMetricUniformCrossingTail
+import LatticeProb.LQG.InternalMetric.InternalMetricUniformCrossingTail
 import LatticeProb.Gauss.GFFIncrementBound
 
 /-!

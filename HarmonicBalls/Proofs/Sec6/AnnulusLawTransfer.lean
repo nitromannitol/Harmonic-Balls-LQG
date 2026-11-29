@@ -1,7 +1,7 @@
 import HarmonicBalls.Proofs.Sec6.AnnulusIteration
-import LatticeProb.Bonanno.LQGMetric.Field.GFFLaw
-import LatticeProb.Bonanno.LQGMetric.Field.CircleAvgRate
-import LatticeProb.Bonanno.LQGMetric.Field.ExistGFF
+import LatticeProb.LQG.Metric.Field.GFFLaw
+import LatticeProb.LQG.Metric.Field.CircleAvgRate
+import LatticeProb.LQG.Metric.Field.ExistGFF
 
 /-!
 # Law transfer for the whole-plane GFF modulo constants

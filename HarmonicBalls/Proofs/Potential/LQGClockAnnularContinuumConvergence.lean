@@ -1,6 +1,6 @@
 import HarmonicBalls.Proofs.Potential.LQGClockAnnularGridOccupationIncrement
-import LatticeProb.LQG.GMCRatioLimit
-import LatticeProb.LQG.LQGBallMassGrid2
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCRatioLimit
+import LatticeProb.LQG.MassMoments.LQGBallMassGrid2
 
 /-! # Annular clocks at continuum smoothing radii
 

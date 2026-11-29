@@ -1,5 +1,5 @@
 import HarmonicBalls.Proofs.Potential.ReflectedGreenPotentialBound
-import LatticeProb.Prob.OccupationMeasureKernel
+import LatticeProb.Prob.QuantilesAndStieltjesMeasures.OccupationMeasureKernel
 import LatticeProb.Analysis.UniformLimitWeightedSetIntegrals
 
 /-!

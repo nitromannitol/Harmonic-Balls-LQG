@@ -1,5 +1,5 @@
 import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
-import LatticeProb.Bonanno.LQGMetric.Blueprint.DFGPSExistence
+import LatticeProb.LQG.Metric.Blueprint.DFGPSExistence
 import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
 
 /-!

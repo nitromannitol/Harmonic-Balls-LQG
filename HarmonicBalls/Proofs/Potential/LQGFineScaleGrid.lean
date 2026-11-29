@@ -1,9 +1,9 @@
-import LatticeProb.LQG.GMCDilatedGrid
-import LatticeProb.LQG.LQGBallMassRatioUniform
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCDilatedGrid
+import LatticeProb.LQG.MassMoments.LQGBallMassRatioUniform
 import LatticeProb.Gauss.CircleAverageModulusUniform
-import LatticeProb.LQG.GMCRatioLimit
-import LatticeProb.LQG.GMCContinuumMaximal
-import LatticeProb.LQG.LQGOnePieceScaling
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCRatioLimit
+import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCContinuumMaximal
+import LatticeProb.LQG.MassMoments.LQGOnePieceScaling
 
 /-! # Summability for fine-scale grids
 

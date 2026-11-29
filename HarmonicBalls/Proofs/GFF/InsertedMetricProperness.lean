@@ -1,5 +1,5 @@
 import HarmonicBalls.FirstPass.Phase2.MetricPropernessProved
-import LatticeProb.LQG.WeylScalingAnnulusCrossing
+import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylScalingAnnulusCrossing
 import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
 import HarmonicBalls.Steps.Sec11.MetricField
 

@@ -4,7 +4,7 @@ import HarmonicBalls.FirstPass.Phase2.MetricPropernessCrossing
 import HarmonicBalls.FirstPass.S11aa
 import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
 import HarmonicBalls.Proofs.GFF.LQGMetricUniquenessDerived
-import LatticeProb.Bonanno.LQGMetric.Papers.GM.S1.Eq115
+import LatticeProb.LQG.Metric.Papers.GM.S1.Eq115
 
 /-!
 # Compactness from large-scale metric crossings

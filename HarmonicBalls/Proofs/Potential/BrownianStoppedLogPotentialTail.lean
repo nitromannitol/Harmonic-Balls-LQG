@@ -1,6 +1,6 @@
 import HarmonicBalls.Proofs.Potential.BrownianSharpStoppedDomainOccupation
 import HarmonicBalls.Proofs.Potential.BrownianAllHorizonBallOccupation
-import LatticeProb.Analysis.LogKernel
+import LatticeProb.Analysis.AnnuliAndCircleIntegrals.LogKernel
 
 /-! # Logarithmic tails of stopped Brownian occupation
 

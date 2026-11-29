@@ -1,5 +1,5 @@
 import HarmonicBalls.FirstPass.Frozen.S8c
-import LatticeProb.Prob.BirkhoffErgodic
+import LatticeProb.Prob.ErgodicTheorems.BirkhoffErgodic
 
 /-!
 # Birkhoff's pointwise ergodic theorem, derived from Lattice-Probability

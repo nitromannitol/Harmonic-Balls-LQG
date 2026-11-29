@@ -1,7 +1,7 @@
 import HarmonicBalls.Proofs.Potential.LQGFineScaleGrid
 import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
 import HarmonicBalls.FirstPass.LPBridge.M1
-import LatticeProb.LQG.NormalizedCircleAllScales
+import LatticeProb.LQG.CircleAverageApproximants.NormalizedCircleAllScales
 
 /-! # Compact circle-average upper bounds
 

@@ -4,7 +4,7 @@ import HarmonicBalls.FirstPass.S11ay
 import HarmonicBalls.FirstPass.S11az
 import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
 import HarmonicBalls.FirstPass.S11p.FiniteWeighted
-import LatticeProb.Bonanno.LQGMetric.Papers.DG.S3MuL8
+import LatticeProb.LQG.Metric.Papers.DG.S3MuL8
 import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
 import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
 import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
