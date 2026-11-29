@@ -86,9 +86,9 @@ jobs:
             .lake/build
             .lake/packages/*/.lake/build
             !.lake/packages/mathlib/.lake/build
-          key: lake-all-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ inputs.stage }}
+          key: lake-all-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.event.workflow_run.head_sha || github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ inputs.stage }}
           restore-keys: |
-            lake-all-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.sha }}-
+            lake-all-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.event.workflow_run.head_sha || github.sha }}-
             lake-all-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-
 
       # For each module it compiles, Lake writes `<module>.setup.json`, the list of the module's whole
@@ -136,4 +136,4 @@ jobs:
             .lake/build
             .lake/packages/*/.lake/build
             !.lake/packages/mathlib/.lake/build
-          key: lake-all-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ inputs.stage }}
+          key: lake-all-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.event.workflow_run.head_sha || github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ inputs.stage }}
