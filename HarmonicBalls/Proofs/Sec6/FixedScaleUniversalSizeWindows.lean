@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.UniversalSizeWindows
 /-! # Fixed-scale universal size windows
 
 The imported Section 6 assembly uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. At a fixed radius, translation
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. At a fixed radius, translation
 covariance yields size windows uniform in the centre and the realization.
 -/
 

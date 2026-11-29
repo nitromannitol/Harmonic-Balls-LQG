@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec11.PinchOutsideBaseMetric
 /-! # Outside locality of the center-to-sphere separation
 
 The underlying centered metric decoder uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 namespace HarmonicBalls
 open MeasureTheory Filter Set Metric

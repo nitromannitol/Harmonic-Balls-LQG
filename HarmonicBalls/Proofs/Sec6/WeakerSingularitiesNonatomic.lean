@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.SingularWeightChangeAwayFromOrigin
 /-! # Non-atomicity below an existing logarithmic singularity
 
 The imported Section 6 annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. Existence at the stronger
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. Existence at the stronger
 singularity is a staged literature input.
 -/
 

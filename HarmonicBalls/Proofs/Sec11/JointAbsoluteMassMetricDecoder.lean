@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec11.CenteredShiftDecoder
 /-! # Joint absolute mass and metric decoder
 
 The Section 8 development uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization.
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization.
 -/
 
 noncomputable section

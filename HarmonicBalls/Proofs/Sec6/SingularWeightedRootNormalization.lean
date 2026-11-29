@@ -6,7 +6,7 @@ import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
 /-! # Normalization for singular LQG root weights
 
 The imported Section 6 results use Leonardo Bonanno's Gwynne–Miller lemma
-in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

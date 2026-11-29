@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.PrevalenceGridUnion
 /-! # Grid union bound for scaled good-annulus counts
 
 The annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

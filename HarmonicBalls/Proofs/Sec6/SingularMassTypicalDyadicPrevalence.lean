@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
 /-! # Subcritical singular mass-typical annulus counts
 
 The countable-centre iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The cofinal existence
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The cofinal existence
 assumptions are explicit hypotheses.
 -/
 

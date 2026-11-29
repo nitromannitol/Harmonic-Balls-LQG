@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.SingularityParameterContinuity
 /-! # Existence at nonpositive logarithmic singularities
 
 The imported Section 6 annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. Zero-strength existence
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. Zero-strength existence
 is a literature input.
 -/
 

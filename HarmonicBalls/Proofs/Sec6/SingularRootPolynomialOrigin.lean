@@ -4,7 +4,7 @@ import HarmonicBalls.Steps.Sec2.VolumeGrowth
 /-! # Quantitative origin control for singular LQG roots
 
 The imported annulus-count argument uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

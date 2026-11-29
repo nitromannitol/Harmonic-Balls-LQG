@@ -33,7 +33,7 @@ Credit: two modules of Leonardo Bonanno's `LatticeProb` library, `LatticeProb.Pr
 `LatticeProb.Prob.Birkhoff`, lie in the import closure of this module, through
 `HarmonicBalls/Proofs/Sec6/LQGWeylScaling.lean` (the provider of the Weyl premise). The constant closure of the exports
 reaches none of the declarations of that library (guard below), so these reductions use none of his results. The annulus
-iteration of Lemma 6.5 uses his proof of the Gwynne–Miller lemma in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`
+iteration of Lemma 6.5 uses his proof of the Gwynne–Miller lemma in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`
 (recorded in `HarmonicBalls/Proofs/Sec6/Section6FromVolumeGrowth.lean`); that proof is not used here.
 -/
 

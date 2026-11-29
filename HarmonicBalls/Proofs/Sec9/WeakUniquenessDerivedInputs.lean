@@ -36,7 +36,7 @@ The frozen statements are used unchanged: carriers `Ω : Type u`, the outer `∀
 `SubharmonicBallUniquenessWeakStmt` are inherited from `HarmonicBalls/Draft/Section9.lean`.
 
 Credit: Leonardo Bonanno. The imported providers carry his credit for the Lattice-Probability infrastructure
-(`LatticeProb.Bonanno`, Lattice-Probability lean-v4.35 dependency), as `HarmonicBalls/Proofs/Sec9/AffineInvarianceAssembly.lean`
+(`LatticeProb.LQG`, Lattice-Probability lean-v4.35 dependency), as `HarmonicBalls/Proofs/Sec9/AffineInvarianceAssembly.lean`
 states. The guard below finds no `LatticeProb` declaration in the closure of the exports. This is a credit only. It is
 not a source admission, and no staged input is certified by this module.
 -/

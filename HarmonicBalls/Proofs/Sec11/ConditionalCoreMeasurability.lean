@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.InternalDiameterLaw
 /-! # Measurability of conditional mass and diameter events
 
 The dyadic core result uses Leonardo Bonanno's smooth-shift formalization
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin`. -/
 
 namespace HarmonicBalls
 open MeasureTheory Set Filter Metric

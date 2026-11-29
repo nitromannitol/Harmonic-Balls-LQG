@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
 /-! # Section 6 with proved affine invariance
 
 The annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The remaining LQG
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The remaining LQG
 hypotheses are explicit.
 -/
 

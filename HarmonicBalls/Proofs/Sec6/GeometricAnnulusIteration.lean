@@ -6,10 +6,10 @@ import HarmonicBalls.Proofs.Sec6.GeometricCounts
 This combines the geometric scale count with Leonardo Bonanno's proof of the
 Gwynne–Miller annulus iteration lemma, used through the bridge in
 `HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer` and the Bonanno modules
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`,
-`LatticeProb.Bonanno.LQGMetric.Field.GFFLaw`,
-`LatticeProb.Bonanno.LQGMetric.Field.CircleAvgRate`, and
-`LatticeProb.Bonanno.LQGMetric.Field.ExistGFF`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`,
+`LatticeProb.LQG.Metric.Field.GFFLaw`,
+`LatticeProb.LQG.Metric.Field.CircleAvgRate`, and
+`LatticeProb.LQG.Metric.Field.ExistGFF`.
 -/
 
 namespace HarmonicBalls.Section6

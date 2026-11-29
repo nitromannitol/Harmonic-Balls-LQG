@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec11.MassDiameterShiftPreservingEvent
 /-! # Conditional positivity of absolute LQG mass
 
 The Cameron–Martin input is Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization.
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization.
 -/
 
 noncomputable section

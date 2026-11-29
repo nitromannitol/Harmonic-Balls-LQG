@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
 /-! # Section 6 from zero-strength existence
 
 The annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The coordinate-change and
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The coordinate-change and
 existence inputs are explicit hypotheses.
 -/
 

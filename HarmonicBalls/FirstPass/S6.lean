@@ -11,7 +11,7 @@ Each `firstPass_6_<n>` has the Draft statement of the printed result 6.<n> as it
 
 No numbered result of this paper is used as a hypothesis. The annulus iteration (Lemma 6.5, cited from Gwynne-Miller,
 Ann. Inst. Fourier 70 (2020), Lemma 3.1) is not a hypothesis anywhere: it is proved in the chain from the
-Lattice-Probability port of Leonardo Bonanno's proof (`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`), and the
+Lattice-Probability port of Leonardo Bonanno's proof (`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`), and the
 Section 2 all-scales volume growth input is derived from `hDG` inside the chain. Lemma 6.5 therefore has no theorem here.
 -/
 

@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeCount
 /-! # Pathwise good-annulus thresholds at each scale
 
 The fine-support argument uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

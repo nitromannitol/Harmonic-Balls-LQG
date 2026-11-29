@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec6.JointCollarNearbyCounts
 /-! # Common good-annulus radii at nearby centres
 
 The imported grid estimate uses Leonardo Bonanno's annulus iteration in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

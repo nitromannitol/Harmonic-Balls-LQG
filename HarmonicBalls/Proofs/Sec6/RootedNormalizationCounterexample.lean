@@ -6,7 +6,7 @@ A scale-independent absolute-continuity modulus for the complete law of a
 measure is not implied by positivity and finiteness of an arbitrary mass
 normalization. Relative collar events themselves are invariant under such
 normalizations. The imported Section 6 development uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

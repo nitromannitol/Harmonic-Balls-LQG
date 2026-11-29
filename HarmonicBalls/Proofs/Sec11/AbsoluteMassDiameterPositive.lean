@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.MassDiameterShiftedPositive
 /-! # Positive joint mass and diameter from a smooth shift
 
 The Cameron–Martin input is Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 noncomputable section
 open MeasureTheory Filter Set Metric

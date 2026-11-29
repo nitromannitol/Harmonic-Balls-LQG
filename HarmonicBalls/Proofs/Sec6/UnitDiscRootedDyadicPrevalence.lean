@@ -5,7 +5,7 @@ import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 /-! # Dyadic annulus counts under unit-disc LQG sampling
 
 The countable-centre iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

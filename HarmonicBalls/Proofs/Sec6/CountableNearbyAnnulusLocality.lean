@@ -7,7 +7,7 @@ import HarmonicBalls.Proofs.Sec6.GoodAnnulusDyadicLaw
 /-! # Countable nearby-centre good-annulus events
 
 The underlying fine-support and iteration arguments use Leonardo Bonanno's
-proof in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+proof in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

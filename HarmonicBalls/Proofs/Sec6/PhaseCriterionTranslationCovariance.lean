@@ -8,7 +8,7 @@ import HarmonicBalls.Proofs.Sec6.CriterionThreeScaling
 /-! # Phase criterion from translation covariance
 
 The imported annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. Translation covariance
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. Translation covariance
 follows from the LQG limit, with affine field invariance kept explicit.
 -/
 

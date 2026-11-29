@@ -4,10 +4,10 @@ import HarmonicBalls.Proofs.Sec6.EightAdicGoodPrevalence
 /-! # Seven-adic good-annulus probability reduction
 
 The annulus iteration uses Leonardo Bonanno's proof in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`, with the field-law bridge
-in `LatticeProb.Bonanno.LQGMetric.Field.GFFLaw`,
-`LatticeProb.Bonanno.LQGMetric.Field.CircleAvgRate`, and
-`LatticeProb.Bonanno.LQGMetric.Field.ExistGFF`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`, with the field-law bridge
+in `LatticeProb.LQG.Metric.Field.GFFLaw`,
+`LatticeProb.LQG.Metric.Field.CircleAvgRate`, and
+`LatticeProb.LQG.Metric.Field.ExistGFF`.
 -/
 
 namespace HarmonicBalls.Section6

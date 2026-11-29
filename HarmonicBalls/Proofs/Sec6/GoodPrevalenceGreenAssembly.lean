@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.GoodAnnulusGreenAssembly
 /-! # Good-annulus prevalence from the stopped Green-potential estimate
 
 The prevalence reduction uses Leonardo Bonanno's proof of the Gwynne–Miller
-lemma in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+lemma in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

@@ -7,7 +7,7 @@ import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstPositive
 /-! # The first pinch certificate as an outside-field event
 
 The local metric and smooth-shift arguments use Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization. -/
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization. -/
 
 namespace HarmonicBalls
 open MeasureTheory Filter Set Metric

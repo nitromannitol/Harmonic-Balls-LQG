@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.RadialCirclePairingApproximation
 /-! # Radial test functions outside the pinch core
 
 The radial pairing approximation uses Leonardo Bonanno's
-`LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization.
+`LatticeProb.LQG.Metric.Field.CameronMartin` formalization.
 -/
 
 namespace HarmonicBalls

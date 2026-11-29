@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.Section6FromCofinalExistence
 
 A limiting measure for a stronger singularity determines the limit for a
 weaker one by a continuous nonnegative density. The Section 6 assembly uses
-Leonardo Bonanno's proof in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+Leonardo Bonanno's proof in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 The existence hypotheses are explicit.
 -/
 

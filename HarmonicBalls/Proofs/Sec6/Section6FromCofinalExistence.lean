@@ -3,7 +3,7 @@ import HarmonicBalls.Proofs.Sec6.Section6FromExistence
 /-! # Section 6 from a cofinal sequence of singularities
 
 The annulus iteration uses Leonardo Bonanno's proof of the Gwynne–Miller lemma
-in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`. The literature inputs
+in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. The literature inputs
 below are explicit hypotheses.
 -/
 

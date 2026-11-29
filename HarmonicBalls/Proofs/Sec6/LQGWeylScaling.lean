@@ -4,7 +4,7 @@ import HarmonicBalls.Proposed.LQG
 
 /-! # Weyl scaling from the vague-limit definition 
 Credit: this module imports infrastructure of Leonardo Bonanno through the
-Lattice-Probability lean-v4.35 dependency (LatticeProb.Bonanno).
+Lattice-Probability lean-v4.35 dependency (LatticeProb.LQG).
 -/
 
 namespace HarmonicBalls.Section6

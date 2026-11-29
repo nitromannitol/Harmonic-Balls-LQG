@@ -6,7 +6,7 @@ import HarmonicBalls.Steps.Sec2.VolumeGrowth
 /-! # Cone-event positivity from volume growth
 
 The smooth-shift argument uses Leonardo Bonanno's Cameron–Martin
-formalization in `LatticeProb.Bonanno.LQGMetric.Field.CameronMartin`. -/
+formalization in `LatticeProb.LQG.Metric.Field.CameronMartin`. -/
 
 namespace HarmonicBalls
 open MeasureTheory Metric Set Filter

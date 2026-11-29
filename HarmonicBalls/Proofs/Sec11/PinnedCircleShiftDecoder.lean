@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec11.JointSmoothShiftCircle
 
 The whole-plane normalization removes the reference circle from the local
 centered-circle decoder. The imported Section 8 development uses Leonardo
-Bonanno's `LatticeProb.Bonanno.LQGMetric.Field.CameronMartin` formalization.
+Bonanno's `LatticeProb.LQG.Metric.Field.CameronMartin` formalization.
 -/
 
 noncomputable section

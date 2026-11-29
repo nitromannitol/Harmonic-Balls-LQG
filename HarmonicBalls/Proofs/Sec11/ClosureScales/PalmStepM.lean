@@ -20,7 +20,7 @@ by the proved measurable circle decoder `circleCompatDecoder` and its common-eve
 `circleCompatDecoder_gff_identification` (CodedCirclePalm.lean). It does not use `RawToProfileStep`.
 
 Credit (Leonardo Bonanno): the imports `LQGProfileMeasureAE` and `CodedCirclePalm` reach his Lattice-Probability LQG field
-modules `LatticeProb.Bonanno.LQGMetric.Field.*` (pinned lean-v4.35 port); this file uses them only through those imports.
+modules `LatticeProb.LQG.Metric.Field.*` (pinned lean-v4.35 port); this file uses them only through those imports.
 -/
 
 noncomputable section

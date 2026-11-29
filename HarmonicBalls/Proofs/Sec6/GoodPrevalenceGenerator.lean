@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.GoodAnnulusGenerator
 /-! # Good-annulus prevalence with the planar generator
 
 The prevalence reduction uses Leonardo Bonanno's proof of the Gwynne–Miller
-lemma in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+lemma in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

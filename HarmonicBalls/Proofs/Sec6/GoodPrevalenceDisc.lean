@@ -5,7 +5,7 @@ import HarmonicBalls.Proofs.Sec6.VeryGoodPolarity
 /-! # Good-annulus prevalence via disc Green functions
 
 The prevalence reduction uses Leonardo Bonanno's proof of the Gwynne–Miller
-lemma in `LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+lemma in `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6

@@ -4,7 +4,7 @@ import HarmonicBalls.Proofs.Sec6.SingularMassTypicalDyadicAnnuli
 /-! # Simultaneous dyadic singular annulus counts
 
 The count uses Leonardo Bonanno's annulus iteration in
-`LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6`.
+`LatticeProb.LQG.Metric.Papers.LM.L3_4M6`.
 -/
 
 namespace HarmonicBalls.Section6
