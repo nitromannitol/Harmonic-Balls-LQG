@@ -1,5 +1,5 @@
 import HarmonicBalls.FirstPass.Phase2.ForallXiStep8Derived
-import LatticeProb.Bonanno.LQGMetric.Statement.Dimension
+import LatticeProb.LQG.Metric.Statement.Dimension
 
 /-!
 # The Step 8 identification for every Weyl exponent from the canonical one

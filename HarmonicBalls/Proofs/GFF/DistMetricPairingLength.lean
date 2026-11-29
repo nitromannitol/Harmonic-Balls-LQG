@@ -1,7 +1,7 @@
 import HarmonicBalls.Proofs.GFF.DistMetricPairingPullback
 import HarmonicBalls.FirstPass.LPBridge.M5a
 import LatticeProb.LQG.ContMetricLength
-import LatticeProb.Bonanno.LQGMetric.Statement.LQGMetric
+import LatticeProb.LQG.Metric.Statement.LQGMetric
 
 /-! # Axiom I for the metric induced on pairing functionals
 

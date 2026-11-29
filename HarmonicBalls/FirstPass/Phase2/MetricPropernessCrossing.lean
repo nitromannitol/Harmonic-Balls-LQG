@@ -1,5 +1,5 @@
-import LatticeProb.Bonanno.LQGMetric.Papers.DFGPS.L3_8
-import LatticeProb.Bonanno.LQGMetric.Papers.LM.L3_4M6
+import LatticeProb.LQG.Metric.Papers.DFGPS.L3_8
+import LatticeProb.LQG.Metric.Papers.LM.L3_4M6
 
 /-!
 # Large-scale crossings for natural LQG scaling

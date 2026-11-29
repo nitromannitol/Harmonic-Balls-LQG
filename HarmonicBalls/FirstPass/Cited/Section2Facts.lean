@@ -1,5 +1,5 @@
 import HarmonicBalls.Proposed.LQG
-import LatticeProb.Bonanno.LQGMetric.Statement.Dimension
+import LatticeProb.LQG.Metric.Statement.Dimension
 
 /-! # The measure and metric properties of Facts 2.1 and 2.2 -/
 
