@@ -154,7 +154,7 @@ Lemma 10.5 uses a finite-crossing criterion for the topology of complementary bo
 
 ## Building
 
-Lean and Mathlib use `v4.35.0-rc2`. The other direct dependencies are MarkovProcess (`666cda0`), EllipticRegularityLean (`1e29da0`) and Lattice-Probability (`10ba33c4`). [Toolchain](lean-toolchain) · [Pinned revisions](lake-manifest.json)
+Lean and Mathlib use `v4.35.0-rc2`. The other direct dependencies are MarkovProcess (`666cda0`), EllipticRegularityLean (`1e29da0`) and Lattice-Probability (`4813e841`). [Toolchain](lean-toolchain) · [Pinned revisions](lake-manifest.json)
 
 ```sh
 lake exe cache get
