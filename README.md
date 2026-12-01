@@ -8,15 +8,15 @@ A Lean 4 formalization of the paper
 > Ahmed Bou-Rabee and Ewain Gwynne, [*Harmonic balls in Liouville quantum gravity*](https://arxiv.org/abs/2208.11795),
 > Proceedings of the London Mathematical Society (2025), [doi:10.1112/plms.70018](https://doi.org/10.1112/plms.70018).
 
-A Euclidean disk has a mean-value property. The average of a harmonic function over the disk equals its value at the centre.
-For the random area measure of Liouville quantum gravity, Lean proves that an analogous family of domains exists and is unique at every centre.
-It also proves their locality and describes their boundaries using only the hypotheses of the model.
+A harmonic ball is a domain with a mean-value property for the random area measure of Liouville quantum gravity.
+Lean proves existence and uniqueness at every centre, the topology of complementary boundaries, and the locality of the construction.
+The three main results use the hypotheses of the paper's model. The library also proves the cited results used in their proofs.
 
 ## The paper
 
 A whole-plane Gaussian free field is a random generalized function on the plane.
-Smoothing it on small circles and exponentiating with a parameter $0<γ<2$ gives a random area measure in the limit.
-The resulting random surface also carries a distance, the Liouville quantum gravity metric.
+The quantum area measure is the limit of renormalized exponentials of its circle averages with parameter $0<γ<2$.
+The same field also defines a distance, the Liouville quantum gravity metric.
 
 A harmonic ball of mass $t$ centred at $z$ is a domain $Λ$ of quantum area $t$.
 For every harmonic function $f$ on a neighbourhood of its closure, it satisfies
@@ -37,7 +37,7 @@ $\int_Λ f\,dμ_h=t f(z)$. The paper also tests this identity against Green pote
 | 1.3 | `HarmonicBalls.Closure.closure_1_3_derivedInputs43` | [DerivedInputs43.lean](HarmonicBalls/FirstPass/Phase2/DerivedInputs43.lean) |
 
 The [statements](HarmonicBalls/Draft/Section1.lean) quantify over the field and its quantum area measure.
-In Theorem 1.2 the distance comparison holds for every Liouville quantum gravity metric of the field.
+Theorem 1.2 compares the harmonic ball with metric balls for every Liouville quantum gravity metric of the field.
 
 ## All numbered results
 
@@ -167,7 +167,6 @@ lake build
 | --- | --- |
 | [HarmonicBalls](HarmonicBalls) | Definitions, paper statements, auxiliary estimates and proofs. |
 | [HarmonicBallsAudit](HarmonicBallsAudit) | Comparator challenges and solutions. |
-| [archive](archive) | Earlier source modules outside the library build. |
 | [checks](checks) | Axiom audits. |
 | [docs](docs) | Numbered inventory with Lean module and TeX locations. |
 | [paper](paper) | The arXiv source, corrected draft and figures. |
