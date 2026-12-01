@@ -8,9 +8,10 @@ A Lean 4 formalization of the paper
 > Ahmed Bou-Rabee and Ewain Gwynne, [*Harmonic balls in Liouville quantum gravity*](https://arxiv.org/abs/2208.11795),
 > Proceedings of the London Mathematical Society (2025), [doi:10.1112/plms.70018](https://doi.org/10.1112/plms.70018).
 
-A harmonic ball is a domain with a mean-value property for the random area measure of Liouville quantum gravity.
-Lean proves existence and uniqueness at every centre, the topology of complementary boundaries, and the locality of the construction.
-The three main results use the hypotheses of the paper's model. The library also proves the cited results used in their proofs.
+The quantum-area average on a harmonic ball of a function harmonic near its closure equals the value at its centre.
+The paper proves [existence and uniqueness](HarmonicBalls/FirstPass/Phase2/DerivedInputs43.lean) at every centre and shows that the [complementary boundaries](HarmonicBalls/FirstPass/Phase2/WeylExponentOfDG20.lean) are Jordan curves.
+It also proves that [containment in an open set](HarmonicBalls/FirstPass/Phase2/DerivedInputs43.lean) is determined by the field there.
+Lean proves all three results under the hypotheses of the paper.
 
 ## The paper
 
