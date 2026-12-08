@@ -12,6 +12,7 @@ project:
     - "Ahmed Bou-Rabee"
   affiliations:
     - "Ahmed Bou-Rabee: Department of Mathematics, University of Pennsylvania"
+  license: "Apache-2.0"
 
 classification:
   arxiv: ["math.PR"]
@@ -58,11 +59,21 @@ status:
   axioms: ["propext", "Classical.choice", "Quot.sound"]
 
 automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Claude (Anthropic)"
+        - "GPT (OpenAI)"
+      framework: "AI-assisted Lean development under the direction of Ahmed Bou-Rabee."
+      prompting_notes: >-
+        The Lean code was written with AI assistance, using models from Anthropic (Claude)
+        and OpenAI (GPT), under the direction of Ahmed Bou-Rabee.
   notes: >-
     The Lean code was written with AI assistance using models from Anthropic and OpenAI,
     under the direction of Ahmed Bou-Rabee.
 
 review:
+  status: "unreviewed"
   notes: >-
     The axiom audit covers the numbered declarations. The comparator checks the main
     theorems and the scoped measure and metric facts with the Lean and nanoda kernels.
