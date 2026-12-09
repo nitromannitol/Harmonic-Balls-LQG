@@ -23,6 +23,7 @@ sources:
     type: "paper"
     relationship: "formalizes"
     location: "paper/lqg_harmonic_ball-corrected.tex"
+    license: "Apache-2.0"
     note: "Proceedings of the London Mathematical Society (2025), doi:10.1112/plms.70018. The arXiv source is paper/lqg_harmonic_ball.tex."
 
 status:
