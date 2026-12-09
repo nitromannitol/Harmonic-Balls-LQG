@@ -364,11 +364,11 @@ end Sweep
 
 theorem measurable_poissonKernel_comp (c : ℂ) (ρ : ℝ) :
     Measurable fun q : ℂ × ℝ => poissonKernel c q.1 (circleMap c ρ q.2) := by
-  unfold poissonKernel
+  simp only [poissonKernel_def]
   fun_prop
 
 theorem measurable_poissonKernel_comp' (c y : ℂ) : Measurable fun ζ : ℂ => poissonKernel c y ζ := by
-  unfold poissonKernel
+  simp only [poissonKernel_def]
   fun_prop
 
 /-- Circle averages commute with integration of bounded jointly measurable families. -/
