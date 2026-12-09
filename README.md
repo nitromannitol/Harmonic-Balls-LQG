@@ -196,4 +196,6 @@ The Lean formalization is by Ahmed Bou-Rabee (Department of Mathematics, Univers
 
 ## License
 
-Copyright 2026 Ahmed Bou-Rabee. Licensed under the Apache License, Version 2.0; see [LICENSE](LICENSE).
+The Lean library, software, documentation and included paper are distributed under the
+[Apache License 2.0](LICENSE). Individual files retain their authors' copyright notices. Cited
+third-party works and dependencies retain their own licenses.
