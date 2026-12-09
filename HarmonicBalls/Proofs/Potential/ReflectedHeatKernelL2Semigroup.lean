@@ -374,7 +374,7 @@ theorem tendsto_heatKernelL2Semigroup_zero (hA : IsUnitSquarePCAF A)
   rcases eq_or_ne t 0 with rfl | ht0
   · rw [heatKernelL2Semigroup_zero, ContinuousLinearMap.id_apply, dist_self]
     exact hε
-  have h1 := ht (pos_iff_ne_zero.2 ht0)
+  have h1 := ht (show (0 : ℝ≥0) < t from pos_iff_ne_zero.2 ht0)
   rw [Real.dist_eq, sub_zero, abs_of_nonneg (norm_nonneg _)] at h1
   have hc := norm_heatKernelL2Semigroup_apply_le hp hνK hpc hsym t (f - G)
   rw [dist_eq_norm] at hg ⊢
