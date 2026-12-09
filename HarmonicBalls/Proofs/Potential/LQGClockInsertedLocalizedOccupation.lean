@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedLocalizedTimeSplit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedLocalizedTimeSplit
+
+@[expose] public section
 
 /-! # Measurability of localized inserted occupations
 

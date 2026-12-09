@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+module
+
+public import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+
+@[expose] public section
 
 /-! # Uniformly converging tests under vague convergence -/
 

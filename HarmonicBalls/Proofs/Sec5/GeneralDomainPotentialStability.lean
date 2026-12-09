@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.PoleInfimumCharacterization
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.PoleInfimumCharacterization
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+
+@[expose] public section
 
 /-! # General-domain stability under potential perturbations
 

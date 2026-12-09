@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PuncturedMetricOriginExtension
-import HarmonicBalls.Steps.Sec11.PunctureCrossing
+module
+
+public import HarmonicBalls.Proofs.Sec11.PuncturedMetricOriginExtension
+public import HarmonicBalls.Steps.Sec11.PunctureCrossing
+
+@[expose] public section
 
 /-! # Singular metric locality from small puncture detours
 
@@ -40,6 +44,5 @@ theorem IsWholePlaneGFF.exists_modConst_internal_singularMetric_of_small_detours
   have hx0 : x ≠ 0 := by simpa only [mem_singleton_iff] using hx.2
   have hy0 : y ≠ 0 := by simpa only [mem_singleton_iff] using hy.2
   exact hω.internalMetric_sdiff_zero_eq_of_small_detours hx0 hy0 hs
-
 
 end HarmonicBalls

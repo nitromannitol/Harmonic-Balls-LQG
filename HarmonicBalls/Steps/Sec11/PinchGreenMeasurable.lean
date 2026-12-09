@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
-import HarmonicBalls.Proofs.Sec6.GreenTranslation
+module
+
+public import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
+public import HarmonicBalls.Proofs.Sec6.GreenTranslation
+
+@[expose] public section
 
 /-! # Measurability of the annular Green-potential supremum -/
 

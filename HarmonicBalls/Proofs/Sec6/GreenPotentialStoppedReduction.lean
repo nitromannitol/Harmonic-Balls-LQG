@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.CompactHittingStopping
+module
+
+public import HarmonicBalls.Proofs.Sec6.CompactHittingStopping
+
+@[expose] public section
 
 /-!
 # Reduction of the stopped Green-potential representation
@@ -86,7 +90,6 @@ theorem greenPotentialExtremaRatio_hitting_union_of_stopped_representation_off_o
       (fun z => ∫ y in L, greenFunction U z y ∂μ) hmem).le
   · exact hrep L hL hLU x hx hmem
 
-
 /-- The fine-support circle hitting bound follows from the local stopped
 representation, the positive ratio and the Green-potential Hölder property. -/
 theorem fineSupport_circle_hitting_union_of_stopped_representation
@@ -124,7 +127,6 @@ theorem fineSupport_circle_hitting_union_of_stopped_representation
     (measure_mono_null (sdiff_subset_sdiff_left hsub) hfull) (hholder _ hO) hpos hrep
   intro x hx
   exact (hratio x hx).trans (fineSupport_hitting_annulus_le_hitting_ball c x r (⋃ n, K n))
-
 
 universe u
 

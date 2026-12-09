@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.JointTimeMeasurableDecoder
-import HarmonicBalls.Proofs.Sec5.QuasiInvariantTimeContinuity
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec5.JointTimeMeasurableDecoder
+public import HarmonicBalls.Proofs.Sec5.QuasiInvariantTimeContinuity
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-! # Countable tests for right discontinuity -/
 

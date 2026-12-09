@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
+module
+
+public import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
+
+@[expose] public section
 
 /-! # Local reconstruction of the LQG metric -/
 

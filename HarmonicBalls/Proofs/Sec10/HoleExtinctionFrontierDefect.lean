@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.HoleExtinctionMass
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleExtinctionMass
+
+@[expose] public section
 
 /-! # Frontier mass required for the extinction of a hole
 

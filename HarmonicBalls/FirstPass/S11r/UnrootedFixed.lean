@@ -1,14 +1,18 @@
-import HarmonicBalls.FirstPass.S11r.Frozen
-import HarmonicBalls.FirstPass.S11r.FrozenMetricReplacement
-import HarmonicBalls.FirstPass.S11r.CMShift
-import HarmonicBalls.FirstPass.S11r.Consistency
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.S11j.CertificateTransfer
-import HarmonicBalls.Steps.Sec11.WeylLocality
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.S11aa
+module
+
+public import HarmonicBalls.FirstPass.S11r.Frozen
+public import HarmonicBalls.FirstPass.S11r.FrozenMetricReplacement
+public import HarmonicBalls.FirstPass.S11r.CMShift
+public import HarmonicBalls.FirstPass.S11r.Consistency
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.S11j.CertificateTransfer
+public import HarmonicBalls.Steps.Sec11.WeylLocality
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.S11aa
+
+@[expose] public section
 
 /-!
 # The unrooted identity (18) for a fixed metric assignment

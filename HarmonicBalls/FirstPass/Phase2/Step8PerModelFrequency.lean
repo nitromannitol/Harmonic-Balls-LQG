@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.CertAssemble
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.Frozen.S11j
+module
+
+public import HarmonicBalls.FirstPass.S11i.CertAssemble
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.Frozen.S11j
+
+@[expose] public section
 
 /-!
 # Lemma 11.13 (canonical exponent) from the certificate frequency of each model

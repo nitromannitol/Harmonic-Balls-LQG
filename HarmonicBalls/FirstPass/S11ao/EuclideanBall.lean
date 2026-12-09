@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11ah.LengthTransport
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11ah.LengthTransport
+
+@[expose] public section
 
 /-!
 # Euclidean reference metric on a convex open set

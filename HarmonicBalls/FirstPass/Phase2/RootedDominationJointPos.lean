@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.RootedDominationJoint
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationJoint
+
+@[expose] public section
 
 /-! # Positive-radius joint marked DMS identity and the B2 conditional theorem
 

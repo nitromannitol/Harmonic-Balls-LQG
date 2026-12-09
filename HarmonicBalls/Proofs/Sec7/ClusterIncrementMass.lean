@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Notation
+module
+
+public import HarmonicBalls.Defs.Notation
+
+@[expose] public section
 
 /-!
 # Mass of the increment of a cluster

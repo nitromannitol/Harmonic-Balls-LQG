@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11m.MeasureDecoderBall
+module
+
+public import HarmonicBalls.FirstPass.S11m.MeasureDecoderBall
+
+@[expose] public section
 
 /-!
 # Common metric decoder on a ball containing `0`: the named hypothesis P-d

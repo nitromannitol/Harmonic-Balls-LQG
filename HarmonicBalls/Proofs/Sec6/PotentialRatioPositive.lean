@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PotentialRatioMeasurable
-import HarmonicBalls.Proofs.Potential.GreenPositivity
+module
+
+public import HarmonicBalls.Proofs.Sec6.PotentialRatioMeasurable
+public import HarmonicBalls.Proofs.Potential.GreenPositivity
+
+@[expose] public section
 
 /-!
 # Positivity of potential ratios

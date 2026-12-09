@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec10.HolePointExitTime
-import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
-import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+module
+
+public import HarmonicBalls.Proofs.Sec10.HolePointExitTime
+public import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+public import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+
+@[expose] public section
 
 /-! # Pointwise hole exit from staged LQG inputs
 

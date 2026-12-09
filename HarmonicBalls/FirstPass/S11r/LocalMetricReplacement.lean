@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11r.RootedNull
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedNull
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-!
 # target of the local metric replacement

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+module
+
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+
+@[expose] public section
 
 /-!
 # Restoring the arbitrary model in Lemma 11.13

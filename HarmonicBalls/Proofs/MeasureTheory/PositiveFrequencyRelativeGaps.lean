@@ -1,7 +1,11 @@
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Data.Nat.Count
-import Mathlib.Data.Nat.Nth
-import Mathlib.Data.Set.Card
+module
+
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Data.Nat.Count
+public import Mathlib.Data.Nat.Nth
+public import Mathlib.Data.Set.Card
+
+@[expose] public section
 
 /-!
 # Positive-frequency good indices with relative gaps tending to one

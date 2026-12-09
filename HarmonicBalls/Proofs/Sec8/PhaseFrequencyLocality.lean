@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodLocality
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodLocality
+
+@[expose] public section
 
 /-! # Locality of phase-shifted block frequency
 

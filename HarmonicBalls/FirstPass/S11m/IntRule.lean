@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11m.LocalRule
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11k.ExitLocality
-import HarmonicBalls.Steps.Sec11.LocalPathLength
+module
+
+public import HarmonicBalls.FirstPass.S11m.LocalRule
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11k.ExitLocality
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+
+@[expose] public section
 
 /-!
 # Internal form of the local certificate rule

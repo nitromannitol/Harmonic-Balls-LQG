@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.BallMassSizePositive
-import HarmonicBalls.Proofs.Sec6.GreenSizeWindow
-import HarmonicBalls.Proofs.Sec6.VeryGoodSizeWindows
-import HarmonicBalls.Steps.Sec4.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec6.BallMassSizePositive
+public import HarmonicBalls.Proofs.Sec6.GreenSizeWindow
+public import HarmonicBalls.Proofs.Sec6.VeryGoodSizeWindows
+public import HarmonicBalls.Steps.Sec4.Basic
+
+@[expose] public section
 
 /-! # Ball-mass size windows for LQG annuli -/
 

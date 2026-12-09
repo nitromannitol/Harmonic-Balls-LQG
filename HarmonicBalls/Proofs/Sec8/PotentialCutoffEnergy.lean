@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.LogarithmicPotentialDecay
+module
+
+public import HarmonicBalls.Proofs.Sec8.LogarithmicPotentialDecay
+
+@[expose] public section
 
 /-! # Localization of logarithmic potential energy
 

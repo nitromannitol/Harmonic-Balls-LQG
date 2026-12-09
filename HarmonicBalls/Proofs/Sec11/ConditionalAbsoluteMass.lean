@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.AbsoluteLQGMassShiftDecoder
-import HarmonicBalls.Proofs.Sec11.ConditionalObservableShift
-import HarmonicBalls.Proofs.Sec11.MassDiameterShiftPreservingEvent
+module
+
+public import HarmonicBalls.Proofs.Sec11.AbsoluteLQGMassShiftDecoder
+public import HarmonicBalls.Proofs.Sec11.ConditionalObservableShift
+public import HarmonicBalls.Proofs.Sec11.MassDiameterShiftPreservingEvent
+
+@[expose] public section
 
 /-! # Conditional positivity of absolute LQG mass
 

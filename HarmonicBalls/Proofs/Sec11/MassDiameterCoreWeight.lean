@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstBumps
-import HarmonicBalls.Proofs.Sec11.MassDiameterBudget
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstBumps
+public import HarmonicBalls.Proofs.Sec11.MassDiameterBudget
+
+@[expose] public section
 
 /-! # Smooth core contraction for the mass-diameter construction -/
 

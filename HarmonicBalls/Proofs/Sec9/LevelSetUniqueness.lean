@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.BoundaryExteriorDefect
+module
+
+public import HarmonicBalls.Proofs.Sec9.BoundaryExteriorDefect
+
+@[expose] public section
 
 /-! # Weak uniqueness for level-set frontiers
 

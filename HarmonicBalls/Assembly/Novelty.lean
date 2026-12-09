@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section10
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Draft.Section10
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-!
 # Conditional assembly of the novelty of harmonic balls
@@ -66,6 +70,5 @@ theorem harmonicBallNoveltyStmt_of_existence_and_results
     exact hjω t ht 0 C hCmem
   · intro ξ D hD
     exact hmetric γ α₀ ξ hγ hγ₂ hα Ω P hC hcirc μ D hgff hμ hD Λ hΛ
-
 
 end HarmonicBalls

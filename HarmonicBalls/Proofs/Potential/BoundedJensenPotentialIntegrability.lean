@@ -1,7 +1,11 @@
-import HarmonicBalls.Audit.GreenSubharmonicTestClass
-import HarmonicBalls.Defs.Green
-import HarmonicBalls.Proofs.Potential.BoundedDomainGreenMeasurability
-import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
+module
+
+public import HarmonicBalls.Audit.GreenSubharmonicTestClass
+public import HarmonicBalls.Defs.Green
+public import HarmonicBalls.Proofs.Potential.BoundedDomainGreenMeasurability
+public import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
+
+@[expose] public section
 
 /-! # Fatou step and Jensen bound for the bounded Jensen representative argument
 

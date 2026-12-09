@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGGraphDistance
+module
+
+public import HarmonicBalls.Defs.LQGGraphDistance
+
+@[expose] public section
 
 /-!
 # Affine covariance of Liouville graph distance
@@ -106,6 +110,5 @@ theorem isLiouvilleGraphDimension_affine_iff (μ : Measure ℂ) (z w : ℂ) (d r
     rw [liouvilleGraphDistance_affine μ _ z w r hr b]
   simp only [IsLiouvilleGraphDimension, he,
     liouvilleGraphDistance_affine μ _ z w r hr b]
-
 
 end HarmonicBalls

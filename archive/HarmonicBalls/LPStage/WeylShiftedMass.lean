@@ -1,11 +1,15 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
-import HarmonicBalls.LPStage.LQGMeasure
-import HarmonicBalls.LPStage.LQGMetric
-import HarmonicBalls.LPStage.LengthMetric
-import HarmonicBalls.LPStage.PlaneTopology
-import HarmonicBalls.LPStage.WeylMassMeasurable
-import HarmonicBalls.LPStage.CircleAverageApprox2
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+public import HarmonicBalls.LPStage.LQGMeasure
+public import HarmonicBalls.LPStage.LQGMetric
+public import HarmonicBalls.LPStage.LengthMetric
+public import HarmonicBalls.LPStage.PlaneTopology
+public import HarmonicBalls.LPStage.WeylMassMeasurable
+public import HarmonicBalls.LPStage.CircleAverageApprox2
+
+@[expose] public section
 
 /-! # Measurability of quantum mass after a Weyl shift -/
 

@@ -1,14 +1,18 @@
-import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferSteps
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
-import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
-import HarmonicBalls.Proofs.Sec2.AffineField
-import HarmonicBalls.Proofs.Sec2.LQGLimitLocality
-import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferEvent
-import HarmonicBalls.FirstPass.Phase2.GFFJointLaw
-import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
-import HarmonicBalls.FirstPass.S11v.Affine
-import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferLaw
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferSteps
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+public import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
+public import HarmonicBalls.Proofs.Sec2.AffineField
+public import HarmonicBalls.Proofs.Sec2.LQGLimitLocality
+public import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferEvent
+public import HarmonicBalls.FirstPass.Phase2.GFFJointLaw
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
+public import HarmonicBalls.FirstPass.S11v.Affine
+public import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferLaw
+
+@[expose] public section
 
 /-! # Shifted-root null transfer: the local identification
 

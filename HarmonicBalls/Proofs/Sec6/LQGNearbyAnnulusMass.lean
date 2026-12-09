@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusMassSandwich
-import HarmonicBalls.Proofs.Sec6.CountableNearbyAnnulusLocality
-import HarmonicBalls.Proofs.Sec6.RootedNearbyAnnulusCounts
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassSandwich
+public import HarmonicBalls.Proofs.Sec6.CountableNearbyAnnulusLocality
+public import HarmonicBalls.Proofs.Sec6.RootedNearbyAnnulusCounts
+
+@[expose] public section
 
 /-! # Nearby annulus masses for LQG
 

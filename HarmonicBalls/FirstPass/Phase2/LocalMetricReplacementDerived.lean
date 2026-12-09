@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
-import HarmonicBalls.FirstPass.S11r.UnrootedFixed
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
+public import HarmonicBalls.FirstPass.S11r.UnrootedFixed
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Local metric replacement: derived parts

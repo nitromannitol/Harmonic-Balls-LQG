@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.CrossingImpliesNoHoles
-import HarmonicBalls.Proofs.Sec10.ScalingAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingImpliesNoHoles
+public import HarmonicBalls.Proofs.Sec10.ScalingAssembly
+
+@[expose] public section
 
 /-!
 # Connected complements implied by Lemma 10.5

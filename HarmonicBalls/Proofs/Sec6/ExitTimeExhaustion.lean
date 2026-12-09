@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.StoppedGeneratorApproximation
-import MarkovProcess.Path.Exhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec6.StoppedGeneratorApproximation
+public import MarkovProcess.Path.Exhaustion
+
+@[expose] public section
 
 /-! # Exit times along an open-domain exhaustion
 

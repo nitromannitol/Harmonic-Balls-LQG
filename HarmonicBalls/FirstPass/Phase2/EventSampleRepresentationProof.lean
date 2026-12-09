@@ -1,22 +1,26 @@
-import HarmonicBalls.FirstPass.Phase2.CameronMartinEventTransferDerived
-import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
-import HarmonicBalls.FirstPass.Phase2.WeylScaledEuclideanDerived
-import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
-import HarmonicBalls.FirstPass.Phase2.B2ShiftedProfileDecoder
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
-import HarmonicBalls.FirstPass.Phase2.GFFJointLaw
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
-import HarmonicBalls.FirstPass.S11asWeyl
-import HarmonicBalls.FirstPass.S11x.DistributionLaw
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
-import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
-import LatticeProb.Prob.WeylSupMeasurable
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinEventTransferDerived
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
+public import HarmonicBalls.FirstPass.Phase2.WeylScaledEuclideanDerived
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
+public import HarmonicBalls.FirstPass.Phase2.B2ShiftedProfileDecoder
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+public import HarmonicBalls.FirstPass.Phase2.GFFJointLaw
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
+public import HarmonicBalls.FirstPass.S11asWeyl
+public import HarmonicBalls.FirstPass.S11x.DistributionLaw
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+public import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+public import LatticeProb.Prob.WeylSupMeasurable
+
+@[expose] public section
 
 /-!
 # Row 17: the event sample representation, derived from the three frozen metric inputs
@@ -160,7 +164,6 @@ theorem decoder_sel_eq (T : ProfileDecoderDerived.TestFamily) (γ α₀ : ℝ)
   rw [hext, hSel y]
   exact (canonicalDecoder_limit T γ α₀ y ⟨_, hlim⟩).unique hlim
 
-
 /-- The supremum of the internal metric over `S × S` of a closed bounded set equals the supremum over a
 countable dense subset `D₀ ⊆ S` (the lower semicontinuity of the internal metric on `S × S`). -/
 theorem closed_internal_iSup_eq (F : ℂ → ℂ → ℝ) (hF : IsEuclideanLengthMetric F)
@@ -207,7 +210,6 @@ theorem closedSup_eq_countable_sup {Ω : Type*} [MeasurableSpace Ω] {P : Measur
       = ⨆ p : ↥(D₀ ×ˢ D₀), internalMetric (M ω) S p.1.1 p.1.2 := iSup_congr hpt
     _ = ⨆ u ∈ S, ⨆ v ∈ S, internalMetric (M ω) S u v :=
         (closed_internal_iSup_eq (M ω) hEω hNω hS hSb hD₀S hSD₀).symm
-
 
 /-- **Event sample representation (row 17, derived).** The event set `E = {s | A (rawFunctional s) ≤ c ∧
 C ≤ Dec s S₁}` represents both the unshifted closed event and its Cameron-Martin shifted version, for every

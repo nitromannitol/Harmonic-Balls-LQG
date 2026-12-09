@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.GreenCircleCutoffLimit
+module
+
+public import HarmonicBalls.Proofs.Sec9.GreenCircleCutoffLimit
+
+@[expose] public section
 
 /-!
 # Integrated disc Green circle averages

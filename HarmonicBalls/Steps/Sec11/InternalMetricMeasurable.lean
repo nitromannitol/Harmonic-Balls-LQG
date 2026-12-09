@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+
+@[expose] public section
 
 /-!
 # Measurability of internal-distance extrema

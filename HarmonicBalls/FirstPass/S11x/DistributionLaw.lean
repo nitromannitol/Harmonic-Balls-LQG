@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Steps.Sec11.GaussianProcessLaw
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Steps.Sec11.GaussianProcessLaw
+
+@[expose] public section
 
 /-!
 # Laws of whole-plane GFF pairings on `distributionMeasurableSpace`

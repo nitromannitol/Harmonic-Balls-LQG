@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenPotentialLInfinityFunctional
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenPotentialLInfinityFunctional
+
+@[expose] public section
 
 /-!
 # Positivity and the exact operator norm of the Green potential of a pole on `L∞`

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchConditionalPositive
-import HarmonicBalls.Proofs.Sec11.Closure.CorrectedFixedGeometry
-import HarmonicBalls.Proofs.Sec11.Closure.FixedMassDiameterOutside
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchConditionalPositive
+public import HarmonicBalls.Proofs.Sec11.Closure.CorrectedFixedGeometry
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedMassDiameterOutside
+
+@[expose] public section
 
 /-!
 # Raw strengthened positivity of the fixed corrected configuration (Section 11)
@@ -67,6 +71,5 @@ theorem fixed_raw_positive_outside (hgrowth : LQGVolumeGrowthAllScalesStmt.{0})
   exact IsCorrectedPinchConfiguration.positive_internal_pinch_of_conditional_growth hgrowth
     isCorrectedPinchConfiguration_fixed hξ hγ hγ₂ hα P hC hcirc 𝔇 μ h𝔇 hgff hμ M
     (fixedPinnedSigma hC) hm A hA hArep ha hb hinside
-
 
 end HarmonicBalls

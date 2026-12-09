@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.LogPotentialFubini
-import HarmonicBalls.Defs.GFF
+module
+
+public import HarmonicBalls.FirstPass.S11i.LogPotentialFubini
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-!
 # Step 8 helper: covariance decay of the dilated whole-plane GFF

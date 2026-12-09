@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.PureGFFPfefferWeakAxioms
-import HarmonicBalls.Proofs.GFF.LQGMetricExistence
+module
+
+public import HarmonicBalls.Proofs.GFF.PureGFFPfefferWeakAxioms
+public import HarmonicBalls.Proofs.GFF.LQGMetricExistence
+
+@[expose] public section
 
 /-! # Pfeffer's weak LQG metric Axioms I–IV for a whole-plane GFF plus a continuous function
 

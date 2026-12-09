@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11r.RootedRootFinite
-import HarmonicBalls.Steps.Sec11.MetricArcLength
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedRootFinite
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+
+@[expose] public section
 
 /-!
 # length-metric fields of the rooted internal physical metric

@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-! # Weyl scaling, positivity of the exponent and the field axioms -/
 
@@ -9,7 +13,6 @@ universe u
 namespace HarmonicBalls
 
 open MeasureTheory
-
 
 /-- The Weyl exponent
 of an LQG metric is positive: `ξ > 0` for `IsLQGMetric γ ξ 𝔇`, `0 < γ < 2`, the only range used. The statement is TRUE.

@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11s.Transfer
-import HarmonicBalls.FirstPass.S11n
-import HarmonicBalls.FirstPass.S11i.MixingCanonical
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+module
+
+public import HarmonicBalls.FirstPass.S11s.Transfer
+public import HarmonicBalls.FirstPass.S11n
+public import HarmonicBalls.FirstPass.S11i.MixingCanonical
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+
+@[expose] public section
 
 /-!
 # B1, part A: covariance of the canonical decoders on realizations

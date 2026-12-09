@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingMassThresholds
-import HarmonicBalls.Proofs.Sec10.StrictMassCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingMassThresholds
+public import HarmonicBalls.Proofs.Sec10.StrictMassCrossings
+
+@[expose] public section
 
 /-! # Crossing bounds from pole-avoiding annulus decay -/
 

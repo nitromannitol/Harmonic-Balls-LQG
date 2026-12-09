@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.FirstPass.S11c.GreenTranslate11_7
+module
+
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.FirstPass.S11c.GreenTranslate11_7
+
+@[expose] public section
 
 /-!
 # Lemma 11.7, translation covariance of the cone-mass event (deterministic)

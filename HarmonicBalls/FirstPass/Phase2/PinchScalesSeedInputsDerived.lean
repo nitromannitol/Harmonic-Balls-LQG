@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
-import HarmonicBalls.FirstPass.Phase2.Step8PerModelUniv
-import HarmonicBalls.FirstPass.Phase2.NotMetricBallCanonicalLeafForms
-import HarmonicBalls.FirstPass.Closure.Bridge12Canonical
+module
+
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
+public import HarmonicBalls.FirstPass.Phase2.Step8PerModelUniv
+public import HarmonicBalls.FirstPass.Phase2.NotMetricBallCanonicalLeafForms
+public import HarmonicBalls.FirstPass.Closure.Bridge12Canonical
+
+@[expose] public section
 
 /-!
 # Lemma 11.13 and Proposition 11.11 from the local metric replacement and the rooted continuity alone

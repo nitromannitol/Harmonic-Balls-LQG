@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.AlmostEveryTimeContinuity
-import HarmonicBalls.Proofs.Sec10.GenericTimeHolePersistence
+module
+
+public import HarmonicBalls.Proofs.Sec5.AlmostEveryTimeContinuity
+public import HarmonicBalls.Proofs.Sec10.GenericTimeHolePersistence
+
+@[expose] public section
 
 /-! # Hole persistence at almost every deterministic time -/
 
@@ -67,6 +71,5 @@ theorem ae_time_ae_no_holes_of_rational_times_for_countable_centres
   obtain ⟨q, hqt, hq⟩ := exists_rat_btwn (lt_add_of_pos_right t hδ)
   obtain ⟨V, hV, hbV, _⟩ := hp q ⟨hqt.le, hq.le⟩
   exact hr q (htpos.trans hqt) z hz V hV hbV
-
 
 end HarmonicBalls

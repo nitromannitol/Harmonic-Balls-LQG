@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.CanonicalFailure
-import HarmonicBalls.FirstPass.S11i.RootedFrequencyShift
+module
+
+public import HarmonicBalls.FirstPass.S11i.CanonicalFailure
+public import HarmonicBalls.FirstPass.S11i.RootedFrequencyShift
+
+@[expose] public section
 
 /-!
 # Step 8: the canonical failure set is measurable

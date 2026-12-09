@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.CountableFrontierComparison
-import Mathlib.MeasureTheory.Measure.Hausdorff
-import HarmonicBalls.Steps.Sec4.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec9.CountableFrontierComparison
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+public import HarmonicBalls.Steps.Sec4.Basic
+
+@[expose] public section
 
 /-! # Hausdorff measure and volume growth -/
 

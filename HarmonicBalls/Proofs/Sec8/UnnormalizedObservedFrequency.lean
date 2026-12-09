@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedObservedFrequency
-import HarmonicBalls.Proofs.Sec8.RootedSamplingEquivalence
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedObservedFrequency
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingEquivalence
+
+@[expose] public section
 
 /-! # Observable frequency under an unnormalized rooted law
 

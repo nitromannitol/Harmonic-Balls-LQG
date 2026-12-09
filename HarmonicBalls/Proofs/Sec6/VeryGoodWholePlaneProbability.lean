@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec6.PhasePrevalenceAssembly
-import HarmonicBalls.Proofs.Sec6.CriterionThreeOffCenterScaling
-import HarmonicBalls.Proofs.Sec6.VeryGoodUnionBound
-import HarmonicBalls.Proofs.Sec6.SizeRatioTranslationLaw
-import HarmonicBalls.Proofs.Sec6.UniversalSizeWindows
+module
+
+public import HarmonicBalls.Proofs.Sec6.PhasePrevalenceAssembly
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeOffCenterScaling
+public import HarmonicBalls.Proofs.Sec6.VeryGoodUnionBound
+public import HarmonicBalls.Proofs.Sec6.SizeRatioTranslationLaw
+public import HarmonicBalls.Proofs.Sec6.UniversalSizeWindows
+
+@[expose] public section
 
 /-! # Uniform very-good-annulus probability and grid prevalence
 

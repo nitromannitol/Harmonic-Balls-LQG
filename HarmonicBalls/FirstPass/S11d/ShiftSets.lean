@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11d.ShiftGeometry
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11d.ShiftGeometry
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, sets and almost-sure bookkeeping

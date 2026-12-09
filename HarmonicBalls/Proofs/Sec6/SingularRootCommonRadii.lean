@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularUnitDiscCommonRadii
-import HarmonicBalls.Proofs.Sec6.SingularRootPolynomialOrigin
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularUnitDiscCommonRadii
+public import HarmonicBalls.Proofs.Sec6.SingularRootPolynomialOrigin
+
+@[expose] public section
 
 /-! # Common good radii for a singular LQG root and a fine-grid centre
 

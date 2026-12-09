@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.HoleCountProcess
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleCountProcess
+
+@[expose] public section
 
 /-! # Time-a.e. bounds on the number of holes
 

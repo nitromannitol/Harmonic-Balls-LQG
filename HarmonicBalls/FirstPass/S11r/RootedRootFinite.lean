@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.RootedRootContinuity
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedRootContinuity
+
+@[expose] public section
 
 /-!
 # finiteness of the rooted physical metric (R2 Steps B-C)

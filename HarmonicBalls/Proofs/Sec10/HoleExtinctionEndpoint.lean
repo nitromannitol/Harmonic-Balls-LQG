@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HoleExtinctionCoverage
-import HarmonicBalls.Proofs.Sec10.HolePersistenceAtBoundaryContact
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleExtinctionCoverage
+public import HarmonicBalls.Proofs.Sec10.HolePersistenceAtBoundaryContact
+
+@[expose] public section
 
 /-! # Hole extinction at the lifetime endpoint
 

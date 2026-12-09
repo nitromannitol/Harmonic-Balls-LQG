@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PathClearancePartition
+module
+
+public import HarmonicBalls.Steps.Sec11.PathClearancePartition
+
+@[expose] public section
 
 /-! # A countable family of clearance chains -/
 

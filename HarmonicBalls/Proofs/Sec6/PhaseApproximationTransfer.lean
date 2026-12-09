@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.DyadicLatticePhaseProbability
-import HarmonicBalls.Proofs.Sec8.PhaseCriterionTranslation
+module
+
+public import HarmonicBalls.Proofs.Sec6.DyadicLatticePhaseProbability
+public import HarmonicBalls.Proofs.Sec8.PhaseCriterionTranslation
+
+@[expose] public section
 
 /-! # Deterministic transfer between nearby lattice phases
 
@@ -80,7 +84,6 @@ theorem phaseVeryGoodCriterionThree_of_shifted_centres {μ : Measure ℂ} {ρ : 
   exact (hsource n hn _ hz' hl).trans
     (goodAnnulus_radius_count_le_of_transfer hρ n z (z + displacement n) a b a' b'
       (htransfer n hn z hz))
-
 
 /-- Finite phase representatives suffice if the source counts hold uniformly
 at nearby centres and good annuli transfer under the corresponding small

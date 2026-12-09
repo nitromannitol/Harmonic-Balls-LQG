@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGGreenPotentialExceptionalSet
-import HarmonicBalls.Proofs.Potential.BoundedDomainGreenMeasurability
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGGreenPotentialExceptionalSet
+public import HarmonicBalls.Proofs.Potential.BoundedDomainGreenMeasurability
+
+@[expose] public section
 
 /-! # Transposed Green kernels at typical observers
 
@@ -94,6 +98,5 @@ theorem ae_lqg_transposedGreen_integrable
   intro V K ν hV hVb hK _ hν hf
   let : IsFiniteMeasure ν := hf
   exact ae_transposedGreen_integrable_of_local_upper_growth_global hup hV hVb hK hν
-
 
 end HarmonicBalls

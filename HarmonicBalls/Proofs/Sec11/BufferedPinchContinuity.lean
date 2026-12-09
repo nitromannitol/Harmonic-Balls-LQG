@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
-import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
+module
+
+public import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
+public import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
+
+@[expose] public section
 
 /-! # Continuity radii for buffered local pinch data
 
@@ -180,6 +184,5 @@ theorem IsWholePlaneGFF.exists_modConst_normalized_lqg_masses_between
   intro B hB hBR
   rw [heq, normalizedRestriction, Measure.smul_apply, Measure.smul_apply,
     Measure.restrict_apply hB, inter_eq_self_of_subset_left hBR]
-
 
 end HarmonicBalls

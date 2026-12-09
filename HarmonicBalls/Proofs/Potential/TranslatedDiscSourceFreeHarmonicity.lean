@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.DiscSourceFreeHarmonicity
-import HarmonicBalls.Proofs.Sec6.GreenTranslation
+module
+
+public import HarmonicBalls.Proofs.Potential.DiscSourceFreeHarmonicity
+public import HarmonicBalls.Proofs.Sec6.GreenTranslation
+
+@[expose] public section
 
 /-! # Source-free potentials on translated discs
 
@@ -81,6 +85,5 @@ theorem continuousOn_greenPotential_translatedDisc_on_source_free_open
     ContinuousOn (greenPotential (ball c R) ν) U :=
   (harmonicOnNhd_greenPotential_translatedDisc_of_source_free_open
     hK hKB hν hU hUB hνU).continuousOn
-
 
 end HarmonicBalls

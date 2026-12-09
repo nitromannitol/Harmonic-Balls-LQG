@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GrowingPhaseProbability
-import HarmonicBalls.Proofs.Sec8.PhasePeriodicity
+module
+
+public import HarmonicBalls.Proofs.Sec6.GrowingPhaseProbability
+public import HarmonicBalls.Proofs.Sec8.PhasePeriodicity
+
+@[expose] public section
 
 /-! # Field-dependent phases modulo the dyadic lattice
 

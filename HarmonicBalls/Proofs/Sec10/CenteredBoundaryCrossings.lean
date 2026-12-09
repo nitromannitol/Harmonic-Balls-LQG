@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.BoundaryCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.BoundaryCrossings
+
+@[expose] public section
 
 /-!
 # Crossing bounds for clusters centred at the origin

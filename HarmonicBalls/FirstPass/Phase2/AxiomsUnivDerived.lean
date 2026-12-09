@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11g
-import HarmonicBalls.FirstPass.S11aa
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11g
+public import HarmonicBalls.FirstPass.S11aa
+
+@[expose] public section
 
 /-! # The LQG metric axioms on a sample space in `Type u` are derived
 

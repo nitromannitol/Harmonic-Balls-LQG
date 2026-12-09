@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.SupMeasurableDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.SupMeasurableDerived
+
+@[expose] public section
 
 /-!
 # Internal metrics of the LQG metric on open sets are a.s. measurable (locality)

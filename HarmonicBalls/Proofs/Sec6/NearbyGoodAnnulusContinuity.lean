@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.NearbyAnnulusCompactWitness
+module
+
+public import HarmonicBalls.Proofs.Sec6.NearbyAnnulusCompactWitness
+
+@[expose] public section
 
 /-! # Stability of good annuli under displacement of the centre -/
 

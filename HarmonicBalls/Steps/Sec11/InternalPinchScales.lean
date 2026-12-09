@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Proofs.Sec8.BlockFrequency
+module
+
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Proofs.Sec8.BlockFrequency
+
+@[expose] public section
 
 /-!
 # Pinch events with internal-metric bounds

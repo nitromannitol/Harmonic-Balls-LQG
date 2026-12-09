@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ComponentMeasureLocality
-import HarmonicBalls.Proofs.Sec5.CountableDiscCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.ComponentMeasureLocality
+public import HarmonicBalls.Proofs.Sec5.CountableDiscCompatibility
+
+@[expose] public section
 
 /-! # Compatibility for a countably punctured disc component -/
 
@@ -75,6 +79,5 @@ theorem regularizedFamily_containment_iff_of_component_eq_countable_disc
     rw [regularizedFamily_strongCompatibility_of_component_eq_countable_disc
       hμ hV hU hUb hR hz hcomp hK ht hΛ (Or.inr hcl)]
     exact hcl
-
 
 end HarmonicBalls

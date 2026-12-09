@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterCommonFactor
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterCommonFactor
+
+@[expose] public section
 
 /-! # Dyadic square counts for mass and diameter estimates -/
 

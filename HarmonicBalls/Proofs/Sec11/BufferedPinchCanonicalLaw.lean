@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.BufferedPinchObservableLaw
-import HarmonicBalls.Steps.Sec11.PinchMetricMeasureObservable
+module
+
+public import HarmonicBalls.Proofs.Sec11.BufferedPinchObservableLaw
+public import HarmonicBalls.Steps.Sec11.PinchMetricMeasureObservable
+
+@[expose] public section
 
 /-! # Transfer through the canonical metric-measure observable -/
 
@@ -48,6 +52,5 @@ theorem IsPinchPointProofConfiguration.positive_singular_internal_pinch_of_canon
     hX hdecode
     (measurableSet_pinchPointEventWithInternalBounds_on_lengthMetrics
       h.toIsPinchPointConfiguration M 0 (by norm_num : (0 : ℝ) < 1)) hshiftLaw hA
-
 
 end HarmonicBalls

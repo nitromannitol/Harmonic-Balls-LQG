@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.Step8ZoomFrequency
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8ZoomFrequency
+
+@[expose] public section
 
 /-!
 # Step 8 transfer and dilation: the converse of `zoom_ae_frequency`

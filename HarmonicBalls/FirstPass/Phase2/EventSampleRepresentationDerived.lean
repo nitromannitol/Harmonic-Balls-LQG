@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.CameronMartinEventTransferDerived
-import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinEventTransferDerived
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
+
+@[expose] public section
 
 /-!
 # Cameron-Martin event transfer, reduced to the event sample representation

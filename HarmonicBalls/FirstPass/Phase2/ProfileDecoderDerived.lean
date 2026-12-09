@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Frozen.S8d
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S8d
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-!
 # Derivation of `LQGMeasureOfProfileMeasurableFrozen`
@@ -392,7 +396,6 @@ theorem isLQGLimit_decoder (T : TestFamily) (γ α : ℝ) {y : C(CircleParameter
   rw [show (∫ z, f z ∂(decoder T γ α y)) = decoderFunctional T γ α y ⟨⟨f, hf⟩, hfc⟩ from h,
     decoderFunctional_of_mem hy]
   exact tendsto_nhds_limUnder (conv_of_mem T γ α hy ⟨⟨f, hf⟩, hfc⟩)
-
 
 end ProfileDecoderDerived
 

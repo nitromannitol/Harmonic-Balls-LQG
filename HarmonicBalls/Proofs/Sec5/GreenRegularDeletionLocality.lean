@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.GreenRegularCountableDeletion
-import HarmonicBalls.Proofs.Sec5.ComponentRelativeCountableLocality
-import HarmonicBalls.Proofs.Sec5.RegularizedCountableRemoval
-import HarmonicBalls.Proofs.Sec5.DeletedClusterOriginalContainment
+module
+
+public import HarmonicBalls.Proofs.Sec5.GreenRegularCountableDeletion
+public import HarmonicBalls.Proofs.Sec5.ComponentRelativeCountableLocality
+public import HarmonicBalls.Proofs.Sec5.RegularizedCountableRemoval
+public import HarmonicBalls.Proofs.Sec5.DeletedClusterOriginalContainment
+
+@[expose] public section
 
 /-! # Measure locality for Green-regular countable deletion
 

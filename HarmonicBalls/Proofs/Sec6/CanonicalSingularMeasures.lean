@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
-import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
+public import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
+
+@[expose] public section
 
 /-! # Canonical subcritical singular LQG measures
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularSizeWindowProbability
-import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularSizeWindowProbability
+public import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
+
+@[expose] public section
 
 /-! # Model-independent size-window bounds
 
@@ -64,7 +68,6 @@ theorem exists_universal_wholePlane_size_windows
     (measurableSet_Icc.compl : MeasurableSet (Icc (ENNReal.ofReal C₂m) (ENNReal.ofReal C₂p))ᶜ)
   exact ⟨heq₁ ▸ hM, heq₂ ▸ hG⟩
 
-
 /-- One whole-plane reference realization fixes the singular-field size windows
 for every realization and every admissible annulus. -/
 theorem exists_universal_lqg_size_windows
@@ -108,7 +111,6 @@ theorem exists_universal_lqg_size_windows
     (β := β) (C₁m := C₁m) (C₁p := C₁p) (C₂m := C₂m) (C₂p := C₂p) hρ hd hweight
   have hw := h Ω P hC hcirc ν hgff hν hAff hCC ρ hρ z
   exact ⟨ht.1.trans hw.1, ht.2.trans hw.2⟩
-
 
 /-- Model-independent size windows. If there is no whole-plane reference
 realization, the hypotheses for every target realization are inconsistent. -/

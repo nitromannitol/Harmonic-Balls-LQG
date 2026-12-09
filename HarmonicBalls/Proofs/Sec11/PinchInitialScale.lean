@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchFixedPointBirkhoff
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchFixedPointBirkhoff
+
+@[expose] public section
 
 /-! # From unit-scale positivity to fixed-point pinch frequency
 
@@ -92,6 +96,5 @@ theorem ae_positive_pinchBlockDensity_of_unitScale_stationary_lqg_event
     simpa only [pow_zero] using hpos
   exact ae_positive_pinchBlockDensity_of_stationary_lqg_event_birkhoff hconfig M z
     hγ hγ₂ hα hgff hμ hD hmloc haxioms htrivial hstat' hpos'
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11r.RootedCovGiven
-import HarmonicBalls.FirstPass.S11i.HzoomUnitBallDecoders
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedCovGiven
+public import HarmonicBalls.FirstPass.S11i.HzoomUnitBallDecoders
+
+@[expose] public section
 
 /-!
 # Rooted covariance inputs for the ball decoders

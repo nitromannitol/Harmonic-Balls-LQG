@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CollarFailureFrequency
-import HarmonicBalls.Proofs.Sec6.SingularRootRelativeCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.CollarFailureFrequency
+public import HarmonicBalls.Proofs.Sec6.SingularRootRelativeCollar
+
+@[expose] public section
 
 /-! # Rooted collar counts and nearby-centre transfer
 

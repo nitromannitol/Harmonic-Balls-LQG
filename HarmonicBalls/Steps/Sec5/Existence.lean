@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocalFamilyGluing
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalFamilyGluing
+
+@[expose] public section
 
 /-!
 # Theorem 5.5 from compatible local families

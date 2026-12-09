@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec7.PositiveLocalStopping
-import HarmonicBalls.Proofs.Sec5.LocalCompactFamilyRepresentative
+module
+
+public import HarmonicBalls.Proofs.Sec7.PositiveLocalStopping
+public import HarmonicBalls.Proofs.Sec5.LocalCompactFamilyRepresentative
+
+@[expose] public section
 
 /-! # A field-local family up to a positive time
 

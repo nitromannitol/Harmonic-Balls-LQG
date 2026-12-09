@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.WeylBoundaryGap
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylBoundaryGap
+
+@[expose] public section
 
 /-! # Weyl identities for a shifted whole-plane field
 

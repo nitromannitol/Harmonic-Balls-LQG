@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CommonCanonicalRootedApproximation
-import HarmonicBalls.Proofs.Sec8.JointNormalizedMassLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.CommonCanonicalRootedApproximation
+public import HarmonicBalls.Proofs.Sec8.JointNormalizedMassLaw
+
+@[expose] public section
 
 /-! # Asymptotic agreement of rooted mass decoders
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.AuxiliaryPotential
-import HarmonicBalls.Proofs.Potential.DiscPoisson
+module
+
+public import HarmonicBalls.Proofs.Sec9.AuxiliaryPotential
+public import HarmonicBalls.Proofs.Potential.DiscPoisson
+
+@[expose] public section
 
 /-! # Minimum principle for the auxiliary potential -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HolePersistence
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+module
+
+public import HarmonicBalls.Proofs.Sec10.HolePersistence
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+
+@[expose] public section
 
 /-! # Rational-time detection of holes
 

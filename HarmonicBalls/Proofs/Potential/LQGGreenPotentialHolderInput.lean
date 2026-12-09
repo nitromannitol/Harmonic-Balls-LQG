@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
-import HarmonicBalls.Proofs.Sec8.OriginLiteratureAssembly
+module
+
+public import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
+public import HarmonicBalls.Proofs.Sec8.OriginLiteratureAssembly
+
+@[expose] public section
 
 /-! # Green-potential regularity and its Section 8 application -/
 

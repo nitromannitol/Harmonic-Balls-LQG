@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOutsideGreen
-import HarmonicBalls.Proofs.Sec11.ConditionalPinchRepresentatives
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOutsideGreen
+public import HarmonicBalls.Proofs.Sec11.ConditionalPinchRepresentatives
+
+@[expose] public section
 
 /-! # Outside representative of the annular Green potential -/
 

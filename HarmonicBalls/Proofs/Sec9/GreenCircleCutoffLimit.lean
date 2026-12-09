@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.CorrectedSubharmonicUniqueness
+module
+
+public import HarmonicBalls.Proofs.Sec9.CorrectedSubharmonicUniqueness
+
+@[expose] public section
 
 /-!
 # Limits of disc Green circle averages

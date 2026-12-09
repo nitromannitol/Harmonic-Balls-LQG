@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.CanonicalDecodersCanonXiProof
-import HarmonicBalls.FirstPass.Phase2.ForallXiDimensionDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CanonicalDecodersCanonXiProof
+public import HarmonicBalls.FirstPass.Phase2.ForallXiDimensionDerived
+
+@[expose] public section
 
 /-!
 # The forall-`ξ` results from the Weyl exponent identification alone

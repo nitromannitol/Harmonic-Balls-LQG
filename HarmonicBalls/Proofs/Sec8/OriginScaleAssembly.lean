@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.LQGFrequencyFromRatios
+module
+
+public import HarmonicBalls.Proofs.Sec8.LQGFrequencyFromRatios
+
+@[expose] public section
 
 /-! # Uniform parameters for good scales at the origin
 

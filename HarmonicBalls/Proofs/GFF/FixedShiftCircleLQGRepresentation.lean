@@ -1,11 +1,15 @@
-import HarmonicBalls.Proofs.Sec8.LocalCirclePairingApproximation
-import HarmonicBalls.Proofs.Sec8.LocalNormalizedMassApproximation
-import HarmonicBalls.Proofs.Sec8.CommonApproximationLaw
-import HarmonicBalls.Proofs.Sec8.WholePlaneSmoothShift
-import HarmonicBalls.Proofs.Sec8.CommonCircleApproximation
-import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalCirclePairingApproximation
+public import HarmonicBalls.Proofs.Sec8.LocalNormalizedMassApproximation
+public import HarmonicBalls.Proofs.Sec8.CommonApproximationLaw
+public import HarmonicBalls.Proofs.Sec8.WholePlaneSmoothShift
+public import HarmonicBalls.Proofs.Sec8.CommonCircleApproximation
+public import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-! # Deterministic shifts of local circle approximations
 
@@ -452,6 +456,5 @@ theorem coneMassEvent_smul_iff (μ : Measure ℂ) (Q : Set ℂ) (M r : ℝ) (z :
     simpa only [← mul_assoc, ENNReal.inv_mul_cancel hc hct, one_mul] using hi
   · intro h
     exact mul_le_mul_right h c
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ExplicitNormalizedDiameter
+module
+
+public import HarmonicBalls.Steps.Sec11.ExplicitNormalizedDiameter
+
+@[expose] public section
 
 /-! # Comparison of deterministic normalization constants
 
@@ -45,6 +49,5 @@ theorem lintegral_normalized_diameter_le_of_scale_ratio
       gcongr
     _ = A * (∫⁻ ω, F ω / (c * B ω) ∂P) := lintegral_const_mul' A _ hAtop
     _ ≤ A * C := by gcongr
-
 
 end HarmonicBalls

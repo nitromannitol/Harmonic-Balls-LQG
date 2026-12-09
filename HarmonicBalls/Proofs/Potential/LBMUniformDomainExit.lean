@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LBMAllDomainExitSubsequence
+module
+
+public import HarmonicBalls.Proofs.Potential.LBMAllDomainExitSubsequence
+
+@[expose] public section
 
 /-! # Uniform approximation of enclosed-domain exit times
 

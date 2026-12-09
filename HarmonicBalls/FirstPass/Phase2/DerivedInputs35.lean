@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs34
-import HarmonicBalls.FirstPass.Closure.Sec78910
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs34
+public import HarmonicBalls.FirstPass.Closure.Sec78910
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-! # Consequences of insertion Weyl scaling
 

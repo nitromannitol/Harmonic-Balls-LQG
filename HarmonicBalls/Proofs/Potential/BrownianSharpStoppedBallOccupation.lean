@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupationAllHorizon
-import HarmonicBalls.Proofs.Sec6.CompactHittingStopping
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupationAllHorizon
+public import HarmonicBalls.Proofs.Sec6.CompactHittingStopping
+
+@[expose] public section
 
 /-! # Sharp stopped Brownian occupation
 

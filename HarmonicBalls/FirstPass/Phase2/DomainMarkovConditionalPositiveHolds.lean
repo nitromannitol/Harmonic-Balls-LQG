@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovCircleVariance
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovDualSummable
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovDualFamily
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovReduction
-import HarmonicBalls.FirstPass.Frozen.S11k
-import LatticeProb.Prob.CovarianceRegression
-import LatticeProb.Gauss.ConditionalEquivalence
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovCircleVariance
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovDualSummable
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovDualFamily
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovReduction
+public import HarmonicBalls.FirstPass.Frozen.S11k
+public import LatticeProb.Prob.CovarianceRegression
+public import LatticeProb.Gauss.ConditionalEquivalence
+
+@[expose] public section
 
 /-! # Domain Markov property of the whole-plane GFF: positivity of conditional probabilities
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocalMassGrowth
-import HarmonicBalls.Proofs.Sec5.CountableTimeMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalMassGrowth
+public import HarmonicBalls.Proofs.Sec5.CountableTimeMeasurability
+
+@[expose] public section
 
 /-! # Uniform local mass growth in time -/
 
@@ -69,7 +73,6 @@ theorem cluster_test_mass_le_time_increment_uniform
     _ ≤ ∫ x, (A * (s - t)) * |Δ φ x| := integral_mono hint (hΔi.abs.const_mul _) hbound
     _ = (A * ∫ x, |Δ φ x|) * (s - t) := by rw [integral_const_mul]; ring
 
-
 /-- On a fixed closed ball, the linear growth constant is independent of the
 initial time while the surrounding region stays disjoint from the cluster. -/
 theorem cluster_closedBall_mass_le_time_increment_uniform
@@ -112,7 +115,6 @@ theorem cluster_closedBall_mass_le_time_increment_uniform
       exact ⟨hx, hballsub hx, hxs⟩
   rw [heq] at hmeasure
   exact hmeasure.trans (ENNReal.ofReal_le_ofReal (hbound t ht hdis s hs))
-
 
 /-- Compact subsets of a fixed test region have a common linear growth
 constant for all positive starting times at which the region is disjoint. -/
@@ -161,7 +163,6 @@ theorem cluster_compact_mass_le_time_increment_uniform
       rw [Finset.sum_mul, ENNReal.ofReal_sum_of_nonneg]
       intro x hx
       exact mul_nonneg (hC x) (sub_nonneg.mpr hs)
-
 
 /-- If a region was unvisited before a positive time, its compact subsets
 acquire at most linear mass after that time. The constant is independent of

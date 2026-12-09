@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.HarmonicBall
+module
+
+public import HarmonicBalls.Defs.HarmonicBall
+
+@[expose] public section
 
 /-!
 # The class of Green potentials of signed Radon measures supported in `O \ D`

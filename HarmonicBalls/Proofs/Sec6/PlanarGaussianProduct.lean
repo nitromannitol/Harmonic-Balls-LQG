@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PlanarGaussianAverage
-import HarmonicBalls.Proofs.Brownian.PlanarHeatSemigroup
+module
+
+public import HarmonicBalls.Proofs.Sec6.PlanarGaussianAverage
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatSemigroup
+
+@[expose] public section
 
 /-! # Fubini's theorem for planar Gaussian averaging -/
 

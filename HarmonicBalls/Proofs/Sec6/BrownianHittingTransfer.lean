@@ -1,10 +1,14 @@
-import HarmonicBalls.Proofs.Sec6.BrownianUnitIncrements
-import HarmonicBalls.Proofs.Sec6.ShrinkingBrownianExit
-import HarmonicBalls.Proofs.Sec6.GreenPotentialStoppedReduction
-import HarmonicBalls.Proofs.Sec6.LQGFineSupportReduction
-import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
-import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
-import MarkovProcess.Trajectory.StoppingLtTop
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianUnitIncrements
+public import HarmonicBalls.Proofs.Sec6.ShrinkingBrownianExit
+public import HarmonicBalls.Proofs.Sec6.GreenPotentialStoppedReduction
+public import HarmonicBalls.Proofs.Sec6.LQGFineSupportReduction
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+public import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
+public import MarkovProcess.Trajectory.StoppingLtTop
+
+@[expose] public section
 
 /-! # Transfer of Brownian hitting bounds from a circle
 
@@ -90,7 +94,6 @@ theorem planarBrownian_hitting_probability_ge_of_circle
   filter_upwards [hfin, hcross] with ω hf ⟨ht, hs⟩ hω
   apply exitTime_le_of_shift_exitTime_le ω ((τ ω).untopD 0) ?_ hω
   simpa [τ, ENNReal.coe_toNNReal (ne_of_lt hf)] using ht
-
 
 universe u
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
+
+@[expose] public section
 
 /-! # Stationarity at positive good-annulus thresholds -/
 

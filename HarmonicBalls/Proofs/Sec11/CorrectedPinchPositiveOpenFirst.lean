@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstSmoothTransfer
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchPositiveOpenFirstShift
-import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstSmoothTransfer
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchPositiveOpenFirstShift
+public import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
+
+@[expose] public section
 
 /-! Positive probability for the unshifted first pinch certificate. -/
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.ObservedBallRootTransfer
-import HarmonicBalls.Proofs.Sec8.PhaseLocalLawTransfer
-import Mathlib.MeasureTheory.Measure.Support
+module
+
+public import HarmonicBalls.Proofs.Sec8.ObservedBallRootTransfer
+public import HarmonicBalls.Proofs.Sec8.PhaseLocalLawTransfer
+public import Mathlib.MeasureTheory.Measure.Support
+
+@[expose] public section
 
 /-! # Rooted transfer through a local observable
 

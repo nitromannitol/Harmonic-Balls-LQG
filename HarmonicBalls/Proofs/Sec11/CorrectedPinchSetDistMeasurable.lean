@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchLocalSetDist
-import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
-import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchLocalSetDist
+public import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
+public import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+
+@[expose] public section
 
 /-! Measurability of set-to-set distances for random length metrics. -/
 
@@ -30,6 +34,5 @@ theorem measurable_ofReal_setDist_of_lengthMetric
   ext ω
   rw [ofReal_setDist_eq_iInf hA hB]
   simp only [iInf_apply, f, iInf_subtype, iInf_prod]
-
 
 end HarmonicBalls

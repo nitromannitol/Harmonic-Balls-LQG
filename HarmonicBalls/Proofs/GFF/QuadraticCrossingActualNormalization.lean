@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.PfefferNormalizationMeasurable
-import HarmonicBalls.Proofs.GFF.QuadraticCrossingNormalization
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferNormalizationMeasurable
+public import HarmonicBalls.Proofs.GFF.QuadraticCrossingNormalization
+
+@[expose] public section
 
 /-! # Quadratic crossings with zero and quadratic shift normalizations
 

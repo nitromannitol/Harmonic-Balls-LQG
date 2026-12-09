@@ -1,8 +1,12 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.FirstPass.Frozen.S11c
-import LatticeProb.LQG.WeylScalingAndLengthMetrics.LengthMetric
-import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylInternalClosed
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import LatticeProb.LQG.WeylScalingAndLengthMetrics.LengthMetric
+public import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylInternalClosed
+
+@[expose] public section
 
 /-!
 # Bridge to the staged length-metric definitions (module M5, deterministic half)

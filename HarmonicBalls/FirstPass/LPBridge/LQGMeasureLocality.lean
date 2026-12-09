@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.MeasureConstruction.LQGMeasureLocality2
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.MeasureConstruction.LQGMeasureLocality2
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # LP-stage bridge for the locality of the LQG measure

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchMetricDilation
-import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchMetricDilation
+public import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
+
+@[expose] public section
 
 /-! # Pinch stationarity from a joint metric-measure scaling law
 
@@ -67,6 +71,5 @@ theorem identDistrib_pinchIndicators_of_normalized_dilation
   simp only [inv_inv, smul_zero] at hdil
   rw [hdil]
   simp [pow_succ, mul_comm]
-
 
 end HarmonicBalls

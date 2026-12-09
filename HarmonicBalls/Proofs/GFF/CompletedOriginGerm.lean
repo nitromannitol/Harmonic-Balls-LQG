@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.AEGermTriviality
-import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
+module
+
+public import HarmonicBalls.Proofs.Sec8.AEGermTriviality
+public import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
+
+@[expose] public section
 
 /-! # Completed origin germ
 

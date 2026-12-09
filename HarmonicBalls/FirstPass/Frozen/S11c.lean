@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-! # Quantum mass, internal metric and changes of field
 

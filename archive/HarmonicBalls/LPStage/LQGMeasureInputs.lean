@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
-import HarmonicBalls.LPStage.LQGMeasure
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+public import HarmonicBalls.LPStage.LQGMeasure
+
+@[expose] public section
 
 /-!
 # Three literature inputs used as hypotheses

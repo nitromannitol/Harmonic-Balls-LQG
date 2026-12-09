@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11c.Stationary
-import HarmonicBalls.Proofs.GFF.ContinuousCircleDilationMixing
+module
+
+public import HarmonicBalls.FirstPass.S11c.Stationary
+public import HarmonicBalls.Proofs.GFF.ContinuousCircleDilationMixing
+
+@[expose] public section
 
 /-!
 # Proposition 11.7, the repo's circle dilation as the normalized dilation of profiles

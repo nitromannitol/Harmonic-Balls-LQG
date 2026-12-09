@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.FixedSquareFrontierNull
-import Mathlib.Analysis.SpecialFunctions.Integrals.PosLogEqCircleAverage
+module
+
+public import HarmonicBalls.Proofs.Sec11.FixedSquareFrontierNull
+public import Mathlib.Analysis.SpecialFunctions.Integrals.PosLogEqCircleAverage
+
+@[expose] public section
 
 /-!
 # Singular LQG measures (`α < Q`) do not charge deterministic compact sets avoiding the origin

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LQGUniversalApproximationLaw
-import HarmonicBalls.Proofs.Sec5.LQGIntegralLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.LQGUniversalApproximationLaw
+public import HarmonicBalls.Proofs.Sec5.LQGIntegralLaw
+
+@[expose] public section
 
 /-! # Universality of LQG integrals -/
 

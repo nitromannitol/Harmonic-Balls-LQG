@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Laplacian
-import HarmonicBalls.Defs.Green
+module
+
+public import HarmonicBalls.Defs.Laplacian
+public import HarmonicBalls.Defs.Green
+
+@[expose] public section
 
 /-! # The obstacle problem: supersolutions, least supersolution, cluster and odometer
 

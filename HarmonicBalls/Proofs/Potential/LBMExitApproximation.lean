@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockApproxExit
-import HarmonicBalls.Proofs.Potential.LBMClockExit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockApproxExit
+public import HarmonicBalls.Proofs.Potential.LBMClockExit
+
+@[expose] public section
 
 /-! # Approximation of time-changed exit times
 

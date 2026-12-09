@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.NormalizedDiameterMoment
-import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
-import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+module
+
+public import HarmonicBalls.Steps.Sec11.NormalizedDiameterMoment
+public import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
+public import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+
+@[expose] public section
 
 /-! # Almost-everywhere normalized diameter bounds
 
@@ -133,6 +137,5 @@ theorem exists_scaled_ball_criterion_of_ae_normalized_moments
     exact hmoment n i hi
   · intro n i hi
     exact hpoint n i hi
-
 
 end HarmonicBalls

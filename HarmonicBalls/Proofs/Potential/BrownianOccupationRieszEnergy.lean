@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianPairOccupationBound
-import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianPairOccupationBound
+public import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+
+@[expose] public section
 
 /-! # Brownian occupation energy
 

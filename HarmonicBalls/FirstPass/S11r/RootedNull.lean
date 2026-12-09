@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.FrozenMetricReplacement
+module
+
+public import HarmonicBalls.FirstPass.S11r.FrozenMetricReplacement
+
+@[expose] public section
 
 /-!
 # Rooted null transfer from the marked rooting identity
@@ -91,6 +95,5 @@ theorem ae_root_rootedObs_eq_zero_of_obs_null (hI1 : LocalMarkedRootingIdentityW
   rcases mul_eq_zero.1 hz with h | h
   · exact absurd h (rootWeight_ne_zero γ α₀ z)
   · exact h
-
 
 end HarmonicBalls

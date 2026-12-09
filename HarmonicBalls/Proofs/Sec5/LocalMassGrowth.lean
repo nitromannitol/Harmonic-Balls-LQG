@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocalOdometerIncrement
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep3
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalOdometerIncrement
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep3
+
+@[expose] public section
 
 /-! # Quantitative local mass growth
 

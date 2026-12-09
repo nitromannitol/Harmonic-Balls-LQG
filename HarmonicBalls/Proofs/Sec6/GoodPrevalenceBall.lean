@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GoodPrevalenceDisc
-import HarmonicBalls.Proofs.Sec6.AvoidanceBallSubmean
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalenceDisc
+public import HarmonicBalls.Proofs.Sec6.AvoidanceBallSubmean
+
+@[expose] public section
 
 /-! # Good-annulus prevalence from the ball-submean estimate
 

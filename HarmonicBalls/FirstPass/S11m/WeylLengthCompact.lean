@@ -1,8 +1,12 @@
-import HarmonicBalls.Steps.Sec11.WeylPathSegments
-import HarmonicBalls.Steps.Sec11.WeylPathReverse
-import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
-import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
-import HarmonicBalls.Steps.Sec11.MetricArcLength
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylPathSegments
+public import HarmonicBalls.Steps.Sec11.WeylPathReverse
+public import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+public import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+
+@[expose] public section
 
 /-!
 # Weyl scaling by a continuous compactly supported weight is a Euclidean length metric

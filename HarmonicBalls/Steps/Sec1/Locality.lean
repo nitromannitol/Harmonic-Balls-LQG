@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section5
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.Draft.Section5
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Local measurability of cluster containment

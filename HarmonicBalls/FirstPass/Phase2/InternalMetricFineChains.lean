@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.CurveLengthPieces
+module
+
+public import HarmonicBalls.FirstPass.S11r.CurveLengthPieces
+
+@[expose] public section
 
 /-!
 # Fine chains for an internal metric

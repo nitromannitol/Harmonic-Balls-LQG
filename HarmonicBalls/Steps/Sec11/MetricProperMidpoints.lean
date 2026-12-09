@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.ProperMetricMidpoints
-import HarmonicBalls.Steps.Sec11.MetricField
-import HarmonicBalls.Proposed.MetricProperness
+module
+
+public import HarmonicBalls.Steps.Sec11.ProperMetricMidpoints
+public import HarmonicBalls.Steps.Sec11.MetricField
+public import HarmonicBalls.Proposed.MetricProperness
+
+@[expose] public section
 
 /-!
 # Midpoints for the singular-field metric

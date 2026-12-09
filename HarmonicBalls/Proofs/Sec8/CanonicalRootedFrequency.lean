@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CanonicalPhaseCertificate
-import HarmonicBalls.Proofs.Sec8.SingularFieldFrequencyCertificate
+module
+
+public import HarmonicBalls.Proofs.Sec8.CanonicalPhaseCertificate
+public import HarmonicBalls.Proofs.Sec8.SingularFieldFrequencyCertificate
+
+@[expose] public section
 
 /-! # Frequency certificates for the canonical field at rooted points
 

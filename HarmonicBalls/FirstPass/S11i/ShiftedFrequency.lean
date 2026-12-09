@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.WindowShift
-import HarmonicBalls.FirstPass.S11.Frequency
+module
+
+public import HarmonicBalls.FirstPass.S11i.WindowShift
+public import HarmonicBalls.FirstPass.S11.Frequency
+
+@[expose] public section
 
 /-!
 # Shifted-window counts from a positive frequency (Lemma 11.13, dilation step)

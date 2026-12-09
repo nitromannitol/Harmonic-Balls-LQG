@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs47
-import HarmonicBalls.FirstPass.Phase2.PinchScalesLocalReplacementDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs47
+public import HarmonicBalls.FirstPass.Phase2.PinchScalesLocalReplacementDerived
+
+@[expose] public section
 
 /-!
 # Theorem 1.2 (canonical exponent) from the local metric replacement alone

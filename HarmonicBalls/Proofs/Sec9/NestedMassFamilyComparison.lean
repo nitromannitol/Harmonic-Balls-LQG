@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.MassEntryTimeUniqueness
+module
+
+public import HarmonicBalls.Proofs.Sec9.MassEntryTimeUniqueness
+
+@[expose] public section
 
 /-! # Comparison of nested mass families
 

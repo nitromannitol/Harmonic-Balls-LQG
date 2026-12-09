@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.HoleRemainingMassLipschitz
-import HarmonicBalls.Proofs.Sec5.InteriorHausdorffContinuity
-import HarmonicBalls.Proofs.Sec10.HoleExtinctionEndpoint
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleRemainingMassLipschitz
+public import HarmonicBalls.Proofs.Sec5.InteriorHausdorffContinuity
+public import HarmonicBalls.Proofs.Sec10.HoleExtinctionEndpoint
+
+@[expose] public section
 
 /-! # Continuity of remaining mass
 

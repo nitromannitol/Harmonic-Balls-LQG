@@ -1,9 +1,11 @@
-import HarmonicBalls.FirstPass.S11r.Frozen
+module
+
+public import HarmonicBalls.FirstPass.S11r.Frozen
+
+@[expose] public section
 
 /-!
 # Continuity of the rooted physical metric at an insertion, through a confined single-insertion estimate
-
-
 
 Target: `RootedPhysicalMetricContinuousAtInsertionFrozen` (FirstPass/S11r/Frozen.lean:115-124).
 

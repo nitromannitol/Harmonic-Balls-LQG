@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.CertMeasurable
+module
+
+public import HarmonicBalls.FirstPass.S11i.CertMeasurable
+
+@[expose] public section
 
 /-!
 # Measurability of the certificate event when the length property holds on a measurable set

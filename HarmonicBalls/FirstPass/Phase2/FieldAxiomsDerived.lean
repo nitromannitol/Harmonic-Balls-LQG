@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.UnitTailFieldAxioms
-import HarmonicBalls.FirstPass.Phase2.UnitSquareCrossingTailDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.UnitTailFieldAxioms
+public import HarmonicBalls.FirstPass.Phase2.UnitSquareCrossingTailDerived
+
+@[expose] public section
 
 /-!
 # The field axioms of Fact 2.2 (derived)

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
-import HarmonicBalls.Proofs.Sec5.ContainmentFailureSections
+module
+
+public import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
+public import HarmonicBalls.Proofs.Sec5.ContainmentFailureSections
+
+@[expose] public section
 
 /-! # Lower stability of the shifted odometer as the pole moves -/
 

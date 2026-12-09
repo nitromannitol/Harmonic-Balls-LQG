@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section9
+module
+
+public import HarmonicBalls.Draft.Section9
+
+@[expose] public section
 
 /-!
 # Comparison and mass reduction for Proposition 9.2

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankAdmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankAdmissibility
+
+@[expose] public section
 
 /-! # Interior punctures with locally finite accumulation rank -/
 

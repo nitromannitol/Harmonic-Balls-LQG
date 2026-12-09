@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.WeightedOuterCutoffEnergy
+module
+
+public import HarmonicBalls.Proofs.Sec8.WeightedOuterCutoffEnergy
+
+@[expose] public section
 
 /-! # Smooth compact cutoffs around the puncture
 

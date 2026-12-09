@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.SingularBufferedPinchShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.SingularBufferedPinchShift
+
+@[expose] public section
 
 /-! # Transfer through a metric-measure observable law
 
@@ -70,6 +74,5 @@ theorem IsPinchPointProofConfiguration.positive_singular_internal_pinch_of_obser
     have hz : P.map X E = 0 := le_antisymm (le_of_not_gt hn) (zero_le)
     exact (ne_of_gt hYpos) (hac hz)
   rwa [Measure.map_apply_of_aemeasurable hX hE, measure_congr hXeq] at hXpos
-
 
 end HarmonicBalls

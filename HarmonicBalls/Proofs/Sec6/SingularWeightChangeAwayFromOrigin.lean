@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
-import HarmonicBalls.Proofs.Sec6.SingularWeightChange
+module
+
+public import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
+public import HarmonicBalls.Proofs.Sec6.SingularWeightChange
+
+@[expose] public section
 
 /-! # Change of logarithmic singularity away from the origin
 

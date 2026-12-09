@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S11i.HzoomScale
-import HarmonicBalls.FirstPass.S11i.Step8TransferDilation
-import HarmonicBalls.FirstPass.S11i.Step8Frequency
-import HarmonicBalls.FirstPass.S11i.Corrected11_13
-import HarmonicBalls.FirstPass.S11i.Step8Event
-import HarmonicBalls.FirstPass.S11i.Step8ZoomFrequency
+module
+
+public import HarmonicBalls.FirstPass.S11i.HzoomScale
+public import HarmonicBalls.FirstPass.S11i.Step8TransferDilation
+public import HarmonicBalls.FirstPass.S11i.Step8Frequency
+public import HarmonicBalls.FirstPass.S11i.Corrected11_13
+public import HarmonicBalls.FirstPass.S11i.Step8Event
+public import HarmonicBalls.FirstPass.S11i.Step8ZoomFrequency
+
+@[expose] public section
 
 /-!
 # Step 8 physical frequency: the zoom of an insertion-`α₀` model

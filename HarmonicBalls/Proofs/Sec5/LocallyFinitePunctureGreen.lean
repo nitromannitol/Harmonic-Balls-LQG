@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.FinitePunctureGreen
+module
+
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureGreen
+
+@[expose] public section
 
 /-! # Green function after a locally finite point deletion -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section11Corrected
-import HarmonicBalls.Proofs.Sec11.Closure.FixedGeometry
+module
+
+public import HarmonicBalls.Draft.Section11Corrected
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedGeometry
+
+@[expose] public section
 
 /-!
 # Corrected fixed pinch-point configuration (Section 11)
@@ -15,7 +19,6 @@ form a connected subset of `B₇ \ (cl B_{2δ}(Q) ∪ cl B_{2δ}(W))` that conta
 -/
 
 namespace HarmonicBalls
-
 
 open Metric Set
 
@@ -448,6 +451,5 @@ theorem isCorrectedPinchConfiguration_fixed :
 theorem exists_isCorrectedPinchConfiguration :
     ∃ (U V W T Q' Q : Set ℂ) (δ : ℝ), IsCorrectedPinchConfiguration U V W T Q' Q δ :=
   ⟨fixedU, fixedV, fixedW, fixedT, fixedQ', fixedQ, fixedDelta, isCorrectedPinchConfiguration_fixed⟩
-
 
 end HarmonicBalls

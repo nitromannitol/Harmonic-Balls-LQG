@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocalCompactFamilyRepresentative
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalCompactFamilyRepresentative
+
+@[expose] public section
 
 /-! # Local representatives at random times
 

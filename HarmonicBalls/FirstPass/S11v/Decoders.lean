@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11n
-import HarmonicBalls.FirstPass.S11s.Uniqueness
+module
+
+public import HarmonicBalls.FirstPass.S11n
+public import HarmonicBalls.FirstPass.S11s.Uniqueness
+
+@[expose] public section
 
 /-!
 # Measurable-function principle for the canonical decoders

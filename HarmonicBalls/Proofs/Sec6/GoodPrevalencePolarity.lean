@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GoodPrevalenceGenerator
-import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalenceGenerator
+public import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+
+@[expose] public section
 
 /-! # Good-annulus reductions with Brownian point polarity
 

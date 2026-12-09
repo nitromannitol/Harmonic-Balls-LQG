@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterProbabilitySelection
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterProbabilitySelection
+
+@[expose] public section
 
 /-! # Union bound for small tile diameters -/
 

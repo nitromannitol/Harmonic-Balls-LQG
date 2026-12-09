@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainClusterOpen
-import HarmonicBalls.Proofs.Sec5.RelativeCountableMeasureLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainClusterOpen
+public import HarmonicBalls.Proofs.Sec5.RelativeCountableMeasureLocality
+
+@[expose] public section
 
 /-! # Compact component removal for regularized clusters
 
@@ -107,6 +111,5 @@ theorem regularizedFamily_eq_of_restrict_sdiff_component_compact_containment
       (clusterOn_subset_connectedComponentIn hU hUb hz ht.le) hcl
   exact regularizedFamily_eq_of_restrict_sdiff_relative_countable hμ hν hVμ hVν
     hU.connectedComponentIn hK hμν ht hΛ hΛ' (Or.inl hinside)
-
 
 end HarmonicBalls

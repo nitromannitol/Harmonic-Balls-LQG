@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchBaseFirstSecondOutside
-import HarmonicBalls.Proofs.Sec11.DyadicClosedSquareTail
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchBaseFirstSecondOutside
+public import HarmonicBalls.Proofs.Sec11.DyadicClosedSquareTail
+
+@[expose] public section
 
 /-! # Joint base-metric pinch certificates from closed-square tails
 

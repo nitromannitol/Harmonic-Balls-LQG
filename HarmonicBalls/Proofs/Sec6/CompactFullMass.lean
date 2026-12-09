@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.MeasurePushforwardJoint
-import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+module
+
+public import HarmonicBalls.Proofs.Sec6.MeasurePushforwardJoint
+public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+
+@[expose] public section
 
 /-! # Compact approximation of a full-mass set
 

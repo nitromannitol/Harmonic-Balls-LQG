@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.Frozen.S11e
-import HarmonicBalls.Proofs.Sec6.MeasureEvaluation
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.Frozen.S11e
+public import HarmonicBalls.Proofs.Sec6.MeasureEvaluation
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Derived measurability inputs of triage group A

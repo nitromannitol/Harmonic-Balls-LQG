@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.TypicalCommonPhaseFrequency
-import HarmonicBalls.Proofs.Sec8.RootedSamplingEquivalence
+module
+
+public import HarmonicBalls.Proofs.Sec8.TypicalCommonPhaseFrequency
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingEquivalence
+
+@[expose] public section
 
 /-! # Typical-point frequency from unnormalized rooted observations
 

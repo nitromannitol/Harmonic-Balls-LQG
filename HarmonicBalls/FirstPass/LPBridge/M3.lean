@@ -1,10 +1,14 @@
-import HarmonicBalls.Defs.Geometry
-import HarmonicBalls.Defs.Green
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.Frozen.S1S10
-import LatticeProb.Topology.CrosscutsAndCutPoints.PlaneTopology
-import LatticeProb.Analysis.HessianAndViscosityEstimates.PlanarGreen
+module
+
+public import HarmonicBalls.Defs.Geometry
+public import HarmonicBalls.Defs.Green
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.Frozen.S1S10
+public import LatticeProb.Topology.CrosscutsAndCutPoints.PlaneTopology
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.PlanarGreen
+
+@[expose] public section
 
 /-!
 # Bridge to the staged plane-topology and planar-Green definitions

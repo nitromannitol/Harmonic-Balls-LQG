@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+
+@[expose] public section
 
 /-! # Weyl costs of curve segments
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularFineFractionalMoment
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularStoppedUniformLimit
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularGlobalMeasurableLimit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularFineFractionalMoment
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularStoppedUniformLimit
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularGlobalMeasurableLimit
+
+@[expose] public section
 
 /-! # Half-disc clocks for starts away from the insertion point
 

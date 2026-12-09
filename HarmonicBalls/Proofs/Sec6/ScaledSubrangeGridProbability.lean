@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ScaledGoodAnnulusProbability
-import HarmonicBalls.Proofs.Sec6.PrevalenceGridUnion
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledGoodAnnulusProbability
+public import HarmonicBalls.Proofs.Sec6.PrevalenceGridUnion
+
+@[expose] public section
 
 /-! # Grid union bound for scaled good-annulus counts
 

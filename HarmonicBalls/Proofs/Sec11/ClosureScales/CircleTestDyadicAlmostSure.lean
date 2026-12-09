@@ -1,8 +1,12 @@
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.Notation
-import HarmonicBalls.Proofs.Sec2.PolyHighProb
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestIntegralL2Limit
-import HarmonicBalls.Proofs.Sec11.ClosureScales.SmoothCircleAverageRate
+module
+
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.Notation
+public import HarmonicBalls.Proofs.Sec2.PolyHighProb
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestIntegralL2Limit
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.SmoothCircleAverageRate
+
+@[expose] public section
 
 /-!
 # Almost-sure convergence of the dyadic circle-test integrals

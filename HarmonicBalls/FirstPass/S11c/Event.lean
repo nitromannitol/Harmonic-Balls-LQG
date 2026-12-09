@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
+module
+
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
+
+@[expose] public section
 
 /-!
 # Proposition 11.7, invariance of the cone-mass event under the dilation

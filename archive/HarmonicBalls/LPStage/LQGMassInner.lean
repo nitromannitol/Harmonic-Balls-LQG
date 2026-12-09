@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGMeasureLocality2
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGMeasureLocality2
+
+@[expose] public section
 
 /-!
 # Inner measurability of the LQG mass

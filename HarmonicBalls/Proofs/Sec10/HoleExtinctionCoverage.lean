@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.HoleExtinctionTotalMass
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleExtinctionTotalMass
+
+@[expose] public section
 
 /-! # Almost-everywhere coverage before hole extinction
 

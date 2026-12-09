@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11m.InternalDiam
-import HarmonicBalls.FirstPass.S11m.GoodMetric
-import HarmonicBalls.FirstPass.S11m.Exhaustion
+module
+
+public import HarmonicBalls.FirstPass.S11m.InternalDiam
+public import HarmonicBalls.FirstPass.S11m.GoodMetric
+public import HarmonicBalls.FirstPass.S11m.Exhaustion
+
+@[expose] public section
 
 /-!
 # Positive probability of the good box `F` of the first local event

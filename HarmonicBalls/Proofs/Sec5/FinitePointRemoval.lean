@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.ContinuousPointRemoval
+module
+
+public import HarmonicBalls.Proofs.Sec5.ContinuousPointRemoval
+
+@[expose] public section
 
 /-! # Removal of finitely many points for continuous supersolutions -/
 
@@ -64,6 +68,5 @@ theorem laplacianLE_disc_of_finite_removal {μ : Measure ℂ}
   exact laplacianLE_of_finite_removal hμ isOpen_ball hwc
     ((greenPotentialBallContinuousStep_holds μ hμ R βm βp hR hV).mono ball_subset_closedBall)
     (greenPotentialBallLaplacianStep_holds μ hμ R βm βp hR hV) K hw
-
 
 end HarmonicBalls

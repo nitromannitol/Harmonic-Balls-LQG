@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.SigmaFiniteSourceObserverDensity
-import Mathlib.MeasureTheory.VectorMeasure.WithDensityVec
-import Mathlib.MeasureTheory.VectorMeasure.Variation.SignedMeasure
+module
+
+public import HarmonicBalls.Proofs.Potential.SigmaFiniteSourceObserverDensity
+public import Mathlib.MeasureTheory.VectorMeasure.WithDensityVec
+public import Mathlib.MeasureTheory.VectorMeasure.Variation.SignedMeasure
+
+@[expose] public section
 
 /-! # Total variation stability of transposed Green potentials
 

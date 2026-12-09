@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LBM
+module
+
+public import HarmonicBalls.Defs.LBM
+
+@[expose] public section
 
 /-! # Boundary of a square and coordinate level sets -/
 

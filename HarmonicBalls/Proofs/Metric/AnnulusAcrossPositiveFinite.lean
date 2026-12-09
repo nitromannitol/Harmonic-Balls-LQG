@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Metric.InternalDistanceCompactBounds
-import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
-import HarmonicBalls.Steps.Sec11.LocalPathLength
-import HarmonicBalls.Proofs.Sec6.HarnackIteration
-import HarmonicBalls.Proposed.PfefferMetricScaling
+module
+
+public import HarmonicBalls.Proofs.Metric.InternalDistanceCompactBounds
+public import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+public import HarmonicBalls.Proofs.Sec6.HarnackIteration
+public import HarmonicBalls.Proposed.PfefferMetricScaling
+
+@[expose] public section
 
 /-!
 # Distances across annuli
@@ -112,6 +116,5 @@ theorem IsEuclideanLengthMetric.internalAcross_spheres_pos_lt_top
       le_iInf fun hy => (hbounds x hx y hy).1)
   · exact (iInf_le_of_le x (iInf_le_of_le hx (iInf_le_of_le y
       (iInf_le_of_le hy (hbounds x hx y hy).2)))).trans_lt hb
-
 
 end HarmonicBalls

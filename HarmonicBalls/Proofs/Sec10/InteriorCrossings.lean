@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.CrossingAllScales
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingAllScales
+
+@[expose] public section
 
 /-!
 # Interior crossing bounds away from the pole

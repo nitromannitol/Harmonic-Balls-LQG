@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.FixedCentreAnnulusCover
+module
+
+public import HarmonicBalls.Proofs.Sec6.FixedCentreAnnulusCover
+
+@[expose] public section
 
 /-! # Scale-uniform finite covers by fixed-centre annuli
 
@@ -53,7 +57,6 @@ theorem exists_uniform_finite_cover_nearby_annuli :
   rw [heq]
   constructor <;> nlinarith
 
-
 universe u
 
 /-- A uniformly bounded cover of nearby-centre annuli has, with high
@@ -92,7 +95,6 @@ theorem exists_uniform_nearby_cover_representative_probability
       gcongr
       exact le_trans (Nat.cast_le.mpr hTcard) (le_add_right le_rfl)
     _ = δ := by rw [mul_comm, ENNReal.div_mul_cancel (by simp) (by simp)]
-
 
 /-- The source counts needed for phase approximation, simultaneously over
 representatives, lattice periods and small centre displacements. -/
@@ -157,7 +159,6 @@ theorem exists_universal_nearbyCentre_phaseCounts_probability
     exact representative_counts_of_all_phases (μ ω) s y N a b (1 / 32) F hF (hgood y hy)
   exact nearby_centre_counts_of_annulus_cover (μ ω) s N a b (1 / 32) F T hcounts
     (x + d) (hcover (x + d) hd') n hn q hq t ht z hz hlat
-
 
 /-- Stability of tested good annuli under the displacement used to
 approximate a lattice phase. -/

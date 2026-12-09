@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.PositiveRecurrence
+module
+
+public import HarmonicBalls.Proofs.Sec6.PositiveRecurrence
+
+@[expose] public section
 
 /-!
 # Measurability of potential ratios

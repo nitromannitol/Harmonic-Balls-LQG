@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+@[expose] public section
 
 /-! # Endpoint Brownian occupation kernels
 

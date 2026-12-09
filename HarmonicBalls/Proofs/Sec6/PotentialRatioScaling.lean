@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.LQGPotentialRatio
+module
+
+public import HarmonicBalls.Proofs.Sec6.LQGPotentialRatio
+
+@[expose] public section
 
 /-!
 # Scaling Green-potential ratios

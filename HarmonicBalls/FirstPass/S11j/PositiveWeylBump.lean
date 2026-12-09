@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpLength
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.FirstPass.S11j.PositiveWeylFinite
+module
+
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpLength
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.FirstPass.S11j.PositiveWeylFinite
+
+@[expose] public section
 
 /-!
 # Section 11: length metric after a nonnegative Weyl bump

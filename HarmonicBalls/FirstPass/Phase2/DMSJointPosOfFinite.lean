@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DMSFiniteTiltPosDerived
-import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
-import HarmonicBalls.FirstPass.Phase2.DMSJointPosCylinder
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DMSFiniteTiltPosDerived
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
+public import HarmonicBalls.FirstPass.Phase2.DMSJointPosCylinder
+
+@[expose] public section
 
 /-!
 # The positive-radius joint marked identity from the finite-family tilt identity

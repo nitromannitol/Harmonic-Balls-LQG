@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.CircleAverageGaussianTail
-import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+module
+
+public import HarmonicBalls.Proofs.GFF.CircleAverageGaussianTail
+public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+
+@[expose] public section
 
 /-! # Strong law at geometric radii
 
@@ -137,6 +141,5 @@ theorem IsWholePlaneGFF.ae_geometric_circle_radial_strong_law
   constructor
   · simpa only [div_div, zero_div] using ho.div_const (Real.log q)
   · simpa only [div_div, zero_div] using hi.div_const (Real.log q)
-
 
 end HarmonicBalls

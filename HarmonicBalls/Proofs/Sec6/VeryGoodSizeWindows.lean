@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.PositiveRandomWindow
-import HarmonicBalls.Proofs.Sec8.BallMassCountable
-import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec6.PositiveRandomWindow
+public import HarmonicBalls.Proofs.Sec8.BallMassCountable
+public import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
+
+@[expose] public section
 
 /-! # High-probability size windows for very-good annuli -/
 

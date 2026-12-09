@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.HarmonicBall
-import HarmonicBalls.Proofs.Potential.GreenPositivity
+module
+
+public import HarmonicBalls.Defs.HarmonicBall
+public import HarmonicBalls.Proofs.Potential.GreenPositivity
+
+@[expose] public section
 
 /-!
 # The test class of Theorem 1.1 as printed admits no bounded harmonic ball (correction C7)

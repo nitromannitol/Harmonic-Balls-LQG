@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.WeylPathSegments
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpMetric
-import HarmonicBalls.Steps.Sec11.SingularFieldWeylForward
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylPathSegments
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpMetric
+public import HarmonicBalls.Steps.Sec11.SingularFieldWeylForward
+
+@[expose] public section
 
 /-! # Length metric after a singular-field Weyl bump
 

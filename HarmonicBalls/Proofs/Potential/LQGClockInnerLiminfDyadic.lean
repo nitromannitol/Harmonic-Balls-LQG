@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerLiminf
-import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerLiminf
+public import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
+
+@[expose] public section
 
 /-! # Lower limits at dyadic inner cutoffs
 
@@ -95,6 +99,5 @@ theorem ae_field_ae_tendsto_liminf_inner_inserted_dyadic_zero
             (b s.toNNReal))) atTop) atTop (𝓝 0) :=
   Measure.ae_ae_of_ae_prod
     (ae_tendsto_liminf_inner_inserted_dyadic_zero hh x γ α p ε hε hεhalf hq hqp hp)
-
 
 end HarmonicBalls

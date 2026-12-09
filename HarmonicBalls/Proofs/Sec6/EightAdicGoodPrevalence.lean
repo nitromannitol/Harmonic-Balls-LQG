@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.DyadicVeryGoodPrevalence
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusDyadicLaw
-import HarmonicBalls.Proofs.Sec6.RecenteredLocalityTranslation
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.DyadicVeryGoodPrevalence
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusDyadicLaw
+public import HarmonicBalls.Proofs.Sec6.RecenteredLocalityTranslation
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+
+@[expose] public section
 
 /-! # Eight-adic good-annulus prevalence
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec4.LeastSupersolutionHolder
-import HarmonicBalls.Steps.Sec4.ClusterSubharmonicBall
+module
+
+public import HarmonicBalls.Proofs.Sec4.LeastSupersolutionHolder
+public import HarmonicBalls.Steps.Sec4.ClusterSubharmonicBall
+
+@[expose] public section
 
 /-!
 # Lemma 4.3 (lemma:harmonic-ball): steps

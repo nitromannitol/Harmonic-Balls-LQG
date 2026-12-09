@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.LQGSingularMetricJointLaw
-import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec11.LQGSingularMetricJointLaw
+public import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+
+@[expose] public section
 
 /-! # Joint law of the normalized LQG measure and metric
 
@@ -52,6 +56,5 @@ theorem IsWholePlaneGFF.identDistrib_normalizedPullback_singularMetric
     exact hm
   exact h.identDistrib_lqgMeasure_singularMetric hGFF' hμ hμ' 𝔇 h𝔇 hD hD'
     haxioms hγ hγ₂ hα
-
 
 end HarmonicBalls

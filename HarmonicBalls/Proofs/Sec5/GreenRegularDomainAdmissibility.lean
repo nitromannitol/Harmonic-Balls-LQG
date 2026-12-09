@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CompactGeneralDomainCompatibility
-import HarmonicBalls.Proofs.Sec5.PuncturePotentialShift
+module
+
+public import HarmonicBalls.Proofs.Sec5.CompactGeneralDomainCompatibility
+public import HarmonicBalls.Proofs.Sec5.PuncturePotentialShift
+
+@[expose] public section
 
 /-! # An obstacle on a Green-regular domain
 

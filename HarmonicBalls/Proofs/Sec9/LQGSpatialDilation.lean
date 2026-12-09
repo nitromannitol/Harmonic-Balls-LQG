@@ -1,10 +1,14 @@
-import HarmonicBalls.Proofs.Sec9.DyadicApproximationShift
-import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
-import HarmonicBalls.Proofs.Sec5.ScalingMeasure
-import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
-import HarmonicBalls.Proofs.Sec9.CofinalBoundaryRadii
-import HarmonicBalls.Proofs.Sec9.BoundaryScaleField
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import HarmonicBalls.Proofs.Sec9.DyadicApproximationShift
+public import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
+public import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+public import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+public import HarmonicBalls.Proofs.Sec9.CofinalBoundaryRadii
+public import HarmonicBalls.Proofs.Sec9.BoundaryScaleField
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+
+@[expose] public section
 
 /-!
 # Spatial dilation of LQG approximation limits

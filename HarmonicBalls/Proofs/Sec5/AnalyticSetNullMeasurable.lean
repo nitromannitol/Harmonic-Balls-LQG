@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ContainmentAnalyticProjection
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec5.ContainmentAnalyticProjection
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 /-! # Null measurability of analytic sets
 

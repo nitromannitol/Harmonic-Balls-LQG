@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalAbsoluteMassDiameter
-import HarmonicBalls.Proofs.Sec11.MassDiameterShiftPreservingOutside
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalAbsoluteMassDiameter
+public import HarmonicBalls.Proofs.Sec11.MassDiameterShiftPreservingOutside
+
+@[expose] public section
 
 /-! # Conditional mass and diameter from core contraction
 

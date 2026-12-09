@@ -1,13 +1,17 @@
-import HarmonicBalls.FirstPass.S11ad
-import HarmonicBalls.FirstPass.S11ae
-import HarmonicBalls.FirstPass.S11ag
-import HarmonicBalls.FirstPass.S11aj
-import HarmonicBalls.FirstPass.S11h.ShiftMetric11_17
-import HarmonicBalls.FirstPass.S11m.WeylShift
-import HarmonicBalls.FirstPass.S11m.SmoothBumps
-import HarmonicBalls.FirstPass.S11y.ShiftLength
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11ad
+public import HarmonicBalls.FirstPass.S11ae
+public import HarmonicBalls.FirstPass.S11ag
+public import HarmonicBalls.FirstPass.S11aj
+public import HarmonicBalls.FirstPass.S11h.ShiftMetric11_17
+public import HarmonicBalls.FirstPass.S11m.WeylShift
+public import HarmonicBalls.FirstPass.S11m.SmoothBumps
+public import HarmonicBalls.FirstPass.S11y.ShiftLength
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Discharge of the named hypotheses of the local event `E₁ ∩ E₂ ∩ E₃`

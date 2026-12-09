@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
+
+@[expose] public section
 
 /-!
 # Comparison of transposed Green potentials
@@ -83,6 +87,5 @@ theorem transposedGreen_potential_mono_domain {V W : Set ℂ}
   filter_upwards [(transposedGreen_potential_comparison hV hW hWb hVW
     (le_rfl : ν ≤ ν) hν hν).2] with x hx
   exact ⟨hx.1, hx.2.1, hx.2.2.2.2.1, hx.2.2.2.2.2⟩
-
 
 end HarmonicBalls

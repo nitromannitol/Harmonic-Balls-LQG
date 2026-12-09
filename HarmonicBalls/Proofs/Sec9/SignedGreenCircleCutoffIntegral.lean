@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.GreenCircleCutoffIntegral
-import HarmonicBalls.Proofs.Sec9.SubharmonicNullModification
-import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
+module
+
+public import HarmonicBalls.Proofs.Sec9.GreenCircleCutoffIntegral
+public import HarmonicBalls.Proofs.Sec9.SubharmonicNullModification
+public import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
+
+@[expose] public section
 
 /-!
 # Signed disc Green circle integrals

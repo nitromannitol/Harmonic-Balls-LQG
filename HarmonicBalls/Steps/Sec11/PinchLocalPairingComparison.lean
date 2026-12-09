@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.LocalPairingLaw
-import HarmonicBalls.Steps.Sec11.PinchLocalEvent
+module
+
+public import HarmonicBalls.Steps.Sec11.LocalPairingLaw
+public import HarmonicBalls.Steps.Sec11.PinchLocalEvent
+
+@[expose] public section
 
 /-! # Local pairing comparison for pinch events
 
@@ -53,6 +57,5 @@ theorem exists_pinch_tail_local_comparison_of_pairing_law
   exact @exists_local_pinchEvent_representative Ω mΩ (P + Q)
     (fieldSigmaAlgebra α₀ hC (ball z ε)) D μ G U T Q' V hconfig M z
     ((2 : ℝ)⁻¹ ^ k) (by positivity) hD hG hGeq hgreen hmass
-
 
 end HarmonicBalls

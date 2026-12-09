@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.LocalExtremaRepresentatives
-import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
-import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+module
+
+public import HarmonicBalls.Steps.Sec11.LocalExtremaRepresentatives
+public import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+public import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+
+@[expose] public section
 
 /-! # Local representatives of the annular Green potential -/
 

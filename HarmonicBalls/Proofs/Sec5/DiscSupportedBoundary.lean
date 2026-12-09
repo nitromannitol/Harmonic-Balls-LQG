@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainClusterOpen
-import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainClusterOpen
+public import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+
+@[expose] public section
 
 /-! # Green boundary regularity from supporting discs -/
 
@@ -113,6 +117,5 @@ theorem regularizedFamily_strongCompatibility_of_countable_on_disc_intersection_
       (exists_enclosing_disc_of_eq_iInter_ball hcomp)
   · exact hΛ
   · exact hcl
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAKernel
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAKernel
+
+@[expose] public section
 
 /-! # Route (A) analytic core: the logarithmic kernel on a disc (C2, step K-a and K-b)
 
@@ -108,7 +112,6 @@ theorem lintegral_ball_ofReal_abs_wholePlaneCov_le {M : ℝ} {x : ℂ} (hx : ‖
     _ ≤ kernelBoxConst M := by
         unfold kernelBoxConst
         exact add_le_add (lintegral_ball_ofReal_abs_log_sub_le hx) le_rfl
-
 
 /-- Two-term AM-GM in `ℝ≥0∞`: `2 · (√a·√b) ≤ a + b` written with `ofReal`. -/
 theorem two_mul_ofReal_mul_ofReal_le (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) :
@@ -263,7 +266,6 @@ theorem lintegral_schur_wholePlaneCov {M : ℝ} {f : ℂ → ℝ} (hfm : Measura
         le_mul_of_one_le_left zero_le one_le_two
     _ ≤ 2 * (kernelBoxConst M * ∫⁻ x, ENNReal.ofReal (f x ^ 2)) := htwo
     _ = (2 * kernelBoxConst M) * ∫⁻ x, ENNReal.ofReal (f x ^ 2) := by ring
-
 
 /-- `∫ f²` is finite (in lintegral form) for a bounded function supported in `ball 0 M`. -/
 theorem lintegral_ofReal_sq_lt_top {M B : ℝ} {f : ℂ → ℝ} (hsupp : ∀ x, x ∉ ball (0 : ℂ) M → f x = 0)

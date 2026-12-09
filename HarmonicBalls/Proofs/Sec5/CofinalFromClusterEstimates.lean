@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.ContainmentEventNullMeasurable
-import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
-import HarmonicBalls.Proofs.Sec8.ClusterBoundary
+module
+
+public import HarmonicBalls.Proofs.Sec5.ContainmentEventNullMeasurable
+public import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec8.ClusterBoundary
+
+@[expose] public section
 
 /-! # Cofinal regularized-cluster intervals from cluster estimates -/
 
@@ -71,6 +75,5 @@ theorem cofinalRegularizedClusterIntervals_of_goodScales
   cofinalRegularizedClusterIntervals_of_harnack_and_compactBoundary hI2 hvolume h61
     (boundaryMeasureZeroOfCompactClusterStmt_of_steps (clusterOpenLaplacian_proved hI2) h611 h82)
     hAff hCC
-
 
 end HarmonicBalls

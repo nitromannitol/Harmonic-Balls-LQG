@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.Step8UniformInsertionProved
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.S11h.Faithful
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8UniformInsertionProved
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.S11h.Faithful
+
+@[expose] public section
 
 /-!
 # Positive probability of the first original pinch event

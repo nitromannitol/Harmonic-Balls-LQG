@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerFiniteFamiliesVanishing
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerFiniteFamiliesVanishing
+
+@[expose] public section
 
 /-! # Inner clock occupation at coarse dyadic scales
 

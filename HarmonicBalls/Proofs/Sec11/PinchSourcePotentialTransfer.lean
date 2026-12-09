@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedLocalThirdPositive
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedLocalThirdPositive
+
+@[expose] public section
 
 /-! # Transfer of local pinch probabilities under potential comparison -/
 

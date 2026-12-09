@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.FirstPass.Frozen.S8c
-import HarmonicBalls.Proposed.LQG
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.Frozen.S8c
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Null-set transfer from the no-insertion LQG measure to the insertion measure (Step 8, Weyl transfer)

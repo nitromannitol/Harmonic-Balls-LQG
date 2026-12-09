@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec2.CircleAverageTail
+module
+
+public import HarmonicBalls.Proofs.Sec2.CircleAverageTail
+
+@[expose] public section
 
 /-!
 # Circle averages at large radii

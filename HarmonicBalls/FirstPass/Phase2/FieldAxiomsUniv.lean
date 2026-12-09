@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.Phase2.LQGMetricAxiomsUniv
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.Phase2.LQGMetricAxiomsUniv
+
+@[expose] public section
 
 /-!
 # The field axioms of the LQG metric at every universe

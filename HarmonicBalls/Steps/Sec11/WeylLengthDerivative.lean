@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
+
+@[expose] public section
 
 /-! # Infinitesimal Weyl length
 
@@ -189,6 +193,5 @@ theorem IsEuclideanLengthMetric.weylScaling_curveLength_eq_cost
     rw [intervalIntegral.integral_of_le hab,
       MeasureTheory.Measure.restrict_congr_set (MeasureTheory.Ioc_ae_eq_Icc (μ := MeasureTheory.volume))]
   rw [← ENNReal.ofReal_toReal hfin, hreal, hinterval, hconvert]
-
 
 end HarmonicBalls

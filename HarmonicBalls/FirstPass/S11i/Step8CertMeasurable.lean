@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.CertCanonMeasurable
-import HarmonicBalls.FirstPass.S11n
-import HarmonicBalls.Proofs.Sec11.PuncturedMetricExhaustionLocality
+module
+
+public import HarmonicBalls.FirstPass.S11i.CertCanonMeasurable
+public import HarmonicBalls.FirstPass.S11n
+public import HarmonicBalls.Proofs.Sec11.PuncturedMetricExhaustionLocality
+
+@[expose] public section
 
 /-!
 # Measurability of the certificate event on the canonical space

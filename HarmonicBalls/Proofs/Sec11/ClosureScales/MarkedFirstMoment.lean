@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleGaussianMoment
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleGaussianMoment
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
+
+@[expose] public section
 
 /-! # Route (A), Palm identity: the first moment of the marked mass at scale ε
 

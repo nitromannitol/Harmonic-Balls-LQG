@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchAEGermFrequency
-import HarmonicBalls.Proofs.Sec11.PinchModConstTailVersions
-import HarmonicBalls.Proofs.Sec8.AEStationaryFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchAEGermFrequency
+public import HarmonicBalls.Proofs.Sec11.PinchModConstTailVersions
+public import HarmonicBalls.Proofs.Sec8.AEStationaryFrequency
+
+@[expose] public section
 
 /-! # Normalized local data and pinch frequency
 
@@ -79,6 +83,5 @@ theorem IsWholePlaneGFF.ae_internal_pinch_frequency_of_normalized_metric
   exact ae_internal_pinch_block_density_of_ae_local_versions P μ D U T Q V M 0 X
     _ r hr hcofinal hrmono hgmono hlocal' (hGFF.origin_germ_trivial α₀)
     hXm hX hs' δ hδ
-
 
 end HarmonicBalls

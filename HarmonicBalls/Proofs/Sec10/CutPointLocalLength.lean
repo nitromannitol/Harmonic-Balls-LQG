@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ConnectedCutPointPieces
-import HarmonicBalls.Proofs.Sec10.LocalFrontierLength
+module
+
+public import HarmonicBalls.Proofs.Sec10.ConnectedCutPointPieces
+public import HarmonicBalls.Proofs.Sec10.LocalFrontierLength
+
+@[expose] public section
 
 /-! # Local length at a cut point
 

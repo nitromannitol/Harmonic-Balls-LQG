@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenFirstShift
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThresholds
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenFirstShift
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThresholds
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+
+@[expose] public section
 
 /-! Positive-probability construction of the first shifted pinch event. -/
 
@@ -72,6 +76,5 @@ theorem IsCorrectedPinchConfiguration.exists_positive_wholePlane_open_first_shif
   obtain ⟨hfirst, hopen⟩ := hshift _ _ hD hE hEnonneg hforward hreverse
     hω.1.2.1.le hω.1.2.2.1.le hω.1.2.2.2.1.le hω.1.2.2.2.2.le
   exact ⟨hω.1.1, hopen, hfirst.2⟩
-
 
 end HarmonicBalls

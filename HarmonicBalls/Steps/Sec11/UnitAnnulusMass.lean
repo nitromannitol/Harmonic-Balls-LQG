@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.AnnulusDilation
+module
+
+public import HarmonicBalls.Steps.Sec11.AnnulusDilation
+
+@[expose] public section
 
 /-!
 # The unit-disk annulus mass estimate for the comparison chain

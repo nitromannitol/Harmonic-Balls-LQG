@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.IntegrableDensityObserverL1Operator
-import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+module
+
+public import HarmonicBalls.Proofs.Potential.IntegrableDensityObserverL1Operator
+public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+
+@[expose] public section
 
 /-! # Green operator on bounded observer densities
 

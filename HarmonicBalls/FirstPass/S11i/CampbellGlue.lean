@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # Campbell glue: from the reference null set to the marked null set (step hP, write-up Step 11)

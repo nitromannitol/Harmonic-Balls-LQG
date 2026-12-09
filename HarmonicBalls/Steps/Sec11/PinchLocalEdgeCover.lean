@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchShortEdgeContraction
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchShortEdgeContraction
+
+@[expose] public section
 
 /-! # Uniform short-edge estimates on compact sets
 

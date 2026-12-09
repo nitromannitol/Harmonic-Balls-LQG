@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.TranslatedCircleNull
-import HarmonicBalls.Proofs.Sec6.RecenteredAnnularNormalizedRestriction
+module
+
+public import HarmonicBalls.Proofs.Sec6.TranslatedCircleNull
+public import HarmonicBalls.Proofs.Sec6.RecenteredAnnularNormalizedRestriction
+
+@[expose] public section
 
 /-! # Recentered annular locality from translation
 

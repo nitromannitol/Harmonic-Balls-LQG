@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAL2Fubini
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAL2FubiniWeight
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAL2Fubini
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAL2FubiniWeight
+
+@[expose] public section
 
 /-! # Route (A), C3 (random part): the L²-Fubini identity for the pairing of a continuous field
 

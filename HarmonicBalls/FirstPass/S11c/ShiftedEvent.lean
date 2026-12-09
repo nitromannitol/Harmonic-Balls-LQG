@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11c.ShiftMass
-import HarmonicBalls.FirstPass.S11c.ProbGlue
+module
+
+public import HarmonicBalls.FirstPass.S11c.ShiftMass
+public import HarmonicBalls.FirstPass.S11c.ProbGlue
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the shifted event has positive probability

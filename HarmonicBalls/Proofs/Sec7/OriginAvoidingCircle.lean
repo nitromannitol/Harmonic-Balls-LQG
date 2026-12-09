@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Notation
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import HarmonicBalls.Defs.Notation
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 /-!
 # A circle separated from the origin

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalPositivityShift
-import HarmonicBalls.Proofs.Sec11.SingularSmoothShiftPairing
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalPositivityShift
+public import HarmonicBalls.Proofs.Sec11.SingularSmoothShiftPairing
+
+@[expose] public section
 
 /-! # Conditional positivity from shifted field observables
 
@@ -44,7 +48,6 @@ theorem condExp_indicator_pos_of_shifted_observables
     exact (ne_of_gt hpY) (hac (nonpos_iff_eq_zero.mp (not_lt.mp h)))
   rw [Measure.map_apply hX ((hW hC).inter hB)] at hpX
   simpa only [preimage_inter, preimage_comp] using hpX
-
 
 /-- Smooth shifts supported away from the outside observation can be chosen
 separately for each outside event when establishing conditional positivity. -/

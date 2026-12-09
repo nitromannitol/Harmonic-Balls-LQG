@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.CompactCenterCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.CompactCenterCrossings
+
+@[expose] public section
 
 /-!
 # Crossing centers near the boundary

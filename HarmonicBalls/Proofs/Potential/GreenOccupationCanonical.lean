@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.GreenOccupationBoundary
-import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenOccupationBoundary
+public import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
+
+@[expose] public section
 
 /-! # A canonical killed Brownian occupation density
 
@@ -67,7 +71,6 @@ theorem lqg_green_occupation_density_potential {Ω : Type u} [MeasurableSpace Ω
     ring
   rw [heq]
   exact ⟨((hp D hD f hf).1 x hx).const_mul 2, integral_const_mul 2 _⟩
-
 
 /-- A continuous off-pole occupation density is uniquely determined at every
 starting point, including points outside the domain. -/

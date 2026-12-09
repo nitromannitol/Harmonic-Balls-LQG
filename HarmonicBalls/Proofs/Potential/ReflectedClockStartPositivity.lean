@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.ReflectedClockIdentification
-import HarmonicBalls.Proofs.Potential.ReflectedSquareScaling
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedClockIdentification
+public import HarmonicBalls.Proofs.Potential.ReflectedSquareScaling
+
+@[expose] public section
 
 /-!
 # The clock of reflected Brownian motion charges every initial time interval

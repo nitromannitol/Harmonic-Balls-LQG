@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Notation
+module
+
+public import HarmonicBalls.Defs.Notation
+
+@[expose] public section
 
 /-!
 # Deterministic estimates for measures with a power weight at the origin

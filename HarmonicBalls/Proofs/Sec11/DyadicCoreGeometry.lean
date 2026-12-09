@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ConnectedRemoval
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConnectedRemoval
+
+@[expose] public section
 
 /-! # Geometry of the intermediate-square core -/
 

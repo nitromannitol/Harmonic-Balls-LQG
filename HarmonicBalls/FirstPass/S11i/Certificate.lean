@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.Crossing
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.FirstPass.S11i.Crossing
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-!
 # The common local certificate and its inclusion (Lemma 11.13, steps 2 and 4)

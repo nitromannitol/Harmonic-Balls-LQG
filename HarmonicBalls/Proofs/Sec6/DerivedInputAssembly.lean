@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec6.Assembly
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
-import HarmonicBalls.Proofs.Sec6.ShellDecomposition
-import Lean.Elab.Command
-import Lean.Util.CollectAxioms
+module
+
+public import HarmonicBalls.Proofs.Sec6.Assembly
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+public import HarmonicBalls.Proofs.Sec6.ShellDecomposition
+public import Lean.Elab.Command
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
 
 /-!
 # Propositions 6.1 and 6.2 with the Weyl-scaling premise discharged

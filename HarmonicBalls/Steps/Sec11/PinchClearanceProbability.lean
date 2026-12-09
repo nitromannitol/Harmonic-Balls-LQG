@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchBoundaryClearance
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchBoundaryClearance
+
+@[expose] public section
 
 /-! # A quantitative reduction for pinch-event positivity
 
@@ -71,6 +75,5 @@ theorem exists_positive_pinch_rate_of_clearance_failure_bound
   have hreal : 0 < (P {ω | pinchPointEventWithInternalBounds (μ ω) (D ω)
       U T Q' Q M r z}).toReal := ENNReal.toReal_pos (ne_of_gt hp) (measure_ne_top P _)
   exact ⟨_, half_pos hreal, half_lt_self hreal⟩
-
 
 end HarmonicBalls

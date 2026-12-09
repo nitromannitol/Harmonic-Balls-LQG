@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Frozen.S11e
-import HarmonicBalls.FirstPass.Frozen.S11k
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M5a
-import HarmonicBalls.FirstPass.LPBridge.M5b
-import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricMeasurable2
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11e
+public import HarmonicBalls.FirstPass.Frozen.S11k
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M5a
+public import HarmonicBalls.FirstPass.LPBridge.M5b
+public import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricMeasurable2
+
+@[expose] public section
 
 /-!
 # LP-stage bridge for the inner measurability of the LQG metric

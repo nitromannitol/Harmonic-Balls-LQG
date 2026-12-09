@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianSingularOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSingularOccupation
+
+@[expose] public section
 
 /-! # Annealed singular pair occupation
 

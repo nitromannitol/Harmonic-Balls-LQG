@@ -1,11 +1,15 @@
-import HarmonicBalls.FirstPass.S11c.Assembly11_7
-import HarmonicBalls.FirstPass.S11c.FixedRoot11_7
-import HarmonicBalls.FirstPass.S11c.ShiftCM11_7
-import HarmonicBalls.FirstPass.S11c.ShiftObs11_7
-import HarmonicBalls.FirstPass.S11c.TranslateField11_7
-import HarmonicBalls.FirstPass.S11c.CoordRooted11_7
-import HarmonicBalls.FirstPass.Frozen.S8d
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.FirstPass.S11c.Assembly11_7
+public import HarmonicBalls.FirstPass.S11c.FixedRoot11_7
+public import HarmonicBalls.FirstPass.S11c.ShiftCM11_7
+public import HarmonicBalls.FirstPass.S11c.ShiftObs11_7
+public import HarmonicBalls.FirstPass.S11c.TranslateField11_7
+public import HarmonicBalls.FirstPass.S11c.CoordRooted11_7
+public import HarmonicBalls.FirstPass.Frozen.S8d
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # The fixed-root input `hRef` of Lemma 11.7

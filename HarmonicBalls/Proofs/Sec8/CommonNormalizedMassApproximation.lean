@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CommonCircleApproximation
-import HarmonicBalls.Proofs.Sec8.LocalNormalizedMassApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.CommonCircleApproximation
+public import HarmonicBalls.Proofs.Sec8.LocalNormalizedMassApproximation
+
+@[expose] public section
 
 /-! # Common normalized mass approximations
 

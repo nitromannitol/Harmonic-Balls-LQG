@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
-import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
-import HarmonicBalls.Steps.Sec11.PinchNormalizedMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
+public import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedMeasure
+
+@[expose] public section
 
 /-! # Modulo-constant local normalized LQG masses
 
@@ -57,6 +61,5 @@ theorem IsWholePlaneGFF.exists_modConst_normalized_lqg_masses
   intro B hB hBR
   rw [heq, normalizedRestriction, Measure.smul_apply, Measure.smul_apply,
     Measure.restrict_apply hB, inter_eq_self_of_subset_left hBR]
-
 
 end HarmonicBalls

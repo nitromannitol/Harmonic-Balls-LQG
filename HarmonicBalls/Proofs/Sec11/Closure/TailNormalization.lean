@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec11.Closure.MassDiameterInside
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec11.Closure.MassDiameterInside
+
+@[expose] public section
 
 /-!
 # Normalization of the square dyadic tail input (transfer obligation O1)
@@ -48,6 +52,5 @@ theorem squareDyadicTailInput_iff_normalized {hC : Ω → (ℂ → ℝ) → ℝ}
     simp [hω]
   unfold SquareDyadicTailInput NormalizedSquareDyadicTailInput
   simp only [key]
-
 
 end HarmonicBalls

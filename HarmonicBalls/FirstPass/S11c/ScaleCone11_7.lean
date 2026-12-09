@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-!
 # Lemma 11.7, scale invariance of the cone-mass event (deterministic)

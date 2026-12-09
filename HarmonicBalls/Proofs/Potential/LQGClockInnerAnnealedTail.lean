@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerSequences
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerSequences
+
+@[expose] public section
 
 /-! # Annealed tails of inner clock occupations
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGGraphDistance
+module
+
+public import HarmonicBalls.Defs.LQGGraphDistance
+
+@[expose] public section
 
 /-!
 # Interpolation of Liouville graph-distance scales
@@ -176,6 +180,5 @@ theorem IsLiouvilleGraphDimension.fullScale {μ : Measure ℂ} {z w : ℂ} {dime
       tendsto_dyadicIntervalIndex.eventually (eventually_ge_atTop 1)] with ε hε hn
     have hb := dyadicIntervalIndex_spec hε.1 hε.2.le
     exact (graphExponent_bracket h (by omega) hε.1 hb.1.le hb.2).2
-
 
 end HarmonicBalls

@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec6.PositiveRandomWindow
-import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
-import HarmonicBalls.Steps.Sec11.PinchGreenFinite
-import HarmonicBalls.Proofs.Sec11.ConeGreenPositive
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec6.PositiveRandomWindow
+public import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
+public import HarmonicBalls.Steps.Sec11.PinchGreenFinite
+public import HarmonicBalls.Proofs.Sec11.ConeGreenPositive
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-! # Green-potential size windows for LQG annuli -/
 

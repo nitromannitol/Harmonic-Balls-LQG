@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11v.AffineCore
-import HarmonicBalls.FirstPass.S11i.DilationMixing
-import HarmonicBalls.FirstPass.S11u.Kernel
-import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+module
+
+public import HarmonicBalls.FirstPass.S11v.AffineCore
+public import HarmonicBalls.FirstPass.S11i.DilationMixing
+public import HarmonicBalls.FirstPass.S11u.Kernel
+public import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+
+@[expose] public section
 
 /-!
 # Kernel identities for the affine pull-back of the whole-plane covariance

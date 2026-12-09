@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.CenteredBaseMetricLocality
+module
+
+public import HarmonicBalls.Proofs.Sec11.CenteredBaseMetricLocality
+
+@[expose] public section
 
 /-! # Base metric locality from reference centering
 
@@ -82,6 +86,5 @@ theorem IsWholePlaneGFF.exists_modConst_internal_baseMetric_of_centering
       exact hs u v
     rw [← heq]
     exact hg x hx y hy
-
 
 end HarmonicBalls

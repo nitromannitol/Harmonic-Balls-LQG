@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.BoundaryJumpModel
+module
+
+public import HarmonicBalls.Proofs.Sec5.BoundaryJumpModel
+
+@[expose] public section
 
 /-! # An open connected-set model for boundary jumps
 

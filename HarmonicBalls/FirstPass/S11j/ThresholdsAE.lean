@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11j.Positivity
+module
+
+public import HarmonicBalls.FirstPass.S11j.Positivity
+
+@[expose] public section
 
 /-!
 # Section 11: positive-probability thresholds, almost-everywhere measurable form
@@ -54,6 +58,5 @@ theorem exists_thresholds_measure_pos_of_aemeasurable {Ω : Type*} [MeasurableSp
     simp [h1, h2, h3, h4]
   rw [measure_congr heq]
   exact hpos
-
 
 end HarmonicBalls

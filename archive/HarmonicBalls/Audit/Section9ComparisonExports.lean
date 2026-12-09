@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+
+@[expose] public section
 
 /-! # Conditional verification of the Section 9 comparison exports
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.PhaseScaleTransport
-import Mathlib.Dynamics.Ergodic.AddCircle
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseScaleTransport
+public import Mathlib.Dynamics.Ergodic.AddCircle
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+
+@[expose] public section
 
 /-! # A measurable phase torus
 

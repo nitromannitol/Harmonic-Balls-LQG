@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.FinitePointRemoval
-import HarmonicBalls.Proofs.Sec6.GreenIntegrability
-import Mathlib.Topology.Algebra.Module.Cardinality
+module
+
+public import HarmonicBalls.Proofs.Sec5.FinitePointRemoval
+public import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+public import Mathlib.Topology.Algebra.Module.Cardinality
+
+@[expose] public section
 
 /-! # Comparison of supersolutions after finitely many points are removed -/
 
@@ -89,6 +93,5 @@ theorem disc_cluster_sdiff_subset_finite_punctured_of_green_eq
       rw [hG x hx hxz]
       dsimp only [odometer]
       linarith
-
 
 end HarmonicBalls

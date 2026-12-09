@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideFirstCertificate
-import HarmonicBalls.Proofs.Sec11.PinchSecondBaseUniformOutside
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideFirstCertificate
+public import HarmonicBalls.Proofs.Sec11.PinchSecondBaseUniformOutside
+
+@[expose] public section
 
 /-! # Joint base-metric pinch certificates
 

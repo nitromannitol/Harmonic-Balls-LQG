@@ -1,14 +1,18 @@
-import HarmonicBalls.FirstPass.S11ao
-import HarmonicBalls.FirstPass.S11ah.Step5Local
-import HarmonicBalls.FirstPass.S11ah.Modified
-import HarmonicBalls.FirstPass.S11ah.LocalObsHae
-import HarmonicBalls.FirstPass.S11ah.LocalObsHaeGood
-import HarmonicBalls.FirstPass.S11ah.FiniteLocalKernel
-import HarmonicBalls.FirstPass.S11i.Step8LocalFailure
-import HarmonicBalls.FirstPass.S11i.Step8CorrectedMarked
-import HarmonicBalls.FirstPass.S11i.Step8Normalized
-import HarmonicBalls.FirstPass.S11i.Step8MarkedMem
-import HarmonicBalls.FirstPass.S11i.Step8Frequency
+module
+
+public import HarmonicBalls.FirstPass.S11ao
+public import HarmonicBalls.FirstPass.S11ah.Step5Local
+public import HarmonicBalls.FirstPass.S11ah.Modified
+public import HarmonicBalls.FirstPass.S11ah.LocalObsHae
+public import HarmonicBalls.FirstPass.S11ah.LocalObsHaeGood
+public import HarmonicBalls.FirstPass.S11ah.FiniteLocalKernel
+public import HarmonicBalls.FirstPass.S11i.Step8LocalFailure
+public import HarmonicBalls.FirstPass.S11i.Step8CorrectedMarked
+public import HarmonicBalls.FirstPass.S11i.Step8Normalized
+public import HarmonicBalls.FirstPass.S11i.Step8MarkedMem
+public import HarmonicBalls.FirstPass.S11i.Step8Frequency
+
+@[expose] public section
 
 /-!
 # Modified local decoder and the marked transfer of the failure set (Step 8 chain)

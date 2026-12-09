@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.DominatedRootAnnulusCounts
+module
+
+public import HarmonicBalls.Proofs.Sec6.DominatedRootAnnulusCounts
+
+@[expose] public section
 
 /-! # Annulus counts at dominated sampled centres
 

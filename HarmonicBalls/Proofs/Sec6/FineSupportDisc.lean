@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Sec6.GeneralDomainStopped
-import HarmonicBalls.Proofs.Sec6.MeasurePushforwardJoint
-import HarmonicBalls.Proofs.Sec6.DiscGreenMass
-import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
-import HarmonicBalls.Proofs.Sec6.LQGFineSupportReduction
-import HarmonicBalls.Proofs.Sec6.BrownianGermBlocks
+module
+
+public import HarmonicBalls.Proofs.Sec6.GeneralDomainStopped
+public import HarmonicBalls.Proofs.Sec6.MeasurePushforwardJoint
+public import HarmonicBalls.Proofs.Sec6.DiscGreenMass
+public import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+public import HarmonicBalls.Proofs.Sec6.LQGFineSupportReduction
+public import HarmonicBalls.Proofs.Sec6.BrownianGermBlocks
+
+@[expose] public section
 
 /-! # Fine-support estimates using discs
 
@@ -208,7 +212,6 @@ theorem aemeasurable_fineSupportDisc_ratio_joint
   have hcov := greenPotentialExtremaRatio_affine hopen hbounded K (μ p.1) hr p.2
   rw [fineSupportDisc_affine p.2 hr, fineSupportSphere_affine p.2 hr] at hcov
   exact hcov.symm
-
 
 /-- Disc potential ratios recur above a positive threshold at almost every centre. -/
 theorem ae_ae_fineSupportDisc_ratio_recurs_of_gff_joint

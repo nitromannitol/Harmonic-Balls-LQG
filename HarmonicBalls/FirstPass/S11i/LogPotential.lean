@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.DilationMixing
+module
+
+public import HarmonicBalls.FirstPass.S11i.DilationMixing
+
+@[expose] public section
 
 /-!
 # Step 8 helper: the logarithmic potential of a test function is continuous

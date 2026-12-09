@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.JointShiftedMeasureMetric
-import HarmonicBalls.Proofs.Sec11.LocalConstantWeylShift
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointShiftedMeasureMetric
+public import HarmonicBalls.Proofs.Sec11.LocalConstantWeylShift
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
+
+@[expose] public section
 
 /-! # A joint decoder under a locally constant Weyl shift
 
@@ -119,6 +123,5 @@ theorem ae_joint_local_decoder_weyl_eq_of_constOn
   intro g c hg hcomp hneg hconst
   exact joint_local_decoder_weyl_eq_of_constOn α hC ω hm ξ γ g hV hVU hR hRU hconst
     (hw g hg hcomp hneg).1 (fun x y => (hfinite g hneg x y).2) p (b ω) (μ ω) F hf
-
 
 end HarmonicBalls

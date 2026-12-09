@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec4.GreenRepresentation
+module
+
+public import HarmonicBalls.Proofs.Sec4.GreenRepresentation
+
+@[expose] public section
 
 /-!
 # Green potential of a dominated measure

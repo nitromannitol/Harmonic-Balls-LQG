@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.NestedDomainLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.NestedDomainLocality
+
+@[expose] public section
 
 /-! # First-contact horizons along open-domain exhaustions -/
 
@@ -155,6 +159,5 @@ theorem exists_fieldLocal_horizons_diverging_of_open_exhaustion
     simpa only [hcover] using (hKω z).2.2.1)
   exact ⟨(hKω z).1, (hKω z).2.1, (hKω z).2.2.2.1,
     (hKω z).2.2.2.2.1.trans htop, by simpa only [htop] using (hKω z).2.2.2.2.2⟩
-
 
 end HarmonicBalls

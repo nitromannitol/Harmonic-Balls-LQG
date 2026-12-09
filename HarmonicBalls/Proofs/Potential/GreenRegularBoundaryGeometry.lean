@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.DiscSupportedBoundary
-import HarmonicBalls.Proofs.Sec5.GreenConnectedComponent
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscContact
-import Mathlib.Geometry.Euclidean.Triangle
+module
+
+public import HarmonicBalls.Proofs.Sec5.DiscSupportedBoundary
+public import HarmonicBalls.Proofs.Sec5.GreenConnectedComponent
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscContact
+public import Mathlib.Geometry.Euclidean.Triangle
+
+@[expose] public section
 
 /-! # Green boundary comparison
 
@@ -648,7 +652,6 @@ theorem exists_open_exterior_disc_neighborhood
   refine ⟨a, r a, (hr a).1, heq, ?_⟩
   exact (havoids a ha).mono_left subset_closure
 
-
 /-- Four unit discs centered at the cardinal directions contain the
 punctured unit disc. -/
 theorem punctured_unit_ball_subset_four_discs :
@@ -721,6 +724,5 @@ theorem four_disc_union_irregular_boundary :
   refine ⟨hV, closure_mono hsub hac, ?_, hsub hz, ?_⟩
   · simp [mem_ball, dist_eq_norm]
   · exact not_tendsto_greenFunction_zero_of_punctured_ball_subset hV ha hz hsub
-
 
 end HarmonicBalls

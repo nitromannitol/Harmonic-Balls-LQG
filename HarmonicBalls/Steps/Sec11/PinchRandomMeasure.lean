@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
-import HarmonicBalls.Steps.Sec11.PinchMeasurable
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+public import HarmonicBalls.Steps.Sec11.PinchMeasurable
+
+@[expose] public section
 
 /-! # Pinch events for measurable random measures -/
 

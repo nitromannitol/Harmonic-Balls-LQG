@@ -1,12 +1,16 @@
-import HarmonicBalls.Draft.Section11Corrected
-import HarmonicBalls.Draft.Section6
-import HarmonicBalls.Proofs.Sec11.InternalPinchFrequency
-import HarmonicBalls.Steps.Sec11.PinchDyadicWindowShift
-import HarmonicBalls.Steps.Sec11.PinchNormalizedMeasure
-import HarmonicBalls.Proofs.Sec11.BufferedPinchContinuity
-import HarmonicBalls.Proofs.Sec11.WholePlaneMetricLocality
-import HarmonicBalls.Proofs.Sec11.SingularMetricLocalityMoments
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+module
+
+public import HarmonicBalls.Draft.Section11Corrected
+public import HarmonicBalls.Draft.Section6
+public import HarmonicBalls.Proofs.Sec11.InternalPinchFrequency
+public import HarmonicBalls.Steps.Sec11.PinchDyadicWindowShift
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedMeasure
+public import HarmonicBalls.Proofs.Sec11.BufferedPinchContinuity
+public import HarmonicBalls.Proofs.Sec11.WholePlaneMetricLocality
+public import HarmonicBalls.Proofs.Sec11.SingularMetricLocalityMoments
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+
+@[expose] public section
 
 /-! # The corrected pinch block-density reduction
 
@@ -334,6 +338,5 @@ theorem correctedManyPinchScales_of_internalBlockDensity
   have h := pinchBlockDensity_of_internal (μ ω) (D ω) U T Q' Q M q z hDω hz
   filter_upwards [h] with N hN
   exact (mul_le_mul_of_nonneg_right hδq (Nat.cast_nonneg N)).trans hN
-
 
 end HarmonicBalls

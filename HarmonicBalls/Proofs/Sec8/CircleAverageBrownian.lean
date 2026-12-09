@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GaussianGerm
-import Mathlib.Probability.BrownianMotion.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec8.GaussianGerm
+public import Mathlib.Probability.BrownianMotion.Basic
+
+@[expose] public section
 
 /-! # The radial circle-average process -/
 

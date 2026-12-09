@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SizeRatioGeneralComparison
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Proofs.Sec6.SizeRatioGeneralComparison
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-! # Cone events under locally comparable measures -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.DyadicIntermediateSquare
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicIntermediateSquare
+
+@[expose] public section
 
 /-! # A mass-carrying dyadic class with small internal distances -/
 

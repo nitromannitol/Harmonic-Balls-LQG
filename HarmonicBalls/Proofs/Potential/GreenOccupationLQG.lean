@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
-import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
-import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
+public import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+public import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
+
+@[expose] public section
 
 /-! # Occupation densities and Liouville Green potentials
 

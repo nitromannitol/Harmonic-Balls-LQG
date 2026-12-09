@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.WeylLocalEdges
-import HarmonicBalls.Steps.Sec11.LocalPathLength
-import HarmonicBalls.Steps.Sec11.PinchSmoothWeylBump
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+public import HarmonicBalls.Steps.Sec11.PinchSmoothWeylBump
+
+@[expose] public section
 
 /-! # Boundary distances under inverse Weyl scaling
 

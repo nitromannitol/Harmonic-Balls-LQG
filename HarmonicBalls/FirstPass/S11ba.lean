@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11h.LocalEvents
+module
+
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+
+@[expose] public section
 
 /-! # Admissibility of the decoded domains of the corrected Lemma 11.12
 

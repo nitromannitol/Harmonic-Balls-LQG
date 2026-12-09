@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootCommonRadii
-import HarmonicBalls.Proofs.Sec6.SingularRootGridSmallTolerance
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootCommonRadii
+public import HarmonicBalls.Proofs.Sec6.SingularRootGridSmallTolerance
+
+@[expose] public section
 
 /-! # Common good radii at singular-mass-typical centres
 

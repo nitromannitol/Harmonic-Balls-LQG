@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstLawTransfer
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstScaling
-import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstLawTransfer
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstScaling
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+
+@[expose] public section
 
 /-! Transfer through normalized continuous metric observations. -/
 
@@ -53,6 +57,5 @@ theorem IsCorrectedPinchConfiguration.positive_open_first_of_normalized_ac
   apply h.positive_open_first_of_ac P F₀ F₁ hF₀ hF₁ hl₀ hl₁ hac
   rw [measure_congr he₁]
   exact hp
-
 
 end HarmonicBalls

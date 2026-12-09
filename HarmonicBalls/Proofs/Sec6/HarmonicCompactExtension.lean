@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.RelativelyCompactExhaustion
-import HarmonicBalls.Proofs.SecA.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec6.RelativelyCompactExhaustion
+public import HarmonicBalls.Proofs.SecA.Basic
+
+@[expose] public section
 
 /-! # Compactly supported extensions of harmonic functions
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11r.RootedBufferKernel
-import HarmonicBalls.FirstPass.S11r.RootedConverseGuarded
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedBufferKernel
+public import HarmonicBalls.FirstPass.S11r.RootedConverseGuarded
+
+@[expose] public section
 
 /-!
 # Guarded kernel clause of the assembled rooted local identification
@@ -141,6 +145,5 @@ theorem ae_rootedLocalIdent_assembled_kernel_guarded {Ω : Type u} [MeasurableSp
           ENNReal.ofReal a • (μz ω).restrict (ball (dc j) (dr j)) := fun j =>
     (ae_restrict_iff' (measurableSet_ball : MeasurableSet (ball (uc j) (ur j)))).1 (hκ2 j α₀ hα Ω P hC hcirc hG)
   exact ⟨uc, dc, ur, dr, κ, m, hbuf, hWin, hκm, hmm, hwin, hRLI, hRLIm, hκA⟩
-
 
 end HarmonicBalls

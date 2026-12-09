@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.NoEntryTopology
+module
+
+public import HarmonicBalls.Proofs.Sec5.NoEntryTopology
+
+@[expose] public section
 
 /-! # Propagation of the no-entry property by mass continuity -/
 

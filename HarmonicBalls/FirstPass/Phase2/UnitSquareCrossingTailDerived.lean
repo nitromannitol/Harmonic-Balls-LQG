@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.UnitTailCountedForms
-import HarmonicBalls.Proofs.GFF.BonannoNormalizedVersion
-import LatticeProb.LQG.InternalMetric.InternalMetricUniformCrossingTail
-import LatticeProb.Gauss.GFFIncrementBound
+module
+
+public import HarmonicBalls.FirstPass.Phase2.UnitTailCountedForms
+public import HarmonicBalls.Proofs.GFF.BonannoNormalizedVersion
+public import LatticeProb.LQG.InternalMetric.InternalMetricUniformCrossingTail
+public import LatticeProb.Gauss.GFFIncrementBound
+
+@[expose] public section
 
 /-!
 # The uniform tail of the unit-square crossing distance (derived)

@@ -1,19 +1,23 @@
-import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs37
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.Phase2.PlaneDomainDerived
-import HarmonicBalls.FirstPass.Phase2.WeylInternalClosedDerived
-import HarmonicBalls.FirstPass.Phase2.WeylScaledEuclideanDerived
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedMassDerived
-import HarmonicBalls.FirstPass.S11c
-import HarmonicBalls.Proofs.Sec3.DerivedInputAssembly
-import HarmonicBalls.Proofs.Sec6.ShellDecomposition
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec9.NumberedResultsAssembly
-import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs37
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.Phase2.PlaneDomainDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylInternalClosedDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylScaledEuclideanDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedMassDerived
+public import HarmonicBalls.FirstPass.S11c
+public import HarmonicBalls.Proofs.Sec3.DerivedInputAssembly
+public import HarmonicBalls.Proofs.Sec6.ShellDecomposition
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec9.NumberedResultsAssembly
+public import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 38: unused hypotheses removed

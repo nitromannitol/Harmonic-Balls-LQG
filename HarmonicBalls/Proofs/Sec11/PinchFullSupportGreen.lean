@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
-import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
-import HarmonicBalls.Steps.Sec11.PinchGreenFinite
+module
+
+public import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+public import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
+public import HarmonicBalls.Steps.Sec11.PinchGreenFinite
+
+@[expose] public section
 
 /-! # Full support and finite annular Green potential
 

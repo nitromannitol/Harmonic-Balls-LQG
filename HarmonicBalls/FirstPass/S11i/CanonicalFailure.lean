@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.CertCanonMeasurable
-import HarmonicBalls.FirstPass.S11i.RootedFrequencyShift
-import HarmonicBalls.FirstPass.Frozen.S11n
+module
+
+public import HarmonicBalls.FirstPass.S11i.CertCanonMeasurable
+public import HarmonicBalls.FirstPass.S11i.RootedFrequencyShift
+public import HarmonicBalls.FirstPass.Frozen.S11n
+
+@[expose] public section
 
 /-!
 # Canonical window failure set is measurable (Blocker 2 of Step 8)

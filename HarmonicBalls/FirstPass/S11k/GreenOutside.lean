@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11i.SingularWeyl
-import HarmonicBalls.FirstPass.S11k.GreenWeight
+module
+
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11i.SingularWeyl
+public import HarmonicBalls.FirstPass.S11k.GreenWeight
+
+@[expose] public section
 
 /-!
 # Outside-measurable Green potential at insertion `α`

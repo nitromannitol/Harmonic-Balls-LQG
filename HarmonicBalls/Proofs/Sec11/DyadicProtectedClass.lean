@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.DyadicCoreGeometry
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicCoreGeometry
+
+@[expose] public section
 
 /-! # Protected dyadic mass classes -/
 

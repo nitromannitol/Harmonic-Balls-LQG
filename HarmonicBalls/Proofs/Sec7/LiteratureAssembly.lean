@@ -1,11 +1,15 @@
-import HarmonicBalls.Proofs.Sec2.Assembly
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Proofs.Sec6.Section6LiteratureAssembly
-import HarmonicBalls.Proofs.Sec7.ClusterUpperBound
-import HarmonicBalls.Proofs.Sec7.ClusterContinuity
-import HarmonicBalls.Proofs.Sec7.PositiveLocalStopping
-import HarmonicBalls.Proofs.Sec8.ClusterBoundary
+module
+
+public import HarmonicBalls.Proofs.Sec2.Assembly
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Proofs.Sec6.Section6LiteratureAssembly
+public import HarmonicBalls.Proofs.Sec7.ClusterUpperBound
+public import HarmonicBalls.Proofs.Sec7.ClusterContinuity
+public import HarmonicBalls.Proofs.Sec7.PositiveLocalStopping
+public import HarmonicBalls.Proofs.Sec8.ClusterBoundary
+
+@[expose] public section
 
 /-! # Section 7 from Green-potential regularity and LQG inputs
 
@@ -70,7 +74,6 @@ theorem clusterBoundary_and_timeContinuity_of_literature
     (Section6.veryGoodAnnulusHarnackTypeStmt_of_volumeGrowth_only hgrowth) h82
   exact ⟨h81, clusterTimeContinuity_of_steps hvolume h32 (clusterMonotone_proved hgrowth)
     (clusterConservationOfMass_proved hgrowth) h61 h81⟩
-
 
 /-- A positive field-local stopping time and stopped family under the same
 inputs, the staged locality input, and an existing regularized family. -/

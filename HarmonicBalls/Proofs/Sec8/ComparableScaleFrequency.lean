@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
-import HarmonicBalls.Proofs.Sec6.Localization
-import HarmonicBalls.Proofs.Sec8.SingularTypicalPointTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
+public import HarmonicBalls.Proofs.Sec6.Localization
+public import HarmonicBalls.Proofs.Sec8.SingularTypicalPointTransfer
+
+@[expose] public section
 
 /-! # Good-scale frequency for comparable measures
 

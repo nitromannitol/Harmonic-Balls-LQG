@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedClockOccupationEveryStart
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedClockOccupationEveryStart
+
+@[expose] public section
 
 /-!
 # The resolvent identity of the time change

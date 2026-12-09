@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.PfefferCrossingJointMeasurable
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferCrossingJointMeasurable
+
+@[expose] public section
 
 /-! # Joint separation of annular boundaries
 

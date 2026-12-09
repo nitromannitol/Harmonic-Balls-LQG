@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+
+@[expose] public section
 
 /-!
 # Lemma 11.14: the pinch-point event forces a metric-ball consequence (deterministic part)

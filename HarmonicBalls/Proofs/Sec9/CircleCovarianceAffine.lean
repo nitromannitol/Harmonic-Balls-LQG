@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.CircleCovarianceDilation
+module
+
+public import HarmonicBalls.Proofs.Sec9.CircleCovarianceDilation
+
+@[expose] public section
 
 /-! # Affine transformation of circle-average covariances -/
 

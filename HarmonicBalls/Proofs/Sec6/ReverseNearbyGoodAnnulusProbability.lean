@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.ReverseNearbyGoodAnnulusCounts
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusJointMeasurability
-import Mathlib.MeasureTheory.Integral.Indicator
+module
+
+public import HarmonicBalls.Proofs.Sec6.ReverseNearbyGoodAnnulusCounts
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusJointMeasurability
+public import Mathlib.MeasureTheory.Integral.Indicator
+
+@[expose] public section
 
 /-! # Probability of reverse good-annulus transfer -/
 

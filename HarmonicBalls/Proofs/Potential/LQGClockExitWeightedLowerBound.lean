@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExitShiftLowerBound
-import HarmonicBalls.Proofs.Potential.BrownianExpectedExitGreen
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExitShiftLowerBound
+public import HarmonicBalls.Proofs.Potential.BrownianExpectedExitGreen
+
+@[expose] public section
 
 /-!
 # Lower bound for expected exit times from every start by dominated clock approximations

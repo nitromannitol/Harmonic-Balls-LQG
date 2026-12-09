@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingLowMass
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingInnerBall
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusAssembly
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusHarnack
-import HarmonicBalls.Proofs.Sec6.GreenMono
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingLowMass
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingInnerBall
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusAssembly
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusHarnack
+public import HarmonicBalls.Proofs.Sec6.GreenMono
+
+@[expose] public section
 
 /-! # Harnack induction for a component avoiding the pole -/
 

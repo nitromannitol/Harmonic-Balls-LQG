@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.SecA.ObstacleLeastSuperharmonicMajorant
+module
+
+public import HarmonicBalls.Steps.SecA.ObstacleLeastSuperharmonicMajorant
+
+@[expose] public section
 
 /-!
 # Lemma A.2 (lemma:appendix-non-coincedence-open-harmonic, line 3652): carving of the proof

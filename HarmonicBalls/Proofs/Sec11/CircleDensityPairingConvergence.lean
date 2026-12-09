@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
-import HarmonicBalls.Proofs.Sec8.CirclePairingCovariance
+module
+
+public import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
+public import HarmonicBalls.Proofs.Sec8.CirclePairingCovariance
+
+@[expose] public section
 
 /-! # Circle averages as limits of annular field pairings
 

@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Positivity by scaled shifts (Lemma 11.12 replacement, Theorem 2, unconditional positivity)

@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.InteriorTimeContinuity
-import HarmonicBalls.Proofs.Sec5.RightContinuousEnvelope
-import HarmonicBalls.Proofs.Sec10.DirectedContinuumIntersection
-import HarmonicBalls.Proofs.Sec10.CompactComponentSeparation
+module
+
+public import HarmonicBalls.Proofs.Sec5.InteriorTimeContinuity
+public import HarmonicBalls.Proofs.Sec5.RightContinuousEnvelope
+public import HarmonicBalls.Proofs.Sec10.DirectedContinuumIntersection
+public import HarmonicBalls.Proofs.Sec10.CompactComponentSeparation
+
+@[expose] public section
 
 /-! # Attachment of boundary jumps
 
@@ -164,6 +168,5 @@ theorem ae_boundary_jump_component_has_positive_length
   exact lt_of_lt_of_le (ENNReal.ofReal_pos.mpr (dist_pos.mpr hxy))
     (ofReal_dist_le_hausdorffMeasure_one_of_closure isPreconnected_connectedComponentIn
       (mem_connectedComponentIn hx) hycomp)
-
 
 end HarmonicBalls

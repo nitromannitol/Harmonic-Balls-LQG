@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CollarFailureFrequency
-import HarmonicBalls.Proofs.Sec6.RootedRelativeCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.CollarFailureFrequency
+public import HarmonicBalls.Proofs.Sec6.RootedRelativeCollar
+
+@[expose] public section
 
 /-! # Uniform collar frequencies from a dominating rescaled rooted law
 

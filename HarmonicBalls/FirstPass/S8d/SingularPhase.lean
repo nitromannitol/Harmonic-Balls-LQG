@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8d.RegularPhase
-import HarmonicBalls.FirstPass.S8d.TranslatedDensity
+module
+
+public import HarmonicBalls.FirstPass.S8d.RegularPhase
+public import HarmonicBalls.FirstPass.S8d.TranslatedDensity
+
+@[expose] public section
 
 /-! # helper: the singular translated very-good event, probability bound (route d2 + d1)
 
@@ -64,6 +68,5 @@ theorem singular_translated_failure_le {Ω : Type u} [MeasurableSpace Ω] (P : M
       hC₁m hC₁p hC₂m hC₂p (translated_density_bounds (ν ω) (lam ω) γ q hωW).1
       (translated_density_bounds (ν ω) (lam ω) γ q hωW).2 hr)
   exact (measure_mono_ae hae).trans hreg
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.AEStationaryFrequency
-import HarmonicBalls.Proofs.Sec8.LocalMeasureExtension
-import HarmonicBalls.Proofs.Sec8.JointGoodScaleProbability
+module
+
+public import HarmonicBalls.Proofs.Sec8.AEStationaryFrequency
+public import HarmonicBalls.Proofs.Sec8.LocalMeasureExtension
+public import HarmonicBalls.Proofs.Sec8.JointGoodScaleProbability
+
+@[expose] public section
 
 /-! # Good-scale frequencies from normalized local masses
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideOpenMetric
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideOpenMetric
+
+@[expose] public section
 
 /-! # Outside locality of the buffered internal diameter
 

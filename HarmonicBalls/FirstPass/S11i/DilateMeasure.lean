@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11q
+module
+
+public import HarmonicBalls.FirstPass.S11q
+
+@[expose] public section
 
 /-!
 # Measure half of the rescaling hypothesis `hscale` (Lemma 11.13, write-up sec. 6 / eq. (30)-(32))

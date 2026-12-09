@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.CampbellGlue
-import HarmonicBalls.FirstPass.S11w.BallFinite
-import HarmonicBalls.FirstPass.S11w.MarkedKernel
+module
+
+public import HarmonicBalls.FirstPass.S11i.CampbellGlue
+public import HarmonicBalls.FirstPass.S11w.BallFinite
+public import HarmonicBalls.FirstPass.S11w.MarkedKernel
+
+@[expose] public section
 
 /-!
 # Campbell glue with the side conditions discharged

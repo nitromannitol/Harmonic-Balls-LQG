@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusGeometry
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusGeometry
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-! # Laws of Green-potential extrema ratios
 

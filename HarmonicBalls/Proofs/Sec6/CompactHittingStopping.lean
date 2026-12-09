@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.BrownianUnitIncrements
-import HarmonicBalls.Proofs.Sec6.GreenPotentialHittingLimit
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianUnitIncrements
+public import HarmonicBalls.Proofs.Sec6.GreenPotentialHittingLimit
+
+@[expose] public section
 
 /-!
 # Compact hitting and stopped potentials
@@ -86,7 +90,6 @@ theorem compact_hitting_of_stopped_potential
     _ ≤ ENNReal.ofReal M * planarBrownianMotion x A := lintegral_indicator_const_le A _
     _ = planarBrownianMotion x A * ENNReal.ofReal M := mul_comm _ _
 
-
 /-- A Green potential restricted to a subset of a bounded domain is bounded
 above by the full Green potential when the kernel is integrable. -/
 theorem restricted_greenPotential_le {μ : Measure ℂ} {U L : Set ℂ}
@@ -122,7 +125,6 @@ theorem compact_greenPotential_hitting_of_stopped_representation
   · intro z
     exact (restricted_greenPotential_le hUb hLU hint z).trans (hbound z)
 
-
 /-- The real value of a finite positive potential supremum supplies the bound
 and denominator in the compact hitting estimate. -/
 theorem compact_greenPotential_hitting_of_stopped_representation_sup
@@ -151,7 +153,6 @@ theorem compact_greenPotential_hitting_of_stopped_representation_sup
       simp only [greenPotential, greenFunction_of_notMem_left hz, integral_zero]
     rw [hz0]
     exact ENNReal.toReal_nonneg
-
 
 /-- Stopped Green-potential representations imply the extrema-ratio hitting
 bound for a full-mass increasing compact union. -/

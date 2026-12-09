@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11y.ShiftLength
+module
+
+public import HarmonicBalls.FirstPass.S11y.ShiftLength
+
+@[expose] public section
 
 /-! # Local pinch events under a supported Weyl shift -/
 

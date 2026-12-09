@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.BoundaryClearance
+module
+
+public import HarmonicBalls.Steps.Sec11.BoundaryClearance
+
+@[expose] public section
 
 /-!
 # No shortcut near a point of an open set

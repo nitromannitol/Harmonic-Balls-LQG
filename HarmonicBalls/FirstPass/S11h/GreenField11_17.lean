@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11h.GreenDyadic11_17
-import HarmonicBalls.FirstPass.S11h.MassCoord11_17
+module
+
+public import HarmonicBalls.FirstPass.S11h.GreenDyadic11_17
+public import HarmonicBalls.FirstPass.S11h.MassCoord11_17
+
+@[expose] public section
 
 /-!
 # Lemma 11.17: field-level version of the annulus Green potential

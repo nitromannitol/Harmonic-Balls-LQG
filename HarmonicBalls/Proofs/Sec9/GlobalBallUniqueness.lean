@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.AlmostEverywhereBallUniqueness
-import HarmonicBalls.Proofs.Sec9.ScalingAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec9.AlmostEverywhereBallUniqueness
+public import HarmonicBalls.Proofs.Sec9.ScalingAssembly
+
+@[expose] public section
 
 /-! # Global almost-everywhere uniqueness of subharmonic balls
 

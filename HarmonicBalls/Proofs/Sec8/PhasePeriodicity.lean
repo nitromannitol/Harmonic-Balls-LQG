@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.PhaseCriterionTranslation
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseCriterionTranslation
+
+@[expose] public section
 
 /-! # Periodicity of the shifted lattice criterion
 

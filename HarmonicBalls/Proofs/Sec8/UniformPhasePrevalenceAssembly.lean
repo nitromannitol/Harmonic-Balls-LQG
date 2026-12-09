@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.UniversalPhaseProbability
-import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
-import HarmonicBalls.Steps.Sec6.Prevalence
+module
+
+public import HarmonicBalls.Proofs.Sec8.UniversalPhaseProbability
+public import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+public import HarmonicBalls.Steps.Sec6.Prevalence
+
+@[expose] public section
 
 /-! # Uniform singular phase bounds from subrange prevalence -/
 

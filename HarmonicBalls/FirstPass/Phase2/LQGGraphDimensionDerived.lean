@@ -1,14 +1,18 @@
-import HarmonicBalls.Proposed.LQGDimension
-import HarmonicBalls.FirstPass.Phase2.LiouvilleGraphDistanceDZZ
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import HarmonicBalls.Proofs.GFF.CoordinateModification
-import LatticeProb.LQG.MetricAndGraphDistance.LGDExponentZeroOne
-import LatticeProb.LQG.Metric.Papers.DG.L3_1C3
-import LatticeProb.LQG.Metric.Papers.DG.XiQBound
-import LatticeProb.LQG.Metric.Field.GFFInvariance
-import LatticeProb.LQG.Metric.Field.CircleAvgRate
-import LatticeProb.LQG.Metric.Field.MeasurableAvg
+module
+
+public import HarmonicBalls.Proposed.LQGDimension
+public import HarmonicBalls.FirstPass.Phase2.LiouvilleGraphDistanceDZZ
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import HarmonicBalls.Proofs.GFF.CoordinateModification
+public import LatticeProb.LQG.MetricAndGraphDistance.LGDExponentZeroOne
+public import LatticeProb.LQG.Metric.Papers.DG.L3_1C3
+public import LatticeProb.LQG.Metric.Papers.DG.XiQBound
+public import LatticeProb.LQG.Metric.Field.GFFInvariance
+public import LatticeProb.LQG.Metric.Field.CircleAvgRate
+public import LatticeProb.LQG.Metric.Field.MeasurableAvg
+
+@[expose] public section
 
 /-!
 # The Liouville graph-distance dimension of the whole-plane GFF

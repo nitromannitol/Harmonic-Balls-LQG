@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumConvergence
+module
+
+public import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumConvergence
+
+@[expose] public section
 
 /-!
 # Quantitative mass bounds for singular approximations

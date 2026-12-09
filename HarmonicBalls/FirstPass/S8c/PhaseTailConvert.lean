@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8c.TorusFull
-import HarmonicBalls.Proofs.Sec8.PhaseTorusLebesgue
+module
+
+public import HarmonicBalls.FirstPass.S8c.TorusFull
+public import HarmonicBalls.Proofs.Sec8.PhaseTorusLebesgue
+
+@[expose] public section
 
 /-! # The planar form of the torus phase tail (G-8-2 section 3, eqs. (5)-(10))
 
@@ -77,6 +81,5 @@ theorem localPhaseTail_ae_of_dilation (hB : BirkhoffPointwiseErgodic.{u}) {Ω : 
   refine le_trans hN (le_of_eq ?_)
   refine Eq.trans ?_ (ncard_block_eq_sum _ N).symm
   exact Finset.sum_congr rfl fun n _ => hind n
-
 
 end HarmonicBalls

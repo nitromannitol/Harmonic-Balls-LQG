@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianSingularWeightedOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSingularWeightedOccupation
+
+@[expose] public section
 
 /-! # Singularly weighted Brownian occupation
 

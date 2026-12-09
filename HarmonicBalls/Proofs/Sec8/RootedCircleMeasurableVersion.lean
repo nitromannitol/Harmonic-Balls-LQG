@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedMassApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedMassApproximation
+
+@[expose] public section
 
 /-! # Measurable translated circle averages
 

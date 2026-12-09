@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, deterministic chain bound

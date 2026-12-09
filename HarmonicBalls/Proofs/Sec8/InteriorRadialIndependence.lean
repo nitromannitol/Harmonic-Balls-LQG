@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.GaussianGerm
+module
+
+public import HarmonicBalls.Proofs.Sec8.GaussianGerm
+
+@[expose] public section
 
 /-! # Interior field pairings and exterior radial circle averages -/
 

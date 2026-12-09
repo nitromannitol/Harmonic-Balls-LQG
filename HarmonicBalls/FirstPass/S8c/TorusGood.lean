@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S8c.TorusTail
-import HarmonicBalls.FirstPass.S8c.GoodSet
-import HarmonicBalls.FirstPass.S8c.UnitGood
+module
+
+public import HarmonicBalls.FirstPass.S8c.TorusTail
+public import HarmonicBalls.FirstPass.S8c.GoodSet
+public import HarmonicBalls.FirstPass.S8c.UnitGood
+
+@[expose] public section
 
 /-! # Measurability of the torus-indexed good levels (input (iv) of LocalPhaseTailStep)
 
@@ -47,6 +51,5 @@ theorem measurableSet_torusGoodLevel {Ω : Type*} [MeasurableSpace Ω] (β : ℝ
       ((Measure.measurable_coe (measurableSet_annulus_local _ _ _)).comp hμ)
   rw [Set.ofPred_and]
   exact h1.inter h2
-
 
 end HarmonicBalls

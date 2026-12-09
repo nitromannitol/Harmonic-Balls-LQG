@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.BallMassPhaseProbability
-import HarmonicBalls.Proofs.Sec6.DyadicOrbitSizeWindows
-import HarmonicBalls.Proofs.Sec6.CompactPhaseProbability
-import HarmonicBalls.Proofs.Sec6.AffineInvarianceAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.BallMassPhaseProbability
+public import HarmonicBalls.Proofs.Sec6.DyadicOrbitSizeWindows
+public import HarmonicBalls.Proofs.Sec6.CompactPhaseProbability
+public import HarmonicBalls.Proofs.Sec6.AffineInvarianceAssembly
+
+@[expose] public section
 
 /-! # Uniform Ball-mass windows
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PrevalentCrossingRadii
+module
+
+public import HarmonicBalls.Proofs.Sec10.PrevalentCrossingRadii
+
+@[expose] public section
 
 /-! # Lemma 10.1 from very-good-annulus prevalence and harmonic comparison -/
 
@@ -69,7 +73,6 @@ theorem crossings_of_larger_disc_normalization_no_pole_margin
   have hrscale : 2 * r / 2 = r := by ring
   rw [hrscale] at htrans
   exact htrans.trans_le hcount
-
 
 /-- After enlargement to the disc of radius two, the crossing estimate holds
 at all admissible unit-disc centers without a boundary margin. The affine
@@ -171,9 +174,6 @@ theorem ae_crossings_no_margins_all_poles
   · exact hρbound z hz t ht hcl
   · rw [cluster_eq_empty_of_pole_not_mem hz ht.le]
     simp [crossingComponents, connectedComponentsIn]
-
-
-
 
 /-- Lemma 10.1 from I2, Lemmas 6.6 and 6.9, and the staged affine and
 coordinate-change properties. -/

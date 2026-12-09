@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockUniformSubsequence
-import HarmonicBalls.Proofs.Potential.LBMExitApproximation
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockUniformSubsequence
+public import HarmonicBalls.Proofs.Potential.LBMExitApproximation
+
+@[expose] public section
 
 /-! # Simultaneous approximation of exit times
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.MeasureEvaluation
+module
+
+public import HarmonicBalls.Proofs.Sec6.MeasureEvaluation
+
+@[expose] public section
 
 /-!
 # One-scale annulus comparison probability

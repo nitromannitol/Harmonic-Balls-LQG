@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocalRankGeneralDomainLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalRankGeneralDomainLocality
+
+@[expose] public section
 
 /-! # Relatively closed deletions of locally finite accumulation rank -/
 

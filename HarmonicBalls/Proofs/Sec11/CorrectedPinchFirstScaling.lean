@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchConstantScaling
-import HarmonicBalls.Steps.Sec11.PinchLocalContraction
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchConstantScaling
+public import HarmonicBalls.Steps.Sec11.PinchLocalContraction
+
+@[expose] public section
 
 /-! Constant rescaling of the open-corridor certificate for the first pinch event. -/
 
@@ -29,6 +33,5 @@ theorem correctedPinch_open_first_const_mul
   simp only [internalDiam, internalMetric_const_mul D hc, setDist_const_mul D hc.le,
     ENNReal.ofReal_mul hc.le, ← ENNReal.mul_iSup,
     ENNReal.mul_lt_mul_iff_right hc0 hct]
-
 
 end HarmonicBalls

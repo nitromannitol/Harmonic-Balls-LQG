@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+module
+
+public import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+
+@[expose] public section
 
 /-! # Field-local stopped families on arbitrary open sets -/
 

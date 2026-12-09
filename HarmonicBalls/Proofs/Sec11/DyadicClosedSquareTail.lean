@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.DyadicDiameterThreshold
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicDiameterThreshold
+
+@[expose] public section
 
 /-! # Transfer of closed-square tail estimates to dyadic tiles
 

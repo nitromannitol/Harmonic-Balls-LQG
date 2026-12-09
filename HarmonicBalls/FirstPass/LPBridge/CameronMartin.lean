@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Frozen.S11aj
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.LPBridge.M1
-import LatticeProb.Gauss.CameronMartinDerived2
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11aj
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import LatticeProb.Gauss.CameronMartinDerived2
+
+@[expose] public section
 
 /-!
 # Cameron-Martin frozen inputs from the LP stage

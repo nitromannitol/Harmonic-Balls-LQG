@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.StoppedSubharmonicApproximation
-import HarmonicBalls.Proofs.Sec6.SubmartingaleHarmonicMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec6.StoppedSubharmonicApproximation
+public import HarmonicBalls.Proofs.Sec6.SubmartingaleHarmonicMeasure
+
+@[expose] public section
 
 /-! # Harmonic measure bounds from generator-subharmonic approximation -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalCircleLaw
-import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalCircleLaw
+public import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+
+@[expose] public section
 
 /-!
 # LQG approximations of canonical profiles

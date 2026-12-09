@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Steps.Sec11.PinchNormalizedMeasure
+module
+
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedMeasure
+
+@[expose] public section
 
 /-!
 # Proposition 11.7, almost-sure measurability of the scale-event ingredients

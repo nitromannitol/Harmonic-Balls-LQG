@@ -1,19 +1,22 @@
-import HarmonicBalls.FirstPass.S11r.CMTransfer
-import HarmonicBalls.FirstPass.S11r.Frozen
-import HarmonicBalls.FirstPass.S11ai.RootedInstance
-import HarmonicBalls.FirstPass.S11r.UnrootedFixed
-import HarmonicBalls.FirstPass.S11c.CoordRooted11_7
-import HarmonicBalls.FirstPass.S11c.TranslateField11_7
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.S11r.NoShortcut
-import HarmonicBalls.FirstPass.S11d.Dyadic
-import HarmonicBalls.FirstPass.S11r.MetricSign
-import HarmonicBalls.FirstPass.S11r.RootedTranslate
+module
+
+public import HarmonicBalls.FirstPass.S11r.CMTransfer
+public import HarmonicBalls.FirstPass.S11r.Frozen
+public import HarmonicBalls.FirstPass.S11ai.RootedInstance
+public import HarmonicBalls.FirstPass.S11r.UnrootedFixed
+public import HarmonicBalls.FirstPass.S11c.CoordRooted11_7
+public import HarmonicBalls.FirstPass.S11c.TranslateField11_7
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.S11r.NoShortcut
+public import HarmonicBalls.FirstPass.S11d.Dyadic
+public import HarmonicBalls.FirstPass.S11r.MetricSign
+public import HarmonicBalls.FirstPass.S11r.RootedTranslate
+
+@[expose] public section
 
 /-!
 # Rooted local identification event
-
 
 Let `T` be a centred raw pairing (a whole-plane field seen from the root `z`, centred at `0`), `D` a local window,
 `κ` the local measure decoder and `m` the local metric decoder (`LocalMeasureKernelStmt`, `LocalMetricReplacementStmt`).
@@ -1103,7 +1106,6 @@ theorem ae_rootedLocalIdent_buffered {Ω : Type u} [MeasurableSpace Ω] {P : Mea
   obtain ⟨c, hc, heq⟩ := hω
   exact ⟨bufferRadius (uc j) (dc j) (ur j) (dr j), c, bufferRadius_pos (hbuf j), hc,
     closedBall_bufferRadius_subset hzj, heq⟩
-
 
 /-! ### Metric converse on a window
 

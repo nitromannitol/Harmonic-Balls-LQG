@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.StoppedSubmartingale
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingGoodAnnulusDecay
+module
+
+public import HarmonicBalls.Proofs.Sec6.StoppedSubmartingale
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingGoodAnnulusDecay
+
+@[expose] public section
 
 /-! # Harmonic measure bounds from stopped submartingales
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedPhaseFrequencyAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedPhaseFrequencyAssembly
+
+@[expose] public section
 
 /-! # Rooted phase frequency with a logarithmic singularity
 

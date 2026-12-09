@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Frozen.S11d
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11d
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, Cameron-Martin transfer of positive probability

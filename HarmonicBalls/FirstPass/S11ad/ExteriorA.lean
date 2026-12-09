@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11k.FirstLExterior
-import HarmonicBalls.FirstPass.S11h.CorridorSup11_17
-import HarmonicBalls.FirstPass.S11h.SphereSup11_17
-import HarmonicBalls.FirstPass.S11k.BundleParts
+module
+
+public import HarmonicBalls.FirstPass.S11k.FirstLExterior
+public import HarmonicBalls.FirstPass.S11h.CorridorSup11_17
+public import HarmonicBalls.FirstPass.S11h.SphereSup11_17
+public import HarmonicBalls.FirstPass.S11k.BundleParts
+
+@[expose] public section
 
 /-!
 # Exterior version of the local sup `A = sup_{∂B₅} D(0, · ; Ω_geom)` (note §6.3, E1 outside W)

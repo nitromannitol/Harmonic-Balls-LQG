@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11v.Pullback
+module
+
+public import HarmonicBalls.FirstPass.S11v.Pullback
+
+@[expose] public section
 
 /-!
 # Lemma 11.13, hypothesis `hscale` of `CertWindow.pinch_window_ae_of_cert`

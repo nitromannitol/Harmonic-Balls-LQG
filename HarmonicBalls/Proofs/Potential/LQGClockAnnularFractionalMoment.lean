@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularCoarseCellMoment
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularCoarseCellMoment
+
+@[expose] public section
 
 /-! # Fractional moments of annular clock cells
 

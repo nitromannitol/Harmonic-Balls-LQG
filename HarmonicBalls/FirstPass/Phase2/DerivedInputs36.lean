@@ -1,12 +1,16 @@
-import HarmonicBalls.FirstPass.Closure.Main12CanonicalOf13
-import HarmonicBalls.FirstPass.Closure.Sec11CanonicalOf13
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs21
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs28
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs33
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs5
-import HarmonicBalls.FirstPass.Phase2.DerivedInputsSec11A
-import HarmonicBalls.FirstPass.Phase2.PhaseTorusErgodicDerived
+module
+
+public import HarmonicBalls.FirstPass.Closure.Main12CanonicalOf13
+public import HarmonicBalls.FirstPass.Closure.Sec11CanonicalOf13
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs21
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs28
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs33
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs5
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputsSec11A
+public import HarmonicBalls.FirstPass.Phase2.PhaseTorusErgodicDerived
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 36: proved inputs supplied

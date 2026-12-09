@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.OriginLiteratureAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec8.OriginLiteratureAssembly
+
+@[expose] public section
 
 /-! # Audit of the Section 2 literature-to-I2 composition
 

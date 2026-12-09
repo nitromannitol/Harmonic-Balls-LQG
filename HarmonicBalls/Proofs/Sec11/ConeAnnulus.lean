@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.AnnulusComparison
+module
+
+public import HarmonicBalls.Proofs.Sec11.AnnulusComparison
+
+@[expose] public section
 
 /-! # Cone mass and annulus comparison in Lemma 11.5 -/
 

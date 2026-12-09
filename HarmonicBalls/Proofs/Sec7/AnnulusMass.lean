@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec2.PolyHighProb
+module
+
+public import HarmonicBalls.Proofs.Sec2.PolyHighProb
+
+@[expose] public section
 
 /-!
 # A uniform ball inside an annulus

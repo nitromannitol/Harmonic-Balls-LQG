@@ -1,8 +1,12 @@
-import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
-import HarmonicBalls.Proofs.Sec8.BoundaryDensity
-import HarmonicBalls.Draft.Section6
-import HarmonicBalls.Draft.Section8
-import HarmonicBalls.Draft.Section3
+module
+
+public import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
+public import HarmonicBalls.Proofs.Sec8.BoundaryDensity
+public import HarmonicBalls.Draft.Section6
+public import HarmonicBalls.Draft.Section8
+public import HarmonicBalls.Draft.Section3
+
+@[expose] public section
 
 /-!
 # Boundary of a cluster from good annuli

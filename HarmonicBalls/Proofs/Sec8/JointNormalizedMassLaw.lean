@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.FiniteMeasureApproximationLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.FiniteMeasureApproximationLaw
+
+@[expose] public section
 
 /-! # Joint observed-field and local mass laws
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
-import HarmonicBalls.Proofs.Sec11.PinchShiftFrequency
-import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
+public import HarmonicBalls.Proofs.Sec11.PinchShiftFrequency
+public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+
+@[expose] public section
 
 /-! # Rooted-law transfer to measure-typical points
 
@@ -86,6 +90,5 @@ theorem ae_ae_pinchBlockDensity_of_rooted_weighted_cover
       ({k : ℕ | N + 1 ≤ k ∧ k ≤ 2 * N ∧
         pinchPointEvent (μ ω) (D ω) U T Q' Q M ((2 : ℝ)⁻¹ ^ k) z}.ncard : ℝ) :=
   ae_ae_of_rooted_weighted_cover P μ κ B hB hcover w hw hpos hfin hk ν hac hp
-
 
 end HarmonicBalls

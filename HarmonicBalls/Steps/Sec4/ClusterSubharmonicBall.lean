@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec4.LeastSupersolutionHolder
+module
+
+public import HarmonicBalls.Steps.Sec4.LeastSupersolutionHolder
+
+@[expose] public section
 
 /-!
 # Lemma 4.3 (lemma:harmonic-ball, line 755): reduction to Sections 2-3 and three potential-theoretic steps

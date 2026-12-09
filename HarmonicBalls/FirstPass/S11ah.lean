@@ -1,17 +1,21 @@
-import HarmonicBalls.FirstPass.S11ah.Cutoff
-import HarmonicBalls.FirstPass.S11ah.LocalCert
-import HarmonicBalls.FirstPass.S11ah.FailureSet
-import HarmonicBalls.FirstPass.S11ah.Radial
-import HarmonicBalls.FirstPass.S11ah.LengthTransport
-import HarmonicBalls.FirstPass.S11ah.LocalMeasurable
-import HarmonicBalls.FirstPass.S11ah.Modified
-import HarmonicBalls.FirstPass.S11ah.LengthScale
-import HarmonicBalls.FirstPass.S11ah.LQGDecoder
-import HarmonicBalls.FirstPass.S11ah.CutoffLength
-import HarmonicBalls.FirstPass.S11ah.Step5Closed
-import HarmonicBalls.FirstPass.S11ah.Step5Local
-import HarmonicBalls.FirstPass.S11ah.Step5Rooted
-import HarmonicBalls.FirstPass.S11ah.RootedLengthProperty
+module
+
+public import HarmonicBalls.FirstPass.S11ah.Cutoff
+public import HarmonicBalls.FirstPass.S11ah.LocalCert
+public import HarmonicBalls.FirstPass.S11ah.FailureSet
+public import HarmonicBalls.FirstPass.S11ah.Radial
+public import HarmonicBalls.FirstPass.S11ah.LengthTransport
+public import HarmonicBalls.FirstPass.S11ah.LocalMeasurable
+public import HarmonicBalls.FirstPass.S11ah.Modified
+public import HarmonicBalls.FirstPass.S11ah.LengthScale
+public import HarmonicBalls.FirstPass.S11ah.LQGDecoder
+public import HarmonicBalls.FirstPass.S11ah.CutoffLength
+public import HarmonicBalls.FirstPass.S11ah.Step5Closed
+public import HarmonicBalls.FirstPass.S11ah.Step5Local
+public import HarmonicBalls.FirstPass.S11ah.Step5Rooted
+public import HarmonicBalls.FirstPass.S11ah.RootedLengthProperty
+
+@[expose] public section
 
 /-!
 # The 11.13 local certificate: cutoff, failure set and decoders

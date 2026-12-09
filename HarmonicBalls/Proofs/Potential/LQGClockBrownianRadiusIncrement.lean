@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockArbitraryRadiusIncrement
-import HarmonicBalls.Proofs.Potential.BrownianOccupationWeightedMeasure
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockArbitraryRadiusIncrement
+public import HarmonicBalls.Proofs.Potential.BrownianOccupationWeightedMeasure
+
+@[expose] public section
 
 /-! # Brownian occupation increment bounds at arbitrary radius
 
@@ -73,6 +77,5 @@ theorem ae_brownian_submeasure_field_increment_le_of_radius
     convert hI' using 1; ring
   exact field_increment_le_rate_of_radius hh hε hR μ hg hgi (fun z hz => by linarith [hgs z hz])
     hγθ.le hθ.le hA hI
-
 
 end HarmonicBalls

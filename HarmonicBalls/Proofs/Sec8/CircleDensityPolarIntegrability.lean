@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.CircleDensityRadial
-import HarmonicBalls.Proofs.Potential.Fundamental
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+module
+
+public import HarmonicBalls.Proofs.Sec8.CircleDensityRadial
+public import HarmonicBalls.Proofs.Potential.Fundamental
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+
+@[expose] public section
 
 /-! # Polar integrability for annular densities
 

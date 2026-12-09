@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ConnectedCoreNeighborhood
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConnectedCoreNeighborhood
+
+@[expose] public section
 
 /-! # Connected boundary of a rectangle -/
 

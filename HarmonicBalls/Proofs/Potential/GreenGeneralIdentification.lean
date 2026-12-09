@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
-import HarmonicBalls.Proofs.Potential.GreenPoleL1Continuity
-import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
-import HarmonicBalls.Proofs.Potential.GreenRegularBoundaryGeometry
-import HarmonicBalls.Proofs.Potential.SmoothDomainExteriorSphere
-import HarmonicBalls.Proofs.Potential.BoundedDomainGreenMeasurability
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+public import HarmonicBalls.Proofs.Potential.GreenPoleL1Continuity
+public import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+public import HarmonicBalls.Proofs.Potential.GreenRegularBoundaryGeometry
+public import HarmonicBalls.Proofs.Potential.SmoothDomainExteriorSphere
+public import HarmonicBalls.Proofs.Potential.BoundedDomainGreenMeasurability
+
+@[expose] public section
 
 /-!
 # Green potentials on a smooth bounded open set: the logarithmic potential

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.HoleCompactPersistence
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleCompactPersistence
+
+@[expose] public section
 
 /-! # Compact connected enclosures inside planar domains
 

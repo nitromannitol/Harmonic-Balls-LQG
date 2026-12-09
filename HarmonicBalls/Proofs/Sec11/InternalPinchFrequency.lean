@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.InternalPinchScales
-import HarmonicBalls.Proofs.Sec11.PinchMetricBall
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalPinchScales
+public import HarmonicBalls.Proofs.Sec11.PinchMetricBall
+
+@[expose] public section
 
 /-!
 # Pinch-scale frequencies from internal-metric bounds

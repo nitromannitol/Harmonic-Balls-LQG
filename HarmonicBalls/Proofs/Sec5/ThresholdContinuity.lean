@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.FiniteContainmentThreshold
-import HarmonicBalls.Proofs.Sec5.MassSaturationContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.FiniteContainmentThreshold
+public import HarmonicBalls.Proofs.Sec5.MassSaturationContinuity
+
+@[expose] public section
 
 /-! # Cluster continuity through the uniform containment threshold -/
 

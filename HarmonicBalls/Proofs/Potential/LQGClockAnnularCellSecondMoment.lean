@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockCellSecondMoment
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockCellSecondMoment
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformIncrement
+
+@[expose] public section
 
 /-! # Brownian annular cell moments
 

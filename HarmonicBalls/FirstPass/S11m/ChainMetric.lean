@@ -1,9 +1,13 @@
-import HarmonicBalls.Steps.Sec11.LocalPathLength
-import HarmonicBalls.Steps.Sec11.InternalMetricPaths
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
-import HarmonicBalls.Steps.Sec11.PinchInequalities
-import HarmonicBalls.FirstPass.S11h.SetDistPos
+module
+
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+public import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
+public import HarmonicBalls.Steps.Sec11.PinchInequalities
+public import HarmonicBalls.FirstPass.S11h.SetDistPos
+
+@[expose] public section
 
 /-!
 # Countable recovery of internal metrics by permitted chains (route Step 3.4)

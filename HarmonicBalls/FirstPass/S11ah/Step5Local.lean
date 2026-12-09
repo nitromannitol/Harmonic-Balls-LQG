@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11ah.Step5Closed
-import HarmonicBalls.FirstPass.S11ah.FailureSet
-import HarmonicBalls.FirstPass.S11ah.LocalCert
-import HarmonicBalls.FirstPass.S11ao
+module
+
+public import HarmonicBalls.FirstPass.S11ah.Step5Closed
+public import HarmonicBalls.FirstPass.S11ah.FailureSet
+public import HarmonicBalls.FirstPass.S11ah.LocalCert
+public import HarmonicBalls.FirstPass.S11ao
+
+@[expose] public section
 
 /-!
 # Steps 4-5 in the form of the local certificate sequence (J)

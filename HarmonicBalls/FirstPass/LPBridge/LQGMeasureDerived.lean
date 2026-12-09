@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Frozen.S8d
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.MeasureConstruction.LQGMeasureDerived
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S8d
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.MeasureConstruction.LQGMeasureDerived
+
+@[expose] public section
 
 /-!
 # LP-stage bridge for the profile-decoder measurability

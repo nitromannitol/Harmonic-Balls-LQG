@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.LocalizedSingularRootNormalization
+module
+
+public import HarmonicBalls.Proofs.Sec6.LocalizedSingularRootNormalization
+
+@[expose] public section
 
 /-! # Absolute continuity of weighted annulus roots
 

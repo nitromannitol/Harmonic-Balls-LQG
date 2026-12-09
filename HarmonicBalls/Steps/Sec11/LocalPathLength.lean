@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ApproximatePaths
-import Mathlib.Topology.Subpath
+module
+
+public import HarmonicBalls.Steps.Sec11.ApproximatePaths
+public import Mathlib.Topology.Subpath
+
+@[expose] public section
 
 /-!
 # Length of restricted paths
@@ -122,7 +126,6 @@ theorem exists_frontier_subpath {x y : ℂ} (D : ℂ → ℂ → ℝ) (p : Path 
   refine ⟨p t, htfront, q.cast p.source.symm rfl, ?_, ?_⟩
   · simpa only [Path.cast_coe] using hq
   · simpa only [pathLength, Path.extend_cast] using hlen
-
 
 /-- The distance from an interior set to the boundary is determined by the
 internal metric of any set containing the closure. -/

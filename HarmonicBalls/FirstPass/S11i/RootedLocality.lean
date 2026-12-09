@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.RootedFrequencyShift
+module
+
+public import HarmonicBalls.FirstPass.S11i.RootedFrequencyShift
+
+@[expose] public section
 
 /-!
 # Locality of the rooted window frequency (write-up Step 11.4)

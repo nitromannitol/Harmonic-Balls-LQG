@@ -1,7 +1,11 @@
-import HarmonicBalls.Defs.GFF
-import Mathlib.Analysis.SpecialFunctions.Pow.Integral
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import HarmonicBalls.Defs.GFF
+public import Mathlib.Analysis.SpecialFunctions.Pow.Integral
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+
+@[expose] public section
 
 /-!
 # Dilation of the whole-plane GFF: deterministic identities (Step 8 of the 11.13 proof)

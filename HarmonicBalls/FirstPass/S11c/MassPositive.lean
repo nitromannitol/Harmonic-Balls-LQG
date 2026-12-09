@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11c.ShiftMass
-import HarmonicBalls.FirstPass.S11c.CutoffShift
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.FirstPass.S11c.ShiftMass
+public import HarmonicBalls.FirstPass.S11c.CutoffShift
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, positive probability of a large mass on a dyadic square

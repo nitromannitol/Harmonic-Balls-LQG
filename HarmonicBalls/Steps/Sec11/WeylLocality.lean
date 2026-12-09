@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylPathSegments
-import HarmonicBalls.Steps.Sec11.PinchLocalEdgeCover
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylPathSegments
+public import HarmonicBalls.Steps.Sec11.PinchLocalEdgeCover
+
+@[expose] public section
 
 /-! # Locality of Weyl-scaled internal metrics
 
@@ -118,6 +122,5 @@ theorem IsEuclideanLengthMetric.internalMetric_weylScaling_eq_of_eqOn
       (fun p hp => hE.path_short_edge_comparison_of_local 1 hl p hp) x y
     simpa only [ENNReal.ofReal_one, one_mul] using hh
   exact le_antisymm hEF hFE
-
 
 end HarmonicBalls

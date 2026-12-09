@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.DoubleEndpointSelection
-import HarmonicBalls.Proofs.Sec10.ConnectedFrontierCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.DoubleEndpointSelection
+public import HarmonicBalls.Proofs.Sec10.ConnectedFrontierCrossings
+
+@[expose] public section
 
 /-!
 # Boundary-free frontier obstruction

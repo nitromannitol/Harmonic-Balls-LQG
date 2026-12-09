@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Section 11: deterministic thresholds of positive probability
@@ -127,6 +131,5 @@ theorem exists_thresholds_measure_pos {P : Measure Ω} [IsProbabilityMeasure P] 
           add_le_add (add_le_add (add_le_add e4 le_rfl) le_rfl) le_rfl
       _ = P F + P B1 + P B2 + P B3 + P B4 := by ring
   exact absurd hlt (not_lt.2 this)
-
 
 end HarmonicBalls

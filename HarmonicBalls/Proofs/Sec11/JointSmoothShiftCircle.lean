@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.SmoothShiftCircleDensity
-import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
-import HarmonicBalls.Proofs.Sec8.CenteredLQGApproximation
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.Proofs.Sec11.SmoothShiftCircleDensity
+public import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+public import HarmonicBalls.Proofs.Sec8.CenteredLQGApproximation
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-! # Joint centered circle averages under smooth field shifts
 
@@ -216,6 +220,5 @@ theorem IsWholePlaneGFF.exists_referenceBall_shifted_mass_decoders
   refine ⟨R, T, hR, hcount, hpi, hopen, hgen, F, hFm, ?_⟩
   filter_upwards [ae_all_iff.mpr hFeq] with ω hω B g hg
   simpa only [hAunion] using hω B g hg
-
 
 end HarmonicBalls

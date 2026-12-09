@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Frozen.S8c
-import HarmonicBalls.FirstPass.S11i.SingularWeyl
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginRadon
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S8c
+public import HarmonicBalls.FirstPass.S11i.SingularWeyl
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginRadon
+
+@[expose] public section
 
 /-! # The Weyl relation off the origin, derived
 

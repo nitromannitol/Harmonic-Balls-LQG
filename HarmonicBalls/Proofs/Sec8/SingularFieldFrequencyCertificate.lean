@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.BoundedRootedFrequency
-import HarmonicBalls.Proofs.Sec8.SingularTypicalPointTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec8.BoundedRootedFrequency
+public import HarmonicBalls.Proofs.Sec8.SingularTypicalPointTransfer
+
+@[expose] public section
 
 /-! # Frequency certificates for a logarithmically singular field
 
@@ -230,7 +234,6 @@ theorem IsWholePlaneGFF.exists_ball_field_frequency_certificate
   obtain ⟨E, hE, hEae⟩ := hh.exists_ball_observed_field_frequency_certificate hν s hmass
     ε hε.1 S hcount hgen hpi hsets f hf hlim N₀ a b C₁m C₁p C₂m C₂p C₃ m ζ ha
   exact ⟨ε, hε, E, hE, hEae⟩
-
 
 /-- A single measurable field/root event represents the frequency at almost
 every point of the LQG measure with a fixed logarithmic insertion over the entire plane. Positive mass

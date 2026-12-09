@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFrequency
+module
+
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFrequency
+
+@[expose] public section
 
 /-!
 # Local pinch certificate (Section 11, Lemma 11.12 and the form used by Lemma 11.13)
@@ -51,6 +55,5 @@ theorem pinchEventPositiveProbabilityStmt_of_localCertificate
     exact add_pos (div_pos two_pos hγ) (half_pos hγ)
   exact correctedLocalPinchCertificate_innerWitness P 0 hC hcirc μ D U T Q' Q M hgff
     (hcert γ ξ hγ hγ' 0 hQ Ω P hC hcirc μ D hgff hμ hD M hM)
-
 
 end HarmonicBalls

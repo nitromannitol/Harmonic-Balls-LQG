@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.S11at.Producers
-import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.S11at.Producers
+public import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+
+@[expose] public section
 
 /-!
 # Derivation of `LQGMassFunctionalMeasurableFrozen`

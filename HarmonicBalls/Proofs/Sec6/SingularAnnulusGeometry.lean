@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SizeRatioLocalComparison
+module
+
+public import HarmonicBalls.Proofs.Sec6.SizeRatioLocalComparison
+
+@[expose] public section
 
 /-! # Separated annuli around nearby centres -/
 

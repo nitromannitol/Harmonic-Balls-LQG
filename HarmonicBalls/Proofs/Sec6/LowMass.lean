@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec6.LowMass
-import HarmonicBalls.Proofs.Sec6.HarnackIteration
-import HarmonicBalls.Proofs.Sec6.Localization
+module
+
+public import HarmonicBalls.Steps.Sec6.LowMass
+public import HarmonicBalls.Proofs.Sec6.HarnackIteration
+public import HarmonicBalls.Proofs.Sec6.Localization
+
+@[expose] public section
 
 /-!
 # Lemma 6.13 from the decay step and the maximum principle on discs

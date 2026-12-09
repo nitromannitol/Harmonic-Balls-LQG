@@ -1,7 +1,11 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.Obstacle
-import HarmonicBalls.Defs.Annuli
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.Obstacle
+public import HarmonicBalls.Defs.Annuli
+
+@[expose] public section
 
 /-!
 # Section 8: statements of Proposition 8.1 and Lemmas 8.2, 8.3

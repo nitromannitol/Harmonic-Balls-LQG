@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.FiniteGraphChains
-import HarmonicBalls.Proofs.Sec6.HarnackCoverComparison
+module
+
+public import HarmonicBalls.Proofs.Sec6.FiniteGraphChains
+public import HarmonicBalls.Proofs.Sec6.HarnackCoverComparison
+
+@[expose] public section
 
 /-! # Scale-uniform Harnack inequality on planar annuli -/
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Assembly.ExistenceUniquenessFromEstimates
-import HarmonicBalls.Proofs.Sec1.LocalityFromEstimates
-import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+module
+
+public import HarmonicBalls.Assembly.ExistenceUniquenessFromEstimates
+public import HarmonicBalls.Proofs.Sec1.LocalityFromEstimates
+public import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+
+@[expose] public section
 
 /-! # Section 1 from staged mass inputs
 
@@ -52,6 +56,5 @@ theorem harmonicBallLocalSetStmt_of_stagedMassInputs
     (liouvilleVolumeGrowthStmt_of_existence hDG
       (fun _ _ P γ hC hcirc => hCC P γ 0 hC hcirc) hE)
     h61 h81 hCC hlocal
-
 
 end HarmonicBalls

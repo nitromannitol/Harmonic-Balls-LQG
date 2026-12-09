@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.UniformAnnulusComparison
+module
+
+public import HarmonicBalls.Proofs.Sec8.UniformAnnulusComparison
+
+@[expose] public section
 
 /-! # Uniform annulus comparison without a chosen reference realization -/
 

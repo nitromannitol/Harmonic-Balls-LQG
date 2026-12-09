@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.DistributionReconstructionShift
-import HarmonicBalls.Proofs.Sec8.RootedLogarithmicShift
-import LatticeProb.LQG.Metric.Field.Measurable
+module
+
+public import HarmonicBalls.Proofs.GFF.DistributionReconstructionShift
+public import HarmonicBalls.Proofs.Sec8.RootedLogarithmicShift
+public import LatticeProb.LQG.Metric.Field.Measurable
+
+@[expose] public section
 
 /-! # Logarithmic insertions and full-test reconstruction
 

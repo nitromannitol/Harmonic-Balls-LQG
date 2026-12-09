@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.ConeSingularComparison
-import HarmonicBalls.Steps.Sec11.ConeSingularUniversal
-import HarmonicBalls.Steps.Sec11.ConeProbabilityFromLiterature
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeSingularComparison
+public import HarmonicBalls.Steps.Sec11.ConeSingularUniversal
+public import HarmonicBalls.Steps.Sec11.ConeProbabilityFromLiterature
+
+@[expose] public section
 
 /-! # Sharp singular-weight comparison for separated annuli
 
@@ -234,6 +238,5 @@ theorem coneBadEventProbability_of_literature_sharp
     lqgVolumeGrowthAllScalesStmt_of_scaled hS hW
       (fun Ω _ P γ hC hcirc => hE Ω P γ 0 hC hcirc) hN
   exact coneBadEventProbability_of_existence_sharp hS hgrowth hE
-
 
 end HarmonicBalls

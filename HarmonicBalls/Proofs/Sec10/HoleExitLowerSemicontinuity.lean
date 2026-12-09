@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HolePointExitTime
-import Mathlib.Topology.Semicontinuity.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec10.HolePointExitTime
+public import Mathlib.Topology.Semicontinuity.Basic
+
+@[expose] public section
 
 /-! # Spatial lower semicontinuity of hole exit times
 

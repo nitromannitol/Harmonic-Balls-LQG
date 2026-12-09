@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs21
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
-import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
-import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs21
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
+public import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
+public import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+
+@[expose] public section
 
 /-!
 # Derived inputs

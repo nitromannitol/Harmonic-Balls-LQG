@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovOuterPotential
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovOuterPotential
+
+@[expose] public section
 
 /-!
 # Mean value property of the covariance potential

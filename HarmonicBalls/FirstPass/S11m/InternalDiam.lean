@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11h.OuterDiamFinite
-import HarmonicBalls.Proofs.Sec11.PlanarDiskRemoval
+module
+
+public import HarmonicBalls.FirstPass.S11h.OuterDiamFinite
+public import HarmonicBalls.Proofs.Sec11.PlanarDiskRemoval
+
+@[expose] public section
 
 /-!
 # Finiteness of the first-event diameter `d₀`

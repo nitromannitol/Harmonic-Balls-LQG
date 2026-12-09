@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.Section6FromCofinalExistence
+module
+
+public import HarmonicBalls.Proofs.Sec6.Section6FromCofinalExistence
+
+@[expose] public section
 
 /-! # Existence at weaker logarithmic singularities
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.PoleInfimumCharacterization
-import Mathlib.Analysis.Convex.Continuous
+module
+
+public import HarmonicBalls.Proofs.Sec5.PoleInfimumCharacterization
+public import Mathlib.Analysis.Convex.Continuous
+
+@[expose] public section
 
 /-! # Time dependence of general-domain least supersolutions
 

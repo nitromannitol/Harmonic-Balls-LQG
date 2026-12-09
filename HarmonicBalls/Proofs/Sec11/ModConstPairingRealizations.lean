@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.RandomConstantPairingLaw
-import HarmonicBalls.Proofs.Sec11.PairingLawRealizations
+module
+
+public import HarmonicBalls.Proofs.Sec11.RandomConstantPairingLaw
+public import HarmonicBalls.Proofs.Sec11.PairingLawRealizations
+
+@[expose] public section
 
 /-! # Modulo-constant pairing laws across realizations
 
@@ -87,6 +91,5 @@ theorem localModConstPairings_shifted_ac_of_dominated_gff
     exact ((hQ.measurable_pairing φ.1 (φ.2.mono_set (Set.subset_univ _))).add_const _).sub_const _
   apply localModConstPairings_ac_of_localFieldPairings_ac_realizations P Q β β _ _ U hp hq
   exact localFieldPairings_shifted_ac_of_dominated_gff P S Q hS hQ hPS α β d U
-
 
 end HarmonicBalls

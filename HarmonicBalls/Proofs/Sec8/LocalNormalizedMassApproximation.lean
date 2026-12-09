@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
-import HarmonicBalls.Proofs.Sec8.VagueMassConvergence
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
+public import HarmonicBalls.Proofs.Sec8.VagueMassConvergence
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+
+@[expose] public section
 
 /-! # Local normalized mass approximations
 

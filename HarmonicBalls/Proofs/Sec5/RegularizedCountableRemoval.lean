@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.CompactRegularizedComponent
-import HarmonicBalls.Proofs.Sec5.CompactComponentRemoval
-import HarmonicBalls.Proofs.Sec5.ComponentRelativeCountableLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.CompactRegularizedComponent
+public import HarmonicBalls.Proofs.Sec5.CompactComponentRemoval
+public import HarmonicBalls.Proofs.Sec5.ComponentRelativeCountableLocality
+
+@[expose] public section
 
 /-! # Countable removal for compact regularized clusters -/
 

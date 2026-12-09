@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusMass
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusMass
+
+@[expose] public section
 
 /-! # Annulus mass bounded by the odometer supremum
 

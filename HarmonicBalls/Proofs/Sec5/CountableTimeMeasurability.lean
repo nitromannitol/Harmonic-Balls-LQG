@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ClusterMeasurability
-import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec5.ClusterMeasurability
+public import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+
+@[expose] public section
 
 /-! # Countable time tests for cluster families -/
 

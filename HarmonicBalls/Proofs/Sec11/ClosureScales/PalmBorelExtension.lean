@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmZExtension
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmZExtension
+
+@[expose] public section
 
 /-! # Route (A), Step M: the Palm identity for Borel sets of marked points (P3.4)
 

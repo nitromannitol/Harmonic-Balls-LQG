@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.GFF
+module
+
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-!
 # A.s. homogeneity of the whole-plane GFF pairing for a fixed scalar and test function

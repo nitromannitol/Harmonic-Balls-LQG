@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Potential.GreenGeneralHolder
-import HarmonicBalls.Proofs.Sec2.GreenPotentialGeneral
-import HarmonicBalls.FirstPass.Phase2.BallMassBoundsHolds
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs29
-import HarmonicBalls.FirstPass.Phase2.CoordChangeZeroHolds
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenGeneralHolder
+public import HarmonicBalls.Proofs.Sec2.GreenPotentialGeneral
+public import HarmonicBalls.FirstPass.Phase2.BallMassBoundsHolds
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs29
+public import HarmonicBalls.FirstPass.Phase2.CoordChangeZeroHolds
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+
+@[expose] public section
 
 /-!
 # The Green clause of Proposition 2.5 without hypotheses

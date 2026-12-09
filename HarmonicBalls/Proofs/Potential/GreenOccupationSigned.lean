@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenOccupationTailBound
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenOccupationTailBound
+
+@[expose] public section
 
 /-! # Signed Brownian occupation and Green integrals
 

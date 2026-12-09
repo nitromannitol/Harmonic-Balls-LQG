@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockProfileZeroOne
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockProfileZeroOne
+
+@[expose] public section
 
 /-! # Moments of the dyadic clock increments along a fixed path
 

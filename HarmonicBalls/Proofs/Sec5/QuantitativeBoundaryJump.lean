@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.NullBoundaryContact
-import HarmonicBalls.Proofs.Sec5.BoundaryJumpCount
-import HarmonicBalls.Proofs.Sec5.InteriorTimeContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.NullBoundaryContact
+public import HarmonicBalls.Proofs.Sec5.BoundaryJumpCount
+public import HarmonicBalls.Proofs.Sec5.InteriorTimeContinuity
+
+@[expose] public section
 
 /-! # Quantitative boundary jumps
 

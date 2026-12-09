@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankInteriorAdmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankInteriorAdmissibility
+
+@[expose] public section
 
 /-! # Admissibility for locally finite-rank deletions crossing the boundary -/
 
@@ -108,7 +112,6 @@ theorem leastSupersolutionOn_locallyFiniteRankOn_punctured_disc_mem_iff_interior
     intro x hx hxz
     rw [heq (hcl hx)]
     exact hw.2.2 x hx hxz
-
 
 /-- Admissibility places all deleted interior points inside the full-disc cluster. -/
 theorem inter_ball_subset_cluster_of_locallyFiniteRankOn_punctured_admissible

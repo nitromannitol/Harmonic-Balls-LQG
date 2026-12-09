@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExteriorClockConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExteriorClockConvergence
+
+@[expose] public section
 
 /-! # Convergence of the clock without insertion for every `0 < γ < 2`
 

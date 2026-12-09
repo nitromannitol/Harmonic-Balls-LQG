@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CountableCircleDecoder
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedCircleGaussianL2
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CountableCircleDecoder
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedCircleGaussianL2
+
+@[expose] public section
 
 /-!
 # Countable family of mollified circle pairings: deterministic scales and almost sure convergence

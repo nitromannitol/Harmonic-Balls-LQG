@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterClassSelection
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterClassSelection
+
+@[expose] public section
 
 /-! # Selecting the scale and parity class for mass-diameter gluing -/
 

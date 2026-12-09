@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedCenteredGreenKernel
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedCenteredGreenKernel
+
+@[expose] public section
 
 /-!
 # The centered Green operator on `L²(ν)`

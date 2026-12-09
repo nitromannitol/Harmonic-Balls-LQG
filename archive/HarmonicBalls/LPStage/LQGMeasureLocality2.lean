@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.LPStage.CircleAverageApprox2
-import HarmonicBalls.LPStage.LQGMeasureLocality
-import HarmonicBalls.LPStage.LQGMeasureSquare
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.CircleAverageApprox2
+public import HarmonicBalls.LPStage.LQGMeasureLocality
+public import HarmonicBalls.LPStage.LQGMeasureSquare
+
+@[expose] public section
 
 /-!
 # The circle-average link from the whole-plane GFF, and unconditional locality of the LQG measure

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGFineScaleGrid
-import LatticeProb.Gauss.CircleAverageModulusUniform
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGFineScaleGrid
+public import LatticeProb.Gauss.CircleAverageModulusUniform
+
+@[expose] public section
 
 /-! # Finite grids in the unit square
 

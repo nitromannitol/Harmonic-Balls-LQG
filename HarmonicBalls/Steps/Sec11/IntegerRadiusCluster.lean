@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.LargeRadiusCluster
+module
+
+public import HarmonicBalls.Steps.Sec11.LargeRadiusCluster
+
+@[expose] public section
 
 /-!
 # Large finite-radius representatives of regularized clusters

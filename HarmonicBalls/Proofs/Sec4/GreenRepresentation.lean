@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec3.Basic
-import HarmonicBalls.Steps.Sec4.LeastSupersolutionHolder
+module
+
+public import HarmonicBalls.Proofs.Sec3.Basic
+public import HarmonicBalls.Steps.Sec4.LeastSupersolutionHolder
+
+@[expose] public section
 
 /-!
 # Green representation on a disc (`GreenRepresentationBallStep`)

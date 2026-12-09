@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11i.Certificate
-import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
-import HarmonicBalls.Steps.Sec11.InternalMetricPullback
-import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
-import HarmonicBalls.FirstPass.S11i.PinchMeasurable
+module
+
+public import HarmonicBalls.FirstPass.S11i.Certificate
+public import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
+public import HarmonicBalls.Steps.Sec11.InternalMetricPullback
+public import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
+public import HarmonicBalls.FirstPass.S11i.PinchMeasurable
+
+@[expose] public section
 
 /-!
 # Measurability of the internal distances of the corrected local certificate in `(ω, z)`

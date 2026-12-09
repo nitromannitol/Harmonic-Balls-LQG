@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchBufferedWeight
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchBoundaryScaling
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchBufferedWeight
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchBoundaryScaling
+
+@[expose] public section
 
 /-! Lower boundary-distance estimates for the first pinch-event Weyl shift. -/
 
@@ -65,6 +69,5 @@ theorem IsPinchPointProofConfiguration.root_boundary_weyl_lower_bound
       intro x hx
       rw [hf x hx]) hreverse
   simpa only [frontier_ball (0 : ℂ) hδ2.ne'] using hg
-
 
 end HarmonicBalls

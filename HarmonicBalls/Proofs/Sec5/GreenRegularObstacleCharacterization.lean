@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
-import HarmonicBalls.Proofs.Sec5.GeneralDomainClusterOpen
-import HarmonicBalls.Proofs.Sec5.GeneralDomainNoncontactHarmonicity
+module
+
+public import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainClusterOpen
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainNoncontactHarmonicity
+
+@[expose] public section
 
 /-! # Green-regular obstacle characterization
 
@@ -59,7 +63,6 @@ theorem isOpen_candidate_noncontact
     filter_upwards [hU.mem_nhds hx.1,
       (hGcont.const_mul (-t)).eventually_lt (hvcont x hx.1) hlt] with y hy hlt'
     exact ⟨hy, Or.inr hlt'⟩
-
 
 /-- Comparison on a bounded domain when the larger function has the prescribed
 Laplacian wherever it is strictly larger. -/

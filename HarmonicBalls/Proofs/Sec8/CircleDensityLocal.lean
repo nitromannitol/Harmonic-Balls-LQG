@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.CircleDensity
+module
+
+public import HarmonicBalls.Proofs.Sec8.CircleDensity
+
+@[expose] public section
 
 /-! # Local circle-density approximations
 

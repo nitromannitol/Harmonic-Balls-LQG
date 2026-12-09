@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+
+@[expose] public section
 
 /-! # Local containment for countable centre families -/
 

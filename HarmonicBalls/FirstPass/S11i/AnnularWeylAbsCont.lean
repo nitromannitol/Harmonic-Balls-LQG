@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S8c.WeylOffOrigin
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S8c.WeylOffOrigin
+
+@[expose] public section
 
 /-!
 # Absolute continuity of the insertion LQG measure on the unit ball (Step 8)

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GermLimit
-import HarmonicBalls.Proofs.Sec8.StationaryBirkhoff
+module
+
+public import HarmonicBalls.Proofs.Sec8.GermLimit
+public import HarmonicBalls.Proofs.Sec8.StationaryBirkhoff
+
+@[expose] public section
 
 /-!
 # Stationary good-scale frequencies

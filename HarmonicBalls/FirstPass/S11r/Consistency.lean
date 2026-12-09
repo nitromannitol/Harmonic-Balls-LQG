@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Steps.Sec11.MetricConstantScaling
-import HarmonicBalls.FirstPass.S11r.InternalSubdomain
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+public import HarmonicBalls.FirstPass.S11r.InternalSubdomain
+
+@[expose] public section
 
 /-!
 # Pointwise consistency of the normalised local metrics, the identity (22)

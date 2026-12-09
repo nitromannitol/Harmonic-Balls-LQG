@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedObservationIntegrability
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedObservationIntegrability
+
+@[expose] public section
 
 /-!
 # Observation integrability for finite sources
@@ -91,6 +95,5 @@ theorem ae_lqg_finiteSource_transposedGreen_observation_integrability
   intro V ν hV hVb hf hν
   let : IsFiniteMeasure ν := hf
   exact finiteSource_transposedGreen_observation_integrability hup hV hVb hν
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.RootedLocalSmallTolerance
-import HarmonicBalls.Proofs.Sec6.SingularRootPolynomialOrigin
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedLocalSmallTolerance
+public import HarmonicBalls.Proofs.Sec6.SingularRootPolynomialOrigin
+
+@[expose] public section
 
 /-! # Polynomial tails for small avoidance tolerances
 
@@ -53,7 +57,6 @@ theorem exists_rooted_finiteCover_goodAnnuli_count_tail_smallTolerance
       intro x hx
       exact hlocal κ hκ hac x s ε hs hε ht
     _ = _ := by simp
-
 
 /-- A unit-disc cover gives a rooted count tail with a geometric prefactor. -/
 theorem exists_rooted_unitDisc_goodAnnuli_count_tail_smallTolerance
@@ -111,7 +114,6 @@ theorem exists_rooted_unitDisc_goodAnnuli_count_tail_smallTolerance
       htail κ hκ hac T s ε hs hε ht
     _ ≤ _ := by gcongr
 
-
 /-- Arbitrarily high input tail exponents absorb the unit-disc covering cost. -/
 theorem exists_rooted_unitDisc_goodAnnuli_polynomial_tail_smallTolerance
     (hgrowth : LQGVolumeGrowthAllScalesStmt.{u})
@@ -150,7 +152,6 @@ theorem exists_rooted_unitDisc_goodAnnuli_polynomial_tail_smallTolerance
     _ ≤ ENNReal.ofReal ((2800 / (min s 1 * ε)) ^ 2) *
         ENNReal.ofReal (C * ε ^ (q + 2)) := by simpa only [he] using ht κ hk hac s ε hs hε hε1 hlog
     _ = _ := by rw [← ENNReal.ofReal_mul (sq_nonneg _), hid]
-
 
 /-- A singular-mass root has a polynomial count tail for zero-strength annuli. -/
 theorem exists_singular_unitDisc_root_zero_goodAnnuli_polynomial_tail_smallTolerance
@@ -215,7 +216,6 @@ theorem exists_singular_unitDisc_root_zero_goodAnnuli_polynomial_tail_smallToler
         measurableSet_ball (fun _ => 1) measurable_const] with p hp hpE
       exact ⟨hp, hpE⟩
     _ ≤ _ := htail κ hk hac ε hε hε1 hlog
-
 
 /-- Separated singular roots have a polynomial count tail for singular annuli. -/
 theorem exists_singular_unitDisc_root_separated_goodAnnuli_polynomial_tail_smallTolerance
@@ -283,7 +283,6 @@ theorem exists_singular_unitDisc_root_separated_goodAnnuli_polynomial_tail_small
       (annulus_separated_of_six_mul_le_norm hrpos hsep) ?_ hr.2.2
     rw [hp]
   exact lt_of_le_of_lt hcount hbad
-
 
 /-- The singular-root origin bound removes the separation restriction. -/
 theorem exists_singular_unitDisc_root_goodAnnuli_polynomial_tail_smallTolerance
@@ -363,6 +362,5 @@ theorem exists_singular_unitDisc_root_goodAnnuli_polynomial_tail_smallTolerance
       rw [← ENNReal.ofReal_add (by positivity) (by positivity)]
       congr 1
       ring
-
 
 end HarmonicBalls.Section6

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianStoppedLogPotentialTail
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianStoppedLogPotentialTail
+
+@[expose] public section
 
 /-! # Sharp logarithmic tails of stopped Brownian occupation
 

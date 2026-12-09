@@ -1,12 +1,16 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
-import HarmonicBalls.LPStage.LQGMeasure
-import HarmonicBalls.LPStage.PlaneTopology
-import HarmonicBalls.LPStage.LQGMeasureInputs
-import HarmonicBalls.LPStage.LQGMeasureNonatomic
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassRescaled
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassTail
-import HarmonicBalls.LPStage.LQGMeasureFullSupport3
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+public import HarmonicBalls.LPStage.LQGMeasure
+public import HarmonicBalls.LPStage.PlaneTopology
+public import HarmonicBalls.LPStage.LQGMeasureInputs
+public import HarmonicBalls.LPStage.LQGMeasureNonatomic
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassRescaled
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassTail
+public import HarmonicBalls.LPStage.LQGMeasureFullSupport3
+
+@[expose] public section
 
 /-!
 # Square positivity of the LQG measure

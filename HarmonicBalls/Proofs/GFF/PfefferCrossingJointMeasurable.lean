@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.PfefferAroundAEMeasurable
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferAroundAEMeasurable
+public import Mathlib.MeasureTheory.Measure.Prod
+
+@[expose] public section
 
 /-! # Joint measurability of annular distances
 

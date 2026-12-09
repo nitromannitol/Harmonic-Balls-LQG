@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedEigenTransition
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedEigenTransition
+
+@[expose] public section
 
 /-!
 # The eigenfunction kernel against bounded continuous functions

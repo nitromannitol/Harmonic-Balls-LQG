@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ConeDilation
-import HarmonicBalls.Proofs.Sec6.GreenSizeTranslation
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeDilation
+public import HarmonicBalls.Proofs.Sec6.GreenSizeTranslation
+
+@[expose] public section
 
 /-! # Translation covariance of cone mass events -/
 

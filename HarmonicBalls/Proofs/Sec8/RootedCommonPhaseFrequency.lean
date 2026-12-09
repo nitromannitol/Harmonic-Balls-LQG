@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.JointPhaseFrequencyTransfer
-import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
+module
+
+public import HarmonicBalls.Proofs.Sec8.JointPhaseFrequencyTransfer
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
+
+@[expose] public section
 
 /-! # Rooted frequency from common local approximations
 

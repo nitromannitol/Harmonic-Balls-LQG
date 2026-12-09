@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideRadialTests
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideRadialTests
+
+@[expose] public section
 
 /-! # The pinned reference circle from the outside field
 

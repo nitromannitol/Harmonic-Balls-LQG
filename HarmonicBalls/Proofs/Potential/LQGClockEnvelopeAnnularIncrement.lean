@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedAnnealedIncrement
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedOccupationIncrement
-import HarmonicBalls.Proofs.Potential.LQGClockUniformInnerExpectation
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedAnnealedIncrement
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedOccupationIncrement
+public import HarmonicBalls.Proofs.Potential.LQGClockUniformInnerExpectation
+
+@[expose] public section
 
 /-! # Annular clock increments under an integrable pair envelope
 

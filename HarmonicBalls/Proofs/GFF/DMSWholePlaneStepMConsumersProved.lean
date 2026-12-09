@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.DMSWholePlaneMarkedChainProved
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmLambdaMeasurable
+module
+
+public import HarmonicBalls.Proofs.GFF.DMSWholePlaneMarkedChainProved
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmLambdaMeasurable
+
+@[expose] public section
 
 /-!
 # The coded Palm identities for actual whole-plane fields

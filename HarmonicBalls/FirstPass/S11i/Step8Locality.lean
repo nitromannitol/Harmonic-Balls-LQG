@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Steps.Sec11.ApproximatePaths
-import HarmonicBalls.Steps.Sec11.PinchInequalities
+module
+
+public import Mathlib
+public import HarmonicBalls.Steps.Sec11.ApproximatePaths
+public import HarmonicBalls.Steps.Sec11.PinchInequalities
+
+@[expose] public section
 
 /-!
 # Locality of the internal metric on a cutoff ball (Step 8)

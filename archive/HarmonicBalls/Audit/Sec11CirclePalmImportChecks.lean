@@ -1,8 +1,12 @@
-import HarmonicBalls
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CirclePotential
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmStepMDMS
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleDecoderGFFIdentification
+module
+
+public import HarmonicBalls
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CirclePotential
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmStepMDMS
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleDecoderGFFIdentification
+
+@[expose] public section
 
 /-! # Combined-import check: StepM export, named decoder identification, circle potentials
 

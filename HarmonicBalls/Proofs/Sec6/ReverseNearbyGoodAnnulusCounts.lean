@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.ReverseNearbyGoodAnnulus
+module
+
+public import HarmonicBalls.Proofs.Sec6.ReverseNearbyGoodAnnulus
+
+@[expose] public section
 
 /-! # Upper bounds for nearby good-annulus counts -/
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LBMClauseEveryStartClock
-import HarmonicBalls.Proofs.Potential.WeightedPrimitiveCauchy
-import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+module
+
+public import HarmonicBalls.Proofs.Potential.LBMClauseEveryStartClock
+public import HarmonicBalls.Proofs.Potential.WeightedPrimitiveCauchy
+public import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+
+@[expose] public section
 
 /-!
 # LQG clocks of the inserted field from every start, for every `0 < γ < 2`

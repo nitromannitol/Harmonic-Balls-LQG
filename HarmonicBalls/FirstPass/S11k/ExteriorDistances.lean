@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11k.ExteriorPairings
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.FirstPass.S11u
+module
+
+public import HarmonicBalls.FirstPass.S11k.ExteriorPairings
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.FirstPass.S11u
+
+@[expose] public section
 
 /-!
 # Section 11: exterior versions of exit distances

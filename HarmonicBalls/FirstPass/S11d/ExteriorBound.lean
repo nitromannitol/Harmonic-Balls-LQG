@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import HarmonicBalls.FirstPass.S11d.Finite
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import HarmonicBalls.FirstPass.S11d.Finite
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, finiteness of the exterior internal diameter

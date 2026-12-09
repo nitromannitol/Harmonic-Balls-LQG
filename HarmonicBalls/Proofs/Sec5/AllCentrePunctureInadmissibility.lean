@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.PunctureInadmissibilityAllTimes
-import HarmonicBalls.Proofs.Sec5.OpenHorizonPositivity
+module
+
+public import HarmonicBalls.Proofs.Sec5.PunctureInadmissibilityAllTimes
+public import HarmonicBalls.Proofs.Sec5.OpenHorizonPositivity
+
+@[expose] public section
 
 /-! # Puncture inadmissibility for all disc centres
 
@@ -187,6 +191,5 @@ theorem ae_locally_finite_puncture_inadmissible_all_centres
     rw [closure_sdiff_locally_finite_ball zero_lt_one hKloc]
     exact ball_subset_closedBall (hKR ha)
   exact hdisc z hz K hKR hKloc hzK a ha t ht ((hadm.1 a hac).mono subset_closure)
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.Closure.PinchEventTypeZero
-import HarmonicBalls.Proofs.Sec6.PotentialRatioAEMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.PinchEventTypeZero
+public import HarmonicBalls.Proofs.Sec6.PotentialRatioAEMeasurable
+
+@[expose] public section
 
 /-!
 # Measurability of the measure-valued LQG field (discharge of `haem`)
@@ -284,6 +288,5 @@ theorem pinchEventPositive_typeZero_of_raw_locality {U T Q' Q : Set ℂ}
   · exact hE.diff (measurableSet_toMeasurable P S)
   · rw [measure_sdiff_null hS0]
     exact hEpos
-
 
 end HarmonicBalls

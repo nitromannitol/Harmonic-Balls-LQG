@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PuncturedPathLength
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+module
+
+public import HarmonicBalls.Steps.Sec11.PuncturedPathLength
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+
+@[expose] public section
 
 /-! # A path crossing a puncture
 
@@ -177,6 +181,5 @@ theorem IsEuclideanLengthMetric.small_detours_of_internalMetric_sdiff_zero_eq
   rw [hremove a ⟨ha, by simpa only [mem_singleton_iff] using ha0⟩
     b ⟨hb, by simpa only [mem_singleton_iff] using hb0⟩]
   exact hlt
-
 
 end HarmonicBalls

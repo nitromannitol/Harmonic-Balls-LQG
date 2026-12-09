@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.CountableCrossingNoHoles
+module
+
+public import HarmonicBalls.Proofs.Sec10.CountableCrossingNoHoles
+
+@[expose] public section
 
 /-! # Countable empty-annulus criterion for holes
 

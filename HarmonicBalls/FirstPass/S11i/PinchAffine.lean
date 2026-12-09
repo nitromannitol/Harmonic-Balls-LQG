@@ -1,7 +1,11 @@
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Defs.Annuli
-import HarmonicBalls.FirstPass.S11c.GreenTranslate11_7
-import HarmonicBalls.Proofs.Sec5.GreenScaling
+module
+
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Defs.Annuli
+public import HarmonicBalls.FirstPass.S11c.GreenTranslate11_7
+public import HarmonicBalls.Proofs.Sec5.GreenScaling
+
+@[expose] public section
 
 /-!
 # Affine transfer of the pinch event (write-up l.223-225, deterministic part)

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.AdmissibleObservationLaw
-import HarmonicBalls.Proofs.GFF.CoordinateModification
-import LatticeProb.LQG.Metric.Field.RandomDistVersion
+module
+
+public import HarmonicBalls.Proofs.GFF.AdmissibleObservationLaw
+public import HarmonicBalls.Proofs.GFF.CoordinateModification
+public import LatticeProb.LQG.Metric.Field.RandomDistVersion
+
+@[expose] public section
 
 /-! # Full test distribution-valued versions
 

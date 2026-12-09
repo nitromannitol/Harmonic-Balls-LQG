@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.ScaledInteriorCoreReturn
-import HarmonicBalls.Proofs.Sec6.AnnulusMassSandwich
-import HarmonicBalls.Proofs.Sec6.CollarAvoidanceComparison
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledInteriorCoreReturn
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassSandwich
+public import HarmonicBalls.Proofs.Sec6.CollarAvoidanceComparison
+
+@[expose] public section
 
 /-! # Nearby-annulus estimates for arbitrary interior margins -/
 
@@ -49,7 +53,6 @@ theorem exists_scale_uniform_nearby_core_return_of_margin
     rw [dist_comm z w] at h
     nlinarith
 
-
 /-- Nearby-annulus avoidance comparison, uniform in scale and centre. The
     comparison witness includes the complement of a interior core with any prescribed positive margin. -/
 theorem exists_scale_uniform_nearby_avoidance_comparison_of_margin
@@ -73,6 +76,5 @@ theorem exists_scale_uniform_nearby_avoidance_comparison_of_margin
     (annulus w (3*r) (5*r))
     {q | r * (3 + κ) ≤ dist q z ∧ dist q z ≤ r * (5 - κ)} Y).trans
   exact add_le_add le_rfl (le_of_lt (hreturn r hr z w hw x hx))
-
 
 end HarmonicBalls.Section6

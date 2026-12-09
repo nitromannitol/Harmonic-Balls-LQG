@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
+
+@[expose] public section
 
 /-! # Gluing small tile diameters through a connected core -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.DenseVolumeGrowth
-import HarmonicBalls.Proofs.Sec5.ContainmentEventLaw
+module
+
+public import HarmonicBalls.Proofs.Sec5.DenseVolumeGrowth
+public import HarmonicBalls.Proofs.Sec5.ContainmentEventLaw
+
+@[expose] public section
 
 /-! # Centre sections of containment failure
 

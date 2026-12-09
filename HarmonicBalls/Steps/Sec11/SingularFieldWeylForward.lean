@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylFieldZero
-import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylFieldZero
+public import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+
+@[expose] public section
 
 /-! # Forward Weyl identity for the logarithmically singular field
 

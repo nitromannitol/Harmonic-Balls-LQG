@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.QuantitativeNearbyAnnulus
+module
+
+public import HarmonicBalls.Proofs.Sec6.QuantitativeNearbyAnnulus
+
+@[expose] public section
 
 /-! # Relative collar mass and threshold slack
 

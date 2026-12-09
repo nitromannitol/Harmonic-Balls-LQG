@@ -1,4 +1,8 @@
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # The singular-field metric hypothesis

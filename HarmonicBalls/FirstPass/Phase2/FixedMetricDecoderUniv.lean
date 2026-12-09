@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.FixedMetricDecoderDerived
-import HarmonicBalls.FirstPass.S11aj.Mixture
+module
+
+public import HarmonicBalls.FirstPass.Phase2.FixedMetricDecoderDerived
+public import HarmonicBalls.FirstPass.S11aj.Mixture
+
+@[expose] public section
 
 /-!
 # Fixed-metric normalized measurable decoder, common to all sample spaces

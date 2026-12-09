@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec3.Assembly
-import HarmonicBalls.Steps.Sec4.ClusterLowerBound
+module
+
+public import HarmonicBalls.Proofs.Sec3.Assembly
+public import HarmonicBalls.Steps.Sec4.ClusterLowerBound
+
+@[expose] public section
 
 /-!
 # Proposition 4.1 (prop:lower-bound)
@@ -22,7 +26,6 @@ theorem clusterLowerBound_proved (hI2 : LQGVolumeGrowthAllScalesStmt.{u}) : Clus
     greenPotentialBallContinuousStep_holds obstacleConservationOfMassStep3_holds
 
 section FromLiterature
-
 
 variable
   (hDG : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (γ : ℝ) (hC : Ω → (ℂ → ℝ) → ℝ)

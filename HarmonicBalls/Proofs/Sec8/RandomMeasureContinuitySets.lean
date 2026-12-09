@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
-import Mathlib.MeasureTheory.Measure.Portmanteau
-import Mathlib.MeasureTheory.Measure.GiryMonad
-import Mathlib.MeasureTheory.SetAlgebra
+module
+
+public import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+public import Mathlib.MeasureTheory.Measure.GiryMonad
+public import Mathlib.MeasureTheory.SetAlgebra
+
+@[expose] public section
 
 /-! # Common continuity sets for random measures
 

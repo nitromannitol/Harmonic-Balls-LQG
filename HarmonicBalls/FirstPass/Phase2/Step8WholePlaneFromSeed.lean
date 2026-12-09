@@ -1,22 +1,26 @@
-import HarmonicBalls.FirstPass.Phase2.Step8AllScalesFixedMetric
-import HarmonicBalls.FirstPass.Phase2.Step8SeedFixedMetric
-import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
-import HarmonicBalls.FirstPass.Phase2.LengthUnivDerived
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
-import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
-import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
-import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovConditionalPositiveHolds
-import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
-import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
-import HarmonicBalls.FirstPass.S11t
-import HarmonicBalls.FirstPass.S11r
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8AllScalesFixedMetric
+public import HarmonicBalls.FirstPass.Phase2.Step8SeedFixedMetric
+public import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
+public import HarmonicBalls.FirstPass.Phase2.LengthUnivDerived
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+public import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
+public import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+public import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovConditionalPositiveHolds
+public import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
+public import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+public import HarmonicBalls.FirstPass.S11t
+public import HarmonicBalls.FirstPass.S11r
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-!
 # Step 8 of Lemma 11.13: the whole-plane certificate frequency of every model

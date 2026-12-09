@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11i.Step8FailureIdentification
-import HarmonicBalls.FirstPass.S11ai.RootedCertSpecialized
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11i.Step8FailureIdentification
+public import HarmonicBalls.FirstPass.S11ai.RootedCertSpecialized
+
+@[expose] public section
 
 /-!
 # Local decoder compatibility of the unit-scale window frequency (Step 8)

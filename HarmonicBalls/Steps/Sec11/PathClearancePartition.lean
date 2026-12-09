@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.CompactBoundaryClearance
-import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+module
+
+public import HarmonicBalls.Steps.Sec11.CompactBoundaryClearance
+public import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+
+@[expose] public section
 
 /-! # Partitions of a path with boundary clearance -/
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.BrownianHittingTransfer
-import HarmonicBalls.Proofs.Sec6.BoundedHarmonicExit
-import HarmonicBalls.Proofs.Sec4.Sweep
-import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianHittingTransfer
+public import HarmonicBalls.Proofs.Sec6.BoundedHarmonicExit
+public import HarmonicBalls.Proofs.Sec4.Sweep
+public import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
+
+@[expose] public section
 
 /-! # Restarting compact avoidance at a disc exit
 

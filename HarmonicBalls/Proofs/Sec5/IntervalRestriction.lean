@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec5.StrongCompatibility
+module
+
+public import HarmonicBalls.Steps.Sec5.StrongCompatibility
+
+@[expose] public section
 
 /-! # Restricting regularized cluster intervals before exit -/
 

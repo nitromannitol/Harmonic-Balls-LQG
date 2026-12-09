@@ -1,15 +1,19 @@
-import HarmonicBalls.FirstPass.S11j.FieldLevel11_15
-import HarmonicBalls.FirstPass.S11j.CertificateTransfer
-import HarmonicBalls.FirstPass.S11j.CoreShift11_15
-import HarmonicBalls.FirstPass.S11j.ShiftMetric11_15
-import HarmonicBalls.FirstPass.S11j.B2Finite
-import HarmonicBalls.FirstPass.S11j.PositiveWeylBump
-import HarmonicBalls.FirstPass.S11j.PositiveWeylInverse
-import HarmonicBalls.FirstPass.S11j.PositiveWeylFinite
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11e.FirstEvent
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11j.FieldLevel11_15
+public import HarmonicBalls.FirstPass.S11j.CertificateTransfer
+public import HarmonicBalls.FirstPass.S11j.CoreShift11_15
+public import HarmonicBalls.FirstPass.S11j.ShiftMetric11_15
+public import HarmonicBalls.FirstPass.S11j.B2Finite
+public import HarmonicBalls.FirstPass.S11j.PositiveWeylBump
+public import HarmonicBalls.FirstPass.S11j.PositiveWeylInverse
+public import HarmonicBalls.FirstPass.S11j.PositiveWeylFinite
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11e.FirstEvent
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Lemma 11.15 at the field level: conditional assembly

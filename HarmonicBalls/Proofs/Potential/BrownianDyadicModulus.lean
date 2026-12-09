@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianDyadicPairCount
-import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianDyadicPairCount
+public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+
+@[expose] public section
 
 /-! # Dyadic Brownian modulus
 

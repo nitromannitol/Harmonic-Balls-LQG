@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGUniformGreenTail
-import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumConvergence
-import HarmonicBalls.FirstPass.LPBridge.M4
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGUniformGreenTail
+public import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumConvergence
+public import HarmonicBalls.FirstPass.LPBridge.M4
+
+@[expose] public section
 
 /-!
 # Green integrals against continuous tests

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec4.Basic
+module
+
+public import HarmonicBalls.Steps.Sec4.Basic
+
+@[expose] public section
 
 /-!
 # Proposition 4.1 (prop:lower-bound, line 673): reduction to Sections 2-3 and Appendix A

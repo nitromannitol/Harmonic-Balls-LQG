@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11c.Frequency
-import HarmonicBalls.FirstPass.S11c.Window
+module
+
+public import HarmonicBalls.FirstPass.S11c.Frequency
+public import HarmonicBalls.FirstPass.S11c.Window
+
+@[expose] public section
 
 /-!
 # Proposition 11.7, the window count of an ergodic event

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusCoverScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusCoverScaling
+
+@[expose] public section
 
 /-! # Finite-cover mass estimate
 

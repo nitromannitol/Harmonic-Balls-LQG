@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11h.Faithful
+module
+
+public import HarmonicBalls.FirstPass.S11h.Faithful
+
+@[expose] public section
 
 /-!
 # Geometric preconditions of N2 from the buffered pinch geometry

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
-import HarmonicBalls.Proofs.GFF.LogInsertionCircleAverages
+module
+
+public import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+public import HarmonicBalls.Proofs.GFF.LogInsertionCircleAverages
+
+@[expose] public section
 
 /-! # Joint logarithmic insertion of continuous circle profiles
 

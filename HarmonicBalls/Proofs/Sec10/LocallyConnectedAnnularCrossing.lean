@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.FiniteContinuumCrossings
-import Mathlib.Topology.Connected.LocallyConnected
+module
+
+public import HarmonicBalls.Proofs.Sec10.FiniteContinuumCrossings
+public import Mathlib.Topology.Connected.LocallyConnected
+
+@[expose] public section
 
 /-!
 # Annular crossings with locally connected annular slice

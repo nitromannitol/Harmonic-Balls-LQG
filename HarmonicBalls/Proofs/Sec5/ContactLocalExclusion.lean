@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.ContactMassContinuity
-import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
-import HarmonicBalls.Proofs.Sec7.ClusterContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.ContactMassContinuity
+public import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
+public import HarmonicBalls.Proofs.Sec7.ClusterContinuity
+
+@[expose] public section
 
 /-!
 # Local exclusion at boundary contact

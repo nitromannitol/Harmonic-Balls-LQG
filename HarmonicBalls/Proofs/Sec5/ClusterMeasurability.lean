@@ -1,7 +1,11 @@
-import HarmonicBalls.Draft.Section5
-import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
-import HarmonicBalls.Proofs.Sec5.ScaleInvariance
-import HarmonicBalls.Draft.Section3
+module
+
+public import HarmonicBalls.Draft.Section5
+public import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+public import HarmonicBalls.Proofs.Sec5.ScaleInvariance
+public import HarmonicBalls.Draft.Section3
+
+@[expose] public section
 
 /-! # Measurable cluster operations -/
 

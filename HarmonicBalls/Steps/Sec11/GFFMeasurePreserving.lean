@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec2.MixtureGFF
+module
+
+public import HarmonicBalls.Proofs.Sec2.MixtureGFF
+
+@[expose] public section
 
 /-! # Pulling back a whole-plane GFF
 
@@ -51,6 +55,5 @@ theorem IsWholePlaneGFF.comp_measurePreserving
     rw [hf.map_eq] at heq
     exact heq.symm.trans (h.covariance_eq o o' ho ho')
   · exact hf.quasiMeasurePreserving.tendsto_ae h.ae_continuousOn_circle
-
 
 end HarmonicBalls

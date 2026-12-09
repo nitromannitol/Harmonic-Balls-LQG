@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ExhaustionClusterCompatibility
-import HarmonicBalls.Proofs.Sec5.GreenRegularLQGCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.ExhaustionClusterCompatibility
+public import HarmonicBalls.Proofs.Sec5.GreenRegularLQGCompatibility
+
+@[expose] public section
 
 /-! # Conditional exhaustion export for strong compatibility
 

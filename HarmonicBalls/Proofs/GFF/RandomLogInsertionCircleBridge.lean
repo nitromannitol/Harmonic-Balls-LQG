@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.LogInsertionCircleAverages
+module
+
+public import HarmonicBalls.Proofs.GFF.LogInsertionCircleAverages
+
+@[expose] public section
 
 /-! # Fixed circles under random logarithmic insertion
 

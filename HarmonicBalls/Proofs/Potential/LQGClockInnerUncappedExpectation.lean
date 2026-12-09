@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Potential.LQGClockEnvelopeAnnularIncrement
-import HarmonicBalls.Proofs.Potential.BrownianSingularShiftedRieszEnergy
-import HarmonicBalls.Proofs.Potential.LQGClockFineInnerExpectation
-import HarmonicBalls.Proofs.Potential.LQGClockFullInnerExpectation
-import HarmonicBalls.Proofs.Potential.LQGClockCutoffGluing
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockEnvelopeAnnularIncrement
+public import HarmonicBalls.Proofs.Potential.BrownianSingularShiftedRieszEnergy
+public import HarmonicBalls.Proofs.Potential.LQGClockFineInnerExpectation
+public import HarmonicBalls.Proofs.Potential.LQGClockFullInnerExpectation
+public import HarmonicBalls.Proofs.Potential.LQGClockCutoffGluing
+
+@[expose] public section
 
 /-! # Expected inner occupations without truncation
 

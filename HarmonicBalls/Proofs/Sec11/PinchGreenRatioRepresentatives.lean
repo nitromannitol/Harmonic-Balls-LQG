@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOutsideGreenRepresentative
-import HarmonicBalls.Proofs.Sec8.AEPiSystemRatioRepresentatives
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOutsideGreenRepresentative
+public import HarmonicBalls.Proofs.Sec8.AEPiSystemRatioRepresentatives
+
+@[expose] public section
 
 /-! # Green-potential representatives from local mass ratios -/
 

@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Proofs.Potential.LQGClockSummableConstruction
-import LatticeProb.Gauss.RegressionDualCauchy
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Potential.LQGClockSummableConstruction
+public import LatticeProb.Gauss.RegressionDualCauchy
+
+@[expose] public section
 
 /-! # Subcritical exponents for Liouville clock estimates
 
@@ -65,7 +69,6 @@ theorem integral_unit_triangle_rpow {q : ℝ} (hq : q < 1) :
   have hn2 : 2 - q ≠ 0 := by linarith
   field_simp [hn1, hn2]
   ring
-
 
 open MarkovProcess Filter Topology
 open scoped NNReal

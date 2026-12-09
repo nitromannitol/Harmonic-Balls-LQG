@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PuncturedCircleCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.PuncturedCircleCrossings
+
+@[expose] public section
 
 /-! # Cut points of continuous loops
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.AEGermTriviality
-import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
-import HarmonicBalls.Proofs.Sec8.PhaseCircleSections
+module
+
+public import HarmonicBalls.Proofs.Sec8.AEGermTriviality
+public import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
+public import HarmonicBalls.Proofs.Sec8.PhaseCircleSections
+
+@[expose] public section
 
 /-! # Ergodicity of stationary local paths
 

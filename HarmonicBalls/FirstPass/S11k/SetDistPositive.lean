@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+
+@[expose] public section
 
 /-!
 # Positivity of the boundary distance `D(∂B_δ, ∂B_{2δ})`

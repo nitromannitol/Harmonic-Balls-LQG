@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExpectationLimit
-import Mathlib.MeasureTheory.Function.UniformIntegrable
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExpectationLimit
+public import Mathlib.MeasureTheory.Function.UniformIntegrable
+
+@[expose] public section
 
 /-! # Convergence of expected Liouville exit times
 

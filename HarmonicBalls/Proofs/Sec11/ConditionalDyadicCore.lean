@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalVariableCore
-import HarmonicBalls.Proofs.Sec11.ConditionalDyadicSeed
-import HarmonicBalls.Proofs.Sec11.DyadicProtectedClass
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalVariableCore
+public import HarmonicBalls.Proofs.Sec11.ConditionalDyadicSeed
+public import HarmonicBalls.Proofs.Sec11.DyadicProtectedClass
+
+@[expose] public section
 
 /-! # Conditional mass and diameter via dyadic cores
 

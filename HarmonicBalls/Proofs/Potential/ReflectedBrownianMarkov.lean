@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedLebesgueInvariance
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedLebesgueInvariance
+
+@[expose] public section
 
 /-!
 # The Markov property of reflected Brownian motion in the unit square and occupation integrals

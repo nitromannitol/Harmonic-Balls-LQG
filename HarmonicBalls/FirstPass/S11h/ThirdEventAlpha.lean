@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11h.ThirdEventMeasurable
+module
+
+public import HarmonicBalls.FirstPass.S11h.ThirdEventMeasurable
+
+@[expose] public section
 
 /-! # Measurability of the internal metric with a logarithmic insertion -/
 

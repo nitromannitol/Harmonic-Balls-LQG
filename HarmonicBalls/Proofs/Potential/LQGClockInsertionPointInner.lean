@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGApproxNearInsertionPower
-import HarmonicBalls.Proofs.Potential.BrownianOriginOccupationDensity
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGApproxNearInsertionPower
+public import HarmonicBalls.Proofs.Potential.BrownianOriginOccupationDensity
+
+@[expose] public section
 
 /-! # Inner clock occupation for Brownian motion started at the insertion point
 

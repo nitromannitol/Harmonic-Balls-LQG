@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GreenUniformBound
-import HarmonicBalls.Proofs.Potential.GeneralDomainSourceFreePotential
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenUniformBound
+public import HarmonicBalls.Proofs.Potential.GeneralDomainSourceFreePotential
+
+@[expose] public section
 
 /-! # Source-free disc potentials
 
@@ -114,7 +118,5 @@ theorem continuousOn_greenPotential_ball_of_source_free_open
     (hU : IsOpen U) (hUB : U ⊆ ball (0 : ℂ) R) (hνU : ν U = 0) :
     ContinuousOn (greenPotential (ball 0 R) ν) U :=
   (harmonicOnNhd_greenPotential_ball_of_source_free_open hK hKB hν hU hUB hνU).continuousOn
-
-
 
 end HarmonicBalls

@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11k.BundleParts
-import HarmonicBalls.FirstPass.S11k.ExteriorPairings
-import HarmonicBalls.FirstPass.S11k.ExteriorDistances
-import HarmonicBalls.FirstPass.S11h.CorridorSup11_17
-import HarmonicBalls.FirstPass.Frozen.S11g
-import HarmonicBalls.FirstPass.S11t
-import HarmonicBalls.FirstPass.S11u
+module
+
+public import HarmonicBalls.FirstPass.S11k.BundleParts
+public import HarmonicBalls.FirstPass.S11k.ExteriorPairings
+public import HarmonicBalls.FirstPass.S11k.ExteriorDistances
+public import HarmonicBalls.FirstPass.S11h.CorridorSup11_17
+public import HarmonicBalls.FirstPass.Frozen.S11g
+public import HarmonicBalls.FirstPass.S11t
+public import HarmonicBalls.FirstPass.S11u
+
+@[expose] public section
 
 /-!
 # Section 11: the closed-corridor first conjunct `L` has an exterior version

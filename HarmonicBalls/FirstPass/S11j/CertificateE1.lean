@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.InternalDiameterDecoder
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstLawTransfer
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalDiameterDecoder
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstLawTransfer
+
+@[expose] public section
 
 /-!
 # Lemma 11.15: countable reduction of the open first certificate

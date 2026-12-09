@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodFieldLocality
-import HarmonicBalls.Proofs.Sec6.RecenteredLocalityTranslation
+module
+
+public import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodFieldLocality
+public import HarmonicBalls.Proofs.Sec6.RecenteredLocalityTranslation
+
+@[expose] public section
 
 /-! # Recentered very-good annulus locality from translation
 
@@ -76,6 +80,5 @@ theorem isFieldMeasurableModConst_veryGoodAnnulus_recentered_of_translation
   refine ⟨A, hA, ?_⟩
   filter_upwards [hAe] with ω hω
   simpa only [η, mem_ofPred_eq, phaseVeryGoodAnnulus_affineMeasure_translate] using hω
-
 
 end HarmonicBalls.Section6

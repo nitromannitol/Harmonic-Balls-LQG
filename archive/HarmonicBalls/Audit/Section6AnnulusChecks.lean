@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
-import HarmonicBalls.Proofs.Sec6.ShellDecomposition
-import HarmonicBalls.Proofs.Sec6.Section6LiteratureAssembly
-import Lean.Elab.Command
-import Lean.Util.CollectAxioms
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
+public import HarmonicBalls.Proofs.Sec6.ShellDecomposition
+public import HarmonicBalls.Proofs.Sec6.Section6LiteratureAssembly
+public import Lean.Elab.Command
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
 
 /-!
 # Section 6 export checks: Lemma 6.5 (annulus iteration) and Lemma 6.12 (shell decomposition)

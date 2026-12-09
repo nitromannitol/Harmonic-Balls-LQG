@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.InteriorGreenComparison
-import HarmonicBalls.Proofs.Sec4.GreenBalayage
+module
+
+public import HarmonicBalls.Proofs.Sec5.InteriorGreenComparison
+public import HarmonicBalls.Proofs.Sec4.GreenBalayage
+
+@[expose] public section
 
 /-! # Interior Green-function correction for bounded open domains -/
 

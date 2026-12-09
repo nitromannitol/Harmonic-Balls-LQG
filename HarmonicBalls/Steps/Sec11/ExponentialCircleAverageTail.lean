@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.CircleAverageBrownian
-import HarmonicBalls.Steps.Sec11.ScaledBallNormalization
-import Mathlib.Probability.Moments.MGFAnalytic
+module
+
+public import HarmonicBalls.Proofs.Sec8.CircleAverageBrownian
+public import HarmonicBalls.Steps.Sec11.ScaledBallNormalization
+public import Mathlib.Probability.Moments.MGFAnalytic
+
+@[expose] public section
 
 /-! # Circle-average tails on exponential scales
 
@@ -128,7 +132,5 @@ theorem exists_scaled_ball_criterion_of_circleAverage_tail
     hp (hh.tsum_weighted_circleAverage_exp_upper_lt_top hs hξ hκ) htail
   intro n i hi
   exact le_rfl
-
-
 
 end HarmonicBalls

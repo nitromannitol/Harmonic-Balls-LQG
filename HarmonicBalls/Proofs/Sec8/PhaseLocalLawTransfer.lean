@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PhaseFrequencyLocality
-import HarmonicBalls.Proofs.Sec8.PhaseTorusLawTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseFrequencyLocality
+public import HarmonicBalls.Proofs.Sec8.PhaseTorusLawTransfer
+
+@[expose] public section
 
 /-! # Transfer of phase frequency from local normalized laws
 

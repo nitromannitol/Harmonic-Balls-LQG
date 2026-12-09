@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.AnnulusComparisonProbability
-import HarmonicBalls.Draft.Section2
+module
+
+public import HarmonicBalls.Proofs.Sec8.AnnulusComparisonProbability
+public import HarmonicBalls.Draft.Section2
+
+@[expose] public section
 
 /-!
 # LQG annulus-comparison probability

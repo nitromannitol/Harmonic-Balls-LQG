@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LBMExitApproximation
-import HarmonicBalls.Proofs.Potential.LQGClockApproxOccupation
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+module
+
+public import HarmonicBalls.Proofs.Potential.LBMExitApproximation
+public import HarmonicBalls.Proofs.Potential.LQGClockApproxOccupation
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+
+@[expose] public section
 
 /-! # Lower bound for expected Liouville exit times
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.RootedRootFinite
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedRootFinite
+
+@[expose] public section
 
 /-!
 # rooted decoder: side conditions of the rooted gluing (R2 steps D-A..D-C)

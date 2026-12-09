@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellInsertionMeasure
-import HarmonicBalls.FirstPass.S11c.TranslateField11_7
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellInsertionMeasure
+public import HarmonicBalls.FirstPass.S11c.TranslateField11_7
+
+@[expose] public section
 
 /-!
 # The LQG measure of a translated field

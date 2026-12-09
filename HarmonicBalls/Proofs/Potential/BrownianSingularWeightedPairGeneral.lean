@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.BrownianSingularOccupation
-import HarmonicBalls.Proofs.Potential.BrownianOccupationNearDiagonal
-import Mathlib.MeasureTheory.Integral.MeanInequalities
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSingularOccupation
+public import HarmonicBalls.Proofs.Potential.BrownianOccupationNearDiagonal
+public import Mathlib.MeasureTheory.Integral.MeanInequalities
+
+@[expose] public section
 
 /-! # Subcritical singularly weighted Brownian pair occupation
 

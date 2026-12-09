@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CompactClusterMeasureLocality
-import HarmonicBalls.Steps.Sec5.StrongCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.CompactClusterMeasureLocality
+public import HarmonicBalls.Steps.Sec5.StrongCompatibility
+
+@[expose] public section
 
 /-! # Locality of compactly contained regularized cluster families
 

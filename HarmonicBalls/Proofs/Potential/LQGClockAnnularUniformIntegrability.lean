@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularTimeIdentity
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCDyadicLimit
-import LatticeProb.Prob.WeakConvergenceAndTightness.UniformIntegrableDominated
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularTimeIdentity
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCDyadicLimit
+public import LatticeProb.Prob.WeakConvergenceAndTightness.UniformIntegrableDominated
+
+@[expose] public section
 
 /-! # Uniform integrability of bounded-time annular clocks
 
@@ -337,7 +341,6 @@ theorem ae_summable_brownian_stopped_annular_increment
   filter_upwards with b
   rw [hFω k b]
 
-
 private theorem continuous_inserted_density (hcirc : ℝ → ℂ → ℝ) (γ α r : ℝ)
     (hr : 0 < r) (hc : Continuous (hcirc r))
     (hrec : ∀ z, hcirc r z - hcirc 1 0 - α * Real.log (max r ‖z‖) =
@@ -491,6 +494,5 @@ theorem ae_uniformIntegrable_annular_clock_time_integral
   rw [stoppedAnnularClock_eq_time_integral _ hf.measurable δ τ b]
   simp only [NNReal.coe_one]
   rw [min_eq_right (show (τ b : ℝ) ≤ 1 by exact_mod_cast hτbound b)]
-
 
 end HarmonicBalls

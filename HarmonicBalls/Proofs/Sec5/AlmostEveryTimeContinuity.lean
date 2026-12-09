@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.RightDiscontinuityMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec5.RightDiscontinuityMeasurability
+
+@[expose] public section
 
 /-! # Almost-everywhere time continuity -/
 
@@ -99,6 +103,5 @@ theorem ae_time_ae_lqg_cluster_right_continuous_for_countable_centres
   have hw := ae_all_iff.mpr ht'
   filter_upwards [hw] with ω hω z hz
   exact hω ⟨z, hz⟩
-
 
 end HarmonicBalls

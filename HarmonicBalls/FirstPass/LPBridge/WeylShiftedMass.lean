@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import HarmonicBalls.FirstPass.LPBridge.M5b
-import LatticeProb.LQG.MeasureConstruction.WeylShiftedMass
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import HarmonicBalls.FirstPass.LPBridge.M5b
+public import LatticeProb.LQG.MeasureConstruction.WeylShiftedMass
+
+@[expose] public section
 
 /-!
 # LP-stage bridge for the Weyl-shifted LQG mass

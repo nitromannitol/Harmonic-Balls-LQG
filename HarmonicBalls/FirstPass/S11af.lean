@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.GFF
+module
+
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-!
 # A whole-plane GFF is a probability measure

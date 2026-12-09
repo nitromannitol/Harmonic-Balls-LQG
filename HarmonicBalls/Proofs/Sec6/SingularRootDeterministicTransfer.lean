@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootCollarDiagonal
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootCollarDiagonal
+
+@[expose] public section
 
 /-! # Deterministic nearby-centre moduli at singular LQG roots
 

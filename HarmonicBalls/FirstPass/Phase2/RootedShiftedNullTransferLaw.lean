@@ -1,14 +1,18 @@
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.Phase2.RootedDominationJoint
-import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
-import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferSteps
-import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
-import HarmonicBalls.FirstPass.Phase2.GFFJointLaw
-import HarmonicBalls.FirstPass.S8c.LocalObservation
-import HarmonicBalls.FirstPass.S8c.Measurability
-import HarmonicBalls.FirstPass.S11v.Affine
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Proofs.Sec2.AffineField
+module
+
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationJoint
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
+public import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferSteps
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
+public import HarmonicBalls.FirstPass.Phase2.GFFJointLaw
+public import HarmonicBalls.FirstPass.S8c.LocalObservation
+public import HarmonicBalls.FirstPass.S8c.Measurability
+public import HarmonicBalls.FirstPass.S11v.Affine
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Proofs.Sec2.AffineField
+
+@[expose] public section
 
 /-! # Law comparison for the rooted shifted null transfer
 
@@ -117,7 +121,6 @@ lemma measurable_rootShiftOutput {Ω : Type u} [MeasurableSpace Ω] {P : Measure
     exact (rootOutputOfProfile_posPart T γ Sel r z _).symm
   rw [hfun]
   exact (measurable_rootOutputOfProfile T γ hSelM r z).comp hpp
-
 
 /-- `extPos` of a joint-sample circle component is the rooted profile of its underlying function. -/
 lemma rootOutputOfProfile_extPos (T : ProfileDecoderDerived.TestFamily) (γ : ℝ)

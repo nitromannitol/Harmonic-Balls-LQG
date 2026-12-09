@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
-import LatticeProb.LQG.Metric.Blueprint.DFGPSExistence
-import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
+module
+
+public import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
+public import LatticeProb.LQG.Metric.Blueprint.DFGPSExistence
+public import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
+
+@[expose] public section
 
 /-!
 # The Weyl exponent of an LQG metric from the LFPP exponent

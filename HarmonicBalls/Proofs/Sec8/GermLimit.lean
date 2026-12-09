@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GermTriviality
-import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec8.GermTriviality
+public import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
+
+@[expose] public section
 
 /-!
 # Germ measurability of limiting frequencies

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalCoreMeasurability
-import HarmonicBalls.Draft.Section11Corrected
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalCoreMeasurability
+public import HarmonicBalls.Draft.Section11Corrected
+
+@[expose] public section
 
 /-! # Compact connected core for the corrected pinch configuration -/
 

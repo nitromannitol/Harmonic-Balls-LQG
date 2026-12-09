@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.CertCanonMeasurable
-import HarmonicBalls.FirstPass.S11ah.Cutoff
+module
+
+public import HarmonicBalls.FirstPass.S11i.CertCanonMeasurable
+public import HarmonicBalls.FirstPass.S11ah.Cutoff
+
+@[expose] public section
 
 /-!
 # Step 4: the local certificate sequence (J)

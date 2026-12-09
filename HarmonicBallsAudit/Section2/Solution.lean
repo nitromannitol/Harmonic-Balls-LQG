@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.Section2Facts
+module
+
+public import HarmonicBalls.Proofs.GFF.Section2Facts
+
+@[expose] public section
 
 universe u
 

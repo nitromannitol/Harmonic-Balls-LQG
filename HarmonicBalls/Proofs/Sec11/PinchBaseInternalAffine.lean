@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchBaseInternalClosedTail
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchBaseInternalClosedTail
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+
+@[expose] public section
 
 /-! # Base-metric pinch positivity with proved affine invariance
 

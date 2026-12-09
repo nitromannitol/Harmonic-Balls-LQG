@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainQuadrature
-import HarmonicBalls.Proofs.Sec4.GreenRepresentation
-import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
-import HarmonicBalls.Proofs.Sec6.GeneralDomainStopped
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainQuadrature
+public import HarmonicBalls.Proofs.Sec4.GreenRepresentation
+public import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
+public import HarmonicBalls.Proofs.Sec6.GeneralDomainStopped
+
+@[expose] public section
 
 /-! # General-domain cluster quadrature for Green kernels
 
@@ -682,6 +686,5 @@ theorem general_clusterOn_isHarmonicBallGen_of_frontier_null
   simp only [Pi.sub_apply]
   rw [integral_sub h1.1 h2.1, hq.2, h1.2, h2.2]
   ring
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11u.Mixed
+module
+
+public import HarmonicBalls.FirstPass.S11u.Mixed
+
+@[expose] public section
 
 /-!
 # Variance of a pairing minus a circle average, and a.s. convergence from summable second moments

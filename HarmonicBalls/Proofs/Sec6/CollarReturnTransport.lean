@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CollarReturnProbability
-import HarmonicBalls.Proofs.Sec6.BrownianScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.CollarReturnProbability
+public import HarmonicBalls.Proofs.Sec6.BrownianScaling
+
+@[expose] public section
 
 /-! # Spatial transport of collar-return probabilities -/
 
@@ -56,7 +60,6 @@ theorem planarBrownian_core_return_add (x v : ℂ) (A B C : Set ℂ) :
   exact measure_core_return_eq_of_homeomorph (Homeomorph.addRight v) A B C
     (planarBrownianMotion x) (planarBrownianMotion (x + v))
     (planarBrownianMotion_map_add_from x v)
-
 
 /-- A shifted starting point is controlled by a return event at the original
 point whenever the translated inner domain is smaller and the translated

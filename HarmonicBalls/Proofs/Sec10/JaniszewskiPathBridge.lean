@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.LocalizedFrontierPaths
+module
+
+public import HarmonicBalls.Proofs.Sec10.LocalizedFrontierPaths
+
+@[expose] public section
 
 /-! # Paths and components in the planar separation statement
 

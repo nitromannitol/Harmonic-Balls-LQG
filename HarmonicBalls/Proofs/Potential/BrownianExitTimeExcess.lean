@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenOccupationTail
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenOccupationTail
+
+@[expose] public section
 
 /-! # Brownian exit-time excess
 

@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassLocality
-import HarmonicBalls.LPStage.LQGWeylScaling
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassLocality
+public import HarmonicBalls.LPStage.LQGWeylScaling
+
+@[expose] public section
 
 /-!
 # The log singularity of `h = h^ℂ - α₀ log |·|` off the origin

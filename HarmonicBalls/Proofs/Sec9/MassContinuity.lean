@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.MassSymmetricDifference
+module
+
+public import HarmonicBalls.Proofs.Sec9.MassSymmetricDifference
+
+@[expose] public section
 
 /-! # Continuity in measure of mass-parametrized balls
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.Step8Event
-import HarmonicBalls.FirstPass.S11m.Final11_12
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8Event
+public import HarmonicBalls.FirstPass.S11m.Final11_12
+
+@[expose] public section
 
 /-!
 # Lemma 11.12 event at gamma from the named inputs of firstPass_11_12_final

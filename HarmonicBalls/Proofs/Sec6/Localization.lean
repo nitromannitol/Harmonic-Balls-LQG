@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section6
+module
+
+public import HarmonicBalls.Draft.Section6
+
+@[expose] public section
 
 /-!
 # Localization: comparable measures and the flat weight (steps S-Flat, S-Transfer)

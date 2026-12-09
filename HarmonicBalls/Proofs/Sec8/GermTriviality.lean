@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.FrequencyMoments
-import Mathlib.MeasureTheory.Measure.Typeclasses.ZeroOne
+module
+
+public import HarmonicBalls.Proofs.Sec8.FrequencyMoments
+public import Mathlib.MeasureTheory.Measure.Typeclasses.ZeroOne
+
+@[expose] public section
 
 /-!
 # Measurable limits and trivial germs

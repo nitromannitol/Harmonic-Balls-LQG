@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusFineSupport
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusFineSupport
+
+@[expose] public section
 
 /-! # Geometry of the good-annulus mean-value bound -/
 

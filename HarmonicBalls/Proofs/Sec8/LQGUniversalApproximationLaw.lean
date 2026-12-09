@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+
+@[expose] public section
 
 /-! # Universality of circle-average LQG approximations -/
 

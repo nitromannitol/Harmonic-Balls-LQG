@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.GaussianProcessLaw
-import HarmonicBalls.Proofs.Sec11.ShiftedPairingLaw
+module
+
+public import HarmonicBalls.Steps.Sec11.GaussianProcessLaw
+public import HarmonicBalls.Proofs.Sec11.ShiftedPairingLaw
+
+@[expose] public section
 
 /-! # Local pairing laws across realizations
 
@@ -81,6 +85,5 @@ theorem localFieldPairings_shifted_ac_of_dominated_gff
   apply (localFieldPairings_map_ac_iff_of_common_shift P Q α β hC hC' d U hp hq).mpr
   rw [← wholePlaneGFF_localFieldPairings_map_eq hS hQ α U]
   exact hPS.map hp
-
 
 end HarmonicBalls

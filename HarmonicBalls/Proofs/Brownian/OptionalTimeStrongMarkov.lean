@@ -1,6 +1,10 @@
-import MarkovProcess.Trajectory.StoppingLtTop
-import MarkovProcess.Trajectory.StartingPointContinuity
-import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
+module
+
+public import MarkovProcess.Trajectory.StoppingLtTop
+public import MarkovProcess.Trajectory.StartingPointContinuity
+public import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
+
+@[expose] public section
 
 /-!
 # The strong Markov property at optional times

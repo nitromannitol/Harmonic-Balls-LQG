@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.SigmaFiniteSourceObserverDensity
-import HarmonicBalls.Proofs.Potential.ObserverGreenLInfinityAdjoint
+module
+
+public import HarmonicBalls.Proofs.Potential.SigmaFiniteSourceObserverDensity
+public import HarmonicBalls.Proofs.Potential.ObserverGreenLInfinityAdjoint
+
+@[expose] public section
 
 /-! # Green operators for sigma-finite sources
 
@@ -204,6 +208,5 @@ theorem sigmaFinite_observer_green_Linfinity_duality
       apply integral_congr_ae
       filter_upwards [hS g] with y hy
       rw [hy]
-
 
 end HarmonicBalls

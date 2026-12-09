@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.CrossingMassCount
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Draft.Section6
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingMassCount
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Draft.Section6
+
+@[expose] public section
 
 /-!
 # Localization of the crossing count

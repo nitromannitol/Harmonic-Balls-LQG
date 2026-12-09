@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CriterionThreeScaling
-import HarmonicBalls.Proofs.Sec6.CriterionThreeOffCenter
+module
+
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeScaling
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeOffCenter
+
+@[expose] public section
 
 /-! # Off-center scaling of criterion three -/
 

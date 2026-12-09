@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.ScaledDenseCentreFullSupport
-import HarmonicBalls.Proofs.Sec6.RootedMassTypicalEventTransfer
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusJointMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledDenseCentreFullSupport
+public import HarmonicBalls.Proofs.Sec6.RootedMassTypicalEventTransfer
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusJointMeasurability
+
+@[expose] public section
 
 /-! # Rooted local good-annulus count tail
 

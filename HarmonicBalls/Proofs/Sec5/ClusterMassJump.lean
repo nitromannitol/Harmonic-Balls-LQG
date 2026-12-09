@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.VanishingIncrementContinuity
-import HarmonicBalls.Proofs.Sec5.InteriorClusterBoundary
+module
+
+public import HarmonicBalls.Proofs.Sec5.VanishingIncrementContinuity
+public import HarmonicBalls.Proofs.Sec5.InteriorClusterBoundary
+
+@[expose] public section
 
 /-! # Cluster mass jumps and closed future intersections
 

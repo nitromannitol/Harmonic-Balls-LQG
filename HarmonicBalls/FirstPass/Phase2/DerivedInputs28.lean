@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs21
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs22
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs27
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs5
-import HarmonicBalls.FirstPass.Phase2.DerivedInputsSec1to10
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs21
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs22
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs27
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs5
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputsSec1to10
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+
+@[expose] public section
 
 /-!
 # Binder trade hLoc/hDec/hK

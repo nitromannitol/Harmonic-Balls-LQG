@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.DiscRatioTranslationLaw
-import HarmonicBalls.Proofs.Sec6.DyadicMeasureScalingLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.DiscRatioTranslationLaw
+public import HarmonicBalls.Proofs.Sec6.DyadicMeasureScalingLaw
+
+@[expose] public section
 
 /-! # Fine support along dyadic scales
 
@@ -57,7 +61,6 @@ theorem identDistrib_fineSupportDisc_ratio_dyadic
   rw [greenPotential_extrema_ratio_smul_measure _ _ _ _
     (by positivity) ENNReal.ofReal_ne_top]
   exact ht.symm
-
 
 /-- Along inverse dyadic scales, disc ratios recur above a positive threshold
 at almost every centre. -/

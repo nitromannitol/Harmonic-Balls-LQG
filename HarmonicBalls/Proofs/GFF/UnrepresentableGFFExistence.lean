@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.UnrepresentableGFF
+module
+
+public import HarmonicBalls.Proofs.GFF.UnrepresentableGFF
+
+@[expose] public section
 
 /-!
 # Unconditional GFF version counterexamples
@@ -78,6 +82,5 @@ theorem not_exists_ae_simultaneous_representation
     exact hn ⟨field ω, hr⟩
   obtain ⟨_, contradiction⟩ := hfalse.exists
   exact contradiction
-
 
 end HarmonicBalls

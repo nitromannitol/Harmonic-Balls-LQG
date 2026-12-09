@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockOneStartSubcritical
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockOneStartSubcritical
+
+@[expose] public section
 
 /-! # Divergence of the LQG clock from the origin by scaling of the dyadic lower limits
 

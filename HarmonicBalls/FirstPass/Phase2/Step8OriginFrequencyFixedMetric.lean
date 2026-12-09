@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.Step8OriginFrequency
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8OriginFrequency
+
+@[expose] public section
 
 /-!
 # Step 8 of Lemma 11.13: the certificate frequency at the origin for one fixed LQG metric

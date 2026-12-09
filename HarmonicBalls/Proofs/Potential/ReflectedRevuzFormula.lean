@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.ReflectedGreenPotentialBound
-import LatticeProb.Prob.QuantilesAndStieltjesMeasures.OccupationMeasureKernel
-import LatticeProb.Analysis.UniformLimitWeightedSetIntegrals
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedGreenPotentialBound
+public import LatticeProb.Prob.QuantilesAndStieltjesMeasures.OccupationMeasureKernel
+public import LatticeProb.Analysis.UniformLimitWeightedSetIntegrals
+
+@[expose] public section
 
 /-!
 # The Revuz formula for clocks of reflected Brownian motion in the unit square

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankDiscCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankDiscCompatibility
+
+@[expose] public section
 
 /-! # Comparison on general domains after locally finite-rank deletion -/
 
@@ -132,7 +136,5 @@ theorem closure_clusterOn_locallyFiniteRankOn_punctured_eq_of_green_eq
     (hK.mono_domain (subset_closure.trans hUR))).mono
       (show K ∩ clusterOn μ U z t ⊆ K ∩ U from
         fun _ hx => ⟨hx.1, hx.2.1⟩)
-
-
 
 end HarmonicBalls

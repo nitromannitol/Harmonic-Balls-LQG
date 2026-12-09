@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.IrregularBoundaryContact
-import HarmonicBalls.Proofs.Sec5.GeneralDomainDiscLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.IrregularBoundaryContact
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainDiscLocality
+
+@[expose] public section
 
 /-! # Compatibility when the general-domain cluster is compactly contained -/
 

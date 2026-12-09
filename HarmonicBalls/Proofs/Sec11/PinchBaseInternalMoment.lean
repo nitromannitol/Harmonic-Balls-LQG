@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.SquareDiameterMomentTail
+module
+
+public import HarmonicBalls.Proofs.Sec11.SquareDiameterMomentTail
+
+@[expose] public section
 
 /-! # Base-metric pinch positivity from a square-diameter moment bound
 

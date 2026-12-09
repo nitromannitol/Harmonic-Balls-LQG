@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.FineGridNearbyCounts
-import HarmonicBalls.Proofs.Sec6.JointCollarNearbyCounts
-import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
+module
+
+public import HarmonicBalls.Proofs.Sec6.FineGridNearbyCounts
+public import HarmonicBalls.Proofs.Sec6.JointCollarNearbyCounts
+public import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
+
+@[expose] public section
 
 /-! # Nearby-centre counts with a prescribed avoidance tolerance
 
@@ -83,7 +87,6 @@ theorem exists_nearby_goodAnnulus_fineGrid_smallTolerance
   apply (hω.1 z hz).trans
   simp only [T, Set.mem_ofPred_eq, and_assoc] at hcount
   exact_mod_cast hcount
-
 
 /-- The fine-grid count covers every point of the middle annulus, using a
 mesh chosen after the displacement constant and physical scale. -/

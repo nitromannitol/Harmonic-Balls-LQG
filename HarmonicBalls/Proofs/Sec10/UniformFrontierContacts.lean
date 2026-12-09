@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.LocalFrontierLength
-import HarmonicBalls.Proofs.Sec10.PuncturedCircleCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.LocalFrontierLength
+public import HarmonicBalls.Proofs.Sec10.PuncturedCircleCrossings
+
+@[expose] public section
 
 /-! # Uniform two-sided contacts of complementary frontiers -/
 

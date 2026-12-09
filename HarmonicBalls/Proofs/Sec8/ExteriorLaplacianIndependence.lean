@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GaussianGerm
-import HarmonicBalls.Proofs.Sec8.CircleDensityDoubleLog
+module
+
+public import HarmonicBalls.Proofs.Sec8.GaussianGerm
+public import HarmonicBalls.Proofs.Sec8.CircleDensityDoubleLog
+
+@[expose] public section
 
 /-! # Interior pairings and exterior Laplacian probes
 

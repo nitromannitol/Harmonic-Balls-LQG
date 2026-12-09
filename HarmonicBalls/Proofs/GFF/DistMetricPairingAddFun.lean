@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.DistMetricPairingPullback
+module
+
+public import HarmonicBalls.Proofs.GFF.DistMetricPairingPullback
+
+@[expose] public section
 
 /-! # The distribution reconstructed from a shifted pairing functional
 

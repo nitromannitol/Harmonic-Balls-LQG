@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11j.C42Six
-import HarmonicBalls.Steps.Sec11.PinchConstrainedFiniteness
-import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
-import HarmonicBalls.Steps.Sec11.PinchAnnulusConnected
+module
+
+public import HarmonicBalls.FirstPass.S11j.C42Six
+public import HarmonicBalls.Steps.Sec11.PinchConstrainedFiniteness
+public import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
+public import HarmonicBalls.Steps.Sec11.PinchAnnulusConnected
+
+@[expose] public section
 
 /-!
 # Almost sure finiteness of the thresholds X2 and X4 of Lemma 11.15
@@ -75,6 +79,5 @@ theorem ae_internalDiam_outer_lt_top {Ω : Type*} [MeasurableSpace Ω] {P : Meas
     ∀ᵐ ω ∂P, internalDiam (D ω) δ (T \ thickening (3 * δ) W) < ⊤ := by
   filter_upwards [hD, hnn] with ω h1 h2
   exact h.internalDiam_outer_lt_top h1 h2
-
 
 end HarmonicBalls

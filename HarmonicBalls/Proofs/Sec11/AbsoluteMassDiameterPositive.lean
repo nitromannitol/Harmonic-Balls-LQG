@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalAbsoluteMassDiameter
-import HarmonicBalls.Proofs.Sec11.MassDiameterShiftedPositive
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalAbsoluteMassDiameter
+public import HarmonicBalls.Proofs.Sec11.MassDiameterShiftedPositive
+
+@[expose] public section
 
 /-! # Positive joint mass and diameter from a smooth shift
 
@@ -86,7 +90,6 @@ theorem IsWholePlaneGFF.absolute_mass_diameter_pos_of_shift
     rw [hzero] at hω
     simpa only [h0, hw] using hω
   rwa [measure_congr hz']
-
 
 /-- A positive seed with protected mass and small tile distances gives
 unconditional joint mass and diameter positivity by core contraction. -/

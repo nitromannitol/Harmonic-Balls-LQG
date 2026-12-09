@@ -1,9 +1,12 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+
+@[expose] public section
 
 /-!
 # Marked local observation of the Duplantier-Miller-Sheffield shifted field
-
 
 Let `T` be the raw pairing functional of a whole-plane field `h = h^ℂ - α₀ log|·|` and let `z` be a root. The sampling
 procedure of Duplantier-Miller-Sheffield (Lemma A.10, whole-plane clause) shifts the field by `dmsShift γ z`, whose raw

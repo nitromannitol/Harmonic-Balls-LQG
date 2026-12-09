@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchFrequencyLQG
-import HarmonicBalls.Proofs.Sec11.PinchRecenteredRootLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchFrequencyLQG
+public import HarmonicBalls.Proofs.Sec11.PinchRecenteredRootLaw
+
+@[expose] public section
 
 /-! # LQG pinch frequencies at measure-typical points
 
@@ -77,6 +81,5 @@ theorem IsWholePlaneGFF.ae_ae_pinch_frequency_of_normalizedLQG
   exact ae_ae_pinch_block_density_of_recentered_rooted_law P₀ hμ₀ hloc₀ hDmeas hmetric₀
     ν hμν hlocν hmetricν hconfig M δ w hw hpos hfin ρ shift hshift R hrooted
     hac hdom recenter hrec P hcomp heq hf
-
 
 end HarmonicBalls

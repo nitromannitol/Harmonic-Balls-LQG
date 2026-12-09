@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockCountableOccupationTests
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockCountableOccupationTests
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
+
+@[expose] public section
 
 /-! # Inserted annular occupation tests
 

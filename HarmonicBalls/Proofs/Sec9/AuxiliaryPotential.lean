@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryComparison
-import HarmonicBalls.Proofs.Sec9.DominatedGreenPotential
-import HarmonicBalls.Proofs.SecA.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryComparison
+public import HarmonicBalls.Proofs.Sec9.DominatedGreenPotential
+public import HarmonicBalls.Proofs.SecA.Basic
+
+@[expose] public section
 
 /-!
 # The auxiliary Green potential for Lemma 9.3

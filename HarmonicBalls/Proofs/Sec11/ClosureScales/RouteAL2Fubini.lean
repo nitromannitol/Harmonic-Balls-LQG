@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! # Route (A), C3 (random part): integrability for the L²-Fubini identity
 

@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.GFF.FixedShiftCircleLQGRepresentation
-import HarmonicBalls.Steps.Sec11.PinchLocalData
-import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
-import HarmonicBalls.Proofs.Sec8.RootedContinuitySets
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
-import HarmonicBalls.Proofs.Sec6.JointSingularMeasureMeasurability
+module
+
+public import HarmonicBalls.Proofs.GFF.FixedShiftCircleLQGRepresentation
+public import HarmonicBalls.Steps.Sec11.PinchLocalData
+public import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+public import HarmonicBalls.Proofs.Sec8.RootedContinuitySets
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+public import HarmonicBalls.Proofs.Sec6.JointSingularMeasureMeasurability
+
+@[expose] public section
 
 /-! # Local cone mass observables
 
@@ -95,7 +99,6 @@ theorem exists_common_continuity_ball
         ν ω (frontier (ball (0 : ℂ) (r 0))) = 0 by
           simpa only [ρ, Measure.add_apply, add_eq_zero] using h).2
 
-
 /-- Two locally finite random measures admit one generating continuity
 pi-system and one buffered exhaustion of a common continuity ball. -/
 theorem exists_common_buffered_continuity_system
@@ -146,7 +149,6 @@ theorem exists_common_buffered_continuity_system
     simp only [ρ, Measure.add_apply, add_eq_zero] at h
     exact ⟨fun n => ⟨(h.1 n).1.2, (h.1 n).2.2⟩, h.2.1.2, h.2.2.2⟩
 
-
 /-- The cone event on normalized restrictions is encoded by the real masses
 on any generating pi-system. The set is obtained from measurability of the
 actual event and the generating masses. -/
@@ -183,7 +185,6 @@ theorem exists_coneMassEvent_countable_encoding
   let η : F := ⟨normalizedRestriction μ U, inferInstance⟩
   have h := Set.ext_iff.mp hpre η
   exact h.symm
-
 
 /-- A shared decoder of normalized masses on a generating pi-system gives
 both cone-event representations, without assuming an event representation. -/
@@ -226,7 +227,6 @@ theorem coneMassEvent_representation_of_mass_decoder
     exact (coneMassEvent_normalizedRestriction_iff (ν ω) M r z hU hcone hgreen
       hω.1 hω.2.1).symm.trans ((hencode (ν ω) U).trans hBω)
 
-
 /-- The actual fixed-shift LQG limit is a measurable random measure: its
 Weyl density is continuous, and uniqueness identifies the vague limit. -/
 theorem IsWholePlaneGFF.aemeasurable_fixedShift_lqgMeasure
@@ -259,7 +259,6 @@ theorem IsWholePlaneGFF.aemeasurable_fixedShift_lqgMeasure
   apply hmap.aemeasurable.congr
   filter_upwards [hνeq] with ω hω
   exact hω.symm
-
 
 /-- The actual LQG limits of a field and its fixed smooth shift have the
 same cone-event decoder on a common continuity ball of positive finite mass. -/
@@ -321,7 +320,6 @@ theorem IsWholePlaneGFF.exists_fixedShift_coneMassEvent_representation
     rw [hunion] at hp
     exact ⟨hp.1, hp.2, hDω⟩
 
-
 /-- A common continuity ball can be chosen around the cone and Green
 annuli, and the actual fixed-shift LQG limits then have one local event
 decoder. Full support is used only to ensure positive reference mass. -/
@@ -376,7 +374,6 @@ theorem IsWholePlaneGFF.exists_enclosing_fixedShift_coneMassEvent_representation
     (hcone.trans (ball_subset_ball hε.1.le))
     (hgreen.trans (ball_subset_ball hε.1.le)) k
 
-
 /-- A common measurable decoder of normalized local measures produces both
 cone-event representations, with an arbitrary deterministic insertion. -/
 theorem coneMassEvent_representation_of_measure_decoder
@@ -416,6 +413,5 @@ theorem coneMassEvent_representation_of_measure_decoder
     rw [heq, hω.2.2]
     exact (coneMassEvent_normalizedRestriction_iff (ν ω) M r z hU hcone hgreen
       hω.1 hω.2.1).symm
-
 
 end HarmonicBalls

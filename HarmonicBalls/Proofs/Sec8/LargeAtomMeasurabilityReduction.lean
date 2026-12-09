@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
-import HarmonicBalls.Proofs.Sec8.GoodEventParameterExtremes
+module
+
+public import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
+public import HarmonicBalls.Proofs.Sec8.GoodEventParameterExtremes
+
+@[expose] public section
 
 /-! # Measurability reduction to large starting atoms -/
 

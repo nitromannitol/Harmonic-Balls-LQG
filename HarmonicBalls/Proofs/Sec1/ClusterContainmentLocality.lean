@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+module
+
+public import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+
+@[expose] public section
 
 /-! # Locality of general-domain cluster containment
 
@@ -63,6 +67,5 @@ theorem harmonicBallLocalSet_of_volumeGrowth_and_compatibility
       LQGMeasureLocality P γ α₀ hC hcirc) : HarmonicBallLocalSetStmt.{u} :=
   harmonicBallLocalSet_of_steps h58 h55 h56
     (clusterContainmentLocality_of_steps hI2 h55 h58) hmeasure
-
 
 end HarmonicBalls

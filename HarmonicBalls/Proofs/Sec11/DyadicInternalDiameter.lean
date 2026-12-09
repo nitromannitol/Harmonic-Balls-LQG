@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.DyadicSquareOpenContainment
-import HarmonicBalls.Proofs.Sec11.InternalDiameterLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicSquareOpenContainment
+public import HarmonicBalls.Proofs.Sec11.InternalDiameterLaw
+
+@[expose] public section
 
 /-! # Internal diameters of dyadic grid squares -/
 

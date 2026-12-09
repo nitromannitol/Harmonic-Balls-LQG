@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.DyadicTailPrefactor
-import HarmonicBalls.Proofs.Sec11.PinchBaseInternalAffine
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicTailPrefactor
+public import HarmonicBalls.Proofs.Sec11.PinchBaseInternalAffine
+
+@[expose] public section
 
 /-! # Base pinch positivity from diameter tails with a prefactor
 

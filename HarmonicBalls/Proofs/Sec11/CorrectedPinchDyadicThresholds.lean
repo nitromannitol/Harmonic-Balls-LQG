@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchCoreGeometry
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstSecondNull
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchCoreGeometry
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstSecondNull
+
+@[expose] public section
 
 /-! # Dyadic conditional thresholds in the corrected pinch geometry
 

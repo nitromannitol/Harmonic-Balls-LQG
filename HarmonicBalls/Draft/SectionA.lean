@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Obstacle
+module
+
+public import HarmonicBalls.Defs.Obstacle
+
+@[expose] public section
 
 /-! # The deterministic obstacle problem
 

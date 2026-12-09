@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.HzoomUnitBallDoubled
-import HarmonicBalls.FirstPass.S11r.RootedHrefBall
+module
+
+public import HarmonicBalls.FirstPass.S11i.HzoomUnitBallDoubled
+public import HarmonicBalls.FirstPass.S11r.RootedHrefBall
+
+@[expose] public section
 
 /-!
 # The `Step8UnitBallInputs2` instance with the ball-metric `href`

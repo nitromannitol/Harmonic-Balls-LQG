@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs44
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveCountedForms
-import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs44
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveCountedForms
+public import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, Proposition 11.16 and Lemma 11.17 from the metric inputs alone

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11ac.ChainGlue
+module
+
+public import HarmonicBalls.FirstPass.S11ac.ChainGlue
+
+@[expose] public section
 
 /-! # Overlap chains and telescoping products
 

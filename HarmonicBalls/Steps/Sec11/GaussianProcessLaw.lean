@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.LocalPairingLaw
-import Mathlib.Probability.BrownianMotion.Basic
-import Mathlib.Probability.Process.FiniteDimensionalLaws
+module
+
+public import HarmonicBalls.Steps.Sec11.LocalPairingLaw
+public import Mathlib.Probability.BrownianMotion.Basic
+public import Mathlib.Probability.Process.FiniteDimensionalLaws
+
+@[expose] public section
 
 /-! # Laws of Gaussian processes
 
@@ -123,8 +127,5 @@ theorem wholePlaneGFF_trim_fieldSigmaAlgebra_eq
   obtain ⟨B, hB, rfl⟩ := MeasurableSpace.measurableSet_comap.mp hAc
   rw [trim_measurableSet_eq _ hA, trim_measurableSet_eq _ hA,
     ← Measure.map_apply hf hB, ← Measure.map_apply hf hB, heq]
-
-
-
 
 end HarmonicBalls

@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideCenterDistance
-import HarmonicBalls.Proofs.Sec11.PinchOutsideQDistance
-import HarmonicBalls.Proofs.Sec11.PinchOutsideCorridor
-import HarmonicBalls.Proofs.Sec11.PinchOutsideDiameter
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstPositive
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideCenterDistance
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideQDistance
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideCorridor
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideDiameter
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstPositive
+
+@[expose] public section
 
 /-! # The first pinch certificate as an outside-field event
 

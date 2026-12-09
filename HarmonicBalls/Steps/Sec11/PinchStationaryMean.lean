@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchStationaryFrequency
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchStationaryFrequency
+
+@[expose] public section
 
 /-!
 # One-scale expectations of a stationary tail

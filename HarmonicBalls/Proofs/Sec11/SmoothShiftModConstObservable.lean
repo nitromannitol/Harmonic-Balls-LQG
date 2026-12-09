@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.SingularSmoothShiftPairing
+module
+
+public import HarmonicBalls.Proofs.Sec11.SingularSmoothShiftPairing
+
+@[expose] public section
 
 /-! # Smooth shifts of modulo-constant field observables
 
@@ -84,6 +88,5 @@ theorem IsWholePlaneGFF.ae_eq_modConst_decoders_after_smooth_shift
   have hbase : ∀ᵐ v ∂P.map A, F v = G v := (ae_map_iff hA.aemeasurable hs).2 hEq
   have hac := (hh.singular_smooth_shift_modConst_pairing_laws hg α U).1
   exact (ae_map_iff hB.aemeasurable hs).1 (hac.ae_le hbase)
-
 
 end HarmonicBalls

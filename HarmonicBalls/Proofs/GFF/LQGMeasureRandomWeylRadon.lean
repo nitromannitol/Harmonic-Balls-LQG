@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.LQGMeasureRandomWeylMeasurability
-import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+module
+
+public import HarmonicBalls.Proofs.GFF.LQGMeasureRandomWeylMeasurability
+public import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+
+@[expose] public section
 
 /-!
 # The LQG measure reweighted by a random continuous function is a non-atomic Radon measure

@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec4.ClusterLowerBound
-import HarmonicBalls.Steps.Sec4.LeastSupersolutionHolder
-import HarmonicBalls.Steps.Sec4.ClusterSubharmonicBall
-import HarmonicBalls.Steps.Sec3.Section3
+module
+
+public import HarmonicBalls.Steps.Sec4.ClusterLowerBound
+public import HarmonicBalls.Steps.Sec4.LeastSupersolutionHolder
+public import HarmonicBalls.Steps.Sec4.ClusterSubharmonicBall
+public import HarmonicBalls.Steps.Sec3.Section3
+
+@[expose] public section
 
 /-!
 # Section 4 from its steps

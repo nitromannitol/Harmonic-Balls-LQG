@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.LPBridge.LQGMeasureSquarePositive
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs28
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs29
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.LPBridge.LQGMeasureSquarePositive
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs28
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs29
+
+@[expose] public section
 
 /-!
 # Row 23 from rows 1, 2, 3

@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec9.StrongMinimum
-import HarmonicBalls.Steps.Sec4.Basic
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
-import HarmonicBalls.Proofs.Sec2.Assembly
+module
+
+public import HarmonicBalls.Proofs.Sec9.StrongMinimum
+public import HarmonicBalls.Steps.Sec4.Basic
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+public import HarmonicBalls.Proofs.Sec2.Assembly
+
+@[expose] public section
 
 /-!
 # Lemma 9.3 from LQG volume growth

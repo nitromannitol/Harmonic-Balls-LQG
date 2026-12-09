@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExitExpectationIdentity
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularScaleRecursion
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExitExpectationIdentity
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularScaleRecursion
+
+@[expose] public section
 
 /-!
 # Summable exit-time increments of the inserted clock from almost every start
@@ -40,7 +44,6 @@ private theorem exists_exterior_weight_bound' (γ α ρ : ℝ) :
     exact hle.trans (le_max_left K 0)
   · rw [Set.indicator_of_notMem hz, abs_zero]
     exact le_max_right K 0
-
 
 variable {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
   {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}

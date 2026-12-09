@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11n
-import HarmonicBalls.FirstPass.Frozen.S11n
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Steps.Sec11.MetricArcLength
+module
+
+public import HarmonicBalls.FirstPass.S11n
+public import HarmonicBalls.FirstPass.Frozen.S11n
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+
+@[expose] public section
 
 /-! # Base comparison of LQG metric assignments at insertion zero
 

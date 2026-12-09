@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstRepresentative
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstRepresentative
+
+@[expose] public section
 
 /-! Transfer of the first pinch certificate through equivalent metric laws. -/
 
@@ -64,6 +68,5 @@ theorem IsCorrectedPinchConfiguration.positive_open_first_of_ac
   by_contra hn
   have hz : (P.map D₀) E = 0 := nonpos_iff_eq_zero.mp (not_lt.mp hn)
   exact (ne_of_gt hp) (hac hz)
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
+module
+
+public import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
+
+@[expose] public section
 
 /-! # Dilation of the outer odometer comparison -/
 

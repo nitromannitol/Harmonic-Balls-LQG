@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedFiniteSourceLaplacian
-import HarmonicBalls.Proofs.Potential.WeightedTransposedGreenBound
-import HarmonicBalls.Proofs.Potential.WeightedWholePlaneLaplacian
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedFiniteSourceLaplacian
+public import HarmonicBalls.Proofs.Potential.WeightedTransposedGreenBound
+public import HarmonicBalls.Proofs.Potential.WeightedWholePlaneLaplacian
+
+@[expose] public section
 
 /-! # Laplacian of weighted transposed Green potentials
 
@@ -124,6 +128,5 @@ theorem hasLaplacian_weighted_transposedGreen {V : Set ℂ}
     hV.measurableSet
   filter_upwards [hae] with x hx
   exact hx.2.symm
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
-import HarmonicBalls.Proofs.Sec8.OrdinaryFieldNormalizedRestriction
-import HarmonicBalls.Proofs.Sec6.CriterionThreeLocalComparison
+module
+
+public import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
+public import HarmonicBalls.Proofs.Sec8.OrdinaryFieldNormalizedRestriction
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeLocalComparison
+
+@[expose] public section
 
 /-! # Size-annulus locality of very-good annuli
 

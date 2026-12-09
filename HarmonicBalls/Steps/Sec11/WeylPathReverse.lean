@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+
+@[expose] public section
 
 /-! # Reversal of length-parametrized paths
 

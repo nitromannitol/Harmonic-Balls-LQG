@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainDiscLocality
-import HarmonicBalls.Proofs.Sec5.CountableTimeMeasurability
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
-import HarmonicBalls.Proofs.Sec3.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainDiscLocality
+public import HarmonicBalls.Proofs.Sec5.CountableTimeMeasurability
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+public import HarmonicBalls.Proofs.Sec3.Basic
+
+@[expose] public section
 
 /-!
 # Comparing disc clusters at first boundary contact

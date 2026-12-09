@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellKernel
-import HarmonicBalls.FirstPass.Phase2.CampbellProductLimit
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellKernel
+public import HarmonicBalls.FirstPass.Phase2.CampbellProductLimit
+
+@[expose] public section
 
 /-!
 # The marked Campbell identity (Duplantier-Miller-Sheffield, Lemma A.10, whole-plane clause)

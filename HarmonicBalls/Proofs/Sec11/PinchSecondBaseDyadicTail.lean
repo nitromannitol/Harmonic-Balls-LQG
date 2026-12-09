@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchSecondBaseVolumeGrowth
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchDyadicThresholds
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchSecondBaseVolumeGrowth
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchDyadicThresholds
+
+@[expose] public section
 
 /-! # Second pinch from a dyadic diameter tail
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchBufferedThirdBump
-import HarmonicBalls.Steps.Sec11.SingularFieldWeylForward
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchBufferedThirdBump
+public import HarmonicBalls.Steps.Sec11.SingularFieldWeylForward
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
+
+@[expose] public section
 
 /-! # Buffered pinch shift for logarithmically singular fields
 
@@ -77,6 +81,5 @@ theorem IsPinchPointProofConfiguration.exists_positive_measure_singular_internal
   have henonneg : ∀ x y, 0 ≤ E ω x y := fun x y => ENNReal.toReal_nonneg
   exact hproduce _ _ _ γ M b hd he henonneg hz hforward hzeroE hreverse
     hω.1.1 hω.1.2.1 hω.1.2.2.1 hω.1.2.2.2.1 hω.1.2.2.2.2
-
 
 end HarmonicBalls

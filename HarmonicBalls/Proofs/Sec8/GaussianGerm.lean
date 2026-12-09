@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.IndependentGerm
-import HarmonicBalls.Defs.GFF
-import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Independence
+module
+
+public import HarmonicBalls.Proofs.Sec8.IndependentGerm
+public import HarmonicBalls.Defs.GFF
+public import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Independence
+
+@[expose] public section
 
 /-! # Gaussian layers and trivial germs -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
-import Mathlib.MeasureTheory.MeasurableSpace.NCard
+module
+
+public import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
+public import Mathlib.MeasureTheory.MeasurableSpace.NCard
+
+@[expose] public section
 
 /-! # Measurability of the good-scale count
 

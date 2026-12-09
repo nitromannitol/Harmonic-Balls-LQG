@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11ah.LQGDecoder
-import HarmonicBalls.FirstPass.S11ao
+module
+
+public import HarmonicBalls.FirstPass.S11ah.LQGDecoder
+public import HarmonicBalls.FirstPass.S11ao
+
+@[expose] public section
 
 /-!
 # The P-a.s. modification of the Step 5 decoders

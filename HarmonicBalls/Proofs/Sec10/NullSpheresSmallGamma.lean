@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec10.ComplementComponents
-import HarmonicBalls.Proofs.Sec9.SharpHausdorffComparison
-import HarmonicBalls.Proofs.Sec5.InteriorClusterBoundary
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
-import Mathlib.MeasureTheory.Integral.CircleIntegral
+module
+
+public import HarmonicBalls.Proofs.Sec10.ComplementComponents
+public import HarmonicBalls.Proofs.Sec9.SharpHausdorffComparison
+public import HarmonicBalls.Proofs.Sec5.InteriorClusterBoundary
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+public import Mathlib.MeasureTheory.Integral.CircleIntegral
+
+@[expose] public section
 
 /-! # Null circles and cluster boundaries in a volume-growth regime
 

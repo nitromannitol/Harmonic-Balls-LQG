@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.HoleExitTimeDomination
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleExitTimeDomination
+
+@[expose] public section
 
 /-! # Null sets of hole exit times
 

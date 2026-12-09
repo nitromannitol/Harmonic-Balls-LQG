@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec6.BrownianScaling
-import HarmonicBalls.Proofs.Brownian.PlanarHeatSemigroup
-import HarmonicBalls.Defs.Brownian
-import LatticeProb.Prob.BrownianPathLaws.GaussianFreezing
-import LatticeProb.Analysis.ExpDampedRieszKernelQuadrant
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianScaling
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatSemigroup
+public import HarmonicBalls.Defs.Brownian
+public import LatticeProb.Prob.BrownianPathLaws.GaussianFreezing
+public import LatticeProb.Analysis.ExpDampedRieszKernelQuadrant
+
+@[expose] public section
 
 /-! # Planar Brownian increments
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerFiniteFamilies
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerFiniteFamilies
+
+@[expose] public section
 
 /-! # Vanishing inner clock occupation for finite smoothing families
 

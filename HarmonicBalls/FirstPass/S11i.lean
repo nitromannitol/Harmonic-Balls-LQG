@@ -1,11 +1,15 @@
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Draft.Section6
-import HarmonicBalls.FirstPass.S11i.WindowShift
-import HarmonicBalls.FirstPass.S11i.CertWindow
-import HarmonicBalls.FirstPass.S11i.DilateMeasure
-import HarmonicBalls.FirstPass.S11i.DilateMetric
-import HarmonicBalls.FirstPass.S11i.CanonicalGood
-import HarmonicBalls.FirstPass.S11i.PinchMeasurable
+module
+
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Draft.Section6
+public import HarmonicBalls.FirstPass.S11i.WindowShift
+public import HarmonicBalls.FirstPass.S11i.CertWindow
+public import HarmonicBalls.FirstPass.S11i.DilateMeasure
+public import HarmonicBalls.FirstPass.S11i.DilateMetric
+public import HarmonicBalls.FirstPass.S11i.CanonicalGood
+public import HarmonicBalls.FirstPass.S11i.PinchMeasurable
+
+@[expose] public section
 
 /-!
 # Lemma 11.13 (`ManyPinchScalesStmt`, lemma:mu_h-pinch-bad): status

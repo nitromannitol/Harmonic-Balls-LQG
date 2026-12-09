@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
-import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
-import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+public import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
+public import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+
+@[expose] public section
 
 /-! # Finite prefixes of a summable path concatenation
 
@@ -353,6 +357,5 @@ theorem IsEuclideanLengthMetric.exists_summable_path_concatenation
   · intro s t hs hst ht
     exact hD.summablePath_dist_le hp hjoin hsum hend hs hst ht
   · exact hD.summablePath_curveLength_le hp hjoin hsum hend
-
 
 end HarmonicBalls

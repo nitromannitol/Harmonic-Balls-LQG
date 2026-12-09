@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.CountableClearanceChains
-import HarmonicBalls.Steps.Sec11.PinchRandomMeasure
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
-import HarmonicBalls.Steps.Sec11.MetricField
+module
+
+public import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+public import HarmonicBalls.Steps.Sec11.PinchRandomMeasure
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+public import HarmonicBalls.Steps.Sec11.MetricField
+
+@[expose] public section
 
 /-! # Pinch events for measurable random metrics and measures -/
 

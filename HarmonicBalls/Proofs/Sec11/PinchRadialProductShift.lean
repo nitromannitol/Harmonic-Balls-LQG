@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.BufferedPinchShiftLaw
-import HarmonicBalls.Steps.Sec11.PinchBufferCompatibility
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.Proofs.Sec11.BufferedPinchShiftLaw
+public import HarmonicBalls.Steps.Sec11.PinchBufferCompatibility
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-! # Radial product-gap event and singular-field shift
 
@@ -48,6 +52,5 @@ theorem IsPinchPointProofConfiguration.positive_singular_internal_pinch_of_radia
   obtain ⟨q, b, hq, hq1, hp⟩ := h.exists_positive_measure_buffer_of_radial_product P D μ hm hA
   exact h.positive_singular_internal_pinch_of_buffer_shiftMap hξ hq hq1 P γ α M hC hcirc D μ
     haxioms (Section6.lqgMeasureWeylScaling Ω P γ α hC hcirc) hgff hγ hγ₂ hα hD hμ hshift hp
-
 
 end HarmonicBalls

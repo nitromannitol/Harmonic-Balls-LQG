@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ExpandedDiscCrossings
-import HarmonicBalls.Proofs.Sec10.ContainedInnerBallCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.ExpandedDiscCrossings
+public import HarmonicBalls.Proofs.Sec10.ContainedInnerBallCrossings
+
+@[expose] public section
 
 /-! # Excluding both endpoint outliers from the geometric good radii -/
 
@@ -213,8 +217,6 @@ theorem ae_eventually_crossings_with_doubled_lower_radius
     (hgood ω ρ ⟨hρpos, hρlt⟩ x₀ hE z hz t ht hdomain)
   exact hcount.trans (by exact_mod_cast Nat.ceil_mono (one_div_le_one_div_of_le ha haα))
 
-
-
 /-- The strengthened unit-scale selection gives the exact lower endpoint
 after dilation and compatibility of clusters in nested discs. -/
 theorem crossings_of_larger_disc_normalization_exact
@@ -280,7 +282,6 @@ theorem crossings_of_larger_disc_normalization_exact
   have hrscale : 2 * r / 2 = r := by ring
   rw [hrscale] at htrans
   exact htrans.trans_le hcount
-
 
 /-- After enlargement to the disc of radius two, the crossing estimate holds
 at all admissible unit-disc centers without a boundary margin. The affine
@@ -381,8 +382,6 @@ theorem ae_crossings_without_boundary_margin_exact_all_poles
   · rw [cluster_eq_empty_of_pole_not_mem hz ht.le]
     simp [crossingComponents, connectedComponentsIn]
 
-
-
 /-- The exact-radius estimate also covers any near-pole cluster containing
 the inner sphere, with no fixed boundary margin. -/
 theorem ae_crossings_without_boundary_margin_exact_inner_sphere_or_pole_margin
@@ -426,6 +425,5 @@ theorem ae_crossings_without_boundary_margin_exact_inner_sphere_or_pole_margin
     · rw [cluster_eq_empty_of_pole_not_mem hz ht.le]
       simp [crossingComponents, connectedComponentsIn]
   · exact hρbound z t ht hcl hpole
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.RelativelyCompactExhaustion
-import HarmonicBalls.Proofs.Potential.GreenRegularBoundaryGeometry
+module
+
+public import HarmonicBalls.Proofs.Sec6.RelativelyCompactExhaustion
+public import HarmonicBalls.Proofs.Potential.GreenRegularBoundaryGeometry
+
+@[expose] public section
 
 /-! # Relatively compact open exhaustions with a fixed pole
 
@@ -200,6 +204,5 @@ theorem exists_greenRegular_exhaustion {U : Set ℂ} (hU : IsOpen U)
     exact tendsto_greenFunction_zero_of_exterior_disc
       (hUb.subset (subset_closure.trans (hprop n).2.1)) ((hprop n).2.2.1)
       hy hyout hr hcontact hdisj
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.GFFExistsConstructed
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovMeanValue
+module
+
+public import HarmonicBalls.FirstPass.Phase2.GFFExistsConstructed
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovMeanValue
+
+@[expose] public section
 
 /-!
 # Circle averages as uniformly bounded probes of the outer field

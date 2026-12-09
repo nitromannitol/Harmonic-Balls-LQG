@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11d.ShiftCore
+module
+
+public import HarmonicBalls.FirstPass.S11d.ShiftCore
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, the shifted event for a fixed realisation

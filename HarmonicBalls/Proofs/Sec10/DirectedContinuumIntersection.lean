@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.ContinuumBoundaryBumping
+module
+
+public import HarmonicBalls.Proofs.Sec10.ContinuumBoundaryBumping
+
+@[expose] public section
 
 /-!
 # Intersections of compact continua

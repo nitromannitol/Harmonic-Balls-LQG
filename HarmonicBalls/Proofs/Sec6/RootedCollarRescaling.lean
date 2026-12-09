@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CollarFailureFrequency
-import HarmonicBalls.Proofs.Sec6.SizeRatioTranslationLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.CollarFailureFrequency
+public import HarmonicBalls.Proofs.Sec6.SizeRatioTranslationLaw
+
+@[expose] public section
 
 /-! # Recentring and rescaling relative collar events
 

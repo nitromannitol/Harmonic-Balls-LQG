@@ -1,8 +1,12 @@
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCContinuumMaximal
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCRatioLimit
-import LatticeProb.LQG.MassMoments.LQGBallMassGrid2
-import LatticeProb.LQG.GaussianMultiplicativeChaos.LQGSingularScaledLimit
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCRatioLimitMeasure
+module
+
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCContinuumMaximal
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCRatioLimit
+public import LatticeProb.LQG.MassMoments.LQGBallMassGrid2
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.LQGSingularScaledLimit
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCRatioLimitMeasure
+
+@[expose] public section
 
 /-!
 # Continuum convergence of whole-plane GMC test integrals

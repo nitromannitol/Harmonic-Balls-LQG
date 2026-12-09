@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.CenteredSingularMetricLocality
+module
+
+public import HarmonicBalls.Proofs.Sec11.CenteredSingularMetricLocality
+
+@[expose] public section
 
 /-! # Dyadic normalized metric locality
 
@@ -56,6 +60,5 @@ theorem IsWholePlaneGFF.exists_modConst_dyadic_internalMetrics_of_centered_local
     ball_subset_ball (le_of_lt (hK n hn))
   exact h.exists_modConst_internalMetric_of_centered_locality 𝔇 h𝔇 hD ψ hψ hψint
     (hlocal ε hε ψ hψ hψint _ isOpen_ball hsub)
-
 
 end HarmonicBalls

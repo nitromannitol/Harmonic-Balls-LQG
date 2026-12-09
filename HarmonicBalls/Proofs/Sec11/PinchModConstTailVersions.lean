@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchNormalizedLQGMass
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchNormalizedLQGMass
+
+@[expose] public section
 
 /-! # Modulo-constant local tail versions of pinch events
 
@@ -83,6 +87,5 @@ theorem IsWholePlaneGFF.exists_modConst_local_pinch_tail_versions
   · intro n hn
     filter_upwards [hAeq n hn] with ω hω
     simp only [Y, hω]
-
 
 end HarmonicBalls

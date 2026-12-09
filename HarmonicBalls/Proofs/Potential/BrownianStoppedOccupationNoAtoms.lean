@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianSharpStoppedBallOccupation
-import HarmonicBalls.Proofs.Potential.BrownianAllHorizonBallOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSharpStoppedBallOccupation
+public import HarmonicBalls.Proofs.Potential.BrownianAllHorizonBallOccupation
+
+@[expose] public section
 
 /-! # Atomless stopped Brownian occupation
 

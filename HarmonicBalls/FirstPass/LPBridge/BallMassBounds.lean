@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.MeasureConstruction.LQGMeasureInputs
+module
+
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.MeasureConstruction.LQGMeasureInputs
+
+@[expose] public section
 
 /-!
 # LP bridge for the ball-mass bounds of the whole-plane LQG measure

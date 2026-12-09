@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Frozen.S11g
-import HarmonicBalls.Steps.Sec11.WeylLocalEdges
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.Steps.Sec11.WeylPathSegments
-import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
-import HarmonicBalls.Steps.Sec11.WeylPathReverse
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11g
+public import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.Steps.Sec11.WeylPathSegments
+public import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+public import HarmonicBalls.Steps.Sec11.WeylPathReverse
+
+@[expose] public section
 
 /-!
 # The Weyl scaling of a Euclidean length metric is a Euclidean length metric

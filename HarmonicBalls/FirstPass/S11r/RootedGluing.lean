@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11r.InternalDeletion
-import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+module
+
+public import HarmonicBalls.FirstPass.S11r.InternalDeletion
+public import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+
+@[expose] public section
 
 /-!
 # rooted gluing across the root

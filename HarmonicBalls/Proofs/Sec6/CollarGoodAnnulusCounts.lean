@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.ScaleUniformRelativeCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaleUniformRelativeCollar
+
+@[expose] public section
 
 /-! # Good-annulus counts with exceptional collars
 

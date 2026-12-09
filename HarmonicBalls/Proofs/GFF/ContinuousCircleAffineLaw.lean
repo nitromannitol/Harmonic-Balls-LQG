@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.MeasurableContinuousCircleVersion
-import HarmonicBalls.Proofs.Sec9.CircleCovarianceAffine
+module
+
+public import HarmonicBalls.Proofs.GFF.MeasurableContinuousCircleVersion
+public import HarmonicBalls.Proofs.Sec9.CircleCovarianceAffine
+
+@[expose] public section
 
 /-! # Affine law of continuous circle-average profiles
 
@@ -119,6 +123,5 @@ theorem IsWholePlaneGFF.identDistrib_continuousCircleAffine_family
       (fun ω i => F ω (p i)) P P := by
   exact (h.identDistrib_continuousCircleAffine hF hversion ha b).comp
     (Measurable.of_eval fun i => ContinuousMap.measurable_eval (p i))
-
 
 end HarmonicBalls

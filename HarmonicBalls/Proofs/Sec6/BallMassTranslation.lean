@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.BallMassSizeScaling
+module
+
+public import HarmonicBalls.Proofs.Sec8.BallMassSizeScaling
+
+@[expose] public section
 
 /-! # Translation of annular ball-mass sizes -/
 

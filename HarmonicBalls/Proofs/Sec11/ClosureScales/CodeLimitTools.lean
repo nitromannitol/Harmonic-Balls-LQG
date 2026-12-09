@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! # Route (A), Palm identity: two measure-theoretic tools of the written proofs of r10
 

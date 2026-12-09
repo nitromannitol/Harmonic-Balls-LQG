@@ -1,4 +1,8 @@
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Mathlib.MeasureTheory.Measure.Prod
+
+@[expose] public section
 
 /-! # Joint transfer of an almost-sure membership along a local domination
 
@@ -29,6 +33,5 @@ theorem ae_mem_of_map_absolutelyContinuous {Ω Z E : Type*} [MeasurableSpace Ω]
   have hO0 : m.map O Gᶜ = 0 := hLD hV0
   rw [Measure.map_apply_of_aemeasurable hO hGc] at hO0
   exact ae_iff.mpr hO0
-
 
 end HarmonicBalls

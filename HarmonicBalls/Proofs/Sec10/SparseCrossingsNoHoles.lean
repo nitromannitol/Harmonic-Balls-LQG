@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.LocalHoleAnnuli
+module
+
+public import HarmonicBalls.Proofs.Sec10.LocalHoleAnnuli
+
+@[expose] public section
 
 /-! # Sparse annular crossing containment and holes
 

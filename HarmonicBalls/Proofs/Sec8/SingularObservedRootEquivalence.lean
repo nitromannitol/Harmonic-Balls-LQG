@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.SingularTypicalPointTransfer
-import HarmonicBalls.Proofs.Sec8.RootedObservedBindLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.SingularTypicalPointTransfer
+public import HarmonicBalls.Proofs.Sec8.RootedObservedBindLaw
+
+@[expose] public section
 
 /-! # Observed rooted laws for singular LQG measures
 

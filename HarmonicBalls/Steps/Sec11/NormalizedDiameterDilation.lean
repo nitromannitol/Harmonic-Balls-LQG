@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.CompactDiameterSpecialization
-import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
-import HarmonicBalls.Steps.Sec11.MetricConstantScaling
-import HarmonicBalls.Proofs.Sec11.NormalizedBaseMetric
+module
+
+public import HarmonicBalls.Steps.Sec11.CompactDiameterSpecialization
+public import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
+public import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+public import HarmonicBalls.Proofs.Sec11.NormalizedBaseMetric
+
+@[expose] public section
 
 /-! # Normalized internal diameters under dilation
 
@@ -91,6 +95,5 @@ theorem IsWholePlaneGFF.scaledCompactInternalDiameter_lintegral_le_of_affine
       lintegral_congr_ae (h.ae_scaledCompactInternalDiameter_eq_affine
         hAff 𝔇 h𝔇 K U (Real.exp_pos _))
     _ ≤ B := hmom n
-
 
 end HarmonicBalls

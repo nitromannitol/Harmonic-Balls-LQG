@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.S11r.Frozen
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.JointWalkWitnessesAndLocalCones.LocalMeasureKernel5
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.S11r.Frozen
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.JointWalkWitnessesAndLocalCones.LocalMeasureKernel5
+
+@[expose] public section
 
 /-!
 # LP-stage bridge for the local measure kernel

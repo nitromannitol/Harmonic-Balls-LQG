@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11ai.RootedIdentification
-import HarmonicBalls.FirstPass.S11ai.RootedInstance
-import HarmonicBalls.FirstPass.S11ah.LocalCert
+module
+
+public import HarmonicBalls.FirstPass.S11ai.RootedIdentification
+public import HarmonicBalls.FirstPass.S11ai.RootedInstance
+public import HarmonicBalls.FirstPass.S11ah.LocalCert
+
+@[expose] public section
 
 /-!
 # Specialized rooted certificate identity

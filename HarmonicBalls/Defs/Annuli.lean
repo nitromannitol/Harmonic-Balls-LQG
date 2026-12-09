@@ -1,7 +1,11 @@
-import HarmonicBalls.Defs.Notation
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.Brownian
-import HarmonicBalls.Defs.Green
+module
+
+public import HarmonicBalls.Defs.Notation
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.Brownian
+public import HarmonicBalls.Defs.Green
+
+@[expose] public section
 
 /-!
 # Good and very good annuli, the sizes `M_ρ` and `SG_ρ`, the annulus-ball comparison

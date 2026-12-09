@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.CountableDeletionCrossings
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOuterDisk
+module
+
+public import HarmonicBalls.Proofs.Sec10.CountableDeletionCrossings
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOuterDisk
+
+@[expose] public section
 
 /-! # Removing a compactly contained disk from a planar domain -/
 

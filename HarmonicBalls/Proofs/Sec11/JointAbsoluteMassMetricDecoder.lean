@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.AbsolutePairingShiftDecoder
-import HarmonicBalls.Proofs.Sec11.AbsoluteLQGMassShiftDecoder
-import HarmonicBalls.Proofs.Sec11.CenteredShiftDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec11.AbsolutePairingShiftDecoder
+public import HarmonicBalls.Proofs.Sec11.AbsoluteLQGMassShiftDecoder
+public import HarmonicBalls.Proofs.Sec11.CenteredShiftDecoder
+
+@[expose] public section
 
 /-! # Joint absolute mass and metric decoder
 
@@ -63,7 +67,6 @@ theorem IsWholePlaneGFF.exists_joint_absolute_mass_metric_shift_decoder
     have hz : ξ * (hC ω ψ + ∫ x, g x * ψ x) +
         ξ * (-(hC ω ψ + ∫ x, g x * ψ x)) = 0 := by ring
     rw [hz, Real.exp_zero, one_mul]
-
 
 /-- The joint decoder also recovers the whole continuous metric, not merely
 its distances at a prescribed countable family of endpoints. -/

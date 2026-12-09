@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
-import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+public import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+
+@[expose] public section
 
 /-!
 # Locality of the reweighted LQG measure

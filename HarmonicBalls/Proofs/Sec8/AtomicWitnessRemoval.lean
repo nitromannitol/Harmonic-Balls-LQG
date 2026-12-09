@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.PositiveMassSupport
+module
+
+public import HarmonicBalls.Proofs.Sec8.PositiveMassSupport
+
+@[expose] public section
 
 /-! # Bad-witness removal for measures with atoms
 

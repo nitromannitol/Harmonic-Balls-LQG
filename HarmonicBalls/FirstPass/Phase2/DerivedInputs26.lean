@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs22
-import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs22
+public import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
+
+@[expose] public section
 
 /-!
 # Consolidated binder trades

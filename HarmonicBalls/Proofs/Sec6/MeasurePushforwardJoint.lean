@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.FineSupportLaw
-import Mathlib.Probability.Kernel.MeasurableLIntegral
+module
+
+public import HarmonicBalls.Proofs.Sec6.FineSupportLaw
+public import Mathlib.Probability.Kernel.MeasurableLIntegral
+
+@[expose] public section
 
 /-! # Joint measurability of parameterized pushforwards -/
 

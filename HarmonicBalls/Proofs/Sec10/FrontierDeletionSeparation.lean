@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.FrontierMinimalSeparation
+module
+
+public import HarmonicBalls.Proofs.Sec10.FrontierMinimalSeparation
+
+@[expose] public section
 
 /-! # Separation by complementary frontiers
 

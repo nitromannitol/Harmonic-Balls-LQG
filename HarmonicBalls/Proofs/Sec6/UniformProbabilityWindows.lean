@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.GreenSizeWindow
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenSizeWindow
+
+@[expose] public section
 
 /-! # Uniform probability windows from almost-sure bounds -/
 

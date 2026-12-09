@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SimultaneousGoodAnnulusThreshold
+module
+
+public import HarmonicBalls.Proofs.Sec6.SimultaneousGoodAnnulusThreshold
+
+@[expose] public section
 
 /-! # Uniform good-annulus thresholds from fine support
 
@@ -77,7 +81,6 @@ theorem exists_uniform_goodAnnulus_threshold_of_fine_support
   exact (ENNReal.div_le_iff_le_mul (Or.inl hC0) (Or.inl hCt)).2 (by
     simpa only [mul_comm] using hbound)
 
-
 /-- A fixed interior domain gives one submean constant for a family of
 annuli when fixed-size balls around their middle circles lie inside it. -/
 theorem uniform_goodAnnulus_avoidance_submean
@@ -128,7 +131,6 @@ theorem uniform_goodAnnulus_avoidance_submean
       apply measure_mono
       intro path hp
       exact (ContinuousPath.exitTime_mono (hinner r hr) path).trans hp
-
 
 /-- Fine support gives one positive threshold for all radii in a sufficiently
 narrow compact interval. -/
@@ -187,7 +189,6 @@ theorem uniform_goodAnnulus_threshold_of_ae_local_fine_support
   · intro r hr K hK u hu
     exact hmean r hr K hK u hu
 
-
 /-- Fine support gives a single threshold for every radius in the compact
 phase interval `[1/2,1]`. -/
 theorem uniform_goodAnnulus_threshold_on_dyadic_phases
@@ -242,7 +243,6 @@ theorem uniform_goodAnnulus_threshold_on_dyadic_phases
       dsimp [lo]; constructor <;> linarith [hr.2]
   obtain ⟨i, hi⟩ := hcover
   exact isGoodAnnulus_mono_mass (hgood i r hi) (Finset.inf'_le a (Finset.mem_univ i))
-
 
 universe u
 

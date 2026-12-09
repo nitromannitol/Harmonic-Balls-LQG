@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveNull
-import HarmonicBalls.Proofs.Sec11.FixedSquareFrontierNull
-import HarmonicBalls.Proofs.GFF.MetricXiSign
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveNull
+public import HarmonicBalls.Proofs.Sec11.FixedSquareFrontierNull
+public import HarmonicBalls.Proofs.GFF.MetricXiSign
+
+@[expose] public section
 
 /-!
 # Raw positivity of the fixed corrected configuration with `hfront` and `0 < ξ` derived (Section 11)
@@ -77,6 +81,5 @@ theorem fixed_raw_positive_null_of_staged_volume_growth_derived
     hgff.ae_lqgMeasure_frontier_closedSquare_eq_zero hγ hγ₂ hμ fixedSquareCorner fixedSquareSide_pos.le
   exact fixed_raw_positive_null_of_staged_volume_growth hDG hCC hE hγ hγ₂ hξ P 𝔇 h𝔇 hgff hμ M hfront hdata
     A hA hArep ha hb
-
 
 end HarmonicBalls

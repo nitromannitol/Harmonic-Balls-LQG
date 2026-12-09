@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.JordanScaling
-import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+module
+
+public import HarmonicBalls.Proofs.Sec10.JordanScaling
+public import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+
+@[expose] public section
 
 /-!
 # Jordan boundaries with proved cluster scaling

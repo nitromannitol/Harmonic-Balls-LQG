@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11r.CurveLengthPieces
-import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+module
+
+public import HarmonicBalls.FirstPass.S11r.CurveLengthPieces
+public import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+
+@[expose] public section
 
 /-!
 # The subdomain identity for iterated internal metrics, hII
@@ -108,6 +112,5 @@ theorem internalMetric_internalMetric_toReal_of_finite {I : ℂ → ℂ → ℝ}
     exact le_iInf₂ fun P hP => le_trans (iInf₂_le P hP) (subdomain_pathLength_toReal_le hI hVD hfin P hP)
   · unfold internalMetric
     exact le_iInf₂ fun P hP => le_trans (iInf₂_le P hP) (subdomain_pathLength_le_toReal hI hVD hfin P hP)
-
 
 end HarmonicBalls

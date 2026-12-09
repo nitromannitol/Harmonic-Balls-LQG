@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11ac.Psi
-import HarmonicBalls.FirstPass.S11ac.Cost
-import HarmonicBalls.FirstPass.S11ac.Finite
-import HarmonicBalls.FirstPass.S11m.MeasureDecoderBall
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.S11i.Faithful
+module
+
+public import HarmonicBalls.FirstPass.S11ac.Psi
+public import HarmonicBalls.FirstPass.S11ac.Cost
+public import HarmonicBalls.FirstPass.S11ac.Finite
+public import HarmonicBalls.FirstPass.S11m.MeasureDecoderBall
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.S11i.Faithful
+
+@[expose] public section
 
 /-! # The punctured-ball metric decoder
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S8c.TorusTail
-import HarmonicBalls.FirstPass.S8c.TorusGood
-import HarmonicBalls.FirstPass.S8c.TorusSection
+module
+
+public import HarmonicBalls.FirstPass.S8c.TorusTail
+public import HarmonicBalls.FirstPass.S8c.TorusGood
+public import HarmonicBalls.FirstPass.S8c.TorusSection
+
+@[expose] public section
 
 /-! # The torus-indexed phase tail, reduced to the dilation (LocalPhaseTailStep, torus form)
 
@@ -46,6 +50,5 @@ theorem torusPhaseTail_of_dilation (hB : BirkhoffPointwiseErgodic.{u}) {Ω : Typ
     (fun θ => torusGoodLevel_section_failure_le P ν hloc β N₀ a b C₁m C₁p C₂m C₂p C₃ m
       (ENNReal.ofReal (ζ / 2)) hbound θ)
     (fun n => torusGoodLevel β N₀ a b C₁m C₁p C₂m C₂p C₃ m n ν) hid
-
 
 end HarmonicBalls

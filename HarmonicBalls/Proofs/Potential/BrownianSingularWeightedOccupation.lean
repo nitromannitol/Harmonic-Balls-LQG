@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianSingularPairAllRadius
-import HarmonicBalls.Proofs.Potential.BrownianOccupationWeightedMeasure
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSingularPairAllRadius
+public import HarmonicBalls.Proofs.Potential.BrownianOccupationWeightedMeasure
+
+@[expose] public section
 
 /-! # Singularly weighted Brownian occupation pairs
 

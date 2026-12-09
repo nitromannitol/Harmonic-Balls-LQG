@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec8.ConcentricCircleCovariance
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec8.ConcentricCircleCovariance
+
+@[expose] public section
 
 /-!
 # Circle averages of a whole-plane GFF at radius `r ∈ (0, 1]`

@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Closure.Main12Canonical
-import HarmonicBalls.FirstPass.Closure.Bridge12Canonical
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.S11v.Affine
+module
+
+public import HarmonicBalls.FirstPass.Closure.Main12Canonical
+public import HarmonicBalls.FirstPass.Closure.Bridge12Canonical
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.S11v.Affine
+
+@[expose] public section
 
 /-!
 # Theorem 1.2 at the canonical exponent, fed by the numbered Lemma 11.13

@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S11ah.Step5Rooted
-import HarmonicBalls.FirstPass.S11ah.LQGDecoder
-import HarmonicBalls.FirstPass.S11r.RootedLengthFields
-import HarmonicBalls.FirstPass.S11r.RootedRootFinite
-import HarmonicBalls.FirstPass.S11r.RootedDecoder
-import HarmonicBalls.FirstPass.S11r.Frozen
+module
+
+public import HarmonicBalls.FirstPass.S11ah.Step5Rooted
+public import HarmonicBalls.FirstPass.S11ah.LQGDecoder
+public import HarmonicBalls.FirstPass.S11r.RootedLengthFields
+public import HarmonicBalls.FirstPass.S11r.RootedRootFinite
+public import HarmonicBalls.FirstPass.S11r.RootedDecoder
+public import HarmonicBalls.FirstPass.S11r.Frozen
+
+@[expose] public section
 
 /-!
 # The rooted length property, and Step 5 for the rooted decoders with it discharged

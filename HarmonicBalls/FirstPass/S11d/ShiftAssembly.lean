@@ -1,13 +1,17 @@
-import HarmonicBalls.FirstPass.S11d.MeasurableExterior
-import HarmonicBalls.FirstPass.S11d.ShiftPointwise
-import HarmonicBalls.FirstPass.S11d.ShiftFunction
-import HarmonicBalls.FirstPass.S11d.ShiftSets
-import HarmonicBalls.FirstPass.S11d.ShiftGeometry
-import HarmonicBalls.FirstPass.S11d.Dyadic
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Proofs.GFF.MetricXiSign
+module
+
+public import HarmonicBalls.FirstPass.S11d.MeasurableExterior
+public import HarmonicBalls.FirstPass.S11d.ShiftPointwise
+public import HarmonicBalls.FirstPass.S11d.ShiftFunction
+public import HarmonicBalls.FirstPass.S11d.ShiftSets
+public import HarmonicBalls.FirstPass.S11d.ShiftGeometry
+public import HarmonicBalls.FirstPass.S11d.Dyadic
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Proofs.GFF.MetricXiSign
+
+@[expose] public section
 
 universe u
 

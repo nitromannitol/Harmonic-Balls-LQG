@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.LQGJointStandardBorelLaw
-import HarmonicBalls.Steps.Sec11.LocalPairingLaw
-import Mathlib.MeasureTheory.Function.FactorsThrough
+module
+
+public import HarmonicBalls.Proofs.Sec11.LQGJointStandardBorelLaw
+public import HarmonicBalls.Steps.Sec11.LocalPairingLaw
+public import Mathlib.MeasureTheory.Function.FactorsThrough
+
+@[expose] public section
 
 /-! # The base LQG metric as a field observable -/
 
@@ -124,6 +128,5 @@ theorem IsWholePlaneGFF.identDistrib_lqgMeasure_baseMetric
     have hc : Continuous (fun p : ℂ × ℂ => 𝔇 (hC' ω) p.1 p.2) := heq ▸ (D' ω).continuous
     rw [hF_eq _ _ hc]
     exact ContinuousMap.ext (fun p => (hω p).symm)
-
 
 end HarmonicBalls

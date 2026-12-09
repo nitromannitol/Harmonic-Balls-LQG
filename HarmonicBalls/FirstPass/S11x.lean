@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.S11r.Frozen
-import HarmonicBalls.FirstPass.S11m.LocalDecoder
-import HarmonicBalls.FirstPass.S11x.DistributionLaw
-import HarmonicBalls.FirstPass.S11x.CircleVariance
-import HarmonicBalls.FirstPass.S11x.MetricFacts
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.S11r.Frozen
+public import HarmonicBalls.FirstPass.S11m.LocalDecoder
+public import HarmonicBalls.FirstPass.S11x.DistributionLaw
+public import HarmonicBalls.FirstPass.S11x.CircleVariance
+public import HarmonicBalls.FirstPass.S11x.MetricFacts
+
+@[expose] public section
 
 /-!
 # The Weyl exponent of an LQG metric is positive

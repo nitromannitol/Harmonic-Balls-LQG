@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving
-import HarmonicBalls.Proofs.Sec11.SingularFieldPinchWeylIdentities
+module
+
+public import Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving
+public import HarmonicBalls.Proofs.Sec11.SingularFieldPinchWeylIdentities
+
+@[expose] public section
 
 /-! # Shifts of the singular-field measure and event laws
 
@@ -87,6 +91,5 @@ theorem IsPinchPointProofConfiguration.positive_singularField_internal_pinch_of_
     rw [hm, hd]
   have hp' : 0 < P (τ ⁻¹' A) := by rw [measure_congr heq]; exact hp
   exact measure_pos_of_preimage_pos_of_quasiMeasurePreserving P τ hτ A hp'
-
 
 end HarmonicBalls

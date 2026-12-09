@@ -1,6 +1,10 @@
-import Mathlib.MeasureTheory.Measure.NullMeasurable
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
-import Mathlib.Basic.ENNReal.Inv
+module
+
+public import Mathlib.MeasureTheory.Measure.NullMeasurable
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+public import Mathlib.Basic.ENNReal.Inv
+
+@[expose] public section
 
 /-!
 # Section 11 thresholds for the third pinch event
@@ -69,6 +73,5 @@ theorem exists_measurable_thresholds_pos {Ω : Type*} [MeasurableSpace Ω] {P : 
     exact ⟨hA0X hω'.1, hω'.2⟩
   · rw [measure_congr hAeq]
     exact hn
-
 
 end HarmonicBalls

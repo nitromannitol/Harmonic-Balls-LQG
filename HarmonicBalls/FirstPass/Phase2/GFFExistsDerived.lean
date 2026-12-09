@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11aa
-import HarmonicBalls.FirstPass.S11r.Frozen
+module
+
+public import HarmonicBalls.FirstPass.S11aa
+public import HarmonicBalls.FirstPass.S11r.Frozen
+
+@[expose] public section
 
 /-!
 # Universe transfer of the whole-plane GFF existence clause (Phase 2)

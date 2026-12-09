@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Annuli
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+module
+
+public import HarmonicBalls.Defs.Annuli
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+
+@[expose] public section
 
 /-!
 # Weighted annular Green potential

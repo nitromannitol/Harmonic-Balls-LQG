@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.Closure.Bridge12Connected
+module
+
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.Closure.Bridge12Connected
+
+@[expose] public section
 
 /-!
 # Bridge from the corrected Lemma 11.13 to `ManyPinchScalesStmt`

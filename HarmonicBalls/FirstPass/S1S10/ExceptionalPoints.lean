@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Geometry
-import HarmonicBalls.Proofs.Sec10.ContinuumBoundaryBumping
+module
+
+public import HarmonicBalls.Defs.Geometry
+public import HarmonicBalls.Proofs.Sec10.ContinuumBoundaryBumping
+
+@[expose] public section
 
 /-! # Removing finitely many exceptional points from local connectedness
 

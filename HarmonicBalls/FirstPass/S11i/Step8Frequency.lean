@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.HzoomScale
-import HarmonicBalls.FirstPass.S11i.CertificateCanonical
+module
+
+public import HarmonicBalls.FirstPass.S11i.HzoomScale
+public import HarmonicBalls.FirstPass.S11i.CertificateCanonical
+
+@[expose] public section
 
 /-!
 # The Step-8 frequency at the unit-scale event `F`

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec2.Assembly
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.Proofs.Sec2.Assembly
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-! # Whole-plane LQG non-atomicity from multiscale mass bounds
 

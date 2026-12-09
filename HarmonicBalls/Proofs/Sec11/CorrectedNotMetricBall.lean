@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section11Corrected
-import HarmonicBalls.Proofs.Sec11.NotMetricBall
+module
+
+public import HarmonicBalls.Draft.Section11Corrected
+public import HarmonicBalls.Proofs.Sec11.NotMetricBall
+
+@[expose] public section
 
 /-! # Corrected pinch frequency and the metric-ball obstruction
 
@@ -100,6 +104,5 @@ theorem corrected_harmonicBallNotMetricBall_of_comparison_and_pinch
     linarith
   exact ae_time_ne_metricBall_of_ae_boundary_exclusion (μ ω) (Λ ω) (D ω) 0
     hfamilyω.2 hpoint hnonneg
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchJointEventAE
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchJointEventAE
+
+@[expose] public section
 
 /-! # Measurable positive subsets of pinch events -/
 
@@ -87,6 +91,5 @@ theorem pinchEventPositiveProbabilityStmt_of_internal_outer_positive
     exists_measurable_pos_subset_pinch P hc M 0 (by norm_num : (0 : ℝ) < 1)
       hD hmetric hμ hloc hpos
   exact ⟨E, fun ω hω => (hsub hω).1, hE, hEpos⟩
-
 
 end HarmonicBalls

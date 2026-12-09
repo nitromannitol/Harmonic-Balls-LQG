@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
+
+@[expose] public section
 
 /-! # Pinch events on the metric-measure observable space -/
 
@@ -37,6 +41,5 @@ theorem measurableSet_pinchPointEventWithInternalBounds_on_lengthMetrics
     (Measure.measurable_coe (isOpen_rescaledSet hconfig.isOpen_U (ne_of_gt hr) z).measurableSet).comp
       measurable_fst
   exact measurableSet_pinchPointEventWithInternalBounds hconfig M z hr hm hnonneg hdist hgreen hmass
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.UniformPhasePrevalenceAssembly
-import HarmonicBalls.Proofs.Sec8.RootedSingularPhaseFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec8.UniformPhasePrevalenceAssembly
+public import HarmonicBalls.Proofs.Sec8.RootedSingularPhaseFrequency
+
+@[expose] public section
 
 /-! # Uniform rooted frequency from good-annulus prevalence
 

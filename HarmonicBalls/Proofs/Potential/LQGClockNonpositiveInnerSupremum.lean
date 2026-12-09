@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInsertionCutoff
-import LatticeProb.Gauss.RegressionDualCauchy
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInsertionCutoff
+public import LatticeProb.Gauss.RegressionDualCauchy
+
+@[expose] public section
 
 /-! # Summable inner clock increments
 

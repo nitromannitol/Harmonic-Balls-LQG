@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.MixingCanonical
-import HarmonicBalls.FirstPass.S11i.DilationMixing
+module
+
+public import HarmonicBalls.FirstPass.S11i.MixingCanonical
+public import HarmonicBalls.FirstPass.S11i.DilationMixing
+
+@[expose] public section
 
 /-!
 # The inverse of the dual dilation `dilOp`

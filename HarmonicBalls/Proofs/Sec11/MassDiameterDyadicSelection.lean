@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterDyadicAsymptotic
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterDyadicAsymptotic
+
+@[expose] public section
 
 /-! # Dyadic diameter estimates and mass-carrying classes -/
 
@@ -20,7 +24,6 @@ theorem eventually_dyadic_scale_lt (s : ℝ) (hs : 0 < s)
   have ht' : Tendsto (fun n : ℕ => C * (ENNReal.ofReal ((1 / 2 : ℝ) ^ s)) ^ n)
       atTop (𝓝 0) := by simpa using ht
   exact (tendsto_order.1 ht').2 d hd
-
 
 /-- A uniform dyadic power estimate with exponent greater than two makes
 all comparison-scale tile failures simultaneously unlikely. -/

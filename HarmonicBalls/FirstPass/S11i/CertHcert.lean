@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.Certificate
-import HarmonicBalls.FirstPass.S11i.CertMeasurable
-import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+module
+
+public import HarmonicBalls.FirstPass.S11i.Certificate
+public import HarmonicBalls.FirstPass.S11i.CertMeasurable
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+
+@[expose] public section
 
 /-!
 # The certificate window implies the pinch event at every rescaled centre

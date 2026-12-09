@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11c.WindowErgodic
+module
+
+public import HarmonicBalls.FirstPass.S11c.WindowErgodic
+
+@[expose] public section
 
 /-!
 # Proposition 11.7, window visits transported from the profile law

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.ActualLQGSignedWholePlanePotential
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+module
+
+public import HarmonicBalls.Proofs.Sec9.ActualLQGSignedWholePlanePotential
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+
+@[expose] public section
 
 /-! # Finite signed whole-plane potentials at a point
 

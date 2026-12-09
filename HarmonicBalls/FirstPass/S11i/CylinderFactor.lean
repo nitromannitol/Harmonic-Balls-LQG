@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S11i.CovarianceInvariance
-import HarmonicBalls.FirstPass.S11i.CovarianceDecay
-import HarmonicBalls.FirstPass.S11i.GFFFamily
-import HarmonicBalls.FirstPass.S11i.GaussianMix
-import Mathlib.MeasureTheory.Measure.LevyConvergence
-import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+module
+
+public import HarmonicBalls.FirstPass.S11i.CovarianceInvariance
+public import HarmonicBalls.FirstPass.S11i.CovarianceDecay
+public import HarmonicBalls.FirstPass.S11i.GFFFamily
+public import HarmonicBalls.FirstPass.S11i.GaussianMix
+public import Mathlib.MeasureTheory.Measure.LevyConvergence
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+
+@[expose] public section
 
 /-!
 # Step 8 helper: asymptotic product factorization for the whole-plane GFF

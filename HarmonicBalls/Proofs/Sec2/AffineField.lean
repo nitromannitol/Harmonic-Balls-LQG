@@ -1,5 +1,9 @@
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Proofs.Sec2.LQGLimitLocality
+module
+
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Proofs.Sec2.LQGLimitLocality
+
+@[expose] public section
 
 /-!
 # The whole-plane GFF and its LQG measure under a complex affine map

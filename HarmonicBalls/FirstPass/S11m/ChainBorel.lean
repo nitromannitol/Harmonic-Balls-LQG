@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11m.ChainMetric
+module
+
+public import HarmonicBalls.FirstPass.S11m.ChainMetric
+
+@[expose] public section
 
 /-!
 # Borel measurability of the chain formula (route Step 3.4, "its Borelness")

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec1.Locality
+module
+
+public import HarmonicBalls.Steps.Sec1.Locality
+
+@[expose] public section
 
 /-! # Reduction of Proposition 1.3 to cluster locality and Section 5 -/
 
@@ -111,6 +115,5 @@ theorem harmonicBallLocalSet_of_steps
         exact ⟨n, (propext_iff.mp (heq n)).mp hbounded⟩
       · rintro ⟨n, hn⟩
         exact ((propext_iff.mp (heq n)).mpr hn).trans (hVsub n)
-
 
 end HarmonicBalls

@@ -1,12 +1,15 @@
-import HarmonicBalls.FirstPass.S11m.PatchOpen
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.S11n.MeasureDecoder
-import HarmonicBalls.Draft.Section2
+module
+
+public import HarmonicBalls.FirstPass.S11m.PatchOpen
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.S11n.MeasureDecoder
+public import HarmonicBalls.Draft.Section2
+
+@[expose] public section
 
 /-!
 # Common measure decoder on a ball containing `0`
-
 
 For a radius `R > 0` the punctured ball `X = B_R(0) \ {0}` is connected (`isPreconnected_ball_diff_zero`). It is covered
 by countably many balls `B j = ball (f j) (ρ j)` with `closedBall (f j) (ρ j) ⊆ X`, so that `0 ∉ closedBall` and the

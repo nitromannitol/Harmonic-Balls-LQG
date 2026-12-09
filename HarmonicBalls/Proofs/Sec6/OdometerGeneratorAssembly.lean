@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.LaplacianConvolution
-import HarmonicBalls.Proofs.Sec6.OdometerApproximationAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.LaplacianConvolution
+public import HarmonicBalls.Proofs.Sec6.OdometerApproximationAssembly
+
+@[expose] public section
 
 /-! # The odometer comparison from the planar Brownian generator identity -/
 

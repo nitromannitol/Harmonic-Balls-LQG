@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExitQuenchedUniformIntegrability
-import HarmonicBalls.Proofs.Potential.LQGClockBoundedWeightStoppedIncrement
-import HarmonicBalls.Proofs.Potential.LQGClockExitExpectationAssembly
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExitQuenchedUniformIntegrability
+public import HarmonicBalls.Proofs.Potential.LQGClockBoundedWeightStoppedIncrement
+public import HarmonicBalls.Proofs.Potential.LQGClockExitExpectationAssembly
+
+@[expose] public section
 
 /-! # The expected exit time of the inserted clock
 

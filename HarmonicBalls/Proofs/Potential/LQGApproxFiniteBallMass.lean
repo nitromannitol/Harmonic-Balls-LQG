@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.LPBridge.M1
-import LatticeProb.LQG.MassMoments.FiniteApproximantBallBound
-import LatticeProb.LQG.MeasureConstruction.LQGWeylScaling
+module
+
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import LatticeProb.LQG.MassMoments.FiniteApproximantBallBound
+public import LatticeProb.LQG.MeasureConstruction.LQGWeylScaling
+
+@[expose] public section
 
 /-!
 # Finite families of singular approximation masses

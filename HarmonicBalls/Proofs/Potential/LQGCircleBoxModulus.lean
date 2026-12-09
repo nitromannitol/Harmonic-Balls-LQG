@@ -1,4 +1,8 @@
-import LatticeProb.Gauss.CircleAverageModulusUniform
+module
+
+public import LatticeProb.Gauss.CircleAverageModulusUniform
+
+@[expose] public section
 
 /-! # Simultaneous circle-average box modulus
 

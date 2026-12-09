@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterWeylGluing
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterWeylGluing
+
+@[expose] public section
 
 /-! # Choice of a core contraction budget -/
 

@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.S11m.IntRule
-import HarmonicBalls.FirstPass.S11m.E1Bounds
-import HarmonicBalls.FirstPass.S11j.CertificateE1
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+module
+
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.S11m.IntRule
+public import HarmonicBalls.FirstPass.S11m.E1Bounds
+public import HarmonicBalls.FirstPass.S11j.CertificateE1
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+
+@[expose] public section
 
 /-!
 # Countable forms of the local events

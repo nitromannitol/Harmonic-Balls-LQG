@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PoleExceptionalCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleExceptionalCrossings
+
+@[expose] public section
 
 /-!
 # Strict mass bounds and one exceptional component
@@ -193,6 +197,5 @@ theorem encard_crossingComponents_of_nearby_harnack_away_from_pole_sharp
       have hnear' : dist x₀ w < ρ / 6 := by simpa [dist_comm] using hnear
       apply mem_ball.mpr
       linarith) hcomponent
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.VeryGoodProbabilityAssembly
-import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+module
+
+public import HarmonicBalls.Proofs.Sec6.VeryGoodProbabilityAssembly
+public import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+
+@[expose] public section
 
 /-! # Very-good-annulus probability with Brownian point polarity
 

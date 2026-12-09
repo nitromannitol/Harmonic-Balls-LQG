@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Green
+module
+
+public import HarmonicBalls.Defs.Green
+
+@[expose] public section
 
 /-!
 # The Green function of a disc

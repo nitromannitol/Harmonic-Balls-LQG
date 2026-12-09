@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.BlockFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec8.BlockFrequency
+
+@[expose] public section
 
 /-!
 # Expectation of a limiting frequency

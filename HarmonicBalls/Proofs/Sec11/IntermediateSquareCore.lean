@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.DyadicIntermediateSeed
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicIntermediateSeed
+
+@[expose] public section
 
 /-! # Compact core obtained by removing square interiors -/
 

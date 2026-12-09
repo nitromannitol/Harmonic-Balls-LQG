@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.AffineMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.AffineMeasureLaw
+
+@[expose] public section
 
 /-! # Translation invariance of the planar Green function -/
 

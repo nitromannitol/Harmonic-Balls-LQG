@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestIntegralContinuity
-import HarmonicBalls.Proofs.Sec11.ClosureScales.BorelCircleLimitDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestIntegralContinuity
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.BorelCircleLimitDecoder
+
+@[expose] public section
 
 /-!
 # Borel convergence locus of the circle-test integrals on `C(CircleDomain, ℝ)`

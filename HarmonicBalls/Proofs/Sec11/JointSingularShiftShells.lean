@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.JointPuncturedSingularShift
-import HarmonicBalls.Steps.Sec11.WeylPointRemoval
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointPuncturedSingularShift
+public import HarmonicBalls.Steps.Sec11.WeylPointRemoval
+
+@[expose] public section
 
 /-! # Joint singular observables under shell bounds
 
@@ -161,6 +165,5 @@ theorem IsWholePlaneGFF.exists_joint_singular_weyl_shift_decoder_of_point_remova
     funext i
     rw [ht g hg.1.continuous hg.2.1 hu (U i) (hU i) (hr i)
       (p i).1 (p i).2 (hp i).2 (hp₂ i)]
-
 
 end HarmonicBalls

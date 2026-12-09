@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.HausdorffScaling
-import HarmonicBalls.Proofs.Sec5.ClusterMeasurability
-import HarmonicBalls.Steps.Sec5.ScaleInvariance
+module
+
+public import HarmonicBalls.Proofs.Sec5.HausdorffScaling
+public import HarmonicBalls.Proofs.Sec5.ClusterMeasurability
+public import HarmonicBalls.Steps.Sec5.ScaleInvariance
+
+@[expose] public section
 
 /-! # Scaling the local harmonic-ball conditions -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GoodEventMeasurable
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodEventMeasurable
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-! # Local representatives from normalized masses
 

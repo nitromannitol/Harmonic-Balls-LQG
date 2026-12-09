@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Annuli
+module
+
+public import HarmonicBalls.Defs.Annuli
+
+@[expose] public section
 
 /-!
 # The boundary step in the harmonic comparison chain

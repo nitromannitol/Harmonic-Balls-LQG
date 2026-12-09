@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscConvergence
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularStoppedUniformLimit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscConvergence
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularStoppedUniformLimit
+
+@[expose] public section
 
 /-! # Half-disc clock convergence on finite horizons
 
@@ -140,6 +144,5 @@ theorem ae_exists_locally_uniform_limit_halfDiscClock
     filter_upwards [hG η hη] with j hj t ht
     exact hj t ⟨t.coe_nonneg, by exact_mod_cast ht⟩
   exact exists_continuous_monotone_limit_of_uniform_on_nat_intervals B hBc hB0 hBm hnatB
-
 
 end HarmonicBalls

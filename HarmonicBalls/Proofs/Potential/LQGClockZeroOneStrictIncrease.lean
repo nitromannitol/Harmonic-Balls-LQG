@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockTimeChangeReduction
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockTimeChangeReduction
+
+@[expose] public section
 
 /-! # Strict increase of LQG clocks from a zero-one law and a positive mean
 

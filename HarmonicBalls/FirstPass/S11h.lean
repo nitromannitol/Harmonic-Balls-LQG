@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.WholePlanePinchThirdEvent
-import HarmonicBalls.FirstPass.S11h.WeylShiftUniv
-import HarmonicBalls.Steps.Sec11.PinchFirstWeylPreservation
-import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.WholePlanePinchThirdEvent
+public import HarmonicBalls.FirstPass.S11h.WeylShiftUniv
+public import HarmonicBalls.Steps.Sec11.PinchFirstWeylPreservation
+public import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
+
+@[expose] public section
 
 /-!
 # Section 11 third pinch event

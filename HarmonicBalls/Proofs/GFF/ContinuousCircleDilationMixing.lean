@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.GFF.ContinuousCircleAffineLaw
-import HarmonicBalls.Proofs.GFF.FullObservableDilationMixing
-import HarmonicBalls.Proofs.MeasureTheory.CylinderMixingExtension
-import Mathlib.Dynamics.Ergodic.Ergodic
+module
+
+public import HarmonicBalls.Proofs.GFF.ContinuousCircleAffineLaw
+public import HarmonicBalls.Proofs.GFF.FullObservableDilationMixing
+public import HarmonicBalls.Proofs.MeasureTheory.CylinderMixingExtension
+public import Mathlib.Dynamics.Ergodic.Ergodic
+
+@[expose] public section
 
 /-! # Dilation of continuous circle profiles
 
@@ -212,6 +216,5 @@ theorem IsWholePlaneGFF.exists_mixing_continuous_circle_version
   exact ⟨F, hF, hnorm, hversion, h.measurePreserving_continuousCircleDilation hF hversion,
     fun _ _ hA hB => h.tendsto_continuousCircleDilation_inter hF hversion hA hB,
     h.ergodic_continuousCircleDilation hF hversion⟩
-
 
 end HarmonicBalls

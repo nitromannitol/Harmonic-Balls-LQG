@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.VanishingIncrementContinuity
-import Mathlib.Analysis.Real.Cardinality
+module
+
+public import HarmonicBalls.Proofs.Sec5.VanishingIncrementContinuity
+public import Mathlib.Analysis.Real.Cardinality
+
+@[expose] public section
 
 /-! # Countable boundary contact
 

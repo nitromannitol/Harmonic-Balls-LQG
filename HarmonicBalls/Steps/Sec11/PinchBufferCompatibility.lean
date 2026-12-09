@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchBufferedThresholdSelection
-import HarmonicBalls.Steps.Sec11.PinchMetricBarrier
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchBufferedThresholdSelection
+public import HarmonicBalls.Steps.Sec11.PinchMetricBarrier
+
+@[expose] public section
 
 /-! # Compatibility of the pinch contraction and radial barrier
 
@@ -53,7 +57,6 @@ theorem pinch_contraction_iff_product_bound
         _ < b * h := mul_lt_mul_of_pos_left hdiam hb
   · rintro ⟨hab, hprod⟩
     exact exists_pinch_contraction_of_product_bound ha hc hh hb hab hprod
-
 
 /-- Extended nonnegative path and diameter quantities satisfy the buffered
 inequalities when their finite real values meet the product criterion. -/
@@ -135,7 +138,5 @@ theorem IsPinchPointProofConfiguration.exists_positive_measure_buffer_of_radial_
   refine ⟨hfirst, hsecond, q, b, hq, hq1, ?_, hpath, hdiam⟩
   intro w hw
   exact hm.center_to_complement_lower_bound hnonneg (by norm_num) (by norm_num) hw
-
-
 
 end HarmonicBalls

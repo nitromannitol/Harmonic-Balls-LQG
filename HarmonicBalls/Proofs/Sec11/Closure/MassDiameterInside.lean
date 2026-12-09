@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalCoreMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalCoreMeasurability
+
+@[expose] public section
 
 /-!
 # Conditional mass-diameter positivity from dyadic cores (Section 11)
@@ -77,6 +81,5 @@ theorem hinside_of_square_dyadic_tail {Ω : Type} [MeasurableSpace Ω] {P : Meas
   have hkE : ENNReal.ofReal (k : ℝ) = (k : ℝ≥0∞) := ENNReal.ofReal_natCast k
   rw [hσE, hkE] at key
   exact key
-
 
 end HarmonicBalls

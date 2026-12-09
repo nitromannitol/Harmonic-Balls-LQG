@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ConeProbabilityAssembly
-import HarmonicBalls.Proofs.Sec6.Section6FromExistence
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeProbabilityAssembly
+public import HarmonicBalls.Proofs.Sec6.Section6FromExistence
+
+@[expose] public section
 
 /-! # Lemma 11.8 from staged literature inputs -/
 

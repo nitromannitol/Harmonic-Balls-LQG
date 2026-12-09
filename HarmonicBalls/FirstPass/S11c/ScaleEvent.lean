@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11c.JointVersion
-import HarmonicBalls.FirstPass.S11c.Event
+module
+
+public import HarmonicBalls.FirstPass.S11c.JointVersion
+public import HarmonicBalls.FirstPass.S11c.Event
+
+@[expose] public section
 
 /-!
 # Proposition 11.7, measurability of the scale event `coneMassEvent`

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.CountableDeletionCrossings
-import HarmonicBalls.Proofs.Sec10.DyadicCrossingAssembly
-import HarmonicBalls.Proofs.Sec5.CountableDiscInadmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec10.CountableDeletionCrossings
+public import HarmonicBalls.Proofs.Sec10.DyadicCrossingAssembly
+public import HarmonicBalls.Proofs.Sec5.CountableDiscInadmissibility
+
+@[expose] public section
 
 /-! # Annular crossing bounds after countable deletions -/
 

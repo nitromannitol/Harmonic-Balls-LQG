@@ -1,5 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.WeightedInnerCutoffEnergy
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import HarmonicBalls.Proofs.Sec8.WeightedInnerCutoffEnergy
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+
+@[expose] public section
+
 /-! # Smooth cutoffs at infinity
 
 The imported Section 8 reduction uses Leonardo Bonanno's LatticeProb formalization. -/

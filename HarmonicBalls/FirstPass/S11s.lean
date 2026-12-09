@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
-import HarmonicBalls.FirstPass.S11i.MixingCanonical
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+public import HarmonicBalls.FirstPass.S11i.MixingCanonical
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # B1: covariance of the canonical decoders under the dilation `T = dilOp` (Step 13, section 3)

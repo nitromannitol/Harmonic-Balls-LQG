@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.SectionA
-import HarmonicBalls.Draft.Section2
+module
+
+public import HarmonicBalls.Draft.SectionA
+public import HarmonicBalls.Draft.Section2
+
+@[expose] public section
 
 /-!
 # Appendix A, Phase B: shared notions, shared steps and glue lemmas

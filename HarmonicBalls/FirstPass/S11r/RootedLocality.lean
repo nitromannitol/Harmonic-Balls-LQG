@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11r.RootedLocalBall
-import Mathlib.Topology.EMetricSpace.BoundedVariation
-import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedLocalBall
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
+public import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
+
+@[expose] public section
 
 /-! # Internal Weyl metrics agree on a connected open set (R1, part 2)
 

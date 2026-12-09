@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockApproxExit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockApproxExit
+
+@[expose] public section
 
 /-! # Clock approximation up to a random horizon
 

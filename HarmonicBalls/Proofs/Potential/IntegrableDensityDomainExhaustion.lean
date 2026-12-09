@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.TransposedGreenDomainExhaustion
-import HarmonicBalls.Proofs.Potential.TransposedGreenL1Operator
+module
+
+public import HarmonicBalls.Proofs.Potential.TransposedGreenDomainExhaustion
+public import HarmonicBalls.Proofs.Potential.TransposedGreenL1Operator
+
+@[expose] public section
 
 /-! # Integrable-density Green potentials along domain exhaustions
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec5.ScaleInvariance
-import HarmonicBalls.Proofs.Sec9.BoundaryRadii
-import HarmonicBalls.Draft.Section8
+module
+
+public import HarmonicBalls.Steps.Sec5.ScaleInvariance
+public import HarmonicBalls.Proofs.Sec9.BoundaryRadii
+public import HarmonicBalls.Draft.Section8
+
+@[expose] public section
 
 /-!
 # Boundary nullity under changes of scale

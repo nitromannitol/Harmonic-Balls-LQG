@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
-import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
+public import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+
+@[expose] public section
 
 /-! # Normalized and unnormalized rooted laws
 

@@ -1,10 +1,14 @@
-import HarmonicBalls.Proofs.Sec6.TruncatedOdometer
-import HarmonicBalls.Proofs.Sec6.LowMass
-import HarmonicBalls.Defs.Geometry
-import HarmonicBalls.Draft.Section6
-import HarmonicBalls.Steps.Sec3.Basic
-import HarmonicBalls.Steps.Sec6.LowMass
-import HarmonicBalls.Steps.Sec11.SubharmonicMaximum
+module
+
+public import HarmonicBalls.Proofs.Sec6.TruncatedOdometer
+public import HarmonicBalls.Proofs.Sec6.LowMass
+public import HarmonicBalls.Defs.Geometry
+public import HarmonicBalls.Draft.Section6
+public import HarmonicBalls.Steps.Sec3.Basic
+public import HarmonicBalls.Steps.Sec6.LowMass
+public import HarmonicBalls.Steps.Sec11.SubharmonicMaximum
+
+@[expose] public section
 
 /-! # Componentwise truncation across an avoided pole -/
 

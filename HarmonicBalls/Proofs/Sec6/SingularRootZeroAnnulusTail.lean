@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootLawComparison
-import HarmonicBalls.Proofs.Sec6.UnitDiscRootedPolynomialTail
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootLawComparison
+public import HarmonicBalls.Proofs.Sec6.UnitDiscRootedPolynomialTail
+
+@[expose] public section
 
 /-! # Zero-strength good annuli at singular LQG roots
 

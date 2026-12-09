@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Order.Interval.Set.Basic
+module
+
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Order.Interval.Set.Basic
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, grid bookkeeping of the exterior set
@@ -91,7 +95,6 @@ lemma exists_cell_in_box {h : ℝ} (hh : 0 < h) {A₁ A₂ : ℤ} (hA : A₁ + 1
       have : z = (A₂ : ℝ) * h := le_antisymm hz₂ (not_lt.1 hlt)
       rw [this]
       nlinarith
-
 
 /-- A point of `[A₁h, A₂h]` outside `gridXs J h` lies in a unit cell `[Xh, (X+1)h] ⊆ [A₁h, A₂h]` that is not
 `gridAint`. -/

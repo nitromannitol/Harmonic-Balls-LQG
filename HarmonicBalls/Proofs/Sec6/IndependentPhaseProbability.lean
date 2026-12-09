@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.ScaledSingularPhaseProbability
-import HarmonicBalls.Proofs.Sec8.PhaseJointMeasurable
-import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledSingularPhaseProbability
+public import HarmonicBalls.Proofs.Sec8.PhaseJointMeasurable
+public import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+
+@[expose] public section
 
 /-! # Independently sampled lattice phases
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.ReferenceNull
-import HarmonicBalls.FirstPass.S11i.CertWindow
+module
+
+public import HarmonicBalls.FirstPass.S11i.ReferenceNull
+public import HarmonicBalls.FirstPass.S11i.CertWindow
+
+@[expose] public section
 
 /-!
 # Window-count bridge for the reference null set (the one-sided implication of the corrected certificate)

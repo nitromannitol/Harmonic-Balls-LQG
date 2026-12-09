@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.CollarReturnExhaustion
-import MarkovProcess.Path.RelativeHitting
-import Mathlib.MeasureTheory.Integral.Indicator
+module
+
+public import HarmonicBalls.Proofs.Sec6.CollarReturnExhaustion
+public import MarkovProcess.Path.RelativeHitting
+public import Mathlib.MeasureTheory.Integral.Indicator
+
+@[expose] public section
 
 /-! # Probability of returning to an interior core -/
 
@@ -75,7 +79,6 @@ theorem tendsto_core_return_probability_of_open_exhaustion
     (by filter_upwards [hae] with ω hω; filter_upwards [hω] with n hn; simpa using hn)
   simpa [E] using hlim
 
-
 /-- The same decay holds for arbitrary domains containing the exhaustion
 members, without measurability assumptions on those domains. -/
 theorem tendsto_core_return_probability_of_superset_exhaustion
@@ -94,7 +97,6 @@ theorem tendsto_core_return_probability_of_superset_exhaustion
     apply measure_mono
     rintro ω ⟨t, htB, htA, htC⟩
     exact ⟨t, (ContinuousPath.exitTime_mono (hDB n) ω).trans htB, htA, htC⟩
-
 
 /-- A single exhaustion index controls the return probability uniformly over
 all containing domains, for a fixed Brownian starting point. -/

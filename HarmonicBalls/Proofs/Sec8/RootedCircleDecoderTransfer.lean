@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.CommonCircleApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.CommonCircleApproximation
+
+@[expose] public section
 
 /-! # Transfer of centered-circle decoders
 

@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11u.Kernel
-import LatticeProb.Gauss.GFFExistence
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived
-import LatticeProb.Gauss.GFFCovSymm
+module
+
+public import HarmonicBalls.FirstPass.S11u.Kernel
+public import LatticeProb.Gauss.GFFExistence
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived
+public import LatticeProb.Gauss.GFFCovSymm
+
+@[expose] public section
 
 /-!
 # Constructed whole-plane GFF: covariance of circle averages and the increment variance bound (HB level)
@@ -186,7 +190,6 @@ universe u
 theorem wholePlaneGFFExistsFrozen_derived (hB2 : LatticeProb.Gauss.WholePlaneCovPSDStmt)
     (hsymm : LatticeProb.Gauss.WholePlaneCovSymmStmt) : WholePlaneGFFExistsFrozen.{u} :=
   wholePlaneGFFExists_ulift (wholePlaneGFFExistsFrozen_zero_derived hB2 hsymm)
-
 
 /-- Row 29, universe `0`, with the symmetry input discharged by `LatticeProb.Gauss.wholePlaneCovSymm_proved`
 (`LatticeProb/Gauss/GFFCovSymm.lean`): conditional on the single named input `WholePlaneCovPSDStmt` (B2). The earlier

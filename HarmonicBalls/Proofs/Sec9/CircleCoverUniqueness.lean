@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.CountableMassiveCircles
+module
+
+public import HarmonicBalls.Proofs.Sec10.CountableMassiveCircles
+
+@[expose] public section
 
 /-! # Weak uniqueness for frontiers covered by circles
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.SubharmonicSupersolution
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+module
+
+public import HarmonicBalls.Proofs.Sec9.SubharmonicSupersolution
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+
+@[expose] public section
 
 /-!
 # Weak Proposition 9.2 from boundary nullity at all radii

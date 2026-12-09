@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11y.ShiftLength
-import HarmonicBalls.FirstPass.S11y.ShiftGeom
-import HarmonicBalls.FirstPass.S11ad.Third
+module
+
+public import HarmonicBalls.FirstPass.S11y.ShiftLength
+public import HarmonicBalls.FirstPass.S11y.ShiftGeom
+public import HarmonicBalls.FirstPass.S11ad.Third
+
+@[expose] public section
 
 /-!
 # The shift for `E₃` keeps `E₁ ∩ E₂` (note §6.4)

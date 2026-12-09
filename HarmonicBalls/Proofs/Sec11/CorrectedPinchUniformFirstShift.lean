@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchHeightSelection
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchHeightSelection
+
+@[expose] public section
 
 /-! A deterministic smooth shift enforcing the first pinch event. -/
 
@@ -36,6 +40,5 @@ theorem IsPinchPointProofConfiguration.exists_uniform_first_event_shift
   intro D E hD hE hEnonneg hforward hreverse hgapQ hpath hgap0 hdiam
   exact h.first_event_of_thresholds hD hE hEnonneg hforward hreverse
     hcorridor hQ hroot houter hgapQ hpath hgap0 hdiam hnumQ hnum0
-
 
 end HarmonicBalls

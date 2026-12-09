@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideSecondBase
-import HarmonicBalls.Steps.Sec11.PinchGreenFinite
-import HarmonicBalls.Proofs.Sec6.LocalizedSingularRootNormalization
-import HarmonicBalls.Proofs.Sec6.TranslatedCircleNull
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideSecondBase
+public import HarmonicBalls.Steps.Sec11.PinchGreenFinite
+public import HarmonicBalls.Proofs.Sec6.LocalizedSingularRootNormalization
+public import HarmonicBalls.Proofs.Sec6.TranslatedCircleNull
+
+@[expose] public section
 
 /-! # Second pinch under LQG volume growth
 

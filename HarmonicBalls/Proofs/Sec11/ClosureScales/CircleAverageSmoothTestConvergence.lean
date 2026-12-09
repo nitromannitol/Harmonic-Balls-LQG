@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.Defs.Laplacian
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteACircleSmooth
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestFubiniLimit
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.Laplacian
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteACircleSmooth
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestFubiniLimit
+
+@[expose] public section
 
 /-!
 # Deterministic smooth-test convergence of circle averages

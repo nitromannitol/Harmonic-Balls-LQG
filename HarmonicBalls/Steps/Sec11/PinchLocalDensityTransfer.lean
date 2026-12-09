@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchBlockMeasurable
-import Mathlib.MeasureTheory.Measure.Trim
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchBlockMeasurable
+public import Mathlib.MeasureTheory.Measure.Trim
+
+@[expose] public section
 
 /-! # Local absolute continuity for pinch-scale density
 
@@ -71,6 +75,5 @@ theorem ae_eventually_block_density_of_local_absolutelyContinuous
   have hPA : ∀ᵐ ω ∂P, ω ∈ A := MeasureTheory.ae_of_ae_trim hm (hac.ae_le hQtrim)
   filter_upwards [hrepP, hPA] with ω hrep hω
   exact (hequiv ω hrep).1 hω
-
 
 end HarmonicBalls

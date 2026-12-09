@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.SingularMetricLocalityMoments
-import HarmonicBalls.Proofs.Sec11.PinchFrequencyLQG
+module
+
+public import HarmonicBalls.Proofs.Sec11.SingularMetricLocalityMoments
+public import HarmonicBalls.Proofs.Sec11.PinchFrequencyLQG
+
+@[expose] public section
 
 /-! # Dyadic singular-metric locality from diameter moments
 
@@ -127,6 +131,5 @@ theorem IsWholePlaneGFF.exists_pinch_frequency_criterion_of_diameter_moments
   exact ⟨ε, N, z, hε, fun hmom =>
     h.ae_internal_pinch_frequency_of_normalizedLQG hAff hCC hγ hγ₂ hα hμ hfull
       𝔇 h𝔇 hD haxioms hconfig M (hcriterion hmom) δ hδ⟩
-
 
 end HarmonicBalls

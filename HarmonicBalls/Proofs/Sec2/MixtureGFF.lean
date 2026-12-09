@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-!
 # A mixture of whole-plane GFFs is a whole-plane GFF

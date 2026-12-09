@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11c.DyadicGrid
+module
+
+public import HarmonicBalls.FirstPass.S11c.DyadicGrid
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, helpers for the final assembly

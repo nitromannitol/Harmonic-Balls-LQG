@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumWeylScaling
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumWeylScaling
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-!
 # Measurability of the LQG measure reweighted by a random continuous function

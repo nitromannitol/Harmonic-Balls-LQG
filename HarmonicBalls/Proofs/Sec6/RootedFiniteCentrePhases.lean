@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.RootedPhaseStability
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedPhaseStability
+
+@[expose] public section
 
 /-! # Root-dependent centres in finite families
 

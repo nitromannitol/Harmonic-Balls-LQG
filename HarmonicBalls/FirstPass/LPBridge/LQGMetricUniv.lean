@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Frozen.S11g
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M5a
-import HarmonicBalls.FirstPass.LPBridge.M5b
-import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricUniv
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11g
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M5a
+public import HarmonicBalls.FirstPass.LPBridge.M5b
+public import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricUniv
+
+@[expose] public section
 
 /-!
 # LP-stage bridge for the universe transport of the LQG metric axioms

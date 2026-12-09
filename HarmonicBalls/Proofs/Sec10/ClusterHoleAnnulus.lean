@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.WholeAnnulusHoleCrossing
-import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
-import HarmonicBalls.Proofs.Sec10.FrontierPerfect
+module
+
+public import HarmonicBalls.Proofs.Sec10.WholeAnnulusHoleCrossing
+public import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
+public import HarmonicBalls.Proofs.Sec10.FrontierPerfect
+
+@[expose] public section
 
 /-! # Annular witnesses from distinct complementary components
 

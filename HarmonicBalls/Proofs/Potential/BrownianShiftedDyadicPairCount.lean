@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianDyadicPairTransfer
-import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupationEvent
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianDyadicPairTransfer
+public import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupationEvent
+
+@[expose] public section
 
 /-! # Shifted dyadic Brownian pair counts
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.BallMassPhaseBounds
-import HarmonicBalls.Proofs.Sec6.BallMassSizeWindow
-import HarmonicBalls.Proofs.Sec6.UniformProbabilityWindows
+module
+
+public import HarmonicBalls.Proofs.Sec6.BallMassPhaseBounds
+public import HarmonicBalls.Proofs.Sec6.BallMassSizeWindow
+public import HarmonicBalls.Proofs.Sec6.UniformProbabilityWindows
+
+@[expose] public section
 
 /-! # Ball-mass windows over compact dyadic phases -/
 

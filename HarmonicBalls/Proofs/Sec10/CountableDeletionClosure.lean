@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.CountableDeletionCrossingBounds
-import HarmonicBalls.Proofs.Sec5.CountableDiscCompatibility
-import Mathlib.Topology.MetricSpace.HausdorffDimension
+module
+
+public import HarmonicBalls.Proofs.Sec10.CountableDeletionCrossingBounds
+public import HarmonicBalls.Proofs.Sec5.CountableDiscCompatibility
+public import Mathlib.Topology.MetricSpace.HausdorffDimension
+
+@[expose] public section
 
 /-! # Cluster closures after countable domain deletion -/
 

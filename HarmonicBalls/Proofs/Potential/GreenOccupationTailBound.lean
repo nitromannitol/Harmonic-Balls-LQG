@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianExitTimeExcess
-import HarmonicBalls.Proofs.Potential.BrownianExpectedExitGreen
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianExitTimeExcess
+public import HarmonicBalls.Proofs.Potential.BrownianExpectedExitGreen
+
+@[expose] public section
 
 /-! # Quantitative killed Brownian occupation tails
 

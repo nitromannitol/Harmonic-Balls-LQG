@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11m.E1Bounds
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11h.LocalEvents
+module
+
+public import HarmonicBalls.FirstPass.S11m.E1Bounds
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+
+@[expose] public section
 
 /-!
 # The local first event `E₁` for the Weyl-shifted metric

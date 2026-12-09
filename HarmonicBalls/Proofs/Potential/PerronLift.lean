@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Proofs.Potential.DiscPoisson
-import HarmonicBalls.Proofs.Potential.PerronSubMean
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Potential.DiscPoisson
+public import HarmonicBalls.Proofs.Potential.PerronSubMean
+
+@[expose] public section
 
 /-!
 # Harmonic modification of a function in a disc

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CountableBoundaryContact
-import Mathlib.MeasureTheory.Measure.Hausdorff
+module
+
+public import HarmonicBalls.Proofs.Sec5.CountableBoundaryContact
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+
+@[expose] public section
 
 /-! # Boundary contact with null one-dimensional Hausdorff measure -/
 

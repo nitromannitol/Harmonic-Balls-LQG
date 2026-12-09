@@ -1,11 +1,15 @@
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.Phase2.Step8UniformInsertionProved
-import HarmonicBalls.Steps.Sec11.PinchInternalDiam
-import HarmonicBalls.FirstPass.S11an
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.Phase2.Step8UniformInsertionProved
+public import HarmonicBalls.Steps.Sec11.PinchInternalDiam
+public import HarmonicBalls.FirstPass.S11an
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-! # Positive probability for local pinch certificates -/
 

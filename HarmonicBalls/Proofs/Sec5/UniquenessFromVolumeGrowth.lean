@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-! # Uniqueness of harmonic balls from volume growth
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
-import HarmonicBalls.Defs.Notation
+module
+
+public import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
+public import HarmonicBalls.Defs.Notation
+
+@[expose] public section
 
 /-! # Continuity-set exhaustions of annuli -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.AccumulatingPointRemoval
-import HarmonicBalls.Proofs.Sec5.FinitePunctureCompetitors
+module
+
+public import HarmonicBalls.Proofs.Sec5.AccumulatingPointRemoval
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureCompetitors
+
+@[expose] public section
 
 /-! # Finite barrier covers near locally finite accumulation sets -/
 
@@ -119,6 +123,5 @@ theorem exists_cappedGreenBarrier_cover_of_locally_finite_accumulation
       rw [hJ₂]
       exact ⟨hy.1, hy.2, hyW⟩
     linarith [hcover₂ y (hJ₂W hyJ)]
-
 
 end HarmonicBalls

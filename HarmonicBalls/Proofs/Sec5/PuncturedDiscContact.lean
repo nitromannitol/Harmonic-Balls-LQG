@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.PuncturedMinorantComparison
+module
+
+public import HarmonicBalls.Proofs.Sec5.PuncturedMinorantComparison
+
+@[expose] public section
 
 /-! # Punctured-disc boundary contact
 

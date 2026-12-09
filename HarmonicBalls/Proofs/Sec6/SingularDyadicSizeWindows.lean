@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.DyadicMeasureScalingLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.DyadicMeasureScalingLaw
+
+@[expose] public section
 
 /-! # Singular-field size windows at dyadic scales
 

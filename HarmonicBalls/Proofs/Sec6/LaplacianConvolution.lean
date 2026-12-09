@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.LocalMollification
-import HarmonicBalls.Proofs.Sec6.GreenDilation
+module
+
+public import HarmonicBalls.Proofs.Sec6.LocalMollification
+public import HarmonicBalls.Proofs.Sec6.GreenDilation
+
+@[expose] public section
 
 /-! # Differentiating planar convolutions
 

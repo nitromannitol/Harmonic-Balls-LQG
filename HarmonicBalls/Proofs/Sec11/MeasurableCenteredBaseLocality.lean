@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CountableCenteredBaseLocality
-import HarmonicBalls.Steps.Sec11.ContinuousMetricVersions
+module
+
+public import HarmonicBalls.Proofs.Sec11.CountableCenteredBaseLocality
+public import HarmonicBalls.Steps.Sec11.ContinuousMetricVersions
+
+@[expose] public section
 
 /-! # Locality of the normalized base metric
 
@@ -77,7 +81,5 @@ theorem IsWholePlaneGFF.exists_modConst_internal_baseMetric_subset
     h.exists_modConst_internal_baseMetric (α := α) 𝔇 h𝔇 hU ψ hψ hψint
   exact ⟨c, G, hc, fun x y => (hG x y).mono
     (fieldSigmaAlgebraModConst_mono α hC hUV) le_rfl, heq⟩
-
-
 
 end HarmonicBalls

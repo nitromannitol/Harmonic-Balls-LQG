@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.InternalDiameterDecoder
-import HarmonicBalls.Proofs.Metric.InternalDistanceCompactBounds
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalDiameterDecoder
+public import HarmonicBalls.Proofs.Metric.InternalDistanceCompactBounds
+
+@[expose] public section
 
 /-!
 # Countable evaluation of internal diameters
@@ -128,6 +132,5 @@ theorem SatisfiesLQGMetricAxioms.exists_local_internalDiameter_representative
   rw [hmetric.iSup_internalDistance_eq_dense_seq hU hKU hKU u u hu hu]
   exact iSup_congr fun n => iSup_congr fun m =>
     heq (u n) (hKU (u n).property) (u m) (hKU (u m).property)
-
 
 end HarmonicBalls

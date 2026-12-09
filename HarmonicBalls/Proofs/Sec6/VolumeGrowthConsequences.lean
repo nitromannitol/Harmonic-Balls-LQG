@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthAssembly
+
+@[expose] public section
 
 /-! # Section 6 consequences of LQG volume growth -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalCircleLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalCircleLaw
+
+@[expose] public section
 
 /-!
 # The joint law of pairings and circle averages is universal

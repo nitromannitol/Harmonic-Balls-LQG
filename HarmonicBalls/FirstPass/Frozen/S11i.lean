@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
+module
+
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+
+@[expose] public section
 
 /-! # The marked whole-plane field and its Palm law
 

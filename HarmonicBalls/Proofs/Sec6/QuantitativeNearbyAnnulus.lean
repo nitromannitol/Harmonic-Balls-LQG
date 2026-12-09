@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusMassSandwich
-import HarmonicBalls.Proofs.Sec6.NearbyAnnulusWitness
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassSandwich
+public import HarmonicBalls.Proofs.Sec6.NearbyAnnulusWitness
+
+@[expose] public section
 
 /-! # A displacement criterion for good annuli
 

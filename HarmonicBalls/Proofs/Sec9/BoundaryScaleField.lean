@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.BoundaryScaling
-import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec9.BoundaryScaling
+public import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+
+@[expose] public section
 
 /-!
 # Boundary nullity from the rescaled field

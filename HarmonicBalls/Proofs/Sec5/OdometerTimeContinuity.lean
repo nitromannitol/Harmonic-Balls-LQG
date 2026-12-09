@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CountableTimeMeasurability
-import HarmonicBalls.Proofs.Sec3.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec5.CountableTimeMeasurability
+public import HarmonicBalls.Proofs.Sec3.Basic
+
+@[expose] public section
 
 /-!
 # Time stability of the odometer away from the pole

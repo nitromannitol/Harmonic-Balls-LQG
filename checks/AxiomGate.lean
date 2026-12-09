@@ -1,125 +1,129 @@
 -- Kernel axioms for the numbered statements and auxiliary results.
-import HarmonicBalls.Defs.Geometry
-import HarmonicBalls.FirstPass.Canonical.NotMetricBall
-import HarmonicBalls.FirstPass.Canonical.Novelty
-import HarmonicBalls.FirstPass.Cited.Section2PositivityImproving
-import HarmonicBalls.FirstPass.Closure
-import HarmonicBalls.FirstPass.Closure.Bridge12
-import HarmonicBalls.FirstPass.Closure.RetiredInputs
-import HarmonicBalls.FirstPass.Closure.Sec11
-import HarmonicBalls.FirstPass.Closure.Sec6
-import HarmonicBalls.FirstPass.Closure.Sec78910
-import HarmonicBalls.FirstPass.Closure.SecA45
-import HarmonicBalls.FirstPass.Phase2.CameronMartinMutualDerived
-import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
-import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
-import HarmonicBalls.FirstPass.Phase2.ConeBadScalesHolds
-import HarmonicBalls.FirstPass.Phase2.ConnectedSquareUnionDiamDerived
-import HarmonicBalls.FirstPass.Phase2.CorrectedLemma11_12Derived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs17
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs23
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs31
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs33
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs35
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs36
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs37
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs38
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs39
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs41
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs42
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs44
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs45
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs46
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs47
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.FirstPass.Phase2.DerivedInputsStep8Calibration
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsAlphaZero
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsLeafForms
-import HarmonicBalls.FirstPass.Phase2.ForallXiCanonicalEquivalence
-import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
-import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
-import HarmonicBalls.FirstPass.Phase2.Lemma1110LeafForms
-import HarmonicBalls.FirstPass.Phase2.LengthUnivDerived
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
-import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementDerivedCanonical
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.Phase2.NotMetricBallCanonicalLeafForms
-import HarmonicBalls.FirstPass.Phase2.NoveltyCanonicalLocalReplacementDerived
-import HarmonicBalls.FirstPass.Phase2.PinchScalesLocalReplacementDerived
-import HarmonicBalls.FirstPass.Phase2.PinchSourceForms
-import HarmonicBalls.FirstPass.Phase2.PlaneDomainDerived
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.Phase2.Step8PerModelFrequency
-import HarmonicBalls.FirstPass.Phase2.Step8PerModelUniv
-import HarmonicBalls.FirstPass.Phase2.UnitTailCountedForms
-import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
-import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
-import HarmonicBalls.FirstPass.Phase2.WeylInternalClosedDerived
-import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
-import HarmonicBalls.FirstPass.Phase2.WeylScaledEuclideanDerived
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedMassDerived
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
-import HarmonicBalls.FirstPass.S11
-import HarmonicBalls.FirstPass.S11b
-import HarmonicBalls.FirstPass.S11d
-import HarmonicBalls.FirstPass.S11e
-import HarmonicBalls.FirstPass.S11e.Include
-import HarmonicBalls.FirstPass.S11i.Assembly13
-import HarmonicBalls.FirstPass.S11i.Corrected11_13
-import HarmonicBalls.FirstPass.S1S10
-import HarmonicBalls.FirstPass.S1S10.CrossingLemma
-import HarmonicBalls.FirstPass.S2S3S4S9SA
-import HarmonicBalls.FirstPass.S5S7S8
-import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
-import HarmonicBalls.FirstPass.S9c
-import HarmonicBalls.Proofs.Brownian.OptionalTimeStrongMarkov
-import HarmonicBalls.Proofs.GFF.Section2Facts
-import HarmonicBalls.Proofs.Potential.GreenPotentialClassRelativeSupport
-import HarmonicBalls.Proofs.Potential.GreenPotentialClassSupport
-import HarmonicBalls.Proofs.Potential.HeatKernelL2Operator
-import HarmonicBalls.Proofs.Potential.LBMClauseSubcritical
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedEveryStart
-import HarmonicBalls.Proofs.Potential.LQGClockStrictEveryStart
-import HarmonicBalls.Proofs.Potential.ReflectedBrownianFoldInvariance
-import HarmonicBalls.Proofs.Potential.ReflectedBrownianMarkov
-import HarmonicBalls.Proofs.Potential.ReflectedClockIdentification
-import HarmonicBalls.Proofs.Potential.ReflectedClockOptionalAdditivity
-import HarmonicBalls.Proofs.Potential.ReflectedClockStartPositivity
-import HarmonicBalls.Proofs.Potential.ReflectedGreenPotentialBound
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelChapmanKolmogorov
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelIrreducible
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelL2Semigroup
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelUniqueness
-import HarmonicBalls.Proofs.Potential.ReflectedLBMHeatKernelProposition
-import HarmonicBalls.Proofs.Potential.ReflectedLBMHeatKernelProved
-import HarmonicBalls.Proofs.Potential.ReflectedLQGHeatKernelPositivity
-import HarmonicBalls.Proofs.Potential.ReflectedLQGRevuzMeasure
-import HarmonicBalls.Proofs.Potential.ReflectedLebesgueInvariance
-import HarmonicBalls.Proofs.Potential.ReflectedOptionalTimeStrongMarkov
-import HarmonicBalls.Proofs.Potential.ReflectedRevuzFormula
-import HarmonicBalls.Proofs.Potential.ReflectedRevuzIdentification
-import HarmonicBalls.Proofs.Potential.ReflectedSquareScaling
-import HarmonicBalls.Proofs.Potential.ReflectedTimeChangeSemigroup
-import HarmonicBalls.Proofs.Potential.SquareClippedBallVolume
-import HarmonicBalls.Proofs.Potential.UniversalClock
-import HarmonicBalls.Proofs.Sec11.LipschitzDomainRotation
-import HarmonicBalls.Proofs.Sec11.MassDiamFullField
-import HarmonicBalls.Proofs.Sec11.MassDiamPositive
-import HarmonicBalls.Proofs.Sec11.PinchActualFirstTwoPositive
-import HarmonicBalls.Proofs.Sec11.PinchActualThreePositive
-import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
-import HarmonicBalls.Proofs.Sec6.FullThreeInputAssembly
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
-import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
-import HarmonicBalls.Proofs.Sec9.ObstacleComparison
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Defs.Geometry
+public import HarmonicBalls.FirstPass.Canonical.NotMetricBall
+public import HarmonicBalls.FirstPass.Canonical.Novelty
+public import HarmonicBalls.FirstPass.Cited.Section2PositivityImproving
+public import HarmonicBalls.FirstPass.Closure
+public import HarmonicBalls.FirstPass.Closure.Bridge12
+public import HarmonicBalls.FirstPass.Closure.RetiredInputs
+public import HarmonicBalls.FirstPass.Closure.Sec11
+public import HarmonicBalls.FirstPass.Closure.Sec6
+public import HarmonicBalls.FirstPass.Closure.Sec78910
+public import HarmonicBalls.FirstPass.Closure.SecA45
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinMutualDerived
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
+public import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+public import HarmonicBalls.FirstPass.Phase2.ConeBadScalesHolds
+public import HarmonicBalls.FirstPass.Phase2.ConnectedSquareUnionDiamDerived
+public import HarmonicBalls.FirstPass.Phase2.CorrectedLemma11_12Derived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs17
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs23
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs31
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs33
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs35
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs36
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs37
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs38
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs39
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs41
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs42
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs44
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs45
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs46
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs47
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputsStep8Calibration
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsAlphaZero
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsLeafForms
+public import HarmonicBalls.FirstPass.Phase2.ForallXiCanonicalEquivalence
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
+public import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
+public import HarmonicBalls.FirstPass.Phase2.Lemma1110LeafForms
+public import HarmonicBalls.FirstPass.Phase2.LengthUnivDerived
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+public import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementDerivedCanonical
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.Phase2.NotMetricBallCanonicalLeafForms
+public import HarmonicBalls.FirstPass.Phase2.NoveltyCanonicalLocalReplacementDerived
+public import HarmonicBalls.FirstPass.Phase2.PinchScalesLocalReplacementDerived
+public import HarmonicBalls.FirstPass.Phase2.PinchSourceForms
+public import HarmonicBalls.FirstPass.Phase2.PlaneDomainDerived
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.Phase2.Step8PerModelFrequency
+public import HarmonicBalls.FirstPass.Phase2.Step8PerModelUniv
+public import HarmonicBalls.FirstPass.Phase2.UnitTailCountedForms
+public import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
+public import HarmonicBalls.FirstPass.Phase2.WeylInternalClosedDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
+public import HarmonicBalls.FirstPass.Phase2.WeylScaledEuclideanDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedMassDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
+public import HarmonicBalls.FirstPass.S11
+public import HarmonicBalls.FirstPass.S11b
+public import HarmonicBalls.FirstPass.S11d
+public import HarmonicBalls.FirstPass.S11e
+public import HarmonicBalls.FirstPass.S11e.Include
+public import HarmonicBalls.FirstPass.S11i.Assembly13
+public import HarmonicBalls.FirstPass.S11i.Corrected11_13
+public import HarmonicBalls.FirstPass.S1S10
+public import HarmonicBalls.FirstPass.S1S10.CrossingLemma
+public import HarmonicBalls.FirstPass.S2S3S4S9SA
+public import HarmonicBalls.FirstPass.S5S7S8
+public import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+public import HarmonicBalls.FirstPass.S9c
+public import HarmonicBalls.Proofs.Brownian.OptionalTimeStrongMarkov
+public import HarmonicBalls.Proofs.GFF.Section2Facts
+public import HarmonicBalls.Proofs.Potential.GreenPotentialClassRelativeSupport
+public import HarmonicBalls.Proofs.Potential.GreenPotentialClassSupport
+public import HarmonicBalls.Proofs.Potential.HeatKernelL2Operator
+public import HarmonicBalls.Proofs.Potential.LBMClauseSubcritical
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedEveryStart
+public import HarmonicBalls.Proofs.Potential.LQGClockStrictEveryStart
+public import HarmonicBalls.Proofs.Potential.ReflectedBrownianFoldInvariance
+public import HarmonicBalls.Proofs.Potential.ReflectedBrownianMarkov
+public import HarmonicBalls.Proofs.Potential.ReflectedClockIdentification
+public import HarmonicBalls.Proofs.Potential.ReflectedClockOptionalAdditivity
+public import HarmonicBalls.Proofs.Potential.ReflectedClockStartPositivity
+public import HarmonicBalls.Proofs.Potential.ReflectedGreenPotentialBound
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelChapmanKolmogorov
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelIrreducible
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelL2Semigroup
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelUniqueness
+public import HarmonicBalls.Proofs.Potential.ReflectedLBMHeatKernelProposition
+public import HarmonicBalls.Proofs.Potential.ReflectedLBMHeatKernelProved
+public import HarmonicBalls.Proofs.Potential.ReflectedLQGHeatKernelPositivity
+public import HarmonicBalls.Proofs.Potential.ReflectedLQGRevuzMeasure
+public import HarmonicBalls.Proofs.Potential.ReflectedLebesgueInvariance
+public import HarmonicBalls.Proofs.Potential.ReflectedOptionalTimeStrongMarkov
+public import HarmonicBalls.Proofs.Potential.ReflectedRevuzFormula
+public import HarmonicBalls.Proofs.Potential.ReflectedRevuzIdentification
+public import HarmonicBalls.Proofs.Potential.ReflectedSquareScaling
+public import HarmonicBalls.Proofs.Potential.ReflectedTimeChangeSemigroup
+public import HarmonicBalls.Proofs.Potential.SquareClippedBallVolume
+public import HarmonicBalls.Proofs.Potential.UniversalClock
+public import HarmonicBalls.Proofs.Sec11.LipschitzDomainRotation
+public import HarmonicBalls.Proofs.Sec11.MassDiamFullField
+public import HarmonicBalls.Proofs.Sec11.MassDiamPositive
+public import HarmonicBalls.Proofs.Sec11.PinchActualFirstTwoPositive
+public import HarmonicBalls.Proofs.Sec11.PinchActualThreePositive
+public import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
+public import HarmonicBalls.Proofs.Sec6.FullThreeInputAssembly
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+public import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+public import HarmonicBalls.Proofs.Sec9.ObstacleComparison
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 -- Numbering follows the corrected draft.
 -- 1.1

@@ -1,10 +1,14 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Defs.Green
-import HarmonicBalls.Defs.Geometry
-import HarmonicBalls.Defs.Annuli
-import HarmonicBalls.Draft.Section1
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Defs.Green
+public import HarmonicBalls.Defs.Geometry
+public import HarmonicBalls.Defs.Annuli
+public import HarmonicBalls.Draft.Section1
+
+@[expose] public section
 
 /-! # Boundary obstructions and the LQG metric
 

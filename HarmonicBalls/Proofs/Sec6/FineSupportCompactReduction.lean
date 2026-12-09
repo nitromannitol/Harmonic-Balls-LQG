@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.ShrinkingBrownianExit
+module
+
+public import HarmonicBalls.Proofs.Sec6.ShrinkingBrownianExit
+
+@[expose] public section
 
 /-! # Compact reduction for fine support
 

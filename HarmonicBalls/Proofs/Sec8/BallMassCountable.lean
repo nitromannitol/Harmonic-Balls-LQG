@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
-import HarmonicBalls.Proofs.Sec8.ExitTimeScaling
+module
+
+public import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
+public import HarmonicBalls.Proofs.Sec8.ExitTimeScaling
+
+@[expose] public section
 
 /-! # Countable approximation of annular balls
 

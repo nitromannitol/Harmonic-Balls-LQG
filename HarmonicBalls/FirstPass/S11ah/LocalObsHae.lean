@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11ah.RootedLengthProperty
-import HarmonicBalls.FirstPass.S11r.RootedJoint
-import HarmonicBalls.FirstPass.S11ah.FiniteLocalKernel
+module
+
+public import HarmonicBalls.FirstPass.S11ah.RootedLengthProperty
+public import HarmonicBalls.FirstPass.S11r.RootedJoint
+public import HarmonicBalls.FirstPass.S11ah.FiniteLocalKernel
+
+@[expose] public section
 
 /-!
 # The almost-sure length property of the local decoders on the observation space 

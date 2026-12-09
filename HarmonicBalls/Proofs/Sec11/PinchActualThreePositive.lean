@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchActualThirdProbability
-import HarmonicBalls.Proofs.Sec11.PinchActualFirstTwoPositive
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchActualThirdProbability
+public import HarmonicBalls.Proofs.Sec11.PinchActualFirstTwoPositive
+
+@[expose] public section
 
 /-! # Positive probability of all three local pinch events -/
 
@@ -25,7 +29,6 @@ theorem IsWholePlaneGFF.pinchLocal_three_positive
       pinchThirdEventLocal (D ω) V W δ} := by
   exact hh.pinchLocal_three_positive_of_first_two hμ hγ hγ₂ hα hD hgeo hconfig
     (hh.pinchLocal_first_two_positive hγ hγ₂ hα hμ hD hgeo)
-
 
 /-- The local triple event contains a measurable set of positive probability. -/
 theorem IsWholePlaneGFF.pinchLocal_three_exists_measurable_pos

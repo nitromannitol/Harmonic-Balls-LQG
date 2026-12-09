@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.AtomicWitnessRemoval
-import HarmonicBalls.Proofs.Sec8.CountableCompactObstacles
+module
+
+public import HarmonicBalls.Proofs.Sec8.AtomicWitnessRemoval
+public import HarmonicBalls.Proofs.Sec8.CountableCompactObstacles
+
+@[expose] public section
 
 /-! # Countable obstacles for measures with atoms
 

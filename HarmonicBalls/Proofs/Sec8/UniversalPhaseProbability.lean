@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.SingularPhaseProbability
-import HarmonicBalls.Proofs.Sec6.UniversalSizeWindows
-import HarmonicBalls.Proofs.Sec6.SubrangePrevalenceMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec8.SingularPhaseProbability
+public import HarmonicBalls.Proofs.Sec6.UniversalSizeWindows
+public import HarmonicBalls.Proofs.Sec6.SubrangePrevalenceMeasurable
+
+@[expose] public section
 
 /-! # Model-independent phase estimates
 

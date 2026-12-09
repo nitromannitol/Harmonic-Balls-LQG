@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.FineSupportDisc
-import HarmonicBalls.Proofs.Sec6.GoodPrevalencePolarity
-import HarmonicBalls.Proofs.Sec6.VeryGoodPolarity
+module
+
+public import HarmonicBalls.Proofs.Sec6.FineSupportDisc
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalencePolarity
+public import HarmonicBalls.Proofs.Sec6.VeryGoodPolarity
+
+@[expose] public section
 
 /-! # Good-annulus prevalence via disc Green functions
 

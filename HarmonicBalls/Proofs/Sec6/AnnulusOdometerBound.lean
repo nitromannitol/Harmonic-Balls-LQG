@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusHarnack
-import HarmonicBalls.Proofs.Sec6.HarnackChain
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusHarnack
+public import HarmonicBalls.Proofs.Sec6.HarnackChain
+
+@[expose] public section
 
 /-! # Odometer bound by the annular Green potential
 

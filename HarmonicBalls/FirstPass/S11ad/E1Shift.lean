@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11m.FirstPos
-import HarmonicBalls.FirstPass.S11m.ShiftedE1
+module
+
+public import HarmonicBalls.FirstPass.S11m.FirstPos
+public import HarmonicBalls.FirstPass.S11m.ShiftedE1
+
+@[expose] public section
 
 /-!
 # Shifted first event on the good box (note §6.2)

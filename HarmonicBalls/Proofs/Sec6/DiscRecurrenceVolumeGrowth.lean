@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.DiscHittingVolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec6.DiscHittingVolumeGrowth
+
+@[expose] public section
 
 /-! # Fine support from disc volume growth -/
 
@@ -150,7 +154,6 @@ theorem aemeasurable_fineSupportDisc_ratio_joint_of_volumeGrowth
   have hcov := greenPotentialExtremaRatio_affine hopen hbounded K (μ p.1) hr p.2
   rw [fineSupportDisc_affine p.2 hr, fineSupportSphere_affine p.2 hr] at hcov
   exact hcov.symm
-
 
 /-- Disc potential ratios recur above a positive threshold at almost every
 centre, under volume growth and the affine laws. -/

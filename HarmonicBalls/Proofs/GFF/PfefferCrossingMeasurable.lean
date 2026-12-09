@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Metric.CompactDistanceMeasurable
+module
+
+public import HarmonicBalls.Proofs.Metric.CompactDistanceMeasurable
+
+@[expose] public section
 
 /-! # Measurability of annular crossing distances
 

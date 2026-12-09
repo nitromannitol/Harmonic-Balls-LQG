@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.AtomicWitnessRemoval
+module
+
+public import HarmonicBalls.Proofs.Sec8.AtomicWitnessRemoval
+
+@[expose] public section
 
 /-! # Concentration of exceptional bad witnesses
 

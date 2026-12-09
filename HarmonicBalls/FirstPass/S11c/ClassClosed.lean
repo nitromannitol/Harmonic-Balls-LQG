@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11c.Classes
+module
+
+public import HarmonicBalls.FirstPass.S11c.Classes
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the class cells: closedness and containment in the square S₁

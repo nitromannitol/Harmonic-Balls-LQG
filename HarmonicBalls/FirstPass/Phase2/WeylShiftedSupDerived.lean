@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Frozen.S11g
-import HarmonicBalls.FirstPass.Frozen.S11j
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Frozen.S11g
+public import HarmonicBalls.FirstPass.Frozen.S11j
+
+@[expose] public section
 
 /-! # Weyl-shifted internal metric: field-shift identity and a.e. measurability at fixed endpoints
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.FiniteAnnulusCoverChains
-import HarmonicBalls.Steps.Sec11.AnnulusNormalizedDecay
+module
+
+public import HarmonicBalls.Steps.Sec11.FiniteAnnulusCoverChains
+public import HarmonicBalls.Steps.Sec11.AnnulusNormalizedDecay
+
+@[expose] public section
 
 /-! # Annular exceedances from local cover estimates
 
@@ -88,7 +92,6 @@ theorem summable_annulus_exceedance_of_finite_cover_chains
     _ = ((N + 1 : ℕ) : ℝ≥0∞) * ∑' n, p n := ENNReal.tsum_mul_left
     _ < ∞ := ENNReal.mul_lt_top (by simp) (lt_top_iff_ne_top.mpr hp)
 
-
 /-- Summable local cover estimates imply removal of the origin for the
 logarithmically Weyl-scaled metric, under the explicit metric and Weyl
 assumptions. -/
@@ -126,6 +129,5 @@ theorem ae_internalMetric_sdiff_zero_eq_of_local_cover_exceedance
     hD hE hDnonneg hEnonneg hA' hzero hscale
     (summable_annulus_exceedance_of_finite_cover_chains P D A s β N pieces domains z p
       hD hz hcover hWU hlocal hp)
-
 
 end HarmonicBalls

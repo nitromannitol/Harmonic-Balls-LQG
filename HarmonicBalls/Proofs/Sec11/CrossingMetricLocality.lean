@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideQDistance
-import HarmonicBalls.Proofs.Sec11.PinchOutsideCenterDistance
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideQDistance
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideCenterDistance
+
+@[expose] public section
 
 /-! # Outside locality of the crossing distances
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Closure
-import HarmonicBalls.Defs.LQGGraphDistance
+module
+
+public import HarmonicBalls.FirstPass.Closure
+public import HarmonicBalls.Defs.LQGGraphDistance
+
+@[expose] public section
 
 /-!
 # Faithful form of Theorem 1.2 (canonical Weyl exponent, positive radii)

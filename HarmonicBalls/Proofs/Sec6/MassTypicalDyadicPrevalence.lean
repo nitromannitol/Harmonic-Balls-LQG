@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.UnitDiscRootedDyadicPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.UnitDiscRootedDyadicPrevalence
+
+@[expose] public section
 
 /-! # Mass-typical dyadic annulus counts
 

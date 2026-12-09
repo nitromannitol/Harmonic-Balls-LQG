@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementR4Derived
-import HarmonicBalls.FirstPass.Phase2.NoveltyCanonicalLocalReplacementDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementR4Derived
+public import HarmonicBalls.FirstPass.Phase2.NoveltyCanonicalLocalReplacementDerived
+
+@[expose] public section
 
 /-!
 # The canonical-exponent forms of Lemma 11.13, Proposition 11.11 and Theorem 1.2 without hypotheses

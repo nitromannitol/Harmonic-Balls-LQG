@@ -1,17 +1,21 @@
-import HarmonicBalls.FirstPass.S11c.AssemblyAux
-import HarmonicBalls.FirstPass.S11c.ClassPigeon
-import HarmonicBalls.FirstPass.S11c.EventBounds
-import HarmonicBalls.FirstPass.S11c.ShiftBump
-import HarmonicBalls.FirstPass.S11c.Conclusion
-import HarmonicBalls.FirstPass.S11c.ShiftedEvent
-import HarmonicBalls.FirstPass.S11c.ShiftedLength
-import HarmonicBalls.FirstPass.S11c.PieceTranslate
-import HarmonicBalls.FirstPass.S11c.ExteriorBound
-import HarmonicBalls.FirstPass.S11c.MassPositive
-import HarmonicBalls.FirstPass.S11c.Shifted
-import HarmonicBalls.FirstPass.S11c.Finite
-import HarmonicBalls.FirstPass.S11c.ClassClosed
-import HarmonicBalls.FirstPass.S11c.ProbAssembly
+module
+
+public import HarmonicBalls.FirstPass.S11c.AssemblyAux
+public import HarmonicBalls.FirstPass.S11c.ClassPigeon
+public import HarmonicBalls.FirstPass.S11c.EventBounds
+public import HarmonicBalls.FirstPass.S11c.ShiftBump
+public import HarmonicBalls.FirstPass.S11c.Conclusion
+public import HarmonicBalls.FirstPass.S11c.ShiftedEvent
+public import HarmonicBalls.FirstPass.S11c.ShiftedLength
+public import HarmonicBalls.FirstPass.S11c.PieceTranslate
+public import HarmonicBalls.FirstPass.S11c.ExteriorBound
+public import HarmonicBalls.FirstPass.S11c.MassPositive
+public import HarmonicBalls.FirstPass.S11c.Shifted
+public import HarmonicBalls.FirstPass.S11c.Finite
+public import HarmonicBalls.FirstPass.S11c.ClassClosed
+public import HarmonicBalls.FirstPass.S11c.ProbAssembly
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the assembly of the shifted event

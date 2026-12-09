@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section11Corrected
-import HarmonicBalls.Steps.Sec11.PinchAnnulusConnected
+module
+
+public import HarmonicBalls.Draft.Section11Corrected
+public import HarmonicBalls.Steps.Sec11.PinchAnnulusConnected
+
+@[expose] public section
 
 /-! # The buffered disk in the corrected pinch configuration -/
 

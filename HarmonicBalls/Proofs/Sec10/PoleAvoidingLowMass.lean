@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingGoodAnnulusDecay
-import HarmonicBalls.Proofs.Sec6.LowMass
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingGoodAnnulusDecay
+public import HarmonicBalls.Proofs.Sec6.LowMass
+
+@[expose] public section
 
 /-! # Multiscale decay for components avoiding the pole -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchThresholdSelection
-import HarmonicBalls.Steps.Sec11.PinchBufferedThirdBump
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchThresholdSelection
+public import HarmonicBalls.Steps.Sec11.PinchBufferedThirdBump
+
+@[expose] public section
 
 /-! # Selection of compatible buffered pinch thresholds
 
@@ -125,7 +129,5 @@ theorem exists_positive_measure_pinch_buffer_parameters
   obtain ⟨q, b, hq, hq1, hp⟩ := exists_positive_measure_buffer_parameters P A L C H B hB hp
   refine ⟨q, b, hq, hq1, ?_⟩
   simpa only [A, L, C, H, B, mem_ofPred_eq, and_assoc] using hp
-
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularSummability
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularSummability
+
+@[expose] public section
 
 /-! # Countable-time annular clock increments
 

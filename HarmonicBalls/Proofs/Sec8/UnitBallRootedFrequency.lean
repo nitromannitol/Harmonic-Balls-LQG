@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedComparableFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedComparableFrequency
+
+@[expose] public section
 
 /-! # Singular frequency from a unit-ball rooted law
 

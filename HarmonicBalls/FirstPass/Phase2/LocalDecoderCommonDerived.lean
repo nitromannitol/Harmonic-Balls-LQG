@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S11r.Frozen
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.S11at.Producers
-import HarmonicBalls.FirstPass.S11u.Kernel
-import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
-import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+module
+
+public import HarmonicBalls.FirstPass.S11r.Frozen
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.S11at.Producers
+public import HarmonicBalls.FirstPass.S11u.Kernel
+public import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+public import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+
+@[expose] public section
 
 /-!
 # Common local decoder, derived

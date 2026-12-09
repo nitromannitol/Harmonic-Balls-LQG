@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11h.PairPersistence11_17
-import HarmonicBalls.Steps.Sec11.MetricField
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpLength
+module
+
+public import HarmonicBalls.FirstPass.S11h.PairPersistence11_17
+public import HarmonicBalls.Steps.Sec11.MetricField
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpLength
+
+@[expose] public section
 
 /-!
 # Lemma 11.17, Step 17.5 (almost-sure part): admissibility of the bump shift

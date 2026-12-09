@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.CompactStrongCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.CompactStrongCompatibility
+
+@[expose] public section
 
 /-! # Least supersolutions at irregular boundary points -/
 

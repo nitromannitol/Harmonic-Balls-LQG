@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Closure.Sec11
-import HarmonicBalls.FirstPass.S11i.Step8PhysExists
-import HarmonicBalls.FirstPass.S11i.InsertionTransfer
-import HarmonicBalls.FirstPass.Frozen.S11rMetric
+module
+
+public import HarmonicBalls.FirstPass.Closure.Sec11
+public import HarmonicBalls.FirstPass.S11i.Step8PhysExists
+public import HarmonicBalls.FirstPass.S11i.InsertionTransfer
+public import HarmonicBalls.FirstPass.Frozen.S11rMetric
+
+@[expose] public section
 
 /-!
 # Lemma 11.13 (canonical), final assembly at universe 0

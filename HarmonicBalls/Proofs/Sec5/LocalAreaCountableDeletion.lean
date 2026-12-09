@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocalAreaPunctureObstruction
-import HarmonicBalls.Proofs.Sec5.CountableDiscInadmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalAreaPunctureObstruction
+public import HarmonicBalls.Proofs.Sec5.CountableDiscInadmissibility
+
+@[expose] public section
 
 /-! # Local area bounds and countable deletions -/
 

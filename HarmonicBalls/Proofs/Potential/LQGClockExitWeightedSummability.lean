@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExitExpectationIdentity
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularScaleRecursion
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExitExpectationIdentity
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularScaleRecursion
+
+@[expose] public section
 
 /-!
 # Summable exit-time increments of weighted clock approximations, for every insertion

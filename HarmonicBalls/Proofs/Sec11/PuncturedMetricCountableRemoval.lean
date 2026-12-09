@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PuncturedMetricOriginExtension
+module
+
+public import HarmonicBalls.Proofs.Sec11.PuncturedMetricOriginExtension
+
+@[expose] public section
 
 /-! # Countable verification of puncture removal
 
@@ -96,6 +100,5 @@ theorem IsWholePlaneGFF.exists_modConst_internal_singularMetric_of_countable_poi
   apply h.exists_modConst_internal_singularMetric_of_point_removal
     𝔇 h𝔇 hD hmetric hV hne hVU ψ hψ hψint
   exact ae_internalMetric_sdiff_singleton_eq_of_countable_dense hV hdense hcount hmetric hremove
-
 
 end HarmonicBalls

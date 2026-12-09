@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenFirstAssembly
-import HarmonicBalls.Proofs.Sec11.WholePlaneInternalPinchWeyl
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenFirstAssembly
+public import HarmonicBalls.Proofs.Sec11.WholePlaneInternalPinchWeyl
+
+@[expose] public section
 
 /-! # Third Weyl shift from the open first certificate -/
 

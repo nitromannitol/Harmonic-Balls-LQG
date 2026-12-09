@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.FinitePunctureStrongCompatibility
-import HarmonicBalls.Proofs.Sec5.CountableDeletionLocality
-import HarmonicBalls.Proofs.Sec5.FinitePunctureAdmissibility
-import HarmonicBalls.Steps.Sec5.ClusterBounds
+module
+
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureStrongCompatibility
+public import HarmonicBalls.Proofs.Sec5.CountableDeletionLocality
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureAdmissibility
+public import HarmonicBalls.Steps.Sec5.ClusterBounds
+
+@[expose] public section
 
 /-! # Locality on finitely punctured discs
 
@@ -114,7 +118,5 @@ theorem polyHighProb_punctured_cluster_compact_not_admissible
   have hn := not_mem_supersolutionsOn_finset_punctured_of_compact_containment
     hω.2.1 zero_lt_one (hω.2.2 1 zero_lt_one) K (by simp [K]) hK hz ht.1 hpunc
   simpa [K] using And.intro hpunc hn
-
-
 
 end HarmonicBalls

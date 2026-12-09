@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11am
+module
+
+public import HarmonicBalls.FirstPass.S11am
+
+@[expose] public section
 
 /-!
 # Countable dense index sets of the pinch geometry

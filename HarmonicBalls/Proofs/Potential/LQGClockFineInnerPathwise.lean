@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockFineInnerExpectation
-import HarmonicBalls.Proofs.Potential.LQGClockInnerCoarseDyadic
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockFineInnerExpectation
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerCoarseDyadic
+
+@[expose] public section
 
 /-! # Pathwise convergence from decreasing expected bounds
 

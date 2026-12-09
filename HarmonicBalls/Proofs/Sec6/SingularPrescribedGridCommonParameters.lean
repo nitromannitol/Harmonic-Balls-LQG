@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularMassPrescribedGrid
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularMassPrescribedGrid
+
+@[expose] public section
 
 /-! # Common parameters at a singular root and prescribed-grid centre
 

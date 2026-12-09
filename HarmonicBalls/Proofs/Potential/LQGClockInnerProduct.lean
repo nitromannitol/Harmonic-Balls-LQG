@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerFirstMoment
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerFirstMoment
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformIncrement
+
+@[expose] public section
 
 /-! # Product-law inner clock occupation
 

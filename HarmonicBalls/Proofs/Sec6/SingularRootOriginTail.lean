@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootSeparatedTail
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootSeparatedTail
+
+@[expose] public section
 
 /-! # Good annuli at singular roots near the origin
 

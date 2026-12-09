@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Weighted Cauchy-Schwarz duality for sine/cosine Fourier coefficients on `ℤ × ℤ`

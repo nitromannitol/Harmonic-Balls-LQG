@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11d.SmoothCutoff
-import HarmonicBalls.FirstPass.S11h.Faithful
+module
+
+public import HarmonicBalls.FirstPass.S11d.SmoothCutoff
+public import HarmonicBalls.FirstPass.S11h.Faithful
+
+@[expose] public section
 
 /-! # Smooth pinch bumps and their shift weight
 

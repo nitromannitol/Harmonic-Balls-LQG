@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitUniformIntegrability
-import LatticeProb.Prob.SummableIncrementsL1
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitUniformIntegrability
+public import LatticeProb.Prob.SummableIncrementsL1
+
+@[expose] public section
 
 /-! # Annular clocks at Brownian exit
 

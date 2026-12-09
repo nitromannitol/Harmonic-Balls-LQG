@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LBM
+module
+
+public import HarmonicBalls.Defs.LBM
+
+@[expose] public section
 
 /-!
 # Limits of sequences that are Cauchy in measure uniformly on bounded time sets

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec3.Assembly
-import Lean.Elab.Command
-import Lean.Util.CollectAxioms
+module
+
+public import HarmonicBalls.Proofs.Sec3.Assembly
+public import Lean.Elab.Command
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
 
 /-!
 # Section 3 input consumption checks (Lemmas 3.1-3.5)

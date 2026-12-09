@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
-import HarmonicBalls.Proofs.Potential.UnboundedGreenMinorantHarmonic
-import HarmonicBalls.Proofs.Potential.UnboundedTransposedSourceCorrection
-import HarmonicBalls.Proofs.Sec9.ActualLQGSignedWholePlanePotential
-import HarmonicBalls.Audit.GreenSubharmonicTestClass
+module
+
+public import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+public import HarmonicBalls.Proofs.Potential.UnboundedGreenMinorantHarmonic
+public import HarmonicBalls.Proofs.Potential.UnboundedTransposedSourceCorrection
+public import HarmonicBalls.Proofs.Sec9.ActualLQGSignedWholePlanePotential
+public import HarmonicBalls.Audit.GreenSubharmonicTestClass
+
+@[expose] public section
 
 /-! # Joint regularity of Green minorants
 
@@ -159,7 +163,6 @@ theorem continuousAt_greenHarmonicCorrection_uncurry_of_exists
   have hsum := hdiff.add hobs
   change Tendsto (fun p : ℂ × ℂ => H p.1 p.2) (𝓝 (z, y)) (𝓝 (H z y))
   simpa only [zero_add, sub_add_cancel] using hsum
-
 
 /-- The greatest minorant is continuous jointly on the product of the domain
 with itself. -/

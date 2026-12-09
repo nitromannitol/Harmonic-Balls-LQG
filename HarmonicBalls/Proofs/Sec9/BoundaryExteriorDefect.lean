@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.BoundaryMassDefect
+module
+
+public import HarmonicBalls.Proofs.Sec9.BoundaryMassDefect
+
+@[expose] public section
 
 /-!
 # Exterior boundary mass and weak uniqueness

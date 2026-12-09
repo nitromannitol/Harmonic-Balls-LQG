@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.OneSidedContinuumCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.OneSidedContinuumCrossings
+
+@[expose] public section
 
 /-!
 # Crossing a strictly smaller concentric annulus

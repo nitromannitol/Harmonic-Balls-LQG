@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.IntegrableDensityObserverBound
+module
+
+public import HarmonicBalls.Proofs.Potential.IntegrableDensityObserverBound
+
+@[expose] public section
 
 /-! # Green operator on L¹ for observers with local upper growth
 
@@ -81,6 +85,5 @@ theorem existsUnique_integrable_density_observer_L1_operator
   intro f
   apply Lp.ext
   exact (hS.1 f).trans (hF f).symm
-
 
 end HarmonicBalls

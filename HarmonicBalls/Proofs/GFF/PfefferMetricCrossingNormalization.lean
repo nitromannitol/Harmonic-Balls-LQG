@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.PfefferAroundRepresentation
-import HarmonicBalls.Proofs.GFF.PfefferCrossingMeasurable
-import HarmonicBalls.Proofs.GFF.PfefferSourceDistanceMeasurable
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferAroundRepresentation
+public import HarmonicBalls.Proofs.GFF.PfefferCrossingMeasurable
+public import HarmonicBalls.Proofs.GFF.PfefferSourceDistanceMeasurable
+
+@[expose] public section
 
 /-! # Measurability of normalized LQG crossings
 

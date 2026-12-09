@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchFirstWeylPreservation
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchFirstWeylPreservation
+
+@[expose] public section
 
 /-! # Weyl preservation of the constrained-path inequality
 

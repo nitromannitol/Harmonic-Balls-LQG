@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.TruncatedOdometerDomination
-import HarmonicBalls.Steps.Sec11.SubharmonicMaximum
-import HarmonicBalls.Proofs.Sec6.AnnulusGreenMass
+module
+
+public import HarmonicBalls.Proofs.Sec6.TruncatedOdometerDomination
+public import HarmonicBalls.Steps.Sec11.SubharmonicMaximum
+public import HarmonicBalls.Proofs.Sec6.AnnulusGreenMass
+
+@[expose] public section
 
 /-! # Disc potential comparison
 

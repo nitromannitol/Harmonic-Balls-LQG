@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11ad.ExteriorA
-import HarmonicBalls.FirstPass.S11k.ExteriorPairings
-import HarmonicBalls.FirstPass.S11k.ExteriorDistances
-import HarmonicBalls.FirstPass.S11h.LocalEvents
+module
+
+public import HarmonicBalls.FirstPass.S11ad.ExteriorA
+public import HarmonicBalls.FirstPass.S11k.ExteriorPairings
+public import HarmonicBalls.FirstPass.S11k.ExteriorDistances
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+
+@[expose] public section
 
 /-!
 # Outside-W version of the local first event `E₁` (note §6.3)

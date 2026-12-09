@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.CompactUniformGoodAnnulus
-import HarmonicBalls.Proofs.Sec6.ScaledGoodAnnulusIteration
-import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeCount
+module
+
+public import HarmonicBalls.Proofs.Sec6.CompactUniformGoodAnnulus
+public import HarmonicBalls.Proofs.Sec6.ScaledGoodAnnulusIteration
+public import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeCount
+
+@[expose] public section
 
 /-! # Pathwise good-annulus thresholds at each scale
 

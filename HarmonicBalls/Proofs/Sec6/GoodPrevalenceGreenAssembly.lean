@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GoodPointAvoidanceScaling
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusGreenAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodPointAvoidanceScaling
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusGreenAssembly
+
+@[expose] public section
 
 /-! # Good-annulus prevalence from the stopped Green-potential estimate
 

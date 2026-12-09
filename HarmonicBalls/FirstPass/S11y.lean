@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S11k
-import HarmonicBalls.FirstPass.S11k.BundleParts
-import HarmonicBalls.FirstPass.S11k.ExteriorDistances
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.S11e.CondPos
-import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
+module
+
+public import HarmonicBalls.FirstPass.S11k
+public import HarmonicBalls.FirstPass.S11k.BundleParts
+public import HarmonicBalls.FirstPass.S11k.ExteriorDistances
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.S11e.CondPos
+public import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
+
+@[expose] public section
 
 /-!
 # Lemma 11.12: the positivity pieces E2 and E3 in the local notation

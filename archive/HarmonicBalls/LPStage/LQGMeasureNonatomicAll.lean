@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGMeasureNonatomic
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGMeasureNonatomic
+
+@[expose] public section
 
 /-!
 # The universal non-atomicity statement

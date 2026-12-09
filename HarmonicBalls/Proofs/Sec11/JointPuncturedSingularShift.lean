@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PuncturedMetricDecoder
-import HarmonicBalls.Proofs.Sec11.JointSingularWeylShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.PuncturedMetricDecoder
+public import HarmonicBalls.Proofs.Sec11.JointSingularWeylShift
+
+@[expose] public section
 
 /-! # Joint singular observables on punctured domains
 
@@ -125,6 +129,5 @@ theorem IsWholePlaneGFF.exists_joint_punctured_singular_weyl_shift_decoder
       exact hm
     · funext n
       exact hg' n
-
 
 end HarmonicBalls

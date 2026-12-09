@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchLocalEvent
-import HarmonicBalls.Proofs.Sec11.JointInternalBaseMetricShift
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchLocalEvent
+public import HarmonicBalls.Proofs.Sec11.JointInternalBaseMetricShift
+
+@[expose] public section
 
 /-! # Pinch events for continuous metric-measure observations
 

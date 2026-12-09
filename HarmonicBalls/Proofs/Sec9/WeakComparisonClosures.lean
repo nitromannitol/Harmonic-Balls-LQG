@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.WeakUniquenessInclusions
+module
+
+public import HarmonicBalls.Proofs.Sec9.WeakUniquenessInclusions
+
+@[expose] public section
 
 /-! # Closures of subharmonic balls
 

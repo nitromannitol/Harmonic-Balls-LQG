@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularCellSecondMoment
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularCellSecondMoment
+
+@[expose] public section
 
 /-! # Coarse-scale annular cell moments
 

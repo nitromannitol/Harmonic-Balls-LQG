@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ComplementComponents
-import HarmonicBalls.Proofs.Sec5.NoEntryTopology
+module
+
+public import HarmonicBalls.Proofs.Sec10.ComplementComponents
+public import HarmonicBalls.Proofs.Sec5.NoEntryTopology
+
+@[expose] public section
 
 /-!
 # Minimal separation by complementary frontiers

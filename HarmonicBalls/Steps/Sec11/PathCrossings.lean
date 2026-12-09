@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-! # Crossings of a domain boundary by a continuous path -/
 

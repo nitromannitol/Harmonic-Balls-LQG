@@ -1,6 +1,10 @@
-import HarmonicBalls.Draft.Section5
-import HarmonicBalls.Draft.Section7
-import HarmonicBalls.Proofs.Sec2.PolyHighProb
+module
+
+public import HarmonicBalls.Draft.Section5
+public import HarmonicBalls.Draft.Section7
+public import HarmonicBalls.Proofs.Sec2.PolyHighProb
+
+@[expose] public section
 
 /-!
 # Proposition 5.2: shrinking clusters

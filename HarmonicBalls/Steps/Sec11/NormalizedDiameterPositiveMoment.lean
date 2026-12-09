@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.NormalizedDiameterMoment
-import HarmonicBalls.Steps.Sec11.ExplicitNormalizedDiameter
+module
+
+public import HarmonicBalls.Steps.Sec11.NormalizedDiameterMoment
+public import HarmonicBalls.Steps.Sec11.ExplicitNormalizedDiameter
+
+@[expose] public section
 
 /-! # Positive moments and internal-diameter tails
 
@@ -146,6 +150,5 @@ theorem exists_scaled_ball_criterion_of_explicit_positive_moments
   · exact hmoment
   · intro n i _
     exact (hnorm n i).2
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementEvent
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementEvent
+
+@[expose] public section
 
 /-!
 # Fine chains at the points of `S` from the chain event

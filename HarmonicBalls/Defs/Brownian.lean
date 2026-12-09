@@ -1,6 +1,10 @@
-import Mathlib
-import MarkovProcess.Examples.HeatSemigroup
-import MarkovProcess.Trajectory.ExitLaw
+module
+
+public import Mathlib
+public import MarkovProcess.Examples.HeatSemigroup
+public import MarkovProcess.Trajectory.ExitLaw
+
+@[expose] public section
 
 /-! # Planar Brownian motion, exit times and harmonic measure
 

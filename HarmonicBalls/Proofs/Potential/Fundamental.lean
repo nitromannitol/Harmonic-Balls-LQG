@@ -1,9 +1,13 @@
-import HarmonicBalls.Defs.Green
-import HarmonicBalls.Defs.Laplacian
-import Mathlib.Analysis.SpecialFunctions.Pow.Integral
-import Mathlib.Analysis.SpecialFunctions.PolarCoord
-import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
-import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+module
+
+public import HarmonicBalls.Defs.Green
+public import HarmonicBalls.Defs.Laplacian
+public import Mathlib.Analysis.SpecialFunctions.Pow.Integral
+public import Mathlib.Analysis.SpecialFunctions.PolarCoord
+public import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
+public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+
+@[expose] public section
 
 /-!
 # The fundamental solution of the Laplacian on the plane

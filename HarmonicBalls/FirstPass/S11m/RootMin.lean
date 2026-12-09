@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PuncturedPathLength
-import HarmonicBalls.FirstPass.S11m.RootCut
+module
+
+public import HarmonicBalls.Steps.Sec11.PuncturedPathLength
+public import HarmonicBalls.FirstPass.S11m.RootCut
+
+@[expose] public section
 
 /-!
 # Internal distance through the origin

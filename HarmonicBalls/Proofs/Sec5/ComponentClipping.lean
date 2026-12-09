@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ComponentSupersolutionExtension
-import HarmonicBalls.Proofs.Sec5.PuncturePotentialShift
+module
+
+public import HarmonicBalls.Proofs.Sec5.ComponentSupersolutionExtension
+public import HarmonicBalls.Proofs.Sec5.PuncturePotentialShift
+
+@[expose] public section
 
 /-! # Clipping supersolutions on a connected component -/
 
@@ -191,6 +195,5 @@ theorem clusterOn_eq_connectedComponentIn_of_volumeGrowth
     ((greenPotentialBallContinuousStep_holds μ hμ R βm βp hR (hgrowth R hR)).mono
       (hsub.trans ball_subset_closedBall))
     ((greenPotentialBallLaplacianStep_holds μ hμ R βm βp hR (hgrowth R hR)).mono_domain hsub)
-
 
 end HarmonicBalls

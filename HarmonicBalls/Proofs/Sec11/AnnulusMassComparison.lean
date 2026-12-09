@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.IntegerAnnulusOuter
-import HarmonicBalls.Steps.Sec11.IntegerRadiusCluster
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Proofs.Sec11.IntegerAnnulusOuter
+public import HarmonicBalls.Steps.Sec11.IntegerRadiusCluster
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-!
 # The annulus mass comparison

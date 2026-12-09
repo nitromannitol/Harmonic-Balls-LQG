@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.Section6FromLiterature
-import HarmonicBalls.Proofs.Sec6.SingularityOriginNonatomic
+module
+
+public import HarmonicBalls.Proofs.Sec6.Section6FromLiterature
+public import HarmonicBalls.Proofs.Sec6.SingularityOriginNonatomic
+
+@[expose] public section
 
 /-! # Section 6 from existence and whole-plane estimates
 

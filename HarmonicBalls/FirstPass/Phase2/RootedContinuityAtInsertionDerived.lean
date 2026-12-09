@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.RootedRootContinuity
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedRootContinuity
+
+@[expose] public section
 
 /-!
 # Continuity of a Weyl-scaled metric at a root under a locally bounded weight perturbation

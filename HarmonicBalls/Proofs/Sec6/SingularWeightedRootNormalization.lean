@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.WeightedUnitDiscRootTail
-import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
-import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeightedUnitDiscRootTail
+public import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
+public import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
+
+@[expose] public section
 
 /-! # Normalization for singular LQG root weights
 

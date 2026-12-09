@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.GreenGeneralIdentification
-import HarmonicBalls.Proofs.Potential.GreenGeneralBoundary
-import HarmonicBalls.Steps.Sec2.GreenPotentialGeneral
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenGeneralIdentification
+public import HarmonicBalls.Proofs.Potential.GreenGeneralBoundary
+public import HarmonicBalls.Steps.Sec2.GreenPotentialGeneral
+
+@[expose] public section
 
 /-!
 # Hölder continuity of Green potentials on smooth bounded open sets

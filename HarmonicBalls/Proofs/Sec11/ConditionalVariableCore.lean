@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalMassDiameterCore
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalMassDiameterCore
+
+@[expose] public section
 
 /-! # Conditional mass and diameter with varying protected cores
 

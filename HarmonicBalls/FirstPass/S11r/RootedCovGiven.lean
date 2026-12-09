@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11r.RootedBufferKernelGuarded
-import HarmonicBalls.FirstPass.S11r.RootedDex
-import HarmonicBalls.FirstPass.S11ai.RootedTransfer
-import HarmonicBalls.FirstPass.S11at
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedBufferKernelGuarded
+public import HarmonicBalls.FirstPass.S11r.RootedDex
+public import HarmonicBalls.FirstPass.S11ai.RootedTransfer
+public import HarmonicBalls.FirstPass.S11at
+
+@[expose] public section
 
 /-!
 # Rooted eventual covariance for GIVEN kernel and metric families
@@ -161,6 +165,5 @@ theorem rootedCertificateEventualCovarianceStmt_of_given_families
     (hκ := hκ) (hκj := hκj) (hRLI := hRLI') (hDwD := hDwD) (hDwj := hwin) (hLenFr := hLenFr)
     (hFieldFr := hFieldFr) (hRootFr := hRootFr) (h𝔇 := h𝔇) (hγ0 := hγ0) (hγ2 := hγ2) (hα := hα)
     (hRLIm := hRLIm') (hLenC := hLenC)
-
 
 end FirstPassS11ai

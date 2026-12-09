@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylLocalEdges
-import HarmonicBalls.Steps.Sec11.GeometricPuncturedShells
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+public import HarmonicBalls.Steps.Sec11.GeometricPuncturedShells
+
+@[expose] public section
 
 /-! # Weyl comparison on annular corridors
 
@@ -93,6 +97,5 @@ theorem IsEuclideanLengthMetric.internalMetric_sdiff_zero_eq_of_log_corridors
     hR hq hq1 W (fun n => ξ * (-α * Real.log (r n))) c hWopen hWsub ?_ hbase hsum hx hy
   intro n z hz
   exact logSingularity_weylExponent_le hξ hα (hr n) (hinner n z hz)
-
 
 end HarmonicBalls

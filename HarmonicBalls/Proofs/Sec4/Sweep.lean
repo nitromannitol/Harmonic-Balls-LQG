@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.DiscPoisson
-import HarmonicBalls.Defs.Green
+module
+
+public import HarmonicBalls.Proofs.Potential.DiscPoisson
+public import HarmonicBalls.Defs.Green
+
+@[expose] public section
 
 /-!
 # Sweeping: iterated Poisson modification and the greatest harmonic minorant

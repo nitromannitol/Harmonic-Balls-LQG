@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Green
+module
+
+public import HarmonicBalls.Defs.Green
+
+@[expose] public section
 
 /-! # Harmonic balls (quadrature domains) for a measure on the plane
 

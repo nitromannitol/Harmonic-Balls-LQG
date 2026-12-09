@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankDiscCompatibility
-import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureAdmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankDiscCompatibility
+public import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureAdmissibility
+
+@[expose] public section
 
 /-! # Admissibility for deletions with locally finite accumulation rank -/
 
@@ -213,6 +217,5 @@ theorem not_mem_supersolutionsOn_locallyFiniteRankOn_punctured_of_compact_contai
   have hboundary : a ∈ closure (clusterOn μ (ball (0 : ℂ) R \ K) z t) :=
     heq.symm ▸ subset_closure hac
   exact (hcl hboundary).2 ha
-
 
 end HarmonicBalls

@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.MetricPropernessProved
-import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylScalingAnnulusCrossing
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
-import HarmonicBalls.Steps.Sec11.MetricField
+module
+
+public import HarmonicBalls.FirstPass.Phase2.MetricPropernessProved
+public import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylScalingAnnulusCrossing
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+public import HarmonicBalls.Steps.Sec11.MetricField
+
+@[expose] public section
 
 /-!
 # Large-scale crossings for a logarithmic insertion
@@ -331,7 +335,6 @@ theorem IsWholePlaneGFF.ae_isCompact_closedBall_inserted_univ
       ENNReal.toReal_ofReal (hrepr u v).1]
   rw [heq]
   exact hcompact
-
 
 /-- All positive spatial rescalings and positive multiples of the inserted
 metric have compact closed balls on one event, in any universe. -/

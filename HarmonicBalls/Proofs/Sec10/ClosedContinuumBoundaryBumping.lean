@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.FiniteCrossingsLocalConnectivity
+module
+
+public import HarmonicBalls.Proofs.Sec10.FiniteCrossingsLocalConnectivity
+
+@[expose] public section
 
 /-!
 # Boundary bumping for closed connected sets

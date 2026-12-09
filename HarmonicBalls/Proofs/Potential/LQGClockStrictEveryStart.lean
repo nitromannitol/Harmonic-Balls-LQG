@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedEveryStart
-import HarmonicBalls.Proofs.Potential.LBMClauseSubcritical
-import HarmonicBalls.Proofs.Potential.LBMExpectedExitTimeGreenHolder
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedEveryStart
+public import HarmonicBalls.Proofs.Potential.LBMClauseSubcritical
+public import HarmonicBalls.Proofs.Potential.LBMExpectedExitTimeGreenHolder
+
+@[expose] public section
 
 /-!
 # The Liouville clock from every start on one field event

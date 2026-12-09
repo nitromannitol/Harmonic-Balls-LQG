@@ -1,5 +1,9 @@
-import HarmonicBalls.Proposed.MillerSheffieldIG4
-import LatticeProb.LQG.QuantumZipper.Proofs.Probability.CameronMartin
+module
+
+public import HarmonicBalls.Proposed.MillerSheffieldIG4
+public import LatticeProb.LQG.QuantumZipper.Proofs.Probability.CameronMartin
+
+@[expose] public section
 
 /-! # Cameron–Martin shifts of a Gaussian family on an inner product space
 

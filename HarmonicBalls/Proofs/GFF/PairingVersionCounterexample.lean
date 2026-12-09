@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.StrongMetricSpaces
+module
+
+public import HarmonicBalls.Defs.StrongMetricSpaces
+
+@[expose] public section
 
 /-!
 # Testwise versions need not be distribution-valued
@@ -109,6 +113,5 @@ theorem exists_nonzero_plane_testFunction :
   have hb : bump (0 : ℂ) = 1 := bump.one_of_mem_closedBall (by simp [bump])
   change bump 0 = 0 at hz
   linarith
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.StationaryGoodScales
-import HarmonicBalls.Draft.Section6
+module
+
+public import HarmonicBalls.Proofs.Sec8.StationaryGoodScales
+public import HarmonicBalls.Draft.Section6
+
+@[expose] public section
 
 /-!
 # Almost-sure locality and trivial germs

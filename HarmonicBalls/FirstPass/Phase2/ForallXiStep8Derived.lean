@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Closure.Sec11
-import HarmonicBalls.FirstPass.Closure.Bridge12
-import HarmonicBalls.FirstPass.Phase2.PinchScalesSeedInputsDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs47
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+module
+
+public import HarmonicBalls.FirstPass.Closure.Sec11
+public import HarmonicBalls.FirstPass.Closure.Bridge12
+public import HarmonicBalls.FirstPass.Phase2.PinchScalesSeedInputsDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs47
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+
+@[expose] public section
 
 /-!
 # Lemma 11.13, Proposition 11.11 and Theorem 1.2 for every `ξ` from the Step 8 identification

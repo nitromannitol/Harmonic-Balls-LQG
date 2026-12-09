@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.UniformBufferedContainment
-import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+module
+
+public import HarmonicBalls.Proofs.Sec5.UniformBufferedContainment
+public import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+
+@[expose] public section
 
 /-! # Field locality of uniformly buffered containment
 

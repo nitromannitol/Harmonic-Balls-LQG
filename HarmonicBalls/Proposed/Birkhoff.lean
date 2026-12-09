@@ -1,4 +1,8 @@
-import LatticeProb.Prob.ErgodicTheorems.Birkhoff
+module
+
+public import LatticeProb.Prob.ErgodicTheorems.Birkhoff
+
+@[expose] public section
 
 /-!
 # Pointwise ergodic theorem (Birkhoff)

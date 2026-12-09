@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.SingularMetricConstantShift
-import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
+module
+
+public import HarmonicBalls.Proofs.Sec11.SingularMetricConstantShift
+public import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
+
+@[expose] public section
 
 /-! # Normalized internal metrics from a centered field
 
@@ -49,6 +53,5 @@ theorem IsWholePlaneGFF.exists_modConst_internalMetric_of_centered_locality
   · filter_upwards [hs, hGeq] with ω hs hg x hx y hy
     rw [internalMetric_const_mul (D ω) (Real.exp_pos _)]
     exact (hs V x y).symm.trans (hg x hx y hy)
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.GreenMono
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenMono
+
+@[expose] public section
 
 /-!
 # Green function comparison on domains with a harmonic minorant

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularWeightChangeAwayFromOrigin
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularWeightChangeAwayFromOrigin
+
+@[expose] public section
 
 /-! # Negative logarithmic singularities from zero-strength existence
 

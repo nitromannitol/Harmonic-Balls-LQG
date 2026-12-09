@@ -1,11 +1,14 @@
-import HarmonicBalls.FirstPass.S11r.FrozenCanonDecoders
-import HarmonicBalls.FirstPass.S11i.CertCanonMeasurable
-import HarmonicBalls.FirstPass.S11i.RootedLocalLimit
-import HarmonicBalls.FirstPass.S11i.CertificateCanonical
-import HarmonicBalls.FirstPass.S11i.Step8TransferDilation
-import HarmonicBalls.FirstPass.S11i.Step8PhysExists
-import HarmonicBalls.FirstPass.S11ap
+module
 
+public import HarmonicBalls.FirstPass.S11r.FrozenCanonDecoders
+public import HarmonicBalls.FirstPass.S11i.CertCanonMeasurable
+public import HarmonicBalls.FirstPass.S11i.RootedLocalLimit
+public import HarmonicBalls.FirstPass.S11i.CertificateCanonical
+public import HarmonicBalls.FirstPass.S11i.Step8TransferDilation
+public import HarmonicBalls.FirstPass.S11i.Step8PhysExists
+public import HarmonicBalls.FirstPass.S11ap
+
+@[expose] public section
 
 /-!
 # The global agreement set `G` for the rooted `href` (step 3)

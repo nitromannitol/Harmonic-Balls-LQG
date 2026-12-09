@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.DyadicIntermediateTailComparison
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicIntermediateTailComparison
+
+@[expose] public section
 
 /-! # Vanishing thresholds for dyadic diameter estimates -/
 

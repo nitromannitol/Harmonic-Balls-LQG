@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.SigmaFiniteObserverGreenOperators
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.SigmaFiniteObserverGreenOperators
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! # Dominated continuity of the sigma-finite observer Green adjoint
 

@@ -1,17 +1,21 @@
-import HarmonicBalls.Proofs.GFF.DMSInsertedLocalAbsoluteContinuity
-import HarmonicBalls.Proofs.Sec8.MeanZeroDistributionVersion
-import HarmonicBalls.Proofs.Sec8.TranslatedDistributionInsertion
-import HarmonicBalls.Proofs.Sec8.PhaseTorusLebesgue
-import HarmonicBalls.Proofs.Sec8.UniformSingularPhaseCertificate
-import HarmonicBalls.Proofs.GFF.LogInsertionReconstruction
-import HarmonicBalls.FirstPass.S8c.TailTransfer
-import HarmonicBalls.Proofs.Sec8.JointVeryGoodAE
-import HarmonicBalls.FirstPass.LPBridge.LocalMeasureKernel
-import HarmonicBalls.Proofs.Sec8.ComparableScaleFrequency
-import HarmonicBalls.FirstPass.Phase2.CampbellDerivedWrappers
-import HarmonicBalls.FirstPass.S8c.WeylOffOrigin
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
+module
+
+public import HarmonicBalls.Proofs.GFF.DMSInsertedLocalAbsoluteContinuity
+public import HarmonicBalls.Proofs.Sec8.MeanZeroDistributionVersion
+public import HarmonicBalls.Proofs.Sec8.TranslatedDistributionInsertion
+public import HarmonicBalls.Proofs.Sec8.PhaseTorusLebesgue
+public import HarmonicBalls.Proofs.Sec8.UniformSingularPhaseCertificate
+public import HarmonicBalls.Proofs.GFF.LogInsertionReconstruction
+public import HarmonicBalls.FirstPass.S8c.TailTransfer
+public import HarmonicBalls.Proofs.Sec8.JointVeryGoodAE
+public import HarmonicBalls.FirstPass.LPBridge.LocalMeasureKernel
+public import HarmonicBalls.Proofs.Sec8.ComparableScaleFrequency
+public import HarmonicBalls.FirstPass.Phase2.CampbellDerivedWrappers
+public import HarmonicBalls.FirstPass.S8c.WeylOffOrigin
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
+
+@[expose] public section
 
 /-!
 # Root-dependent local event transfer
@@ -935,7 +939,6 @@ theorem IsWholePlaneGFF.exists_charted_phaseFrequency_event
     hh.ae_singular_root_local_of_reference hγ hγ2 hα hμ hν
       (chartedLocalEvent (fun z => phaseTorusOfComplex (-z)) u E) hS href⟩
 
-
 /-- A Haar-valid origin certificate gives the corresponding good normalized
 reference observation on every positive-index root domain. -/
 theorem IsWholePlaneGFF.ae_localReference_good_of_phase_certificate
@@ -994,7 +997,6 @@ theorem IsWholePlaneGFF.ae_localReference_good_of_phase_certificate
   exact localReference_ae_mem_of_tail P ν β N₀ a b C₁m C₁p C₂m C₂p C₃ m ζ
     htail hpos hloc j hj
 
-
 /-- Uniform phase-frequency estimates give good normalized reference
 observations on every local root domain. -/
 theorem IsWholePlaneGFF.exists_uniform_good_localReference
@@ -1036,7 +1038,6 @@ theorem IsWholePlaneGFF.exists_uniform_good_localReference
   obtain ⟨E, _, heq, hphase⟩ := hcert N hN 1 zero_lt_one
   exact hh.ae_localReference_good_of_phase_certificate hfull hγ hγ2 hγQ hμ₀ E
     β N _ b C₁m C₁p C₂m C₂p c m ζ heq hphase
-
 
 /-- The charted marked event and the normalized reference observations
 share the same frequency parameters at every admissible index. -/
@@ -1127,7 +1128,6 @@ theorem IsWholePlaneGFF.exists_charted_phaseFrequency_event_with_reference
       (chartedLocalEvent (fun z => phaseTorusOfComplex (-z)) u E) hS href,
     hh.ae_localReference_good_of_phase_certificate hfull hγ hγ2 hαγ hμ₀ (E 0)
       β N _ b C₁m C₁p C₂m C₂p c m ζ (heq 0) (hphase 0)⟩
-
 
 /-- The charted event and a jointly measurable actual-frequency event use the same parameters. -/
 theorem IsWholePlaneGFF.exists_charted_phaseFrequency_event_with_joint_frequency

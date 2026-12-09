@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ApproximatePaths
-import HarmonicBalls.Steps.Sec11.PinchInequalities
+module
+
+public import HarmonicBalls.Steps.Sec11.ApproximatePaths
+public import HarmonicBalls.Steps.Sec11.PinchInequalities
+
+@[expose] public section
 
 /-!
 # Internal distance near a point

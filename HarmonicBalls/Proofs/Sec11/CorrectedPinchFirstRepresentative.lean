@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstMeasurable
-import HarmonicBalls.Steps.Sec11.LocalExtremaRepresentatives
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstMeasurable
+public import HarmonicBalls.Steps.Sec11.LocalExtremaRepresentatives
+
+@[expose] public section
 
 /-! A common observable representative of the first pinch certificate. -/
 
@@ -110,6 +114,5 @@ theorem IsCorrectedPinchConfiguration.exists_open_first_representative
   simp only [iSup_singleton] at h₁
   rw [h₁, ← h₂]
   rfl
-
 
 end HarmonicBalls

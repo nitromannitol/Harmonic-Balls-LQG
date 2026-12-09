@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GreenAnnulusPhaseBounds
-import HarmonicBalls.Proofs.Sec6.GreenSizeWindow
-import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenAnnulusPhaseBounds
+public import HarmonicBalls.Proofs.Sec6.GreenSizeWindow
+public import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+
+@[expose] public section
 
 /-! # Green-potential windows over compact dyadic phases -/
 

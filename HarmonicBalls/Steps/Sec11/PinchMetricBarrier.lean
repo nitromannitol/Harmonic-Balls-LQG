@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchBoundaryClearance
-import HarmonicBalls.Steps.Sec11.PinchInequalities
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchBoundaryClearance
+public import HarmonicBalls.Steps.Sec11.PinchInequalities
+
+@[expose] public section
 
 /-! # Metric barriers for the strengthened pinch event
 
@@ -101,6 +105,5 @@ theorem IsEuclideanLengthMetric.pinchPointEventWithInternalBounds_of_radial_gaps
   apply hD.pinchPointEventWithInternalBounds_of_metric_barrier hnonneg ?_ hsphere hT hp
   intro w hw
   exact hD.center_to_complement_lower_bound hnonneg (by positivity) (by linarith) hw
-
 
 end HarmonicBalls

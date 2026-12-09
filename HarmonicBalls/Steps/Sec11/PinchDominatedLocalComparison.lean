@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchLocalPairingComparison
-import HarmonicBalls.Steps.Sec11.PinchGermIndicator
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchLocalPairingComparison
+public import HarmonicBalls.Steps.Sec11.PinchGermIndicator
+
+@[expose] public section
 
 /-! # Local comparison through a dominating GFF law
 
@@ -49,6 +53,5 @@ theorem exists_pinch_tail_local_comparison_of_dominating_gff
     hγ hγ₂ hα hgff hμ hD hmloc haxioms
   refine ⟨A, (fieldSigmaAlgebra_mono α₀ hC (ball_subset_ball (le_of_lt (hK k hk)))) _ hA, ?_⟩
   exact ae_add_measure_iff.mpr ⟨hPS.ae_le hAeq, hQS.ae_le hAeq⟩
-
 
 end HarmonicBalls

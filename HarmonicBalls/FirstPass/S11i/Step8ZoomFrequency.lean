@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.Corrected11_13
-import HarmonicBalls.FirstPass.S11i.CertZoom
+module
+
+public import HarmonicBalls.FirstPass.S11i.Corrected11_13
+public import HarmonicBalls.FirstPass.S11i.CertZoom
+
+@[expose] public section
 
 /-!
 # Step 8 zoom family from the physical window frequency

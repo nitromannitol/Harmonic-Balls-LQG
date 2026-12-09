@@ -1,8 +1,12 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.FirstPass.S11c.UpperProb
-import HarmonicBalls.FirstPass.S11c.Exterior
-import HarmonicBalls.FirstPass.S11c.Closed
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.FirstPass.S11c.UpperProb
+public import HarmonicBalls.FirstPass.S11c.Exterior
+public import HarmonicBalls.FirstPass.S11c.Closed
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the exterior diameter bound with probability

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11p.GreenMeasurable
-import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
+module
+
+public import HarmonicBalls.FirstPass.S11p.GreenMeasurable
+public import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
+
+@[expose] public section
 
 /-!
 # N2 for Lemma 11.16: the exterior annular Green potential

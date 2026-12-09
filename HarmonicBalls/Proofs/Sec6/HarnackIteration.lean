@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec6.HarnackIteration
-import HarmonicBalls.Proofs.Sec6.ShellDecomposition
+module
+
+public import HarmonicBalls.Steps.Sec6.HarnackIteration
+public import HarmonicBalls.Proofs.Sec6.ShellDecomposition
+
+@[expose] public section
 
 /-!
 # Lemma 6.11 from Lemmas 6.8, 6.10, 6.12, 6.13

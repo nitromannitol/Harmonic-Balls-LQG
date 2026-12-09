@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+module
+
+public import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+
+@[expose] public section
 
 /-! # Weyl composition for continuous weights
 

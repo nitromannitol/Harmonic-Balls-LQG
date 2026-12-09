@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.AnalyticSetNullMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec5.AnalyticSetNullMeasurable
+
+@[expose] public section
 
 /-! # Null measurability of uniform containment -/
 

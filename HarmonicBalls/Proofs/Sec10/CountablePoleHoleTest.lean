@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PoleHoleNeighborhood
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleHoleNeighborhood
+
+@[expose] public section
 
 /-! # Countable tests for compact-barrier holes
 

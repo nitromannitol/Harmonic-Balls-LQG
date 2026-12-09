@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchPositiveDensity
-import Mathlib.MeasureTheory.MeasurableSpace.NCard
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchPositiveDensity
+public import Mathlib.MeasureTheory.MeasurableSpace.NCard
+
+@[expose] public section
 
 /-! # Measurable pinch-scale block frequencies
 
@@ -66,6 +70,5 @@ theorem measurableSet_eventually_pinchPointEvent_block_density
       ({n : ℕ | N + 1 ≤ n ∧ n ≤ 2 * N ∧
         pinchPointEvent (μ x.1) (D x.1) U T Q' Q M ((2 : ℝ)⁻¹ ^ n) x.2}.ncard : ℝ)} :=
   measurableSet_eventually_blockEvent_ncard _ hE q
-
 
 end HarmonicBalls

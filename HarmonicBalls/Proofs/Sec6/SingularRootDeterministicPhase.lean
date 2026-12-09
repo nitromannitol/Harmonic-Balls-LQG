@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootDeterministicTransfer
-import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootDeterministicTransfer
+public import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
+
+@[expose] public section
 
 /-! # Deterministic shifted meshes at singular LQG roots
 

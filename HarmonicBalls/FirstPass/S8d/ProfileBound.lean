@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S8c.TorusGood
-import HarmonicBalls.FirstPass.S8c.Measurability
-import HarmonicBalls.FirstPass.S8c.GoodSet
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
-import HarmonicBalls.Proofs.Sec8.AnnulusComparisonStationarity
-import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+module
+
+public import HarmonicBalls.FirstPass.S8c.TorusGood
+public import HarmonicBalls.FirstPass.S8c.Measurability
+public import HarmonicBalls.FirstPass.S8c.GoodSet
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
+public import HarmonicBalls.Proofs.Sec8.AnnulusComparisonStationarity
+public import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+
+@[expose] public section
 
 /-! # helper: the per-phase failure bound on the profile space
 

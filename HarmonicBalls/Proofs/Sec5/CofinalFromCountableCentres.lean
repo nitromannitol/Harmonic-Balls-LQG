@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.DyadicHorizonProperties
+module
+
+public import HarmonicBalls.Proofs.Sec5.DyadicHorizonProperties
+
+@[expose] public section
 
 /-! # Cofinal local intervals from countable-centre coverage -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchLocalEvent
-import Mathlib.MeasureTheory.Measure.AEMeasurable
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchLocalEvent
+public import Mathlib.MeasureTheory.Measure.AEMeasurable
+
+@[expose] public section
 
 /-! # Common local representatives
 
@@ -53,6 +57,5 @@ theorem exists_common_local_tail_indicators
     split_ifs <;> simp_all
   exact ⟨X, fun k _ => hX k, (ae_add_measure_iff.mp hboth).1,
     (ae_add_measure_iff.mp hboth).2⟩
-
 
 end HarmonicBalls

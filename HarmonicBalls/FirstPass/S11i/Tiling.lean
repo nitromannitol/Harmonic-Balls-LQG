@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Tiles, expanded squares and parity classes (Lemma 11.12 replacement, Theorem 2)

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ProperMetricExtension
+module
+
+public import HarmonicBalls.Steps.Sec11.ProperMetricExtension
+
+@[expose] public section
 
 /-!
 # Geodesics from Euclidean boundedness
@@ -54,6 +58,5 @@ theorem IsEuclideanLengthMetric.exists_geodesic_of_bounded_sets
   apply hD.exists_geodesic_of_isBounded_closedBalls ?_ x y
   intro z R
   exact hbounded _ ⟨z, R, fun _ hw => hw⟩
-
 
 end HarmonicBalls

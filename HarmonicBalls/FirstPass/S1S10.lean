@@ -1,16 +1,20 @@
-import HarmonicBalls.Assembly.ExistenceUniqueness
-import HarmonicBalls.Assembly.Novelty
-import HarmonicBalls.Proofs.Sec1.LocalityCompatibilityAssembly
-import HarmonicBalls.Proofs.Sec10.PrevalenceCrossingAssembly
-import HarmonicBalls.Proofs.Sec10.ScalingAssembly
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Draft.Section5
-import HarmonicBalls.Draft.Section10
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Draft.Section3
-import HarmonicBalls.FirstPass.Frozen.S1S10
-import HarmonicBalls.FirstPass.S1S10.CrossingLemma
+module
+
+public import HarmonicBalls.Assembly.ExistenceUniqueness
+public import HarmonicBalls.Assembly.Novelty
+public import HarmonicBalls.Proofs.Sec1.LocalityCompatibilityAssembly
+public import HarmonicBalls.Proofs.Sec10.PrevalenceCrossingAssembly
+public import HarmonicBalls.Proofs.Sec10.ScalingAssembly
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Draft.Section5
+public import HarmonicBalls.Draft.Section10
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Draft.Section3
+public import HarmonicBalls.FirstPass.Frozen.S1S10
+public import HarmonicBalls.FirstPass.S1S10.CrossingLemma
+
+@[expose] public section
 
 /-!
 # Sections 1 and 10
@@ -123,6 +127,5 @@ theorem firstPass_10_6
     exact ⟨ρ, lt_of_lt_of_le hε0 hερ, hρδ, Set.finite_of_encard_le_coe (hbound t ht z hcl)⟩
   exact (firstPass_10_5_corrected (G := cluster (μ ω) 1 z t) hconn.nonempty hGb hopen hconn
     ⟨{0}, Set.finite_singleton 0, hcross⟩ hTor).2.2
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformTime
-import HarmonicBalls.Proofs.Potential.LQGClockInnerProduct
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformTime
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerProduct
+
+@[expose] public section
 
 /-! # Bounded expected inner occupations
 

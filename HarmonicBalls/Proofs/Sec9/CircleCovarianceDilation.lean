@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CircleDensityDoubleLog
-import HarmonicBalls.Proofs.Sec9.ConcentricIncrementCovariance
+module
+
+public import HarmonicBalls.Proofs.Sec8.CircleDensityDoubleLog
+public import HarmonicBalls.Proofs.Sec9.ConcentricIncrementCovariance
+
+@[expose] public section
 
 /-! # Circle-average covariance under dilation and translation
 

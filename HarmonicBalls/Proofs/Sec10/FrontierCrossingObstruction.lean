@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ContainedInnerBallCrossings
-import HarmonicBalls.Proofs.Sec5.NoEntryTopology
+module
+
+public import HarmonicBalls.Proofs.Sec10.ContainedInnerBallCrossings
+public import HarmonicBalls.Proofs.Sec5.NoEntryTopology
+
+@[expose] public section
 
 /-!
 # Frontier obstruction to excess crossing components

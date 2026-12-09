@@ -1,13 +1,17 @@
-import HarmonicBalls.FirstPass.S11m.WeylShiftAlphaLength
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
-import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
-import HarmonicBalls.FirstPass.Phase2.WeylContinuousShiftDerived
-import HarmonicBalls.FirstPass.Phase2.SupMeasurableDerived
-import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
-import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsLeafForms
-import HarmonicBalls.FirstPass.Closure.Sec11
+module
+
+public import HarmonicBalls.FirstPass.S11m.WeylShiftAlphaLength
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
+public import HarmonicBalls.FirstPass.Phase2.WeylContinuousShiftDerived
+public import HarmonicBalls.FirstPass.Phase2.SupMeasurableDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
+public import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsLeafForms
+public import HarmonicBalls.FirstPass.Closure.Sec11
+
+@[expose] public section
 
 /-!
 # Consequences of the field axioms of the LQG metric, with the axioms supplied

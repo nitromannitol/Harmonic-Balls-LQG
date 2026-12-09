@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalNullIntersection
-import HarmonicBalls.Steps.Sec11.PinchThresholdSelection
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalNullIntersection
+public import HarmonicBalls.Steps.Sec11.PinchThresholdSelection
+
+@[expose] public section
 
 /-! # Conditional threshold assembly for the second pinch event -/
 

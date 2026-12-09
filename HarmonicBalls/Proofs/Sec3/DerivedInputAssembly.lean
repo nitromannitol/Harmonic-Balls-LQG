@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec3.Assembly
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
-import Lean.Elab.Command
-import Lean.Util.CollectAxioms
+module
+
+public import HarmonicBalls.Proofs.Sec3.Assembly
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+public import Lean.Elab.Command
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
 
 /-!
 # Section 3 from the four remaining literature inputs

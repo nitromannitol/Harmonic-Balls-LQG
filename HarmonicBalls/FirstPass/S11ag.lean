@@ -1,12 +1,16 @@
-import HarmonicBalls.FirstPass.S11ab
-import HarmonicBalls.FirstPass.S11ag.Metric
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11h.GreenField11_17
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.S11h.MassCoord11_17
-import HarmonicBalls.FirstPass.S11j.FieldLevel11_15
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Frozen.S11j
+module
+
+public import HarmonicBalls.FirstPass.S11ab
+public import HarmonicBalls.FirstPass.S11ag.Metric
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11h.GreenField11_17
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.S11h.MassCoord11_17
+public import HarmonicBalls.FirstPass.S11j.FieldLevel11_15
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Frozen.S11j
+
+@[expose] public section
 
 /-! # Metric-and-measure event certificate for the second local event
 

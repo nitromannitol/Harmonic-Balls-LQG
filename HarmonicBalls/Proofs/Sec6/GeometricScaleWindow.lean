@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.GeometricCounts
+module
+
+public import HarmonicBalls.Proofs.Sec6.GeometricCounts
+
+@[expose] public section
 
 /-! # Geometric scales in a logarithmic window -/
 
@@ -84,6 +88,5 @@ theorem exists_inverse_geometric_scales_in_three_quarter_window
   have hq1 : b⁻¹ < 1 := (inv_lt_one₀ hb0).2 hb
   rw [← hlog] at ht ⊢
   exact exists_geometric_scales_in_three_quarter_window hq0 hq1 hε stride hstride ht
-
 
 end HarmonicBalls.Section6

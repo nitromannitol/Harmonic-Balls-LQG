@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.DistributionMetricAxioms
-import HarmonicBalls.Proofs.GFF.MetricAnnulusScaleLaw
+module
+
+public import HarmonicBalls.Proofs.GFF.DistributionMetricAxioms
+public import HarmonicBalls.Proofs.GFF.MetricAnnulusScaleLaw
+
+@[expose] public section
 
 /-! # The γ-LQG metric on distributions induced by a γ-LQG metric on pairing functionals
 

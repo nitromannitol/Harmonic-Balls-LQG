@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Laplacian
-import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
+module
+
+public import HarmonicBalls.Defs.Laplacian
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
+
+@[expose] public section
 
 /-! # Smooth functions and the distributional Laplacian
 

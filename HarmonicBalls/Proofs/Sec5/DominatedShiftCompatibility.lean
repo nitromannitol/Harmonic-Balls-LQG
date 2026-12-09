@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocalRestrictedShiftedCluster
-import HarmonicBalls.Proofs.Sec5.GeneralDomainMeasureLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalRestrictedShiftedCluster
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainMeasureLocality
+
+@[expose] public section
 
 /-! # Shifted obstacle compatibility for dominated measures
 

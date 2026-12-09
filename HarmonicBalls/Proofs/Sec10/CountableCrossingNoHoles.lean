@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PointwiseHoleCriterion
-import HarmonicBalls.Proofs.Sec10.SparseCrossingsNoHoles
+module
+
+public import HarmonicBalls.Proofs.Sec10.PointwiseHoleCriterion
+public import HarmonicBalls.Proofs.Sec10.SparseCrossingsNoHoles
+
+@[expose] public section
 
 /-! # Countable annular tests for absence of holes
 

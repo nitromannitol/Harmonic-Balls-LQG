@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # Clipped enlarged dyadic cells are grid rectangles

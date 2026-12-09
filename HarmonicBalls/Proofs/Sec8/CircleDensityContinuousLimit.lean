@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.CircleDensityPolarIntegrability
+module
+
+public import HarmonicBalls.Proofs.Sec8.CircleDensityPolarIntegrability
+
+@[expose] public section
 
 /-! # Continuous observables of shrinking annuli
 

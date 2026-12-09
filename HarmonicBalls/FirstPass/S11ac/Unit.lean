@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11ac
-import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
+module
+
+public import HarmonicBalls.FirstPass.S11ac
+public import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
+
+@[expose] public section
 
 /-! # The punctured-ball metric decoder on the unit ball
 

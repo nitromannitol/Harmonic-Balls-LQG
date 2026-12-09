@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.WeylBumpTopology
-import HarmonicBalls.Steps.Sec11.LocalPathLength
-import HarmonicBalls.Steps.Sec11.PinchWeylMonotonicity
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylBumpTopology
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+public import HarmonicBalls.Steps.Sec11.PinchWeylMonotonicity
+
+@[expose] public section
 
 /-! # Quantitative constrained-path margin under a Weyl bump
 

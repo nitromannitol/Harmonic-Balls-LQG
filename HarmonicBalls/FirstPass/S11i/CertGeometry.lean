@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.CertHcert
-import HarmonicBalls.FirstPass.S11h.Faithful
+module
+
+public import HarmonicBalls.FirstPass.S11i.CertHcert
+public import HarmonicBalls.FirstPass.S11h.Faithful
+
+@[expose] public section
 
 /-!
 # Geometric non-emptiness for the certificate with buffer `η = δ`

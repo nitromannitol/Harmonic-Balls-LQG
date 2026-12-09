@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.ComplexAffineIntegral
+module
+
+public import HarmonicBalls.Proofs.Sec9.ComplexAffineIntegral
+
+@[expose] public section
 
 /-! # Affine transformation of the pairing-circle covariance
 

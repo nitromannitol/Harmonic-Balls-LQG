@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.CompactFamilyMeasureLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.CompactFamilyMeasureLocality
+
+@[expose] public section
 
 /-! # Locality through first contact
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusFiniteCover
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusFiniteCover
+
+@[expose] public section
 
 /-! # Scale-independent annulus covers
 

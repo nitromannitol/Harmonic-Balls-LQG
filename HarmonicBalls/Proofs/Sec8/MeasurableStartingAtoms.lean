@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
-import HarmonicBalls.Proofs.Sec8.AtomicCountableObstacles
-import Mathlib.Probability.Kernel.MeasurableLIntegral
-import Mathlib.Probability.Kernel.Composition.MapComap
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
+public import HarmonicBalls.Proofs.Sec8.AtomicCountableObstacles
+public import Mathlib.Probability.Kernel.MeasurableLIntegral
+public import Mathlib.Probability.Kernel.Composition.MapComap
+
+@[expose] public section
 
 /-! # Measurable masses of starting atoms -/
 

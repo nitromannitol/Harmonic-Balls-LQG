@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SizeRatioScalingLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.SizeRatioScalingLaw
+
+@[expose] public section
 
 /-! # Scaling of relative annular collar events
 

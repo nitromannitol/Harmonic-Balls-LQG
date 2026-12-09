@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
-import HarmonicBalls.Proofs.Sec8.AEMassRatioRepresentatives
-import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
-import HarmonicBalls.Proofs.Sec8.TranslatedDistributionMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
+public import HarmonicBalls.Proofs.Sec8.AEMassRatioRepresentatives
+public import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
+public import HarmonicBalls.Proofs.Sec8.TranslatedDistributionMeasurable
+
+@[expose] public section
 
 /-! # Canonical local normalized approximations
 

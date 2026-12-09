@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.EightAdicBlockFrequency
-import HarmonicBalls.Proofs.Sec8.UniformSingularPhaseCertificate
+module
+
+public import HarmonicBalls.Proofs.Sec6.EightAdicBlockFrequency
+public import HarmonicBalls.Proofs.Sec8.UniformSingularPhaseCertificate
+
+@[expose] public section
 
 /-! # Eight-adic phase frequency for the inserted reference field
 

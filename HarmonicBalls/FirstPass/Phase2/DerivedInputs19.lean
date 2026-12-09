@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs17
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs15
-import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
-import HarmonicBalls.FirstPass.Closure.Sec6
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs17
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs15
+public import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
+public import HarmonicBalls.FirstPass.Closure.Sec6
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-! Trade wrappers.
 Scope: the DerivedInputs17 wrappers (counted results outside the DerivedInputs15 family). Trades:

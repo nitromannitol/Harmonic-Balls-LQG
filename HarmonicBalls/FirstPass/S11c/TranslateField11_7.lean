@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.FirstPass.S11c.WholePlaneTranslate11_7
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.FirstPass.S11c.WholePlaneTranslate11_7
+
+@[expose] public section
 
 /-!
 # The translated whole-plane GFF is a whole-plane GFF (Lemma 11.7)
@@ -50,7 +54,6 @@ lemma eval_translated {Ω : Type*} (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : 
   | circle r x =>
     have hm : mass (.circle r x) = 1 := smear_mass_circle r x
     simp only [GFFObservable.eval, shiftAdm, shiftObs, unitCircleAdm, translatedCircle, hm, one_mul]
-
 
 variable {Ω : Type*} [MeasurableSpace Ω]
 

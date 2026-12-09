@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Brownian.OptionalTimeStrongMarkov
-import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
-import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
-import HarmonicBalls.Proofs.Potential.ReflectedClockIdentification
+module
+
+public import HarmonicBalls.Proofs.Brownian.OptionalTimeStrongMarkov
+public import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+public import HarmonicBalls.Proofs.Potential.ReflectedClockIdentification
+
+@[expose] public section
 
 /-!
 # The strong Markov property of reflected Brownian motion at optional times

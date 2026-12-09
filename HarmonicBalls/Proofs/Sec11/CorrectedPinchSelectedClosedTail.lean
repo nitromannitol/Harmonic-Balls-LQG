@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchSelectedSquare
-import HarmonicBalls.Proofs.Sec11.DyadicClosedSquareTail
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchSelectedSquare
+public import HarmonicBalls.Proofs.Sec11.DyadicClosedSquareTail
+
+@[expose] public section
 
 /-! # Pinch positivity from a selected-square diameter estimate
 

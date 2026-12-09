@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs7
-import HarmonicBalls.FirstPass.Phase2.LengthUnivDerived
-import HarmonicBalls.FirstPass.S11m.Clean11_12
-import HarmonicBalls.FirstPass.S11m.Final11_12
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs7
+public import HarmonicBalls.FirstPass.Phase2.LengthUnivDerived
+public import HarmonicBalls.FirstPass.S11m.Clean11_12
+public import HarmonicBalls.FirstPass.S11m.Final11_12
+
+@[expose] public section
 
 /-! Binder-hygiene wrappers.
 Each counted family (a counted name and its derived wrappers) gets one wrapper `<counted>_derivedInputs8`

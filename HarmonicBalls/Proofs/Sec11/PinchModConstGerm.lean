@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
-import HarmonicBalls.Steps.Sec11.LocalPairingLaw
-import HarmonicBalls.Steps.Sec11.InternalPinchQuantitative
-import HarmonicBalls.Proofs.Sec8.BirkhoffPort
+module
+
+public import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
+public import HarmonicBalls.Steps.Sec11.LocalPairingLaw
+public import HarmonicBalls.Steps.Sec11.InternalPinchQuantitative
+public import HarmonicBalls.Proofs.Sec8.BirkhoffPort
+
+@[expose] public section
 
 /-! # Local comparisons and the field germ modulo constants
 
@@ -99,7 +103,5 @@ theorem ae_internal_pinchBlockDensity_of_modConst_germ
       (hQ.fieldSigmaAlgebra_le α₀ _)) hXgerm
     (origin_modConst_germ_trivial_of_local_absoluteContinuous P Q hQ α₀ hr hAC)
     hXm hbound hX (pointwiseBirkhoff_of_latticeProb _ _ _) hstat δ hδ
-
-
 
 end HarmonicBalls

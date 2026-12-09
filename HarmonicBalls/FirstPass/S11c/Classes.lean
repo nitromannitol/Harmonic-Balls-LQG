@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11c.Exterior
+module
+
+public import HarmonicBalls.FirstPass.S11c.Exterior
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, parity classes of the level-`N` cells

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGActualApproximantPower
-import LatticeProb.LQG.CircleAverageApproximants.CompactBallLimitPower
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGActualApproximantPower
+public import LatticeProb.LQG.CircleAverageApproximants.CompactBallLimitPower
+
+@[expose] public section
 
 /-! # Compact-center power bounds for singular LQG measures
 

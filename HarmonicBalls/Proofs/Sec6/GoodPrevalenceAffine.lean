@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.PrevalenceGridUnion
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusAffineLaw
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusRegularLaw
-import HarmonicBalls.Steps.Sec6.Prevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.PrevalenceGridUnion
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusAffineLaw
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusRegularLaw
+public import HarmonicBalls.Steps.Sec6.Prevalence
+
+@[expose] public section
 
 /-! # Whole-plane good-annulus prevalence
 

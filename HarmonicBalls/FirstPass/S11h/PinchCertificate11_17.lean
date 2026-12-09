@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11j.CertificateTransfer
-import HarmonicBalls.FirstPass.S11h.PairPersistence11_17
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.S11h.Faithful
+module
+
+public import HarmonicBalls.FirstPass.S11j.CertificateTransfer
+public import HarmonicBalls.FirstPass.S11h.PairPersistence11_17
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.S11h.Faithful
+
+@[expose] public section
 
 /-!
 # Lemma 11.17: the pair Cameron-Martin transfer through a field-level certificate

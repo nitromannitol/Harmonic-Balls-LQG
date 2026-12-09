@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.FirstPass.S11ah.Radial
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.FirstPass.S11ah.Radial
+
+@[expose] public section
 
 /-!
 # Transport of a local length metric on a disc to the whole plane

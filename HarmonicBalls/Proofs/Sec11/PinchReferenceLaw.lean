@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchRootedWeight
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchRootedWeight
+public import Mathlib.MeasureTheory.Measure.Prod
+
+@[expose] public section
 
 /-! # Reference laws for rooted fields
 
@@ -81,6 +85,5 @@ theorem ae_ae_of_shiftedRootReferenceLaw
   intro n
   exact ae_shiftedRootReferenceLaw_of_ae_comparison (ρ n) P (shift n)
     (hshift n) (Q n) hp (hac n) (hfixed n)
-
 
 end HarmonicBalls

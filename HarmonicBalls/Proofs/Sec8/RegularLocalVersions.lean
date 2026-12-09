@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureVersion
-import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
+module
+
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureVersion
+public import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
+
+@[expose] public section
 
 /-! # Local good-scale versions from regular measure representatives -/
 

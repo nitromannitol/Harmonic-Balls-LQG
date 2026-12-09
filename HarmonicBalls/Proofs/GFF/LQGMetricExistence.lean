@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.DistMetricPairingAxioms
-import LatticeProb.LQG.Metric.Assembly.MainFinal
-import LatticeProb.LQG.Metric.Papers.DG.XiQBound
+module
+
+public import HarmonicBalls.Proofs.GFF.DistMetricPairingAxioms
+public import LatticeProb.LQG.Metric.Assembly.MainFinal
+public import LatticeProb.LQG.Metric.Papers.DG.XiQBound
+
+@[expose] public section
 
 /-! # Existence of a γ-LQG metric on pairing functionals
 

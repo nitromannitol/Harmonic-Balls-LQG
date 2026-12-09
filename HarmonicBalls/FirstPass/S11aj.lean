@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11ab
-import HarmonicBalls.FirstPass.S11ag
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Frozen.S11aj
-import HarmonicBalls.FirstPass.S11aj.Mixture
+module
+
+public import HarmonicBalls.FirstPass.S11ab
+public import HarmonicBalls.FirstPass.S11ag
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Frozen.S11aj
+public import HarmonicBalls.FirstPass.S11aj.Mixture
+
+@[expose] public section
 
 /-! # Shifted clause of the metric and pair event certificates
 

@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.Steps.Sec11.WeylPathSegments
-import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
-import HarmonicBalls.Steps.Sec11.WeylPathReverse
-import HarmonicBalls.Steps.Sec11.WeylLocalEdges
-import HarmonicBalls.Steps.Sec11.ArcLengthInterval
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.Steps.Sec11.WeylPathSegments
+public import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+public import HarmonicBalls.Steps.Sec11.WeylPathReverse
+public import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+public import HarmonicBalls.Steps.Sec11.ArcLengthInterval
+
+@[expose] public section
 
 /-! # Weyl composition for the outer scaling (Frozen statement `WeylMetricCompositionContinuousOuterFrozen`)
 
@@ -64,7 +68,6 @@ theorem IsEuclideanLengthMetric.continuous_dist_fix_left {D : ℂ → ℂ → �
   have h4 := hD.symm a b
   rw [Real.dist_eq, abs_lt]
   constructor <;> linarith
-
 
 theorem two_point_le_curveLength {D : ℂ → ℂ → ℝ} (p : ℝ → ℂ) {a b : ℝ} (hab : a ≤ b) :
     ENNReal.ofReal (D (p b) (p a)) ≤ curveLength D p a b := by
@@ -1214,7 +1217,6 @@ theorem IsEuclideanLengthMetric.weylScaling_innerDist_le_direct {D : ℂ → ℂ
     exact hC
   rw [← hcongr]
   exact le_of_forall_ofReal_mul_le hCfin hρ
-
 
 /-- Derivation of `WeylMetricCompositionContinuousOuterFrozen` (FirstPass/Frozen/S11j.lean:117). -/
 theorem weylMetricCompositionContinuousOuter_derived : WeylMetricCompositionContinuousOuterFrozen := by

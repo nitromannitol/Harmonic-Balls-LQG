@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.FixedSquareFrontierNull
-import HarmonicBalls.Proofs.Sec2.CircleAverageTail
+module
+
+public import HarmonicBalls.Proofs.Sec11.FixedSquareFrontierNull
+public import HarmonicBalls.Proofs.Sec2.CircleAverageTail
+
+@[expose] public section
 
 /-!
 # Fixed circle-average Gaussian tail
@@ -74,6 +78,5 @@ theorem IsWholePlaneGFF.circleAverage_gaussian_tail {Ω : Type*} [MeasurableSpac
         congr 1
         dsimp [T]
         ring
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec2.AffineField
+module
+
+public import HarmonicBalls.Proofs.Sec2.AffineField
+
+@[expose] public section
 
 /-!
 # Shifting dyadic circle-average scales

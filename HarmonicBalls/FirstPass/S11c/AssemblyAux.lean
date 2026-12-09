@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11c.ShiftedLength
-import HarmonicBalls.FirstPass.S11c.ClassFin4
-import HarmonicBalls.FirstPass.S11c.Closed
-import HarmonicBalls.FirstPass.S11c.Classes
-import HarmonicBalls.FirstPass.S11c.ClassClosed
+module
+
+public import HarmonicBalls.FirstPass.S11c.ShiftedLength
+public import HarmonicBalls.FirstPass.S11c.ClassFin4
+public import HarmonicBalls.FirstPass.S11c.Closed
+public import HarmonicBalls.FirstPass.S11c.Classes
+public import HarmonicBalls.FirstPass.S11c.ClassClosed
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, auxiliary facts for the shift and the length metric

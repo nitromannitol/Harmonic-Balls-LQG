@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-! # Euclidean length property after a Weyl shift
 

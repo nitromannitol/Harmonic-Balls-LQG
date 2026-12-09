@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.FrontierPerfect
-import HarmonicBalls.Proofs.Sec8.ClusterBoundary
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec10.FrontierPerfect
+public import HarmonicBalls.Proofs.Sec8.ClusterBoundary
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthAssembly
+
+@[expose] public section
 
 /-! # Null perfect complementary frontiers
 

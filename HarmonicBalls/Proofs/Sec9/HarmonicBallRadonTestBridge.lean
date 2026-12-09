@@ -1,8 +1,12 @@
-import HarmonicBalls.Defs.HarmonicBall
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
-import Mathlib.MeasureTheory.Measure.Support
-import Mathlib.MeasureTheory.VectorMeasure.Integral
-import Mathlib.MeasureTheory.VectorMeasure.Variation.SignedMeasure
+module
+
+public import HarmonicBalls.Defs.HarmonicBall
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+public import Mathlib.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+public import Mathlib.MeasureTheory.VectorMeasure.Variation.SignedMeasure
+
+@[expose] public section
 
 /-! # Compact support of locally finite Green sources
 

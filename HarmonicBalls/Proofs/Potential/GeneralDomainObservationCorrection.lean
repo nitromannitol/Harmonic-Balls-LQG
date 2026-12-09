@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainFiniteSourceCorrection
-import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedObservationIntegrability
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainFiniteSourceCorrection
+public import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedObservationIntegrability
+
+@[expose] public section
 
 /-!
 # Transposed Green correction for general observation measures
@@ -152,6 +156,5 @@ theorem ae_lqg_exists_harmonic_generalDomain_transposed_correction
   have hi : Integrable (fun y => newtonKernel y x) ν := by
     simpa only [newtonKernel_comm] using hx.2.1
   exact ⟨hx.1, hi, hx.2.2, heq x hxV hx.2.2 hi hx.1⟩
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11s.Transfer
-import HarmonicBalls.FirstPass.S11q
+module
+
+public import HarmonicBalls.FirstPass.S11s.Transfer
+public import HarmonicBalls.FirstPass.S11q
+
+@[expose] public section
 
 /-!
 # Dyadic zoom of the B1 transfer

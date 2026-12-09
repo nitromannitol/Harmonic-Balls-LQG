@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedAnnealedIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedAnnealedIncrement
+
+@[expose] public section
 
 /-! # Summability of annealed inserted annular increments
 

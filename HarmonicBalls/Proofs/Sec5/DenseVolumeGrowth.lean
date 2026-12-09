@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
-import HarmonicBalls.Proofs.Sec5.CountableCentreContainment
+module
+
+public import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+public import HarmonicBalls.Proofs.Sec5.CountableCentreContainment
+
+@[expose] public section
 
 /-! # Recovering volume growth from countable ball tests -/
 

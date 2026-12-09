@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.TimeMetricBallAE
+module
+
+public import HarmonicBalls.Proofs.Sec11.TimeMetricBallAE
+
+@[expose] public section
 
 /-! # Conditional reduction of Proposition 11.11 -/
 

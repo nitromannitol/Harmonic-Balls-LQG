@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
-import HarmonicBalls.Proofs.Sec2.Assembly
-import HarmonicBalls.Proofs.Sec2.SingularAtomAtZero
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
+public import HarmonicBalls.Proofs.Sec2.Assembly
+public import HarmonicBalls.Proofs.Sec2.SingularAtomAtZero
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-!
 # Binder trades of rows 40 and 50 to rows 1, 2, 3

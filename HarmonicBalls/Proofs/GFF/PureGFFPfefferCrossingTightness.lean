@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.GFF.MetricAnnulusScaleLaw
-import HarmonicBalls.Proofs.Metric.CompactAnnulusSeparation
-import HarmonicBalls.Proposed.PfefferMetricScaling
-import HarmonicBalls.Steps.Sec11.ApproximatePaths
-import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+module
+
+public import HarmonicBalls.Proofs.GFF.MetricAnnulusScaleLaw
+public import HarmonicBalls.Proofs.Metric.CompactAnnulusSeparation
+public import HarmonicBalls.Proposed.PfefferMetricScaling
+public import HarmonicBalls.Steps.Sec11.ApproximatePaths
+public import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+
+@[expose] public section
 
 /-! # Crossing tightness for the pure whole-plane GFF (Pfeffer, Definition 1.6, Axiom V)
 
@@ -862,6 +866,5 @@ theorem IsLQGMetric.pureGFF_pfefferAxiomVScale {Ω : Type} [MeasurableSpace Ω] 
     have h2 : δ ^ (-(|s| + 2)) ≤ (|s| + 2) * δ ^ (-(|s| + 2)) :=
       le_mul_of_one_le_left (Real.rpow_pos_of_pos hδ0 _).le hΛ1
     linarith
-
 
 end HarmonicBalls

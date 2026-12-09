@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.FullThreeInputAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.FullThreeInputAssembly
+
+@[expose] public section
 
 /-! # Section 6: the numbered harmonic-measure and annulus estimates
 
@@ -84,6 +88,5 @@ theorem firstPass_6_12 : ShellDecompositionStmt :=
 `N₀ ≥ 200` and `C₃`, small LQG mass of the shells forces a small odometer. -/
 theorem firstPass_6_13 : LowMassSmallOdometerStmt.{u} :=
   lowMassSmallOdometerStmt_of_three_inputs hDG hCC hE
-
 
 end HarmonicBalls.FirstPass.S6

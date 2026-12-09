@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.TransposedGreenDomainExhaustion
-import HarmonicBalls.Proofs.Potential.SigmaFiniteSourceObserverDensity
+module
+
+public import HarmonicBalls.Proofs.Potential.TransposedGreenDomainExhaustion
+public import HarmonicBalls.Proofs.Potential.SigmaFiniteSourceObserverDensity
+
+@[expose] public section
 
 /-! # Integrable-density Green potentials along domain exhaustions
 
@@ -352,7 +356,6 @@ theorem sigmaFinite_integrable_density_observer_diagonal_cutoff
   · filter_upwards [hpoint] with x hx
     simpa [A, G, Set.indicator_apply] using hx
   · simpa [A, G, Set.indicator_apply] using hlim
-
 
 /-- Diagonal-cutoff potentials also converge in observer L¹ when the source
  densities converge in L¹. -/

@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Annuli
+module
+
+public import HarmonicBalls.Defs.Annuli
+
+@[expose] public section
 
 /-! # helper: positive constant multiples of very-good annuli
 
@@ -52,6 +56,5 @@ theorem isVeryGoodAnnulus_smul_iff (μ : Measure ℂ) (hc0 : c ≠ 0) (hcT : c �
   simp only [s8d_annulusBallMassSize_smul μ hc0 hcT, s8d_annulusGreenPotentialSup_smul μ,
     Measure.smul_apply, smul_eq_mul, isGoodAnnulus_smul_iff μ hc0 hcT,
     ENNReal.mul_div_mul_left _ _ hc0 hcT]
-
 
 end HarmonicBalls

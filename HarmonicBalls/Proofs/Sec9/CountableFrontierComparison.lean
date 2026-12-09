@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.BoundaryExteriorDefect
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+module
+
+public import HarmonicBalls.Proofs.Sec9.BoundaryExteriorDefect
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+
+@[expose] public section
 
 /-! # Comparison with countable common frontier
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchSecondBaseSelectedSquare
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchSecondBaseSelectedSquare
+
+@[expose] public section
 
 /-! # A single continuity square for every outside event
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec5.LocalIntervals
+module
+
+public import HarmonicBalls.Steps.Sec5.LocalIntervals
+
+@[expose] public section
 
 /-!
 # Cofinal scaled intervals

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchActualJointShiftConsumer
-import HarmonicBalls.Proofs.GFF.WholePlaneSmoothShiftDensity
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchActualJointShiftConsumer
+public import HarmonicBalls.Proofs.GFF.WholePlaneSmoothShiftDensity
+
+@[expose] public section
 
 /-! # Weighted smooth shifts of local pinch events -/
 

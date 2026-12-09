@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.OdometerTimeContinuity
-import HarmonicBalls.Proofs.Sec5.LeftContinuity
-import HarmonicBalls.Proofs.Sec5.CountableContinuityExceptions
+module
+
+public import HarmonicBalls.Proofs.Sec5.OdometerTimeContinuity
+public import HarmonicBalls.Proofs.Sec5.LeftContinuity
+public import HarmonicBalls.Proofs.Sec5.CountableContinuityExceptions
+
+@[expose] public section
 
 /-!
 # Left continuity of disc clusters

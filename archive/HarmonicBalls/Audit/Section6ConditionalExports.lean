@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+
+@[expose] public section
 
 /-! # Conditional Section 6 export checks
 

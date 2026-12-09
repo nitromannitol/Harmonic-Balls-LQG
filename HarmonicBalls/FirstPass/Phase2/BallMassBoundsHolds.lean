@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.LPBridge.BallMassBounds
-import LatticeProb.LQG.MassMoments.LQGBallMassBoundsHolds
+module
+
+public import HarmonicBalls.FirstPass.LPBridge.BallMassBounds
+public import LatticeProb.LQG.MassMoments.LQGBallMassBoundsHolds
+
+@[expose] public section
 
 /-!
 # The Ding-Gwynne ball-mass bounds of the whole-plane LQG measure hold

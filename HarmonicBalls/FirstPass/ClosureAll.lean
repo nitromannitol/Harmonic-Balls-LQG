@@ -1,22 +1,26 @@
-import HarmonicBalls.FirstPass.Closure
-import HarmonicBalls.FirstPass.Closure.Faithful12
-import HarmonicBalls.FirstPass.S2S3S4S9SA.GreenPole
-import HarmonicBalls.FirstPass.Closure.Sec8Weyl
-import HarmonicBalls.FirstPass.Closure.NoWeylMain
-import HarmonicBalls.FirstPass.Closure.Sec11NoWeyl
-import HarmonicBalls.FirstPass.Canonical.Stmts
-import HarmonicBalls.FirstPass.Canonical.Novelty
-import HarmonicBalls.FirstPass.Canonical.NotMetricBall
-import HarmonicBalls.FirstPass.Closure.Sec11Canonical
-import HarmonicBalls.FirstPass.Closure.Main12Canonical
-import HarmonicBalls.FirstPass.Closure.PaperExponent
-import HarmonicBalls.FirstPass.S8dNoWeyl
-import HarmonicBalls.FirstPass.Closure.Sec11CanonicalOf13
-import HarmonicBalls.FirstPass.Closure.Main12CanonicalOf13
-import HarmonicBalls.FirstPass.Closure.PaperExponentOf13
-import HarmonicBalls.FirstPass.Closure.C1112Clean
-import HarmonicBalls.FirstPass.Closure.LocalRootKernelAc
-import HarmonicBalls.FirstPass.S11i.Final11_13Close
+module
+
+public import HarmonicBalls.FirstPass.Closure
+public import HarmonicBalls.FirstPass.Closure.Faithful12
+public import HarmonicBalls.FirstPass.S2S3S4S9SA.GreenPole
+public import HarmonicBalls.FirstPass.Closure.Sec8Weyl
+public import HarmonicBalls.FirstPass.Closure.NoWeylMain
+public import HarmonicBalls.FirstPass.Closure.Sec11NoWeyl
+public import HarmonicBalls.FirstPass.Canonical.Stmts
+public import HarmonicBalls.FirstPass.Canonical.Novelty
+public import HarmonicBalls.FirstPass.Canonical.NotMetricBall
+public import HarmonicBalls.FirstPass.Closure.Sec11Canonical
+public import HarmonicBalls.FirstPass.Closure.Main12Canonical
+public import HarmonicBalls.FirstPass.Closure.PaperExponent
+public import HarmonicBalls.FirstPass.S8dNoWeyl
+public import HarmonicBalls.FirstPass.Closure.Sec11CanonicalOf13
+public import HarmonicBalls.FirstPass.Closure.Main12CanonicalOf13
+public import HarmonicBalls.FirstPass.Closure.PaperExponentOf13
+public import HarmonicBalls.FirstPass.Closure.C1112Clean
+public import HarmonicBalls.FirstPass.Closure.LocalRootKernelAc
+public import HarmonicBalls.FirstPass.S11i.Final11_13Close
+
+@[expose] public section
 
 /-!
 # Top-level closure module

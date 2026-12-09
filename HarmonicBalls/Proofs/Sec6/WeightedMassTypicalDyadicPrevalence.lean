@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.MassTypicalDyadicPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.MassTypicalDyadicPrevalence
+
+@[expose] public section
 
 /-! # Weighted mass-typical dyadic annulus counts
 
@@ -37,7 +41,6 @@ theorem exists_ae_all_weightedMass_eventually_dyadic_goodAnnuli_count_all_scales
   filter_upwards [ht] with ω hω
   intro w
   exact ((withDensity_absolutelyContinuous (μ ω) w).restrict (ball 0 1)).ae_le hω
-
 
 /-- For a prescribed countable family of positive scales, one threshold and
 one full-measure set of fields work for every normalized weighted restriction

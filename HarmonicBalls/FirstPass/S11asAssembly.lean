@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11as
-import HarmonicBalls.FirstPass.S11asZoom
+module
+
+public import HarmonicBalls.FirstPass.S11as
+public import HarmonicBalls.FirstPass.S11asZoom
+
+@[expose] public section
 
 /-!
 # Mass clause of the rooted local rescaling: deterministic assembly

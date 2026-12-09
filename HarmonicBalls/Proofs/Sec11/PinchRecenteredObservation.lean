@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchRecenteredRootLaw
-import Mathlib.MeasureTheory.Measure.GiryMonad
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchRecenteredRootLaw
+public import Mathlib.MeasureTheory.Measure.GiryMonad
+
+@[expose] public section
 
 /-! # Recentering measure and metric observations
 
@@ -131,8 +135,5 @@ theorem ae_internal_pinch_block_density_observation_law
   have hmap : ∀ᵐ p ∂(P.map obs), (p, 0) ∈ F := (ae_map_iff hObs hm).2 hsource
   filter_upwards [hFae, hmap] with p hp hpF
   exact (hp 0).1 hpF
-
-
-
 
 end HarmonicBalls

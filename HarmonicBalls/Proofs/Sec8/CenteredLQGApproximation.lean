@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.OrdinaryFieldNormalizedRestriction
+module
+
+public import HarmonicBalls.Proofs.Sec8.OrdinaryFieldNormalizedRestriction
+
+@[expose] public section
 
 /-! # Centered LQG approximations
 

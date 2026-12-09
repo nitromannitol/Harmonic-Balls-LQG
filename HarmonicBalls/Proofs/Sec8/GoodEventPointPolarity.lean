@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
-import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
+public import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+
+@[expose] public section
 
 /-! # Good-annulus measurability from planar Brownian point polarity -/
 

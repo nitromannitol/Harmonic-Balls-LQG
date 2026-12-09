@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec9.RegularOpenEqOfAEEq
+module
+
+public import HarmonicBalls.Steps.Sec9.RegularOpenEqOfAEEq
+
+@[expose] public section
 
 /-!
 # Lemma 9.4: proof of the deterministic step

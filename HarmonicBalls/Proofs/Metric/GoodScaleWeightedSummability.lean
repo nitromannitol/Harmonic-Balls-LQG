@@ -1,6 +1,10 @@
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # Summability along good scales
 
@@ -155,6 +159,5 @@ theorem summable_goodScaleWeightedLength {M ξ Q α : ℝ} {n : ℕ → ℕ} {b 
       ring
     rw [heq]
     exact hs.mul_left (2 * M * Real.exp (-α * ξ * Real.log 2))
-
 
 end HarmonicBalls

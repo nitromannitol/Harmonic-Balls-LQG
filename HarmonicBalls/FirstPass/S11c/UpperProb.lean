@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
+module
+
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, an almost surely finite random bound with large probability

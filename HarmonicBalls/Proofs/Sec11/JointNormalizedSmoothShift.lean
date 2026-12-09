@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchNormalizedLQGMass
-import HarmonicBalls.Proofs.Sec11.SmoothShiftModConstObservable
-import HarmonicBalls.Proofs.Sec11.DyadicLocalityPositiveMoments
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchNormalizedLQGMass
+public import HarmonicBalls.Proofs.Sec11.SmoothShiftModConstObservable
+public import HarmonicBalls.Proofs.Sec11.DyadicLocalityPositiveMoments
+
+@[expose] public section
 
 /-! # Joint normalized metric and mass observables under smooth shifts
 
@@ -133,7 +137,5 @@ theorem IsWholePlaneGFF.exists_joint_singular_decoder_of_diameter_moments
   obtain ⟨R, hR, ν, F, hF, _, heq, hf, hb⟩ :=
     h.exists_joint_normalized_smooth_shift_decoder hμ hfull hε c G hG hGeq p hp B hB hg
   exact ⟨c, R, hR.1, hR.2, hc, F, hF, heq, hf, hb⟩
-
-
 
 end HarmonicBalls

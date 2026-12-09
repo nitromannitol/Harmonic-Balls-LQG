@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedCommonMassApproximation
-import HarmonicBalls.Proofs.Sec8.RootedCircleApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedCommonMassApproximation
+public import HarmonicBalls.Proofs.Sec8.RootedCircleApproximation
+
+@[expose] public section
 
 /-! # Shared rooted normalized mass approximations
 

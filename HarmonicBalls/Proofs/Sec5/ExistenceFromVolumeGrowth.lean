@@ -1,11 +1,15 @@
-import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
-import HarmonicBalls.Proofs.Sec5.ExitTime
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
-import HarmonicBalls.Proofs.Sec7.ClusterUpperBound
-import HarmonicBalls.Proofs.Sec7.ClusterContinuity
-import HarmonicBalls.Steps.Sec5.ClusterBounds
+module
+
+public import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
+public import HarmonicBalls.Proofs.Sec5.ExitTime
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
+public import HarmonicBalls.Proofs.Sec7.ClusterUpperBound
+public import HarmonicBalls.Proofs.Sec7.ClusterContinuity
+public import HarmonicBalls.Steps.Sec5.ClusterBounds
+
+@[expose] public section
 
 /-! # Construction of harmonic balls from volume growth and cluster estimates -/
 

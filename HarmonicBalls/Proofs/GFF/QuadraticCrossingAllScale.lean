@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.QuadraticCrossingNormalization
+module
+
+public import HarmonicBalls.Proofs.GFF.QuadraticCrossingNormalization
+
+@[expose] public section
 
 /-! # All-scale quadratic crossing bounds
 

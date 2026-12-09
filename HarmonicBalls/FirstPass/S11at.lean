@@ -1,15 +1,19 @@
-import HarmonicBalls.FirstPass.S11r.NoShortcut
-import HarmonicBalls.FirstPass.S11i.CertDilate
-import HarmonicBalls.FirstPass.S11i.RootedFrequencyShift
-import HarmonicBalls.FirstPass.S11aq
-import HarmonicBalls.FirstPass.S11ah.Cutoff
-import HarmonicBalls.FirstPass.S11c.TranslateField11_7
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.FirstPass.S11asLocal
-import HarmonicBalls.FirstPass.S11r.CMTransfer
-import HarmonicBalls.FirstPass.S11i.TranslationCanonical
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.S11at.Producers
+module
+
+public import HarmonicBalls.FirstPass.S11r.NoShortcut
+public import HarmonicBalls.FirstPass.S11i.CertDilate
+public import HarmonicBalls.FirstPass.S11i.RootedFrequencyShift
+public import HarmonicBalls.FirstPass.S11aq
+public import HarmonicBalls.FirstPass.S11ah.Cutoff
+public import HarmonicBalls.FirstPass.S11c.TranslateField11_7
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.FirstPass.S11asLocal
+public import HarmonicBalls.FirstPass.S11r.CMTransfer
+public import HarmonicBalls.FirstPass.S11i.TranslationCanonical
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.S11at.Producers
+
+@[expose] public section
 
 /-!
 # Eventual rooted covariance: internal proportionality and the eventual ambient metric

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.FiniteBoundaryPoleSeparation
-import HarmonicBalls.Proofs.Sec6.SubmartingaleHarmonicMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec6.FiniteBoundaryPoleSeparation
+public import HarmonicBalls.Proofs.Sec6.SubmartingaleHarmonicMeasure
+
+@[expose] public section
 
 /-! # Harmonic measure under removal away from a component -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedReferenceLawDomination
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedReferenceLawDomination
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 /-! # Measurability of root-dependent local shifts
 

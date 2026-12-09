@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.CountableEmptyAnnulusCriterion
-import HarmonicBalls.Proofs.Sec10.HoleExtinctionEndpoint
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+module
+
+public import HarmonicBalls.Proofs.Sec10.CountableEmptyAnnulusCriterion
+public import HarmonicBalls.Proofs.Sec10.HoleExtinctionEndpoint
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+
+@[expose] public section
 
 /-! # Hole criteria from volume growth and typical scales
 

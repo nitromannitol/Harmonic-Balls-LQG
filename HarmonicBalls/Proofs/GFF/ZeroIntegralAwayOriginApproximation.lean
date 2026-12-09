@@ -1,10 +1,14 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
-import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
-import LatticeProb.LQG.Metric.Field.MarkovGermVer2S
-import Mathlib.Analysis.Calculus.BumpFunction.Normed
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Topology.Order.LiminfLimsup
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+public import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
+public import LatticeProb.LQG.Metric.Field.MarkovGermVer2S
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Topology.Order.LiminfLimsup
+
+@[expose] public section
 
 /-! # Mean-zero test functions away from the origin
 
@@ -292,6 +296,5 @@ theorem zeroIntegralAwayOriginApproximation {φ : ℂ → ℝ}
   exact squeeze_zero (fun n => integral_nonneg fun sample => sq_nonneg _)
     (fun n => h.integral_pairing_sub_sq_le_schur hφ (hψ n) hφzero (hψzero n) hS
       (hsupp n)) hbound
-
 
 end HarmonicBalls

@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.Proposed.GilbargTrudinger
-import HarmonicBalls.Proofs.Potential.PerronBoundary
-import HarmonicBalls.Proofs.Potential.GilbargTrudingerDirichletProved
-import HarmonicBalls.Proofs.Potential.GreenGeneralBoundary
+module
+
+public import Mathlib
+public import HarmonicBalls.Proposed.GilbargTrudinger
+public import HarmonicBalls.Proofs.Potential.PerronBoundary
+public import HarmonicBalls.Proofs.Potential.GilbargTrudingerDirichletProved
+public import HarmonicBalls.Proofs.Potential.GreenGeneralBoundary
+
+@[expose] public section
 
 /-!
 # The exterior-sphere barrier and the Hölder Dirichlet problem on smooth domains

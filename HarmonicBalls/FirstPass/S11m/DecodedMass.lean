@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11m.DecodedRaw
-import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+module
+
+public import HarmonicBalls.FirstPass.S11m.DecodedRaw
+public import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+
+@[expose] public section
 
 /-!
 # Decoded masses of the local second event

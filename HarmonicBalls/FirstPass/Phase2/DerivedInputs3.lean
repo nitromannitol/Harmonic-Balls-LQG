@@ -1,15 +1,19 @@
-import HarmonicBalls.FirstPass.Closure.C1112Clean
-import HarmonicBalls.FirstPass.Closure.Main12Canonical
-import HarmonicBalls.FirstPass.Closure.PaperExponent
-import HarmonicBalls.FirstPass.Closure.Sec11
-import HarmonicBalls.FirstPass.Closure.Sec11Canonical
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs2
-import HarmonicBalls.FirstPass.Phase2.SquareMeasurableDerived
-import HarmonicBalls.FirstPass.Phase2.WeylInternalClosedDerived
-import HarmonicBalls.FirstPass.S11c
-import HarmonicBalls.FirstPass.S11e
-import HarmonicBalls.FirstPass.S11i.Assembly11_13
-import HarmonicBalls.FirstPass.S11i.Final11_13
+module
+
+public import HarmonicBalls.FirstPass.Closure.C1112Clean
+public import HarmonicBalls.FirstPass.Closure.Main12Canonical
+public import HarmonicBalls.FirstPass.Closure.PaperExponent
+public import HarmonicBalls.FirstPass.Closure.Sec11
+public import HarmonicBalls.FirstPass.Closure.Sec11Canonical
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs2
+public import HarmonicBalls.FirstPass.Phase2.SquareMeasurableDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylInternalClosedDerived
+public import HarmonicBalls.FirstPass.S11c
+public import HarmonicBalls.FirstPass.S11e
+public import HarmonicBalls.FirstPass.S11i.Assembly11_13
+public import HarmonicBalls.FirstPass.S11i.Final11_13
+
+@[expose] public section
 
 /-! # Counted results without the frozen inputs WeylInternalClosedFrozen, LQGMeasureSquareMeasurableFrozen and
 LQGMetricPointwiseAEMeasurableFrozen

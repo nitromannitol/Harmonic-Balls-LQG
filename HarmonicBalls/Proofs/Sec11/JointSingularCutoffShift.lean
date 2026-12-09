@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ContinuousBaseMetricShiftDecoder
-import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec11.ContinuousBaseMetricShiftDecoder
+public import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureDecoder
+
+@[expose] public section
 
 /-! # Joint singular-measure and cutoff-metric shifts
 
@@ -121,6 +125,5 @@ theorem IsWholePlaneGFF.exists_joint_singular_cutoff_shift_decoder
       exact hm
     · funext n
       exact hg' n
-
 
 end HarmonicBalls

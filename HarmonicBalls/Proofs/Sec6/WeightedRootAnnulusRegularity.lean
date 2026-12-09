@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.WeightedRootNearbyDyadicCounts
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeightedRootNearbyDyadicCounts
+
+@[expose] public section
 
 /-! # Annular regularity at weighted LQG roots
 

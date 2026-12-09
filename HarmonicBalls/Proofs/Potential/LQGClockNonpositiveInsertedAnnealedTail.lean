@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockNegativeInsertionWeightedIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockNegativeInsertionWeightedIncrement
+
+@[expose] public section
 
 /-! # Nonpositive inserted inner clock increments
 

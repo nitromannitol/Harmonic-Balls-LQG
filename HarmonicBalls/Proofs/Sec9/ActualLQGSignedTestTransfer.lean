@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGSingularGreenPotentialHolder
-import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGSingularGreenPotentialHolder
+public import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
+
+@[expose] public section
 
 /-! # Signed Green potentials for the actual LQG measure
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerOccupationTransfer
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerOccupationTransfer
+
+@[expose] public section
 
 /-! # Closed and open cutoff occupations
 

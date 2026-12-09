@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.BufferedRootedLocalEvents
+module
+
+public import HarmonicBalls.Proofs.Sec8.BufferedRootedLocalEvents
+
+@[expose] public section
 
 /-! # Eventual local events at buffered sampled roots
 

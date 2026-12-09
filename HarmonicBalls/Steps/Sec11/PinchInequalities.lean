@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-!
 # Metric inequalities in the pinch-point argument

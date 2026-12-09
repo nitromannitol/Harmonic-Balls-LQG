@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.NearbyAnnulusWitness
+module
+
+public import HarmonicBalls.Proofs.Sec6.NearbyAnnulusWitness
+
+@[expose] public section
 
 /-! # Witness extension across an annular collar
 

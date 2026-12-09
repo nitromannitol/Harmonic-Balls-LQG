@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovLaplacianPotential
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovLaplacianPotential
+
+@[expose] public section
 
 /-!
 # Dual element of a covariance potential

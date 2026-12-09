@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Defs.LBM
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.LBM
+
+@[expose] public section
 
 /-! # Measurable bounds for clock increments
 

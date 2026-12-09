@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchBufferedGaps
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstWeight
-import HarmonicBalls.Steps.Sec11.PinchMetricBarrier
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchBufferedGaps
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstWeight
+public import HarmonicBalls.Steps.Sec11.PinchMetricBarrier
+
+@[expose] public section
 
 /-! Transfer of the first pinch-event inequalities through a Weyl shift. -/
 
@@ -75,6 +79,5 @@ theorem IsPinchPointProofConfiguration.first_event_of_buffered_weyl_bounds
     exact le_iSup_of_le y (le_iSup_of_le hy
       (internalMetric_anti E (inter_subset_left) 0 y))
   · exact lt_of_le_of_lt hb.2 (lt_of_lt_of_le hsecond (hr.trans hm))
-
 
 end HarmonicBalls

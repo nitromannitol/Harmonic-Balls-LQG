@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.VagueUniformTests
-import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.Proofs.Sec6.VagueUniformTests
+public import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-! # Weyl scaling from the vague-limit definition 
 Credit: this module imports infrastructure of Leonardo Bonanno through the

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedSmoothShiftEquivalence
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedSmoothShiftEquivalence
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+
+@[expose] public section
 
 /-! # Local comparison for whole-plane normalization
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.UniformCauchyInMeasure
-import HarmonicBalls.Proofs.Potential.LQGClockNearStart
-import HarmonicBalls.Proofs.Potential.LQGClockEveryStart
-import HarmonicBalls.Proofs.Potential.LQGActualApproximantPower
+module
+
+public import HarmonicBalls.Proofs.Potential.UniformCauchyInMeasure
+public import HarmonicBalls.Proofs.Potential.LQGClockNearStart
+public import HarmonicBalls.Proofs.Potential.LQGClockEveryStart
+public import HarmonicBalls.Proofs.Potential.LQGActualApproximantPower
+
+@[expose] public section
 
 /-!
 # LQG clocks from every start on one event of full probability

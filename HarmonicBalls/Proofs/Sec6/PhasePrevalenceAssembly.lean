@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodFieldLocality
-import HarmonicBalls.Proofs.Sec6.PrevalenceGridUnion
+module
+
+public import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodFieldLocality
+public import HarmonicBalls.Proofs.Sec6.PrevalenceGridUnion
+
+@[expose] public section
 
 /-! # Very-good-annulus grid prevalence from affine locality
 

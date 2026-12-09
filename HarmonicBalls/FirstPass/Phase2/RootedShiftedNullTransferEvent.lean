@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Phase2.B2ShiftedProfileDecoder2
-import HarmonicBalls.FirstPass.Phase2.RootedDominationJoint
-import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
-import HarmonicBalls.FirstPass.S11at.Producers
-import HarmonicBalls.FirstPass.S8c.LocalObservation
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmDMSConstant
+module
+
+public import HarmonicBalls.FirstPass.Phase2.B2ShiftedProfileDecoder2
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationJoint
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
+public import HarmonicBalls.FirstPass.S11at.Producers
+public import HarmonicBalls.FirstPass.S8c.LocalObservation
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmDMSConstant
+
+@[expose] public section
 
 /-! # Probability-one event of the shifted-root null transfer (items (a), (b), (c))
 

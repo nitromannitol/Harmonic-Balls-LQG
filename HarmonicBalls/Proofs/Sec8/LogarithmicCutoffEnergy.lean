@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.LogarithmicCutoffPolar
+module
+
+public import HarmonicBalls.Proofs.Sec8.LogarithmicCutoffPolar
+
+@[expose] public section
 
 /-! # Dirichlet energy of a logarithmic cutoff
 

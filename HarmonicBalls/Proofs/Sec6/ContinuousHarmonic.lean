@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusHarmonicCorrection
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusHarmonicCorrection
+
+@[expose] public section
 
 /-! # Continuous distributional harmonic functions
 

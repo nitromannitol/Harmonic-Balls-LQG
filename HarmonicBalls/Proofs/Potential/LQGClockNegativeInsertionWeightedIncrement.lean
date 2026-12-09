@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInnerAnnealedTail
-import HarmonicBalls.Proofs.Potential.LQGClockNegativeInsertionAnnealedTail
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInnerAnnealedTail
+public import HarmonicBalls.Proofs.Potential.LQGClockNegativeInsertionAnnealedTail
+
+@[expose] public section
 
 /-! # Weighted inner clock increments
 

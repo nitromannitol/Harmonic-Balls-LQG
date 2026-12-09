@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S1S10.ExceptionalPoints
-import HarmonicBalls.FirstPass.S1S10.LocalConnectivity
-import HarmonicBalls.FirstPass.S1S10.Punctured
-import HarmonicBalls.FirstPass.Frozen.S1S10
+module
+
+public import HarmonicBalls.FirstPass.S1S10.ExceptionalPoints
+public import HarmonicBalls.FirstPass.S1S10.LocalConnectivity
+public import HarmonicBalls.FirstPass.S1S10.Punctured
+public import HarmonicBalls.FirstPass.Frozen.S1S10
+
+@[expose] public section
 
 /-! # Corrected Lemma 10.5 (deterministic)
 

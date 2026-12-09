@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.TranslatedDiscSourceFreeHarmonicity
-import HarmonicBalls.Proofs.Potential.TranslatedFiniteSourceDiscCorrection
-import HarmonicBalls.Proofs.Potential.GeneralDomainSourceFreePotential
+module
+
+public import HarmonicBalls.Proofs.Potential.TranslatedDiscSourceFreeHarmonicity
+public import HarmonicBalls.Proofs.Potential.TranslatedFiniteSourceDiscCorrection
+public import HarmonicBalls.Proofs.Potential.GeneralDomainSourceFreePotential
+
+@[expose] public section
 
 /-! # Source-free whole-plane potentials
 
@@ -87,6 +91,5 @@ theorem continuousOn_greenPotential_univ_of_source_free_open
     (hK : IsCompact K) (hν : ν Kᶜ = 0) (hU : IsOpen U) (hνU : ν U = 0) :
     ContinuousOn (greenPotential univ ν) U :=
   (harmonicOnNhd_greenPotential_univ_of_source_free_open hK hν hU hνU).continuousOn
-
 
 end HarmonicBalls

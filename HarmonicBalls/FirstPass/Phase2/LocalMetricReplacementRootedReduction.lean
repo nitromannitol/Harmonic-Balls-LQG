@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementDerived
-import HarmonicBalls.FirstPass.Phase2.FixedMetricDecoderUniv
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementDerived
+public import HarmonicBalls.FirstPass.Phase2.FixedMetricDecoderUniv
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
+
+@[expose] public section
 
 /-!
 # Local metric replacement: the unrooted clause without inputs, and the reduction to the rooted clause

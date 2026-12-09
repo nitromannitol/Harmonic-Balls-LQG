@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.CanonicalGood
-import HarmonicBalls.Steps.Sec11.PinchJointMeasure
+module
+
+public import HarmonicBalls.FirstPass.S11i.CanonicalGood
+public import HarmonicBalls.Steps.Sec11.PinchJointMeasure
+
+@[expose] public section
 
 /-!
 # Measurability of the pinch events in `(ω, z)` (open item `hpin` of `CanonicalGood`)

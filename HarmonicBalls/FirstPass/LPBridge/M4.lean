@@ -1,8 +1,12 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.Notation
-import LatticeProb.Gauss.GFF
-import LatticeProb.LQG.MeasureConstruction.LQGMeasure
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.Notation
+public import LatticeProb.Gauss.GFF
+public import LatticeProb.LQG.MeasureConstruction.LQGMeasure
+
+@[expose] public section
 
 /-!
 # Bridge to the staged γ-LQG area measure definitions (module M4)

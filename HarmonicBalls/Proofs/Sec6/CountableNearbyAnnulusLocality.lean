@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec6.ThickAnnulusIteration
-import HarmonicBalls.Proofs.Sec6.CompactUniformCountableProbability
-import HarmonicBalls.Proofs.Sec6.RecenteredLocalityTranslation
-import HarmonicBalls.Proofs.Sec8.AEGermTriviality
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusDyadicLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.ThickAnnulusIteration
+public import HarmonicBalls.Proofs.Sec6.CompactUniformCountableProbability
+public import HarmonicBalls.Proofs.Sec6.RecenteredLocalityTranslation
+public import HarmonicBalls.Proofs.Sec8.AEGermTriviality
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusDyadicLaw
+
+@[expose] public section
 
 /-! # Countable nearby-centre good-annulus events
 

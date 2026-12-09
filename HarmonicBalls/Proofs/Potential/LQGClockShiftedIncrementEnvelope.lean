@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockSupremumIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockSupremumIncrement
+
+@[expose] public section
 
 /-! # Shifted increment envelopes
 

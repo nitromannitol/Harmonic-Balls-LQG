@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec2.Assembly
-import HarmonicBalls.Proofs.Sec6.ExplicitInputAssembly
-import HarmonicBalls.Proofs.Sec6.GoodPrevalenceBall
-import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
-import HarmonicBalls.Proofs.Sec6.ShellDecomposition
+module
+
+public import HarmonicBalls.Proofs.Sec2.Assembly
+public import HarmonicBalls.Proofs.Sec6.ExplicitInputAssembly
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalenceBall
+public import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
+public import HarmonicBalls.Proofs.Sec6.ShellDecomposition
+
+@[expose] public section
 
 /-! # Section 6 from the Green-potential result and LQG inputs
 

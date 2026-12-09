@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylLocality
-import HarmonicBalls.Proofs.Sec11.ContinuousBackgroundMetricLocality
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylLocality
+public import HarmonicBalls.Proofs.Sec11.ContinuousBackgroundMetricLocality
+
+@[expose] public section
 
 /-! # Singular metric locality away from the origin
 
@@ -56,6 +60,5 @@ theorem IsWholePlaneGFF.exists_modConst_internal_singularMetric_away_zero
       (fun z => -α * Real.log ‖z‖) f (fun u v => (hd u v).2) hb.2.2.2.1 hU hfg x y
   rw [internalMetric_const_mul _ hcω, heq, ← internalMetric_const_mul _ hcω]
   exact hg x hx y hy
-
 
 end HarmonicBalls

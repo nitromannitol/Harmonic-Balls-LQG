@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovDualElement
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovGramSchmidt
-import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovDualElement
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovGramSchmidt
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftDerived
+
+@[expose] public section
 
 /-!
 # The dual family of the outer coordinates of the whole-plane GFF

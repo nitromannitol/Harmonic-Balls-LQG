@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.FineSupportCompactReduction
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusMeanValue
+module
+
+public import HarmonicBalls.Proofs.Sec6.FineSupportCompactReduction
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusMeanValue
+
+@[expose] public section
 
 /-! # LQG fine-support reduction
 

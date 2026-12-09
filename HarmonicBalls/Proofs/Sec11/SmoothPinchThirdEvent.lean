@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchSmoothWeylBump
-import HarmonicBalls.Steps.Sec11.PinchThirdThresholds
-import HarmonicBalls.Steps.Sec11.WeylFieldZero
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchSmoothWeylBump
+public import HarmonicBalls.Steps.Sec11.PinchThirdThresholds
+public import HarmonicBalls.Steps.Sec11.WeylFieldZero
+
+@[expose] public section
 
 /-! # Positive-measure third event after a smooth Weyl shift
 

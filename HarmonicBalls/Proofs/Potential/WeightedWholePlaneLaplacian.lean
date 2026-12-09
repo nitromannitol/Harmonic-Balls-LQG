@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.WholePlaneFiniteSourceLaplacian
-import HarmonicBalls.Proofs.Potential.WholePlaneSourceTruncation
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import HarmonicBalls.Proofs.Potential.WholePlaneFiniteSourceLaplacian
+public import HarmonicBalls.Proofs.Potential.WholePlaneSourceTruncation
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+
+@[expose] public section
 
 /-! # Weighted whole-plane potentials
 
@@ -148,6 +152,5 @@ theorem hasLaplacian_weighted_wholePlane {ν : Measure ℂ} [IsFiniteMeasure ν]
   rw [Measure.restrict_univ]
   filter_upwards [hae] with x hx
   exact hx.2.symm
-
 
 end HarmonicBalls

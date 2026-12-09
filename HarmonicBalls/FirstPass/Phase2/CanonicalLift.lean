@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.DecoderInputsDerived
-import HarmonicBalls.Proofs.GFF.LQGMetricUniquenessDerived
-import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DecoderInputsDerived
+public import HarmonicBalls.Proofs.GFF.LQGMetricUniquenessDerived
+public import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+
+@[expose] public section
 
 /-!
 # The lift of a canonical field to pairing functionals

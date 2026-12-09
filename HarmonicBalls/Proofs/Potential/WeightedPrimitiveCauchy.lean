@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LBM
+module
+
+public import HarmonicBalls.Defs.LBM
+
+@[expose] public section
 
 /-!
 # Weighted primitives of uniformly Cauchy primitives

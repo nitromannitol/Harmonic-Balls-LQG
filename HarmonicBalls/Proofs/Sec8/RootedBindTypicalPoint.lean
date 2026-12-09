@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedFieldCoordinateLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedFieldCoordinateLaw
+
+@[expose] public section
 
 /-! # Typical points from observed rooted bind laws
 

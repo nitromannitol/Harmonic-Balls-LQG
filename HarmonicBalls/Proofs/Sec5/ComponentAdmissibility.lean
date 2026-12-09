@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.ComponentSupersolutionExtension
+module
+
+public import HarmonicBalls.Proofs.Sec5.ComponentSupersolutionExtension
+
+@[expose] public section
 
 /-! # Admissibility on the pole component -/
 
@@ -246,9 +250,5 @@ theorem regularizedFamily_strongCompatibility_sdiff_of_connectedComponentIn_eq_b
       exact ⟨hcomp ▸ hcompcl (hclosure ▸ hx'), (hcl hx').2⟩
   have h := regularizedFamily_strongCompatibility_relative_countable_disc hμ hV hR K hDR hKR hzRK ht hΛ hcl'
   simpa only [heq] using h
-
-
-
-
 
 end HarmonicBalls

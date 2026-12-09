@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularCollarGoodAnnulusCounts
-import HarmonicBalls.Proofs.Sec6.RootedCollarCountTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularCollarGoodAnnulusCounts
+public import HarmonicBalls.Proofs.Sec6.RootedCollarCountTransfer
+
+@[expose] public section
 
 /-! # Singular good-annulus counts at sampled roots
 

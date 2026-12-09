@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.HoleEndpointMass
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleEndpointMass
+
+@[expose] public section
 
 /-! # Mass of a complementary component before extinction
 

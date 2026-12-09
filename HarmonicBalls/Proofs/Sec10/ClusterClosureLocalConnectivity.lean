@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.IsolatedLocalConnectivity
-import HarmonicBalls.Proofs.Sec10.CrossingImpliesNoHoles
+module
+
+public import HarmonicBalls.Proofs.Sec10.IsolatedLocalConnectivity
+public import HarmonicBalls.Proofs.Sec10.CrossingImpliesNoHoles
+
+@[expose] public section
 
 /-!
 # Local connectivity of cluster closures

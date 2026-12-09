@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Steps.Sec11.SingularWeylAffineScaling
-import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Steps.Sec11.SingularWeylAffineScaling
+public import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+
+@[expose] public section
 
 /-!
 # Dyadic coordinate identities for the LQG metric (Step 12, sections 7.2-7.3)
@@ -106,7 +110,6 @@ lemma ae_isEuclideanLengthMetric_background
     (fun _ => continuous_const) (fun _ => measurable_const)
   filter_upwards [h0.ae_isEuclideanLengthMetric] with ω hω
   simpa only [addFunPairing_zero] using hω
-
 
 /-- Section 7.3 (value at `0`): a length-parametrized path spends zero Lebesgue time at the point `0`, so the
 Lean value `ℝ`-log at `0` (`Real.log 0 = 0`) never matters in the Weyl integrals. -/

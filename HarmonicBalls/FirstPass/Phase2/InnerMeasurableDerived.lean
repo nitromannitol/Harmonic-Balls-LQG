@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Frozen.S11k
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11k
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+
+@[expose] public section
 
 /-! # Inner measurability of the LQG mass and of the internal diameter
 

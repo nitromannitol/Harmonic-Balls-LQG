@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFinitePointRemoval
-import HarmonicBalls.Proofs.Sec5.GeneralDomainMonotonicity
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFinitePointRemoval
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainMonotonicity
+
+@[expose] public section
 
 /-! # Removal of point sets with locally finite accumulation -/
 
@@ -195,6 +199,5 @@ theorem leastSupersolution_le_punctured_disc_of_single_accumulation
     (L := {a}) isClosed_singleton _ hK hx hxz
   intro C _ _
   exact (Set.finite_singleton a).subset inter_subset_left
-
 
 end HarmonicBalls

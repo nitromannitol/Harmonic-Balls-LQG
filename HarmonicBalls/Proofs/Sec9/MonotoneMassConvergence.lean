@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.MassContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec9.MassContinuity
+
+@[expose] public section
 
 /-! # Almost-everywhere convergence along monotone mass sequences
 

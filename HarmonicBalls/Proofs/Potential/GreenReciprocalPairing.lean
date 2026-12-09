@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
-import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
+public import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+
+@[expose] public section
 
 /-! # Reciprocity of the Green pairing
 
@@ -70,6 +74,5 @@ theorem green_reciprocal_pairing {V : Set ℂ}
   · simpa only [hr'] using hi.integral_prod_right
   · rw [← hl, ← hr']
     exact integral_integral_swap hi
-
 
 end HarmonicBalls

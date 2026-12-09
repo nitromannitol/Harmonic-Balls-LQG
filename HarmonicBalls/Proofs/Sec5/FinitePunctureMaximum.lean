@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.PuncturedSubharmonicMaximum
+module
+
+public import HarmonicBalls.Proofs.Sec5.PuncturedSubharmonicMaximum
+
+@[expose] public section
 
 /-! # Maximum principle with finitely many punctures -/
 
@@ -105,6 +109,5 @@ theorem harmonicOnNhd_finset_punctured_ball_le_of_tendsto_atBot
     refine ⟨hi.neg, ?_⟩
     rw [circleAverage_neg_fun, Pi.neg_apply, hmean]
   exact isSubharmonicOn_finset_punctured_ball_le_of_tendsto_atBot K hcont hsub hlim hbd
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.LQGMeasureRandomWeylMeasurability
+module
+
+public import HarmonicBalls.Proofs.GFF.LQGMeasureRandomWeylMeasurability
+
+@[expose] public section
 
 /-!
 # Local Weyl scaling of the LQG measure on an open set

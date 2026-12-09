@@ -1,8 +1,12 @@
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.S11n.MeasureDecoder
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.MeasureConstruction.LQGMeasureNonatomicAll
+module
+
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.S11n.MeasureDecoder
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.MeasureConstruction.LQGMeasureNonatomicAll
+
+@[expose] public section
 
 /-!
 # Bridge: the LP non-atomicity statements to the HB statements

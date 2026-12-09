@@ -1,12 +1,16 @@
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.S11f.SecondThresholds
-import HarmonicBalls.FirstPass.S11e.CondPos
-import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
-import HarmonicBalls.FirstPass.Frozen.S11k
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.S11k.EventAssembly
-import HarmonicBalls.FirstPass.S11k.SetDistPositive
+module
+
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.S11f.SecondThresholds
+public import HarmonicBalls.FirstPass.S11e.CondPos
+public import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
+public import HarmonicBalls.FirstPass.Frozen.S11k
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.S11k.EventAssembly
+public import HarmonicBalls.FirstPass.S11k.SetDistPositive
+
+@[expose] public section
 
 /-!
 # Section 11: the faithful second pinch event, Lemma 11.16

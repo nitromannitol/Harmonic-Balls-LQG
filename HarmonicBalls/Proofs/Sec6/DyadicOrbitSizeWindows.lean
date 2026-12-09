@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularDyadicSizeWindows
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularDyadicSizeWindows
+
+@[expose] public section
 
 /-! # Size windows along dyadic orbits
 

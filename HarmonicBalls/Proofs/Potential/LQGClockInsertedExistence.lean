@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedOfExterior
-import HarmonicBalls.Proofs.Potential.LQGClockExteriorClockConvergence
-import HarmonicBalls.Proofs.Potential.LQGClockExteriorExhaustion
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedOfExterior
+public import HarmonicBalls.Proofs.Potential.LQGClockExteriorClockConvergence
+public import HarmonicBalls.Proofs.Potential.LQGClockExteriorExhaustion
+
+@[expose] public section
 
 /-! # Existence of the LQG clock of the inserted field
 

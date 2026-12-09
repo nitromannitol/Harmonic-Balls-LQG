@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeProbability
-import HarmonicBalls.Proofs.Sec6.UniformPolynomialDyadicTail
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeProbability
+public import HarmonicBalls.Proofs.Sec6.UniformPolynomialDyadicTail
+
+@[expose] public section
 
 /-! # Arbitrary-radius probability for the third criterion
 

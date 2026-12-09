@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11w
+module
+
+public import HarmonicBalls.FirstPass.S11w
+
+@[expose] public section
 
 /-!
 # Reference null set of the pinch-window observation

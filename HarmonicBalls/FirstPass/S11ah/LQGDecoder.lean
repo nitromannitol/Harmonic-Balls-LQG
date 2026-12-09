@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Defs.Laplacian
-import HarmonicBalls.FirstPass.S11ah.LengthScale
-import HarmonicBalls.FirstPass.S11ah.Modified
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Defs.Laplacian
+public import HarmonicBalls.FirstPass.S11ah.LengthScale
+public import HarmonicBalls.FirstPass.S11ah.Modified
+
+@[expose] public section
 
 /-!
 # The local metric decoders are a.s. Euclidean length metrics

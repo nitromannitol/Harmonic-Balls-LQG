@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.DyadicMetricLocalityMoments
-import HarmonicBalls.Steps.Sec11.LocalPunctureRemoval
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicMetricLocalityMoments
+public import HarmonicBalls.Steps.Sec11.LocalPunctureRemoval
+
+@[expose] public section
 
 /-! # Dyadic locality from finitely many diameter moments
 
@@ -76,7 +80,6 @@ theorem IsWholePlaneGFF.exists_dyadic_locality_criterion_of_finite_diameter_mome
     (by intro a ha b hb; exact hω a b (by simpa using ha.2) (by simpa using hb.2))
   exact hres x y (by simpa using hx.2) (by simpa using hy.2)
 
-
 /-- Finitely many base-metric diameter moments suffice for the normalized
 LQG pinch-frequency criterion. The one-scale probability bound and staged
 field, affine and measure-coordinate hypotheses remain explicit. -/
@@ -117,7 +120,5 @@ theorem IsWholePlaneGFF.exists_pinch_frequency_criterion_of_finite_diameter_mome
   exact ⟨ε, N, z, hε, fun hmom =>
     h.ae_internal_pinch_frequency_of_normalizedLQG hAff hCC hγ hγ₂ hα hμ hfull
       𝔇 h𝔇 hD haxioms hconfig M (hcriterion hmom) δ hδ⟩
-
-
 
 end HarmonicBalls

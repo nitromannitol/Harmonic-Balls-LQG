@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11u.Variance
-import HarmonicBalls.FirstPass.Frozen.S11p
+module
+
+public import HarmonicBalls.FirstPass.S11u.Variance
+public import HarmonicBalls.FirstPass.Frozen.S11p
+
+@[expose] public section
 
 /-!
 # The circle-average limit derived from the whole-plane GFF

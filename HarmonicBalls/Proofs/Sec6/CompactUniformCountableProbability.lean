@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.CompactCountableGoodAnnulusProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.CompactCountableGoodAnnulusProbability
+
+@[expose] public section
 
 /-! # Uniform probability bounds over countable annulus families
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S2S3S4S9SA
-import HarmonicBalls.FirstPass.S5S7S8
-import HarmonicBalls.FirstPass.S6
-import HarmonicBalls.FirstPass.S8d
+module
+
+public import HarmonicBalls.FirstPass.S2S3S4S9SA
+public import HarmonicBalls.FirstPass.S5S7S8
+public import HarmonicBalls.FirstPass.S6
+public import HarmonicBalls.FirstPass.S8d
+
+@[expose] public section
 
 /-!
 # closures for Appendix A and Sections 4-5
@@ -239,6 +243,5 @@ theorem closure_5_5
     (typicalPointManyGoodScales_closed hDG hCC hE hW hN hL1 hWeyl hE1 hE3 hB)
 
 /-! ## Axiom check (repo convention, as `FirstPass/S5S7S8.lean`) -/
-
 
 end HarmonicBalls.Closure

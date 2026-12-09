@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.HoleMassExtinctionTime
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleMassExtinctionTime
+
+@[expose] public section
 
 /-! # Continuity of remaining mass
 

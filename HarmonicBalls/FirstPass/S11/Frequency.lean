@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # From a positive frequency of good scales to window counts (Lemma 11.7, counting step)

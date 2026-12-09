@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
-import HarmonicBalls.Proofs.Sec6.UniversalSizeWindows
+module
+
+public import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
+public import HarmonicBalls.Proofs.Sec6.UniversalSizeWindows
+
+@[expose] public section
 
 /-! # Fixed-scale universal size windows
 
@@ -60,7 +64,6 @@ theorem exists_universal_wholePlane_size_windows_fixed_scale
   have heq₂ := hd₂.symm.measure_mem_eq
     (measurableSet_Icc.compl : MeasurableSet (Icc (ENNReal.ofReal C₂m) (ENNReal.ofReal C₂p))ᶜ)
   exact ⟨heq₁ ▸ hM, heq₂ ▸ hG⟩
-
 
 /-- Fixed-radius size windows also hold for singular fields on annuli separated
 from the origin, under the existence and affine field inputs. -/

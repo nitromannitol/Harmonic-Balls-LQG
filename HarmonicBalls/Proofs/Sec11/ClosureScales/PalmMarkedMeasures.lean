@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmSectionMeasurable
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmSectionMeasurable
+
+@[expose] public section
 
 /-! # Route (A), Step M: the two marked measures on pairing × ℂ
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.LocalPathLength
-import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+module
+
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+public import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+
+@[expose] public section
 
 /-! # Length of two ordered subpaths
 
@@ -140,6 +144,5 @@ theorem IsEuclideanLengthMetric.internalMetric_eq_of_arbitrarily_short_middle_de
     exact (hD.internalMetric_le_of_middle_detour p s t hst q hfirst hlast hq).trans
       (add_le_add le_rfl hlen)
   · exact internalMetric_anti D hUV x y
-
 
 end HarmonicBalls

@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusOdometerPotential
-import HarmonicBalls.Steps.Sec3.LeastSupersolutionMem
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
-import HarmonicBalls.Proofs.Sec3.Basic
-import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
-import HarmonicBalls.Proofs.Potential.GreenBall
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusOdometerPotential
+public import HarmonicBalls.Steps.Sec3.LeastSupersolutionMem
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+public import HarmonicBalls.Proofs.Sec3.Basic
+public import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
+public import HarmonicBalls.Proofs.Potential.GreenBall
+
+@[expose] public section
 
 /-!
 # Finite auxiliary barrier for the boundary-touching right-continuity step

@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Geometry
+module
+
+public import HarmonicBalls.Defs.Geometry
+
+@[expose] public section
 
 /-! # A ray meets every positive annulus -/
 

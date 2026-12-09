@@ -1,7 +1,11 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.FirstPass.S11i.LogPotential
-import HarmonicBalls.Proofs.Sec5.LaplacianScaling
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.FirstPass.S11i.LogPotential
+public import HarmonicBalls.Proofs.Sec5.LaplacianScaling
+
+@[expose] public section
 
 /-! # Coordinate scaling for the dilation step
 

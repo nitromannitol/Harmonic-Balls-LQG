@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11p.ExteriorMass
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.S11u
+module
+
+public import HarmonicBalls.FirstPass.S11p.ExteriorMass
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.S11u
+
+@[expose] public section
 
 /-!
 # Section 11: the second annulus step from the N2 interface

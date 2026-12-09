@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingTruncation
-import HarmonicBalls.Proofs.Sec6.TruncatedOdometerDomination
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingTruncation
+public import HarmonicBalls.Proofs.Sec6.TruncatedOdometerDomination
+
+@[expose] public section
 
 /-! # Riesz domination for a component avoiding the pole -/
 

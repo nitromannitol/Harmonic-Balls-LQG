@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+
+@[expose] public section
 
 /-!
 # Events with polynomially high probability

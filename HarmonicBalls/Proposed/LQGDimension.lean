@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGGraphDistance
+module
+
+public import HarmonicBalls.Defs.LQGGraphDistance
+
+@[expose] public section
 
 /-!
 # The Liouville graph-distance dimension

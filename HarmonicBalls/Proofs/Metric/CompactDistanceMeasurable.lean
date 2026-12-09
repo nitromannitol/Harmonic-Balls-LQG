@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.LocalPathLength
-import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
-import HarmonicBalls.Proofs.Metric.AnnulusAcrossPositiveFinite
+module
+
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+public import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+public import HarmonicBalls.Proofs.Metric.AnnulusAcrossPositiveFinite
+
+@[expose] public section
 
 /-!
 # Countable representations of set distances
@@ -131,6 +135,5 @@ theorem aemeasurable_pfefferAcross_of_dense_seq
   · filter_upwards [hmetric] with ω hω
     exact hω.continuous_pair
   · exact hmeas
-
 
 end HarmonicBalls

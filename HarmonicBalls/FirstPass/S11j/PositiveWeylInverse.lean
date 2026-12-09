@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11j.PositiveWeylBump
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
-import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
-import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+module
+
+public import HarmonicBalls.FirstPass.S11j.PositiveWeylBump
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
+public import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+
+@[expose] public section
 
 /-!
 # Section 11: inverse Weyl identity after a nonnegative bump

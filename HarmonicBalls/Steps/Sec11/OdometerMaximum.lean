@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.SubharmonicMaximum
-import HarmonicBalls.Proofs.Sec3.ConservationOfMass
+module
+
+public import HarmonicBalls.Steps.Sec11.SubharmonicMaximum
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMass
+
+@[expose] public section
 
 /-!
 # The finite-radius odometer and the maximum principle

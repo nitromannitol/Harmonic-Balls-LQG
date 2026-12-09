@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodProbability
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodProbability
+
+@[expose] public section
 
 /-! # Dyadic transport of the phase-shifted event
 

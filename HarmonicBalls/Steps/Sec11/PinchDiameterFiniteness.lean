@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchConstrainedFiniteness
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchConstrainedFiniteness
+
+@[expose] public section
 
 /-! # Finiteness of auxiliary internal diameters
 

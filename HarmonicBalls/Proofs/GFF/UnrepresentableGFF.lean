@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.StrongMetricSpaces
-import HarmonicBalls.Proofs.GFF.CoordinateModification
+module
+
+public import HarmonicBalls.Defs.StrongMetricSpaces
+public import HarmonicBalls.Proofs.GFF.CoordinateModification
+
+@[expose] public section
 
 /-!
 # Distribution representation of GFF versions
@@ -60,7 +64,5 @@ theorem IsWholePlaneGFF.product_has_ae_euclidean_metric_extension
   refine ⟨hC', hg, he, ?_⟩
   filter_upwards [hn] with p hp metric z w
   exact extendPlaneMetricMap_eq_dist_of_not_represents metric _ hp z w
-
-
 
 end HarmonicBalls

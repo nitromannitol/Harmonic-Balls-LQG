@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.LocalizedWeightedRootKernel
+module
+
+public import HarmonicBalls.Proofs.Sec6.LocalizedWeightedRootKernel
+
+@[expose] public section
 
 /-! # Singular annulus counts for weighted local roots
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingRiesz
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusMass
-import HarmonicBalls.Proofs.Sec6.AnnulusOdometerPotential
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingRiesz
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusMass
+public import HarmonicBalls.Proofs.Sec6.AnnulusOdometerPotential
+
+@[expose] public section
 
 /-! # Upper Laplacian bounds for componentwise truncations -/
 

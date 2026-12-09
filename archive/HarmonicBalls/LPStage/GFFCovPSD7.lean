@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFFCovPSD6
-import HarmonicBalls.LPStage.GFFExistence
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFFCovPSD6
+public import HarmonicBalls.LPStage.GFFExistence
+
+@[expose] public section
 
 /-!
 # Positive semidefiniteness of the whole-plane covariance (assembly; row 29, MQ-lh-25)

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RecenteredVersionIndependence
+module
+
+public import HarmonicBalls.Proofs.Sec8.RecenteredVersionIndependence
+
+@[expose] public section
 
 /-! # Raw and reconstructed recentered pairings
 

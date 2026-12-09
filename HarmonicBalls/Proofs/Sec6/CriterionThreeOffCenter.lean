@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.SubrangePrevalenceMeasurable
-import HarmonicBalls.Proofs.Sec6.CriterionThreeLatticeApprox
-import HarmonicBalls.Proofs.Sec6.DyadicFailureTail
+module
+
+public import HarmonicBalls.Proofs.Sec6.SubrangePrevalenceMeasurable
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeLatticeApprox
+public import HarmonicBalls.Proofs.Sec6.DyadicFailureTail
+
+@[expose] public section
 
 /-! # Uniform off-center criterion-three probability -/
 

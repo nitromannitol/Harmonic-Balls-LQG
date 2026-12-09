@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11h.SetDistPos
-import HarmonicBalls.FirstPass.S11h.OuterDiamFinite
+module
+
+public import HarmonicBalls.FirstPass.S11h.SetDistPos
+public import HarmonicBalls.FirstPass.S11h.OuterDiamFinite
+
+@[expose] public section
 
 /-!
 # Lemma 11.17, Step 17.3 (truncation sets and their almost-sure cover)

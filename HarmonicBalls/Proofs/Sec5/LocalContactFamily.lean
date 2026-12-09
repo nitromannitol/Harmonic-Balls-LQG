@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.LocalClusterFamily
-import HarmonicBalls.Proofs.Sec3.Basic
-import HarmonicBalls.Proofs.Sec5.ThresholdContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalClusterFamily
+public import HarmonicBalls.Proofs.Sec3.Basic
+public import HarmonicBalls.Proofs.Sec5.ThresholdContinuity
+
+@[expose] public section
 
 /-! # Local compact-containment family for disc clusters -/
 

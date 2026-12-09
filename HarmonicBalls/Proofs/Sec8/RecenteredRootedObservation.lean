@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.InsertedDistributionVersion
-import HarmonicBalls.Proofs.Sec8.RootedBindTypicalPoint
+module
+
+public import HarmonicBalls.Proofs.Sec8.InsertedDistributionVersion
+public import HarmonicBalls.Proofs.Sec8.RootedBindTypicalPoint
+
+@[expose] public section
 
 /-! # Recentered rooted observations
 

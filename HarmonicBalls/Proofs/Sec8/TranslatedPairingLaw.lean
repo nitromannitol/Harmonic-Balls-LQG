@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
-import HarmonicBalls.Proofs.Sec8.RootedReferenceLawDomination
-import LatticeProb.LQG.Metric.Field.GFFInvariance
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
+public import HarmonicBalls.Proofs.Sec8.RootedReferenceLawDomination
+public import LatticeProb.LQG.Metric.Field.GFFInvariance
+
+@[expose] public section
 
 /-! # Translation invariance of mean-zero GFF pairings
 

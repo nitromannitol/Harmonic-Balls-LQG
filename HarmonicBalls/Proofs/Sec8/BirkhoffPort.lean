@@ -1,6 +1,10 @@
-import LatticeProb.Prob.ErgodicTheorems.Birkhoff
-import HarmonicBalls.Proofs.Sec8.JointGoodScaleMean
-import HarmonicBalls.Proofs.Sec8.AEGermTriviality
+module
+
+public import LatticeProb.Prob.ErgodicTheorems.Birkhoff
+public import HarmonicBalls.Proofs.Sec8.JointGoodScaleMean
+public import HarmonicBalls.Proofs.Sec8.AEGermTriviality
+
+@[expose] public section
 
 /-! # Pointwise ergodic theorem for good-scale frequencies
 

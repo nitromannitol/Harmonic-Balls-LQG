@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11i.Step8TransferMarked
-import HarmonicBalls.FirstPass.S11i.ReferenceNull
-import HarmonicBalls.FirstPass.S11r.MarkedObs
-import HarmonicBalls.FirstPass.S11i.AnnularWeylAbsCont
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11i.Step8TransferMarked
+public import HarmonicBalls.FirstPass.S11i.ReferenceNull
+public import HarmonicBalls.FirstPass.S11r.MarkedObs
+public import HarmonicBalls.FirstPass.S11i.AnnularWeylAbsCont
+
+@[expose] public section
 
 /-!
 # Corrected marked transfer with a zero-insertion DMS measure (Step 8)

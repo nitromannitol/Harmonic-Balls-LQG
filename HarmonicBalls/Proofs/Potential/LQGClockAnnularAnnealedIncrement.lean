@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianOccupationWeightedMeasure
-import HarmonicBalls.Proofs.Potential.LQGClockLocalizedIncrementBounds
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianOccupationWeightedMeasure
+public import HarmonicBalls.Proofs.Potential.LQGClockLocalizedIncrementBounds
+
+@[expose] public section
 
 /-! # Brownian energy for annular clock increments
 
@@ -80,8 +84,6 @@ theorem planarBrownianMotion_ae_unit_pair_le_riesz_energy (x : ℂ) {β : ℝ}
         ENNReal.ofReal (r ^ β) * E ≤ ENNReal.ofReal (r ^ β) * ENNReal.ofReal E.toReal := by gcongr
         _ = ENNReal.ofReal E.toReal * ENNReal.ofReal (r ^ β) := mul_comm _ _
 
-
-
 /-- Almost every Brownian path has a simultaneous near-diagonal pair bound for every
 bounded measurable nonnegative spatial weight. -/
 theorem planarBrownianMotion_ae_unit_weighted_pair_le_riesz_energy (x : ℂ) {β : ℝ}
@@ -111,7 +113,6 @@ theorem planarBrownianMotion_ae_unit_weighted_pair_le_riesz_energy (x : ℂ) {β
         (if ‖b p.1 - b p.2‖ < r then 1 else 0 : ℝ≥0∞) ∂(ν.prod ν)) := by
       rw [lintegral_const_mul' _ _ (ENNReal.pow_ne_top hM.ne)]
     _ ≤ M ^ 2 * ENNReal.ofReal (unitOccupationRieszEnergy β b * r ^ β) := by gcongr; exact hb r hr
-
 
 /-- The weighted spatial pair integral is bounded simultaneously for all bounded weights. -/
 theorem planarBrownianMotion_ae_unit_weighted_occupation_le_riesz_energy (x : ℂ) {β : ℝ}
@@ -181,8 +182,6 @@ theorem planarBrownianMotion_ae_unit_weighted_occupation_le_riesz_energy (x : �
     ENNReal.toReal_ofReal (integral_nonneg hf0), ENNReal.toReal_ofReal (by positivity)] at this
   exact this
 
-
-
 private theorem exp_bound_algebra {u p d a q B C M I A : ℝ}
     (hB : 0 ≤ B)
     (hI : I ≤ C * Real.exp (u*d)) (hA : A ≤ M) :
@@ -248,8 +247,6 @@ private theorem field_increment_le_rate
   convert halg using 1; dsimp [p, q, u]; ring_nf
 
 open ProbabilityTheory MarkovProcess
-
-
 
 private theorem brownian_field_submeasure_riesz_increment_rate
     (hh : LatticeProb.Gauss.IsWholePlaneGFF P hC hcirc) {γ : ℝ}
@@ -326,8 +323,6 @@ private theorem annular_weight_bound {δ γ α : ℝ} (hδ : 0 < δ) :
   · rw [Set.indicator_of_notMem hz, abs_zero]
     exact le_max_right K 0
 
-
-
 /-- Brownian occupation increments of the inserted field on an annulus obey a
 geometric field-expectation bound uniformly over all stopping horizons up to time one. -/
 theorem ae_brownian_stopped_annular_inserted_increment_le_riesz_energy
@@ -388,7 +383,6 @@ theorem ae_brownian_stopped_annular_inserted_increment_le_riesz_energy
     ring
   · rw [show A.indicator _ z = _ from Set.indicator_of_notMem hz _,
       show g z = _ from Set.indicator_of_notMem hz _, zero_mul]
-
 
 /-- A measurable spatial field integrated along a measurable stopped path is jointly measurable. -/
 theorem measurable_stopped_path_integral {Ω : Type*} [MeasurableSpace Ω]

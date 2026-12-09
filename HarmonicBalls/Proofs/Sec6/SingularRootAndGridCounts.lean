@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.SingularMassTypicalDyadicAnnuli
-import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
-import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularMassTypicalDyadicAnnuli
+public import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
+public import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+
+@[expose] public section
 
 /-! # Singular-root and prevalence-grid counts
 

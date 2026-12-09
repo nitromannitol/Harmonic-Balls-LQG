@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.BrownianScaling
-import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Independence
-import Mathlib.Probability.Independence.ZeroOne
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianScaling
+public import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Independence
+public import Mathlib.Probability.Independence.ZeroOne
+
+@[expose] public section
 
 /-! # Independence of Brownian increment blocks
 

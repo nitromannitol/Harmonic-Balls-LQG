@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CircleDensityContinuousLimit
-import Mathlib.Analysis.Convolution
+module
+
+public import HarmonicBalls.Proofs.Sec8.CircleDensityContinuousLimit
+public import Mathlib.Analysis.Convolution
+
+@[expose] public section
 
 /-! # Double-annulus logarithmic energy
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.OpenHorizonPositivity
+module
+
+public import HarmonicBalls.Proofs.Sec5.OpenHorizonPositivity
+
+@[expose] public section
 
 /-! # Uniform small-time containment over compact centre sets -/
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.CrossingPrevalence
-import HarmonicBalls.Proofs.Sec7.DyadicInterpolation
-import HarmonicBalls.Proofs.Sec7.LatticeApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingPrevalence
+public import HarmonicBalls.Proofs.Sec7.DyadicInterpolation
+public import HarmonicBalls.Proofs.Sec7.LatticeApproximation
+
+@[expose] public section
 
 /-!
 # Selecting a good radius in the exact interval

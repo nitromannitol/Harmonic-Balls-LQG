@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S8c.GoodSet
-import HarmonicBalls.Proofs.Sec8.PhaseFrequencyLocality
-import HarmonicBalls.Proofs.Sec8.PhaseCriterionTranslation
+module
+
+public import HarmonicBalls.FirstPass.S8c.GoodSet
+public import HarmonicBalls.Proofs.Sec8.PhaseFrequencyLocality
+public import HarmonicBalls.Proofs.Sec8.PhaseCriterionTranslation
+
+@[expose] public section
 
 /-! # Locality of the good event at the root (step G: locality identity)
 
@@ -139,6 +143,5 @@ theorem veryGoodComparableScaleCount_eventually_iff_recentredGood (μ : Measure 
   exact Filter.eventually_congr hev
 
 end Locality
-
 
 end HarmonicBalls

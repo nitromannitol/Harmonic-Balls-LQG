@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
+module
+
+public import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
+
+@[expose] public section
 
 /-!
 # Lemma 11.12 (corrected) for every insertion, with no hypothesis

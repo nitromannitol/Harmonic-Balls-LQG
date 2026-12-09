@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocalFirstContactRepresentative
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalFirstContactRepresentative
+
+@[expose] public section
 
 /-! # Field-local regularized family through first contact -/
 

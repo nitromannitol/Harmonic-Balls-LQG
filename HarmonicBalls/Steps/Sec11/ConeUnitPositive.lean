@@ -1,8 +1,12 @@
-import HarmonicBalls.Steps.Sec11.ConeThresholds
-import HarmonicBalls.Steps.Sec11.ConeBumpInclusion
-import HarmonicBalls.Proofs.GFF.ConeMassLocalRepresentation
-import HarmonicBalls.Proofs.Sec11.ConeBadEventTransfer
-import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeThresholds
+public import HarmonicBalls.Steps.Sec11.ConeBumpInclusion
+public import HarmonicBalls.Proofs.GFF.ConeMassLocalRepresentation
+public import HarmonicBalls.Proofs.Sec11.ConeBadEventTransfer
+public import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
+
+@[expose] public section
 
 /-! # Positive probability for a unit-scale cone event -/
 

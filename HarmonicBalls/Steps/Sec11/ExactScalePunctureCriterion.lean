@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.AsymptoticPunctureCriterion
+module
+
+public import HarmonicBalls.Steps.Sec11.AsymptoticPunctureCriterion
+
+@[expose] public section
 
 /-! # Puncture removal with exact LQG scaling
 
@@ -53,6 +57,5 @@ theorem exists_scaled_ball_criterion_of_exact_scale_moments
   · filter_upwards with r
     simp only [add_zero, one_mul, le_refl]
   · exact hmom
-
 
 end HarmonicBalls

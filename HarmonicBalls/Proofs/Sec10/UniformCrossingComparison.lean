@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusComparison
-import HarmonicBalls.Proofs.Sec10.IndependentGrowthExponent
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusComparison
+public import HarmonicBalls.Proofs.Sec10.IndependentGrowthExponent
+
+@[expose] public section
 
 /-! # Displaced-ball crossing bound from Lemma 6.9 -/
 

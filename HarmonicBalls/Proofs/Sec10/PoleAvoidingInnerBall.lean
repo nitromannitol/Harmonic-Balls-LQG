@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingTruncation
-import HarmonicBalls.Proofs.Sec6.Assembly
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingTruncation
+public import HarmonicBalls.Proofs.Sec6.Assembly
+
+@[expose] public section
 
 /-! # Inner-ball avoidance for a pole-avoiding local component -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GreenUniformBound
-import HarmonicBalls.Proofs.Potential.BoundedDomainGreenMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenUniformBound
+public import HarmonicBalls.Proofs.Potential.BoundedDomainGreenMeasurability
+
+@[expose] public section
 
 /-! # Source-free transposed Green integrals
 
@@ -136,6 +140,5 @@ theorem continuousOn_transposed_greenIntegral_of_source_free_open
     (hνU : ν U = 0) :
     ContinuousOn (fun x => ∫ y, greenFunction V y x ∂ν) U :=
   (harmonicOnNhd_transposed_greenIntegral_of_source_free_open hV hVb hK hKV hν hU hUV hνU).continuousOn
-
 
 end HarmonicBalls

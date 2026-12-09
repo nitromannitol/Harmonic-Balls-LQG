@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianAllHorizonDyadicPairCount
-import HarmonicBalls.Proofs.Sec6.CompactHittingStopping
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianAllHorizonDyadicPairCount
+public import HarmonicBalls.Proofs.Sec6.CompactHittingStopping
+
+@[expose] public section
 
 /-! # Shifted dyadic pair counts up to Brownian exit
 

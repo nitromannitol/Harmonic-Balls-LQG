@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11ai.RootedIdentification
-import HarmonicBalls.FirstPass.S11ah.LocalCert
-import HarmonicBalls.FirstPass.S11at
+module
+
+public import HarmonicBalls.FirstPass.S11ai.RootedIdentification
+public import HarmonicBalls.FirstPass.S11ah.LocalCert
+public import HarmonicBalls.FirstPass.S11at
+
+@[expose] public section
 
 /-!
 # Rooted instance of the shared certificate identification, and the termwise identity `hT` from it

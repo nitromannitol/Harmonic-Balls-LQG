@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.CompactPoleConfinement
+module
+
+public import HarmonicBalls.Proofs.Sec10.CompactPoleConfinement
+
+@[expose] public section
 
 /-!
 # Boundary-strip crossings at small mass

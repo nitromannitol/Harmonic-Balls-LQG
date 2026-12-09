@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.MetricConstantScaling
-import HarmonicBalls.Steps.Sec11.InternalPinchScales
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+module
+
+public import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+public import HarmonicBalls.Steps.Sec11.InternalPinchScales
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+
+@[expose] public section
 
 /-! # Constant rescaling of the local pinch event -/
 

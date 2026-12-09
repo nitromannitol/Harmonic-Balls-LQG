@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
-import HarmonicBalls.Proofs.Sec8.CenteredLQGApproximation
-import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
-import Mathlib.MeasureTheory.Function.FactorsThrough
+module
+
+public import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
+public import HarmonicBalls.Proofs.Sec8.CenteredLQGApproximation
+public import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
+public import Mathlib.MeasureTheory.Function.FactorsThrough
+
+@[expose] public section
 
 /-! # Local decoders for centered circle averages
 

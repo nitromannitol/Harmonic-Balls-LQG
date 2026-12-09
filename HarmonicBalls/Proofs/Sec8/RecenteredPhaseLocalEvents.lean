@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.EventualBufferedLocalEvents
-import HarmonicBalls.Proofs.Sec8.PhaseTorusLebesgue
+module
+
+public import HarmonicBalls.Proofs.Sec8.EventualBufferedLocalEvents
+public import HarmonicBalls.Proofs.Sec8.PhaseTorusLebesgue
+
+@[expose] public section
 
 /-! # Phase-dependent local events at sampled roots
 

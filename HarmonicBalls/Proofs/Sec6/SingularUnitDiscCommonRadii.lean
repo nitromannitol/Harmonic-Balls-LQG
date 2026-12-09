@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SeparatedPrevalenceGrid
+module
+
+public import HarmonicBalls.Proofs.Sec6.SeparatedPrevalenceGrid
+
+@[expose] public section
 
 /-! # Common singular good-annulus radii in the unit disc
 

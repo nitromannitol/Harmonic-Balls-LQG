@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.SecA.ObstacleNonCoincidenceHarmonic
-import HarmonicBalls.Steps.SecA.ObstacleOdometerZeroBoundary
+module
+
+public import HarmonicBalls.Steps.SecA.ObstacleNonCoincidenceHarmonic
+public import HarmonicBalls.Steps.SecA.ObstacleOdometerZeroBoundary
+
+@[expose] public section
 
 /-!
 # Lemma A.5 (lemma:appendix-conservation-of-mass, line 3788): carving of the proof

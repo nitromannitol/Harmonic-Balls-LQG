@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGGoodProfiles
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGGoodProfiles
+
+@[expose] public section
 
 /-!
 # The limit functional and the Riesz measure of a canonical profile

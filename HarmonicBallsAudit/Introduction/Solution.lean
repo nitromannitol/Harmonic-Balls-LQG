@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
-import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
+public import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
+
+@[expose] public section
 
 /-!
 # Theorems 1.1 and 1.2 and Proposition 1.3: comparator solution

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LocalCirclePairingApproximation
-import HarmonicBalls.Proofs.Sec11.CanonicalPairingShift
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalCirclePairingApproximation
+public import HarmonicBalls.Proofs.Sec11.CanonicalPairingShift
+
+@[expose] public section
 
 /-! # Smooth shifts of centered circle approximations
 
@@ -152,6 +156,5 @@ theorem IsWholePlaneGFF.exists_countable_local_singular_circle_shift_decoders
   choose F hFm hFeq using fun i =>
     hGFF.exists_local_singular_circle_smooth_shift_decoder (α := α) (hr i) (z i) (hz i)
   exact ⟨F, hFm, ae_all_iff.mpr hFeq⟩
-
 
 end HarmonicBalls

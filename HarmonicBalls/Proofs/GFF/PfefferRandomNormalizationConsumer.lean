@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.PfefferRandomNormalizationMeasurable
-import HarmonicBalls.Proofs.GFF.QuadraticCrossingNormalization
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferRandomNormalizationMeasurable
+public import HarmonicBalls.Proofs.GFF.QuadraticCrossingNormalization
+
+@[expose] public section
 
 /-! # Crossings with random-shift normalizations
 

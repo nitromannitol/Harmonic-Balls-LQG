@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs5
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs5
+
+@[expose] public section
 
 /-! Binder-hygiene wrappers. The universe-0 counted forms listed here lose the
 binders hCC, hW, hN, which are derived from hCCα, hμW, hNonat by the proved lemmas of DerivedInputs4

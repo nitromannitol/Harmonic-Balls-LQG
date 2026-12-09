@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GrowingPhaseModuloProbability
-import HarmonicBalls.Proofs.Sec6.CriterionThreeLatticeApprox
+module
+
+public import HarmonicBalls.Proofs.Sec6.GrowingPhaseModuloProbability
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeLatticeApprox
+
+@[expose] public section
 
 /-! # Dyadic lattice-valued random phases
 

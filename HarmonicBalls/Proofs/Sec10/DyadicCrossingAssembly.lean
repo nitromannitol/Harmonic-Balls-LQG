@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec10.CrossingsAssembly
-import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
-import HarmonicBalls.Proofs.Sec9.AffinePairingCovariance
-import HarmonicBalls.Proofs.Sec9.LQGSpatialDilation
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingsAssembly
+public import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+public import HarmonicBalls.Proofs.Sec9.AffinePairingCovariance
+public import HarmonicBalls.Proofs.Sec9.LQGSpatialDilation
+
+@[expose] public section
 
 /-! # Dyadic enlargement for annular crossing bounds -/
 
@@ -100,9 +104,6 @@ theorem ae_crossings_no_margins_all_poles_of_dyadic_scaling
   · exact hρbound z hz t ht hcl
   · rw [cluster_eq_empty_of_pole_not_mem hz ht.le]
     simp [crossingComponents, connectedComponentsIn]
-
-
-
 
 /-- Lemma 10.1 from I2, Lemmas 6.6 and 6.9, with no additional field-scaling inputs. -/
 theorem clusterBoundedCrossings_of_prevalence_and_comparison_dyadic

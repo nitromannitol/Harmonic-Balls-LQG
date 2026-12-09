@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11c.Cover
+module
+
+public import HarmonicBalls.FirstPass.S11c.Cover
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, closedness of the grid sets

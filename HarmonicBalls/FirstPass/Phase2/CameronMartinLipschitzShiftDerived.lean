@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LaplacianCovarianceEnergy
-import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
+module
+
+public import HarmonicBalls.Proofs.Sec8.LaplacianCovarianceEnergy
+public import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
+
+@[expose] public section
 
 /-! # Cameron-Martin shifts of the whole-plane GFF by functions of finite Dirichlet energy: Gaussian input
 

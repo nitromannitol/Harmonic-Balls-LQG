@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.ClusterMassJump
-import HarmonicBalls.Proofs.Sec5.CountableTimeMeasurability
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Proofs.Sec5.MassSaturationContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.ClusterMassJump
+public import HarmonicBalls.Proofs.Sec5.CountableTimeMeasurability
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Proofs.Sec5.MassSaturationContinuity
+
+@[expose] public section
 
 /-! # Left continuity of cluster mass
 

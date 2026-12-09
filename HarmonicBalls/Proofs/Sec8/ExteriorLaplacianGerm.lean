@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.ExteriorLaplacianIndependence
-import HarmonicBalls.Proofs.Sec6.AnnulusIteration
+module
+
+public import HarmonicBalls.Proofs.Sec8.ExteriorLaplacianIndependence
+public import HarmonicBalls.Proofs.Sec6.AnnulusIteration
+
+@[expose] public section
 
 /-! # The field germ and exterior Laplacian probes
 

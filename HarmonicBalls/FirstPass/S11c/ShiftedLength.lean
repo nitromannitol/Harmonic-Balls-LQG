@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the Euclidean length property of the shifted metric

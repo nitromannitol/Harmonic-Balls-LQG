@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.CompactBoundaryClearance
+module
+
+public import HarmonicBalls.Steps.Sec11.CompactBoundaryClearance
+
+@[expose] public section
 
 /-! # Positive distances in the auxiliary pinch events
 

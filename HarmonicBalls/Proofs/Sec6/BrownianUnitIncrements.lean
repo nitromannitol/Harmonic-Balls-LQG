@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.BrownianIncrementBlocks
-import HarmonicBalls.Proofs.Sec6.BrownianBallCrossing
-import Mathlib.Probability.BorelCantelli
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianIncrementBlocks
+public import HarmonicBalls.Proofs.Sec6.BrownianBallCrossing
+public import Mathlib.Probability.BorelCantelli
+
+@[expose] public section
 
 /-! # Unit increments of Brownian motion -/
 

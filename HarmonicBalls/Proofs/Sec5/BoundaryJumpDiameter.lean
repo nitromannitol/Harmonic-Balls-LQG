@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.NullBoundaryContact
-import HarmonicBalls.Proofs.Sec5.BoundaryJumpCount
+module
+
+public import HarmonicBalls.Proofs.Sec5.NullBoundaryContact
+public import HarmonicBalls.Proofs.Sec5.BoundaryJumpCount
+
+@[expose] public section
 
 /-! # Geometric size of boundary jumps -/
 

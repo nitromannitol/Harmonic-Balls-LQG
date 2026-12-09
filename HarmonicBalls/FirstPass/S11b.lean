@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11b.Counting
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11b.Counting
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-! # The subcritical insertion and separation of a concentric annulus -/
 

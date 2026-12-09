@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.InternalPinchScales
-import HarmonicBalls.Proofs.Sec8.StationaryGoodScales
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalPinchScales
+public import HarmonicBalls.Proofs.Sec8.StationaryGoodScales
+
+@[expose] public section
 
 /-!
 # Stationary pinch-scale frequencies

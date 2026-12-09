@@ -1,6 +1,10 @@
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Defs.Annuli
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Defs.Annuli
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Base finiteness of the annular Green potential from HB Proposition 2.5

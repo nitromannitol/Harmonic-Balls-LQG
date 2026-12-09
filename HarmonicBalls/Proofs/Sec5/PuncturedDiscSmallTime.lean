@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscContact
-import HarmonicBalls.Steps.Sec5.ClusterBounds
+module
+
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscContact
+public import HarmonicBalls.Steps.Sec5.ClusterBounds
+
+@[expose] public section
 
 /-! # Small-time comparison at a puncture
 

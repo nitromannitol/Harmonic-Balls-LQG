@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscInadmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscInadmissibility
+
+@[expose] public section
 
 /-! # The infimum near an inactive puncture
 

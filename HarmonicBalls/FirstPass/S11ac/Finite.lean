@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11ac.ChainGlue
-import HarmonicBalls.FirstPass.S11ac.Lebesgue
+module
+
+public import HarmonicBalls.FirstPass.S11ac.ChainGlue
+public import HarmonicBalls.FirstPass.S11ac.Lebesgue
+
+@[expose] public section
 
 /-! # Finiteness of the internal metric from finite piece metrics
 

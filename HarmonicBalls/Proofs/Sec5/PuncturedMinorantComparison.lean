@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.PuncturedMaximumPrinciple
+module
+
+public import HarmonicBalls.Proofs.Sec5.PuncturedMaximumPrinciple
+
+@[expose] public section
 
 /-! # Comparison of harmonic minorants across a puncture -/
 

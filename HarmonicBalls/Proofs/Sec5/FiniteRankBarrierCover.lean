@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.FiniteRankPointRemoval
-import HarmonicBalls.Proofs.Sec5.AccumulationDiscCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.FiniteRankPointRemoval
+public import HarmonicBalls.Proofs.Sec5.AccumulationDiscCompatibility
+
+@[expose] public section
 
 /-! # Barrier covers for finite-rank point sets -/
 
@@ -90,6 +94,5 @@ theorem exists_capped_barrier_of_locallyFiniteRank
         rw [hJ]
         exact ⟨hy.1, hy.2, hyW⟩
       linarith [hb₂cover y hyJ, hb₁n y]
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Closure.Sec78910
-import HarmonicBalls.FirstPass.Closure.SecA45
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+module
+
+public import HarmonicBalls.FirstPass.Closure.Sec78910
+public import HarmonicBalls.FirstPass.Closure.SecA45
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+
+@[expose] public section
 
 /-! # Closure with the derived Weyl relation off the origin
 

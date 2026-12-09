@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedLocalizedOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedLocalizedOccupation
+
+@[expose] public section
 
 /-! # Increments of inserted cutoff occupations
 

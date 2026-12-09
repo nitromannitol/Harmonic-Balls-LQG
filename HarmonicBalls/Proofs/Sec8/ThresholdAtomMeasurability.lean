@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.ThresholdAtomObstacles
-import HarmonicBalls.Proofs.Sec8.LargeAtomMeasurabilityReduction
+module
+
+public import HarmonicBalls.Proofs.Sec8.ThresholdAtomObstacles
+public import HarmonicBalls.Proofs.Sec8.LargeAtomMeasurabilityReduction
+
+@[expose] public section
 
 /-! # Measurability away from threshold-sized atoms -/
 
@@ -56,7 +60,6 @@ theorem normalizedRestriction_singleton_eq_iff (μ : Measure ℂ) {A : Set ℂ}
     rw [h]
     simp [mul_left_comm, ENNReal.inv_mul_cancel hz ht]
 
-
 open MarkovProcess in
 /-- The good-annulus event restricted to finite positive-mass measures with
 no threshold-sized starting atoms is Borel, conditional on the small-ball hitting estimate. -/
@@ -108,7 +111,6 @@ theorem measurableSet_isGoodAnnulus_of_no_threshold_starting_atoms
   rw [heq]
   exact (((hmass (measurableSet_singleton 0)).compl.inter
     (hmass (measurableSet_singleton ∞)).compl).inter hnorm).inter hG
-
 
 /-- On positive finite-mass measures, the absence of atoms that carry exactly a fixed
 fraction of the mass is a measurable condition. -/
@@ -217,6 +219,5 @@ theorem measurableSet_isGoodAnnulus_iff_threshold_starting_atom
       · rintro (⟨_, hg⟩ | ⟨hg, _, _⟩) <;> exact hg
     rw [heq]
     exact hsmallGood.union hl
-
 
 end HarmonicBalls

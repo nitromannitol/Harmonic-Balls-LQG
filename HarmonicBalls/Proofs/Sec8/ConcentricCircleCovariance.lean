@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+module
+
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+
+@[expose] public section
 
 /-! # Concentric circle-average covariance
 

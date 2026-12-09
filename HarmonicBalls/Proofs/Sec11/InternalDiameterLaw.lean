@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.InternalDiameterDecoder
-import HarmonicBalls.Steps.Sec11.NormalizedDiameterDilation
-import HarmonicBalls.Steps.Sec11.ExactScalePunctureCriterion
-import HarmonicBalls.Proofs.Sec11.LQGBaseMetricObservable
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalDiameterDecoder
+public import HarmonicBalls.Steps.Sec11.NormalizedDiameterDilation
+public import HarmonicBalls.Steps.Sec11.ExactScalePunctureCriterion
+public import HarmonicBalls.Proofs.Sec11.LQGBaseMetricObservable
+
+@[expose] public section
 
 /-! # Universality and scaling of internal-diameter moments
 
@@ -116,6 +120,5 @@ theorem IsWholePlaneGFF.exists_puncture_criterion_of_fixed_diameter_moments
   exact (h.lintegral_scaledCompactInternalDiameter_eq hAff 𝔇 h𝔇 Metric.isOpen_ball
     (closedBall_compact_connected_subset_double (c i) hε).2.2.1
     (r := Real.exp (-(s + n))) (Real.exp_pos _)).le
-
 
 end HarmonicBalls

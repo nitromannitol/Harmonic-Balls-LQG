@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.IrreducibleAnnulus
+module
+
+public import HarmonicBalls.Proofs.Sec10.IrreducibleAnnulus
+
+@[expose] public section
 
 /-!
 # Dense connected subsets of annular crossings

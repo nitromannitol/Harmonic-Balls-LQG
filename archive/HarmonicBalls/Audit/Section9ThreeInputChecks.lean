@@ -1,5 +1,9 @@
-import Lean
-import HarmonicBalls.Proofs.Sec9.ThreeInputAssembly
+module
+
+public import Lean
+public import HarmonicBalls.Proofs.Sec9.ThreeInputAssembly
+
+@[expose] public section
 
 /-!
 # Section 9 three-input checks

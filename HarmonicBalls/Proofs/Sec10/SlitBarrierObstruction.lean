@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.AnnularHoleModel
-import Mathlib.Analysis.Complex.ReImTopology
+module
+
+public import HarmonicBalls.Proofs.Sec10.AnnularHoleModel
+public import Mathlib.Analysis.Complex.ReImTopology
+
+@[expose] public section
 
 /-! # Closure can create a hole
 

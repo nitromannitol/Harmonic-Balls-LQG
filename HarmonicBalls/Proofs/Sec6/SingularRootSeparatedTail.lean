@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootZeroAnnulusTail
-import HarmonicBalls.Proofs.Sec6.SingularCollarGoodAnnulusCounts
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootZeroAnnulusTail
+public import HarmonicBalls.Proofs.Sec6.SingularCollarGoodAnnulusCounts
+
+@[expose] public section
 
 /-! # Singular good-annulus tails away from the origin
 

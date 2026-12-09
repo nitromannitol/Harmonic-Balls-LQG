@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CountableDiscInadmissibility
-import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+module
+
+public import HarmonicBalls.Proofs.Sec5.CountableDiscInadmissibility
+public import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+
+@[expose] public section
 
 /-! # Compatibility after countable deletions from a disc
 
@@ -104,6 +108,5 @@ theorem regularizedFamily_containment_iff_relative_countable_disc
     rw [regularizedFamily_strongCompatibility_relative_countable_disc
       hμ hV hR K hD hK hz ht hΛ (Or.inr hcl)]
     exact hcl
-
 
 end HarmonicBalls

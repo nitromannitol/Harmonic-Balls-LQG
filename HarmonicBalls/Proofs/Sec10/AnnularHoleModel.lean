@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.ComplementaryHoleCrossing
-import HarmonicBalls.Proofs.Sec10.ComplementComponents
-import HarmonicBalls.Proofs.Sec6.HarnackIteration
+module
+
+public import HarmonicBalls.Proofs.Sec10.ComplementaryHoleCrossing
+public import HarmonicBalls.Proofs.Sec10.ComplementComponents
+public import HarmonicBalls.Proofs.Sec6.HarnackIteration
+
+@[expose] public section
 
 /-!
 # An annular obstruction to crossing containment

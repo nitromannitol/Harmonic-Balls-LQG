@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ExhaustionClusterCompatibility
-import HarmonicBalls.Proofs.Potential.GreenRegularDomainExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec5.ExhaustionClusterCompatibility
+public import HarmonicBalls.Proofs.Potential.GreenRegularDomainExhaustion
+
+@[expose] public section
 
 /-! # Green kernels along open exhaustions
 
@@ -85,6 +89,5 @@ theorem exists_greenRegular_exhaustion_with_kernel_limit
     exists_greenRegular_exhaustion hU hUb hz
   exact ⟨V, hopen, hmono, hcover, hcompact, hpole, hregular,
     fun x hx hzx => tendsto_greenFunction_of_exhaustion V hopen hmono hU hUb hcover hz hx hzx⟩
-
 
 end HarmonicBalls

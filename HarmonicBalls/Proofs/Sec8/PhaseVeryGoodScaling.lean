@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PhaseJointMeasurable
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseJointMeasurable
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+
+@[expose] public section
 
 /-! # Scaling the phase-shifted very-good event
 

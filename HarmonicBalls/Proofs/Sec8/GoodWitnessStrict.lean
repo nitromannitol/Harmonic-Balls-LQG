@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.GoodWitnessCompactExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodWitnessCompactExhaustion
+
+@[expose] public section
 
 /-! # Compact obstacles for strictly small witnesses
 

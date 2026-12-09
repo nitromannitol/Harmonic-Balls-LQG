@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.GaussianCylinderMixing
-import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+module
+
+public import HarmonicBalls.Proofs.GFF.GaussianCylinderMixing
+public import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+
+@[expose] public section
 
 /-! # Finite observable mixing under normalized dilation
 
@@ -316,6 +320,5 @@ theorem IsWholePlaneGFF.tendsto_integral_dyadic_observables_product
   let := h.isProbabilityMeasure
   exact tendsto_cylinder_product_of_tendstoInDistribution
     (h.tendstoInDistribution_dyadic_observables o q) f g
-
 
 end HarmonicBalls

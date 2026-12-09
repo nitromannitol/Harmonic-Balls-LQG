@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11s.Covariance
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+module
+
+public import HarmonicBalls.FirstPass.S11s.Covariance
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+
+@[expose] public section
 
 /-!
 # Iterated zoom-in of the canonical decoders

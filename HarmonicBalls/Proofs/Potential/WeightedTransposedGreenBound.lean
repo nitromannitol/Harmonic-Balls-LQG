@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.TransposedGreenMassBound
+module
+
+public import HarmonicBalls.Proofs.Potential.TransposedGreenMassBound
+
+@[expose] public section
 
 /-!
 # Weighted transposed Green potentials
@@ -106,6 +110,5 @@ theorem tendsto_weighted_transposedGreen_of_L1 {R : ℝ} (hR : 0 < R)
     ring
   rw [heq]
   exact hb
-
 
 end HarmonicBalls

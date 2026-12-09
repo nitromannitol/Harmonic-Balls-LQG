@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.CircleDensityContinuousLimit
+module
+
+public import HarmonicBalls.Proofs.Sec8.CircleDensityContinuousLimit
+
+@[expose] public section
 
 /-! # Circle covariances of annular differences
 

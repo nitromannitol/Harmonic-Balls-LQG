@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedCutoffLimit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedCutoffLimit
+
+@[expose] public section
 
 /-! # Uniform control from nested cutoffs
 
@@ -174,7 +178,6 @@ theorem ae_prod_tendsto_iSup_inserted_closedBall_occupation_zero
   exact tendsto_iSup_zero_of_antitone_cutoff (fun n i => ENNReal.ofReal (A n i))
     (fun n => ENNReal.ofReal (limUnder atTop (A n))) hmono hcol hrow hL
 
-
 /-- The supremum over dyadic smoothing scales vanishes for almost every field
 and then almost every Brownian path. -/
 theorem ae_field_ae_tendsto_iSup_inserted_closedBall_occupation_zero
@@ -194,6 +197,5 @@ theorem ae_field_ae_tendsto_iSup_inserted_closedBall_occupation_zero
         atTop (𝓝 0) :=
   Measure.ae_ae_of_ae_prod
     (ae_prod_tendsto_iSup_inserted_closedBall_occupation_zero hh x hq0 hq2 hγ hsub)
-
 
 end HarmonicBalls

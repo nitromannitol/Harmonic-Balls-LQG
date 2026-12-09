@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.LPBridge.M1
-import LatticeProb.LQG.CircleAverageApproximants.SingularApproximantUniformDyadic
-import LatticeProb.LQG.CircleAverageApproximants.NormalizedCircleAllScales
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCOriginGrowth
+module
+
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import LatticeProb.LQG.CircleAverageApproximants.SingularApproximantUniformDyadic
+public import LatticeProb.LQG.CircleAverageApproximants.NormalizedCircleAllScales
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCOriginGrowth
+
+@[expose] public section
 
 /-!
 # Singular approximation mass below the regularization scale

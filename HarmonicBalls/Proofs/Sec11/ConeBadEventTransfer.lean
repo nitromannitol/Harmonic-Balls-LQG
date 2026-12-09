@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.WholePlaneSmoothShift
+module
+
+public import HarmonicBalls.Proofs.Sec8.WholePlaneSmoothShift
+
+@[expose] public section
 
 /-!
 # Positivity of cone events transfers along smooth shifts (Lemma 11.8, Step 1)

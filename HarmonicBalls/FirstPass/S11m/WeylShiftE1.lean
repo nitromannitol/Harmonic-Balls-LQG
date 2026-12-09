@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
-import HarmonicBalls.Steps.Sec11.MetricArcLength
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+
+@[expose] public section
 
 /-!
 # Weyl-shift estimates for the first event `E₁`

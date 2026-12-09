@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Frozen.S8c
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylOffOrigin
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S8c
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylOffOrigin
+
+@[expose] public section
 
 /-!
 # Bridge: the LP Weyl relation off the origin to the frozen HB statement

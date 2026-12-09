@@ -1,15 +1,19 @@
-import HarmonicBalls.FirstPass.S11h.PinchCertificate11_17
-import HarmonicBalls.FirstPass.S11h.Assemble11_17
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11h.CorridorSup11_17
-import HarmonicBalls.FirstPass.S11h.ShiftMetric11_17
-import HarmonicBalls.FirstPass.S11h.GreenField11_17
-import HarmonicBalls.FirstPass.S11h.MassCoord11_17
-import HarmonicBalls.FirstPass.S11h.CoordDistDiam11_17
-import HarmonicBalls.FirstPass.S11h.GreenPotential11_17
-import HarmonicBalls.FirstPass.S11h.SphereSup11_17
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.Frozen.S11g
+module
+
+public import HarmonicBalls.FirstPass.S11h.PinchCertificate11_17
+public import HarmonicBalls.FirstPass.S11h.Assemble11_17
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11h.CorridorSup11_17
+public import HarmonicBalls.FirstPass.S11h.ShiftMetric11_17
+public import HarmonicBalls.FirstPass.S11h.GreenField11_17
+public import HarmonicBalls.FirstPass.S11h.MassCoord11_17
+public import HarmonicBalls.FirstPass.S11h.CoordDistDiam11_17
+public import HarmonicBalls.FirstPass.S11h.GreenPotential11_17
+public import HarmonicBalls.FirstPass.S11h.SphereSup11_17
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.Frozen.S11g
+
+@[expose] public section
 
 /-!
 # Lemma 11.17: the field-level certificate `PinchCertificateStmt` from frozen inputs

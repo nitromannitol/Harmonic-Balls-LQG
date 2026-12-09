@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenBall
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenBall
+
+@[expose] public section
 
 /-! # Scaling the Green function of a disc -/
 

@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11i.CertMeasurable
-import HarmonicBalls.FirstPass.S11ah.Cutoff
-import HarmonicBalls.FirstPass.S11ah.LengthTransport
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11i.CertMeasurable
+public import HarmonicBalls.FirstPass.S11ah.Cutoff
+public import HarmonicBalls.FirstPass.S11ah.LengthTransport
+
+@[expose] public section
 
 /-!
 # Local-domain measurability of the certificate event

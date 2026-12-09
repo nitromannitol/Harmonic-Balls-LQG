@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.AccumulationDiscCompatibility
-import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureAdmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.AccumulationDiscCompatibility
+public import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureAdmissibility
+
+@[expose] public section
 
 /-! # Admissibility for deletions with locally finite accumulation -/
 
@@ -224,7 +228,5 @@ theorem not_mem_supersolutionsOn_accumulating_punctured_of_compact_containment
   have hboundary : a ∈ closure (clusterOn μ (ball (0 : ℂ) R \ K) z t) :=
     heq.symm ▸ subset_closure hac
   exact (hcl hboundary).2 ha
-
-
 
 end HarmonicBalls

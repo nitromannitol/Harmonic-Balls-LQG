@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockOriginDivergenceLaw
-import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
-import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockOriginDivergenceLaw
+public import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+
+@[expose] public section
 
 /-! # LQG clocks from every start from the positivity at one start
 

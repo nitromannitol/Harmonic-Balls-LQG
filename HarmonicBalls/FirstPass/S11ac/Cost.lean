@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11ac.Constants
-import HarmonicBalls.FirstPass.S11ac.RatioLimit
+module
+
+public import HarmonicBalls.FirstPass.S11ac.Constants
+public import HarmonicBalls.FirstPass.S11ac.RatioLimit
+
+@[expose] public section
 
 /-! # Piece constants `κ_j`
 

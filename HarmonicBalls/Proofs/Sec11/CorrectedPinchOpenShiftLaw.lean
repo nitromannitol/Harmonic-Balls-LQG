@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThirdShift
-import HarmonicBalls.Steps.Sec11.PinchMetricMeasureObservable
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThirdShift
+public import HarmonicBalls.Steps.Sec11.PinchMetricMeasureObservable
+
+@[expose] public section
 
 /-! # Transfer of the open-certificate pinch construction -/
 

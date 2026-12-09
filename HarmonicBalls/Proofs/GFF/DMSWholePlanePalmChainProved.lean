@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.DMSWholePlaneConsumers
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmMarkedEquality
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmStepMDMS
+module
+
+public import HarmonicBalls.Proofs.GFF.DMSWholePlaneConsumers
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmMarkedEquality
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmStepMDMS
+
+@[expose] public section
 
 /-!
 # The Palm chain heads for actual whole-plane fields

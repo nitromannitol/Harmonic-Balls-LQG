@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.LocalOdometerIncrement
-import HarmonicBalls.Proofs.Sec5.ClusterMassJump
-import HarmonicBalls.Proofs.Sec5.BoundaryDiscontinuityCount
-import HarmonicBalls.Proofs.Sec5.UniformCompactExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalOdometerIncrement
+public import HarmonicBalls.Proofs.Sec5.ClusterMassJump
+public import HarmonicBalls.Proofs.Sec5.BoundaryDiscontinuityCount
+public import HarmonicBalls.Proofs.Sec5.UniformCompactExhaustion
+
+@[expose] public section
 
 /-! # Continuity of interior cluster mass
 

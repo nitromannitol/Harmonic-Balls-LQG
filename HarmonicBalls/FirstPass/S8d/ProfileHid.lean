@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S8d.TorusGoodIterate
-import HarmonicBalls.FirstPass.S8c.TorusGood
-import HarmonicBalls.FirstPass.S8c.Measurability
-import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+module
+
+public import HarmonicBalls.FirstPass.S8d.TorusGoodIterate
+public import HarmonicBalls.FirstPass.S8c.TorusGood
+public import HarmonicBalls.FirstPass.S8c.Measurability
+public import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+
+@[expose] public section
 
 /-! # helper: the torus identity `hid` on the profile space, almost surely
 

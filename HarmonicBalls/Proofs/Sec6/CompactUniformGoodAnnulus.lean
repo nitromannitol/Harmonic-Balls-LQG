@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SpatialUniformGoodAnnulus
+module
+
+public import HarmonicBalls.Proofs.Sec6.SpatialUniformGoodAnnulus
+
+@[expose] public section
 
 /-! # Good-annulus thresholds on compact centre and radius sets
 

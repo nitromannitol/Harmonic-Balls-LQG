@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.ComplementComponents
+module
+
+public import HarmonicBalls.Proofs.Sec10.ComplementComponents
+
+@[expose] public section
 
 /-!
 # Local connectivity away from the frontier

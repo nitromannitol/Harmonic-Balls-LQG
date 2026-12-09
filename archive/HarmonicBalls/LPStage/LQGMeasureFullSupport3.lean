@@ -1,10 +1,14 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGMeasureFullSupport2
-import HarmonicBalls.LPStage.LQGMeasureFullSupport
-import HarmonicBalls.LPStage.LQGMeasureInputs
-import HarmonicBalls.LPStage.LQGMeasureNonatomic
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassScaled
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassWeight
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGMeasureFullSupport2
+public import HarmonicBalls.LPStage.LQGMeasureFullSupport
+public import HarmonicBalls.LPStage.LQGMeasureInputs
+public import HarmonicBalls.LPStage.LQGMeasureNonatomic
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassScaled
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassWeight
+
+@[expose] public section
 
 /-!
 # The ball clause of arXiv:2208.11795, Lemma 2.4 from the multiscale bound, part A

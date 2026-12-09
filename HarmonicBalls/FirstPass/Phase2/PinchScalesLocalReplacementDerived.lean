@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.PinchScalesSeedInputsDerived
-import HarmonicBalls.FirstPass.Phase2.RootedInsertionContinuityDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.PinchScalesSeedInputsDerived
+public import HarmonicBalls.FirstPass.Phase2.RootedInsertionContinuityDerived
+
+@[expose] public section
 
 /-!
 # Lemma 11.13 and Proposition 11.11 (canonical exponent) from the local metric replacement alone

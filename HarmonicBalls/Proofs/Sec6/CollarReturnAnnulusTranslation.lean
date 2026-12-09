@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CollarReturnTransport
-import HarmonicBalls.Proofs.Sec6.NearbyAnnulusBoundary
+module
+
+public import HarmonicBalls.Proofs.Sec6.CollarReturnTransport
+public import HarmonicBalls.Proofs.Sec6.NearbyAnnulusBoundary
+
+@[expose] public section
 
 /-! # Annular geometry for translated collar returns -/
 

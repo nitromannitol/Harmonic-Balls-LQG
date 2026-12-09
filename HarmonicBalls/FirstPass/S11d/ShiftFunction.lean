@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11d.SmoothCutoff
+module
+
+public import HarmonicBalls.FirstPass.S11d.SmoothCutoff
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, the shift function `g = -(c/ξ) φ`

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedObservedBindLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedObservedBindLaw
+
+@[expose] public section
 
 /-! # Rooted laws in equivalent field coordinates
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.CompactComponentSeparation
+module
+
+public import HarmonicBalls.Proofs.Sec10.CompactComponentSeparation
+
+@[expose] public section
 
 /-!
 # Boundary bumping for compact connected subsets

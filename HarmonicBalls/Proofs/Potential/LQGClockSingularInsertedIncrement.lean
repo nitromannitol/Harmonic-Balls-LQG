@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockSingularIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockSingularIncrement
+
+@[expose] public section
 
 /-! # Inserted clock increments near the insertion
 

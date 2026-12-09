@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocalCompactFamilyRepresentative
-import HarmonicBalls.Proofs.Sec5.CompactStrongCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalCompactFamilyRepresentative
+public import HarmonicBalls.Proofs.Sec5.CompactStrongCompatibility
+
+@[expose] public section
 
 /-! # Compact containment via restricted measures -/
 

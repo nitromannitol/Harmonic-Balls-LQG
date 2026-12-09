@@ -1,17 +1,22 @@
-import HarmonicBalls.Basic
-import HarmonicBalls.Proofs.Sec11.Closure.CorrectedFixedGeometry
-import HarmonicBalls.Proofs.Sec11.Closure.FixedGeometry
-import HarmonicBalls.Proofs.Sec11.Closure.FixedMassDiameter
-import HarmonicBalls.Proofs.Sec11.Closure.FixedMassDiameterOutside
-import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositive
-import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveNull
-import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveStaged
-import HarmonicBalls.Proofs.Sec11.Closure.LocalCertificate
-import HarmonicBalls.Proofs.Sec11.Closure.MassDiameterInside
-import HarmonicBalls.Proofs.Sec11.Closure.MetricBridgeZero
-import HarmonicBalls.Proofs.Sec11.Closure.MetricMeasurableZero
-import HarmonicBalls.Proofs.Sec11.Closure.NullConditionalGrowth
-import HarmonicBalls.Proofs.Sec11.Closure.PinchEventTypeZero
-import HarmonicBalls.Proofs.Sec11.Closure.PinchedSigmaLe
-import HarmonicBalls.Proofs.Sec11.Closure.RandomMeasureMeasurable
-import HarmonicBalls.Proofs.Sec11.Closure.TailNormalization
+module
+
+public import HarmonicBalls.Basic
+public import HarmonicBalls.Proofs.Sec11.Closure.CorrectedFixedGeometry
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedGeometry
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedMassDiameter
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedMassDiameterOutside
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositive
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveNull
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveStaged
+public import HarmonicBalls.Proofs.Sec11.Closure.LocalCertificate
+public import HarmonicBalls.Proofs.Sec11.Closure.MassDiameterInside
+public import HarmonicBalls.Proofs.Sec11.Closure.MetricBridgeZero
+public import HarmonicBalls.Proofs.Sec11.Closure.MetricMeasurableZero
+public import HarmonicBalls.Proofs.Sec11.Closure.NullConditionalGrowth
+public import HarmonicBalls.Proofs.Sec11.Closure.PinchEventTypeZero
+public import HarmonicBalls.Proofs.Sec11.Closure.PinchedSigmaLe
+public import HarmonicBalls.Proofs.Sec11.Closure.RandomMeasureMeasurable
+public import HarmonicBalls.Proofs.Sec11.Closure.TailNormalization
+
+@[expose] public section
+

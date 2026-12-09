@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchNormalizedFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchNormalizedFrequency
+
+@[expose] public section
 
 /-! # Unit-scale pinch probability and normalized frequency
 
@@ -63,6 +67,5 @@ theorem IsWholePlaneGFF.ae_positive_internal_pinch_frequency_of_normalized_metri
   refine ⟨δ, ⟨hδpos, hδone⟩, ?_⟩
   exact hGFF.ae_internal_pinch_frequency_of_normalized_metric P hμ hfull hD hconfig M
     hmetric hstat δ hδprob
-
 
 end HarmonicBalls

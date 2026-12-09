@@ -1,13 +1,17 @@
-import HarmonicBalls.FirstPass.Phase2.Step8HrefOfModel
-import HarmonicBalls.FirstPass.Phase2.CampbellTranslate
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
-import HarmonicBalls.FirstPass.Phase2.LengthUnivDerived
-import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
-import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived2
-import HarmonicBalls.FirstPass.S11i.Final11_13
-import HarmonicBalls.FirstPass.S11r.RootedTranslate
-import HarmonicBalls.FirstPass.S11r.RootedLocalIdent
-import HarmonicBalls.FirstPass.S11r.RootedHrefGlobal
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8HrefOfModel
+public import HarmonicBalls.FirstPass.Phase2.CampbellTranslate
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+public import HarmonicBalls.FirstPass.Phase2.LengthUnivDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
+public import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived2
+public import HarmonicBalls.FirstPass.S11i.Final11_13
+public import HarmonicBalls.FirstPass.S11r.RootedTranslate
+public import HarmonicBalls.FirstPass.S11r.RootedLocalIdent
+public import HarmonicBalls.FirstPass.S11r.RootedHrefGlobal
+
+@[expose] public section
 
 /-!
 # Lemma 11.13, Step 8: the model certificate at the root for the ball decoders

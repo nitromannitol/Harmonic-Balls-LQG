@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.InternalPinchScales
-import HarmonicBalls.Steps.Sec11.BoundaryClearance
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalPinchScales
+public import HarmonicBalls.Steps.Sec11.BoundaryClearance
+
+@[expose] public section
 
 /-! # Boundary clearance for the strengthened pinch event
 
@@ -64,6 +68,5 @@ theorem measure_pos_pinchPointEventWithInternalBounds_of_boundaryClearance
   apply measure_mono
   intro ω hω
   exact pinchPointEventWithInternalBounds_of_boundaryClearance hω.1 hω.2.1 hω.2.2.1 hω.2.2.2
-
 
 end HarmonicBalls

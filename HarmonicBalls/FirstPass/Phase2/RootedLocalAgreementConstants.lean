@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementObs
-import HarmonicBalls.FirstPass.S11c.ShiftObs11_7
-import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementObs
+public import HarmonicBalls.FirstPass.S11c.ShiftObs11_7
+public import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+
+@[expose] public section
 
 /-!
 # The rooted constants of two normalizing test functions combine

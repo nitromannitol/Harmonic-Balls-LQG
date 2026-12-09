@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.DilatePinch
-import HarmonicBalls.FirstPass.S11i.WindowShift
-import HarmonicBalls.FirstPass.S11i.Step13Extend
+module
+
+public import HarmonicBalls.FirstPass.S11i.DilatePinch
+public import HarmonicBalls.FirstPass.S11i.WindowShift
+public import HarmonicBalls.FirstPass.S11i.Step13Extend
+
+@[expose] public section
 
 /-!
 # Lemma 11.13, Steps 13-14: from certificate window frequencies to pinch window counts

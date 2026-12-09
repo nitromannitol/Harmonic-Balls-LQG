@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFFAffineInvariance
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFFAffineInvariance
+
+@[expose] public section
 
 /-!
 # Mixtures of whole-plane GFFs over the dyadic scales

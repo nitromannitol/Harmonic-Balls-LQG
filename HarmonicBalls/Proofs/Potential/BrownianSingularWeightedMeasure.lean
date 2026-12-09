@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianSingularWeightedPairGeneral
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSingularWeightedPairGeneral
+
+@[expose] public section
 
 /-! # Singularly weighted spatial Brownian occupation
 

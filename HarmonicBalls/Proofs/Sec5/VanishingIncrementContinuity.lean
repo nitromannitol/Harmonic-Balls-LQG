@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ContactLocalExclusion
-import HarmonicBalls.Proofs.Sec5.ClusterLeftContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.ContactLocalExclusion
+public import HarmonicBalls.Proofs.Sec5.ClusterLeftContinuity
+
+@[expose] public section
 
 /-! # Boundary-contact continuity and vanishing increments
 
@@ -161,7 +165,6 @@ theorem ae_cluster_right_continuity_of_vanishing_increment_and_sphere_inclusion
       have hge : 1 ≤ dist x 0 := le_of_not_gt (by simpa only [mem_ball] using hxball)
       exact le_antisymm hle hge
     exact hsphere ⟨hx', mem_sphere.mpr hxdist⟩
-
 
 /-- Vanishing changes in total mass imply vanishing mass of increments for
 an increasing family of open sets with finite initial mass. -/

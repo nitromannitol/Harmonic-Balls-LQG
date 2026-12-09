@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-!
 # Gaussian tail of the circle average of the whole-plane GFF at the origin

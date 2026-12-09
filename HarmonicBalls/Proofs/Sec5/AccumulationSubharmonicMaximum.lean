@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.PuncturedSubharmonicMaximum
-import HarmonicBalls.Proofs.Sec5.AccumulationBarrierCover
-import HarmonicBalls.Proofs.Sec5.ClosedSetMaximumPrinciple
+module
+
+public import HarmonicBalls.Proofs.Sec5.PuncturedSubharmonicMaximum
+public import HarmonicBalls.Proofs.Sec5.AccumulationBarrierCover
+public import HarmonicBalls.Proofs.Sec5.ClosedSetMaximumPrinciple
+
+@[expose] public section
 
 /-! # Subharmonic comparison away from a closed deletion -/
 
@@ -343,6 +347,5 @@ theorem greenFunction_ball_sdiff_of_locally_finite_accumulation
     greatestHarmonicMinorant_ball_sdiff_of_locally_finite_accumulation hKclosed hL hK hz hx,
     EReal.toReal_coe, greenFunction, ite_eq_left ⟨hz.1, hx.1, Ne.symm hxz⟩,
     greatestHarmonicMinorant_ball hz.1 hx.1, EReal.toReal_coe]
-
 
 end HarmonicBalls

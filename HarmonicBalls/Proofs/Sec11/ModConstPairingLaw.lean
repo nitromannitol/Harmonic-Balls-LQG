@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchModConstGerm
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchModConstGerm
+
+@[expose] public section
 
 /-! # Pairing-law comparison modulo constants
 
@@ -161,6 +165,5 @@ theorem ae_internal_pinchBlockDensity_of_modConst_pairing_law
       (hQ.fieldSigmaAlgebra_le α _)) hXgerm
     (origin_modConst_germ_trivial_of_modConst_pairing_law P Q hQ α hr hAC)
     hXm hbound hX (pointwiseBirkhoff_of_latticeProb _ _ _) hstat δ hδ
-
 
 end HarmonicBalls

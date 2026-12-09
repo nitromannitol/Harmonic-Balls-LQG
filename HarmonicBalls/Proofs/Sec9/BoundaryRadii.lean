@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.WeakUniqueness
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec9.WeakUniqueness
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+
+@[expose] public section
 
 /-!
 # Reduction of boundary nullity to integer radii

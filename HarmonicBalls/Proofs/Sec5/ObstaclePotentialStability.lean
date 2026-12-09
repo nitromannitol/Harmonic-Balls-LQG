@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
-import Mathlib.Topology.ContinuousMap.Compact
-import HarmonicBalls.Proofs.Sec6.PotentialMeasureMeasurable
-import HarmonicBalls.Proofs.Sec5.ExitHorizon
+module
+
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+public import Mathlib.Topology.ContinuousMap.Compact
+public import HarmonicBalls.Proofs.Sec6.PotentialMeasureMeasurable
+public import HarmonicBalls.Proofs.Sec5.ExitHorizon
+
+@[expose] public section
 
 /-! # Stability of the shifted obstacle problem in the Green potential -/
 

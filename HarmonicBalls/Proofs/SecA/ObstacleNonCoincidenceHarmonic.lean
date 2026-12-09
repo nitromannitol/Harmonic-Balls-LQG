@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.SecA.ObstacleNonCoincidenceHarmonic
-import HarmonicBalls.Proofs.SecA.ObstacleLeastSuperharmonicMajorant
-import Mathlib.Analysis.Complex.Harmonic.MeanValue
+module
+
+public import HarmonicBalls.Steps.SecA.ObstacleNonCoincidenceHarmonic
+public import HarmonicBalls.Proofs.SecA.ObstacleLeastSuperharmonicMajorant
+public import Mathlib.Analysis.Complex.Harmonic.MeanValue
+
+@[expose] public section
 
 /-!
 # Lemma A.2: proofs of Steps 2 and 3

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ConeProbabilityFromLiterature
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeProbabilityFromLiterature
+
+@[expose] public section
 
 /-! # Conditional consumer for Lemma 11.8
 

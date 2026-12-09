@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularContinuumConvergence
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularGlobalMeasurableLimit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularContinuumConvergence
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularGlobalMeasurableLimit
+
+@[expose] public section
 
 /-! # Uniform L¹ convergence of annular clocks
 

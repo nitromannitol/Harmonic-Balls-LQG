@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.ClusterJumpDeficit
+module
+
+public import HarmonicBalls.Proofs.Sec5.ClusterJumpDeficit
+
+@[expose] public section
 
 /-! # Disjoint immediate cluster increments
 

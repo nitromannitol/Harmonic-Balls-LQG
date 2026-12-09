@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylScalingOrder
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-! # Internal metric monotonicity for negative Weyl bumps
 

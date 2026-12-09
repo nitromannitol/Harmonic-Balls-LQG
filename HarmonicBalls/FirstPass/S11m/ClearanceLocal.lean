@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+module
+
+public import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+
+@[expose] public section
 
 /-!
 # Localized countable clearance chains

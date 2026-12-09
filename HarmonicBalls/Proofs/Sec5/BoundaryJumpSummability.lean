@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.QuantitativeBoundaryJump
-import Mathlib.Topology.Algebra.InfiniteSum.Real
+module
+
+public import HarmonicBalls.Proofs.Sec5.QuantitativeBoundaryJump
+public import Mathlib.Topology.Algebra.InfiniteSum.Real
+
+@[expose] public section
 
 /-! # Summability of boundary jumps
 
@@ -121,6 +125,5 @@ theorem ae_summable_infDist_cluster_future_points
   · exact fun s hs => (hopen s 1 hs zero_lt_one z hz).2.1.isPreconnected.closure
   · exact fun _ _ => ⟨z, self_mem_cluster hz⟩
   · exact fun t ht' => hinter t ht' z hz
-
 
 end HarmonicBalls

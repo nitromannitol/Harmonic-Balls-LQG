@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockOriginDivergenceScaling
-import HarmonicBalls.Proofs.Potential.LBMClauseOneStart
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockOriginDivergenceScaling
+public import HarmonicBalls.Proofs.Potential.LBMClauseOneStart
+
+@[expose] public section
 
 /-! # The LBM clause of Proposition 2.5 for `0 < γ < 2`
 

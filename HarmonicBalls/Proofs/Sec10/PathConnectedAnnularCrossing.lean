@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.NestedContinuumCrossing
+module
+
+public import HarmonicBalls.Proofs.Sec10.NestedContinuumCrossing
+
+@[expose] public section
 
 /-!
 # Annular crossings of path-connected continua

@@ -1,8 +1,12 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Defs.HarmonicBall
-import HarmonicBalls.Defs.Geometry
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Defs.HarmonicBall
+public import HarmonicBalls.Defs.Geometry
+
+@[expose] public section
 
 /-! # Existence, uniqueness, boundary geometry and locality of harmonic balls
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
-import HarmonicBalls.Proofs.Potential.FiniteSourceDiscCorrection
-import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
+public import HarmonicBalls.Proofs.Potential.FiniteSourceDiscCorrection
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
+
+@[expose] public section
 
 /-!
 # Integrated harmonic correction on a bounded domain
@@ -123,6 +127,5 @@ theorem exists_harmonic_generalDomain_transposed_correction
   rw [integral_congr_ae heq, integral_sub hi hgi]
   congr 1
   simp only [greenPotential, greenFunction_univ_eq_newtonKernel, newtonKernel_comm]
-
 
 end HarmonicBalls

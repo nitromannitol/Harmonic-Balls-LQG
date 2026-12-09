@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HolePersistenceAtBoundaryContact
-import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
+module
+
+public import HarmonicBalls.Proofs.Sec10.HolePersistenceAtBoundaryContact
+public import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
+
+@[expose] public section
 
 /-! # Finite families of holes at boundary contact
 

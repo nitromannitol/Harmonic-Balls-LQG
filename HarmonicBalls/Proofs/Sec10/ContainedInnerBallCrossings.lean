@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ContainedSharpCrossings
-import HarmonicBalls.Proofs.Sec10.ComplementComponents
+module
+
+public import HarmonicBalls.Proofs.Sec10.ContainedSharpCrossings
+public import HarmonicBalls.Proofs.Sec10.ComplementComponents
+
+@[expose] public section
 
 /-!
 # Crossing bounds when the inner disk is contained

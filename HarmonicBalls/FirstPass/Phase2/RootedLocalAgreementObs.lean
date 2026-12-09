@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
-import HarmonicBalls.FirstPass.S11r.RootedLocalIdent
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
+public import HarmonicBalls.FirstPass.S11r.RootedLocalIdent
+
+@[expose] public section
 
 /-!
 # Restriction of mean-zero observations from a disk `D` to a subdomain `V ⊆ D` (step 3 of the local-agreement route for `hN2`)

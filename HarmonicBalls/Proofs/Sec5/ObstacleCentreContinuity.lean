@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ObstacleCentreStability
-import HarmonicBalls.Proofs.Sec5.PotentialMeasurableDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec5.ObstacleCentreStability
+public import HarmonicBalls.Proofs.Sec5.PotentialMeasurableDecoder
+
+@[expose] public section
 
 /-! # Continuity of the obstacle as its pole moves -/
 

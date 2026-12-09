@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.DyadicVeryGoodPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.DyadicVeryGoodPrevalence
+
+@[expose] public section
 
 /-! # Passing a dyadic block count to inverse powers of eight
 

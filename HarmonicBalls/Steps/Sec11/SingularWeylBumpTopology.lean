@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylBumpTopology
-import HarmonicBalls.Steps.Sec11.WeylFieldZero
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylBumpTopology
+public import HarmonicBalls.Steps.Sec11.WeylFieldZero
+
+@[expose] public section
 
 /-! # Topology of a singular-field metric after a Weyl bump
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11c.Chain
-import HarmonicBalls.FirstPass.S11c.Closed
-import HarmonicBalls.FirstPass.S11c.Classes
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.FirstPass.S11c.Chain
+public import HarmonicBalls.FirstPass.S11c.Closed
+public import HarmonicBalls.FirstPass.S11c.Classes
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the pointwise shifted bound on the square

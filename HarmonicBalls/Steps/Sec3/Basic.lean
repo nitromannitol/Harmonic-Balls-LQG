@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.SecA.AppendixA
-import HarmonicBalls.Proofs.Potential.Fundamental
-import HarmonicBalls.Draft.Section3
+module
+
+public import HarmonicBalls.Steps.SecA.AppendixA
+public import HarmonicBalls.Proofs.Potential.Fundamental
+public import HarmonicBalls.Draft.Section3
+
+@[expose] public section
 
 /-!
 # Section 3 from Appendix A: the almost sure event and the substitution

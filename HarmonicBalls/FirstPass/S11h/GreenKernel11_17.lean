@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.Annuli
-import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
-import HarmonicBalls.Proofs.Potential.GreenPositivity
+module
+
+public import HarmonicBalls.Defs.Annuli
+public import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+public import HarmonicBalls.Proofs.Potential.GreenPositivity
+
+@[expose] public section
 
 /-!
 # Lemma 11.17: the Green kernel of the annulus potential is lower semicontinuous

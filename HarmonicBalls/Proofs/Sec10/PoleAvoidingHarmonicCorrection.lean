@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.DominatedComponentRiesz
-import HarmonicBalls.Proofs.Sec6.ContinuousHarmonic
+module
+
+public import HarmonicBalls.Proofs.Sec10.DominatedComponentRiesz
+public import HarmonicBalls.Proofs.Sec6.ContinuousHarmonic
+
+@[expose] public section
 
 /-! # Harmonic correction for pole-avoiding component unions -/
 

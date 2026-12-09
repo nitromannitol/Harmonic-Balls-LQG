@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.WholePlaneMetricLocality
-import HarmonicBalls.Proofs.Sec11.PinchFrequencyLQG
+module
+
+public import HarmonicBalls.Proofs.Sec11.WholePlaneMetricLocality
+public import HarmonicBalls.Proofs.Sec11.PinchFrequencyLQG
+
+@[expose] public section
 
 /-! # Whole-plane pinch frequency
 
@@ -51,6 +55,5 @@ theorem IsWholePlaneGFF.ae_internal_pinch_frequency_zeroCharge
   have hmetric := h.exists_modConst_dyadic_internalMetrics_zeroCharge hd
   exact h.ae_internal_pinch_frequency_of_normalizedLQG hAff hCC hγ hγ₂ hα hμ hfull
     𝔇 h𝔇 hD haxioms hconfig M hmetric δ hδ
-
 
 end HarmonicBalls

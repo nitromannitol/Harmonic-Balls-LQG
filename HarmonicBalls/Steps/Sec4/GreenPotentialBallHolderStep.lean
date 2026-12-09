@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Obstacle
+module
+
+public import HarmonicBalls.Defs.Obstacle
+
+@[expose] public section
 
 /-!
 # Gap G4: the quantitative Green clause of Proposition 2.5 on a disc

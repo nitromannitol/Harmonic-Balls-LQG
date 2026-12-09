@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.GreenLocalVolumeBound
-import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenLocalVolumeBound
+public import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+
+@[expose] public section
 
 /-!
 # L¹ continuity of the zero-extended Green row in the pole

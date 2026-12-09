@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs8
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs8b
-import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
-import HarmonicBalls.FirstPass.Phase2.CameronMartinEventTransferDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs8
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs8b
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinEventTransferDerived
+
+@[expose] public section
 
 /-! Binder-hygiene wrappers.
 Each counted-family wrapper `<counted>_derivedInputs8` (DerivedInputs8.lean, DerivedInputs8b.lean) that has the

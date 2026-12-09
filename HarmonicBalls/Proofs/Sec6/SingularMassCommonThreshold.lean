@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularMassCommonRadii
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularMassCommonRadii
+
+@[expose] public section
 
 /-! # A common good-annulus threshold at singular roots and grid centres
 

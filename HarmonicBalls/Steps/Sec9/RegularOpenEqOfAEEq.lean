@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section9
-import HarmonicBalls.Draft.Section2
+module
+
+public import HarmonicBalls.Draft.Section9
+public import HarmonicBalls.Draft.Section2
+
+@[expose] public section
 
 /-!
 # Lemma 9.4: regular open sets which agree `μ_h`-almost everywhere are equal

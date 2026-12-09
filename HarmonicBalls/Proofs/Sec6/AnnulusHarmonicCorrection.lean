@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusOdometerPotential
-import HarmonicBalls.Proofs.Sec6.DominatedDiscPotential
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusOdometerPotential
+public import HarmonicBalls.Proofs.Sec6.DominatedDiscPotential
+
+@[expose] public section
 
 /-! # Harmonic correction of the odometer on an annulus
 

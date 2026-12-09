@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedLogarithmicShift
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedLogarithmicShift
+
+@[expose] public section
 
 /-! # Equivalence under local smooth shifts
 

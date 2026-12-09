@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.FrontierTwoComponents
+module
+
+public import HarmonicBalls.Proofs.Sec10.FrontierTwoComponents
+
+@[expose] public section
 
 /-! # Minimal separation without closedness restrictions
 

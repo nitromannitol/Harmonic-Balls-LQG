@@ -1,11 +1,15 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs16
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.Phase2.PlaneDomainDerived
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedMassDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs16
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.Phase2.PlaneDomainDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedMassDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+
+@[expose] public section
 
 /-! Binder-hygiene wrappers.
 The 23 counted wrappers of the DI15 family (the 8 `_derivedInputs16` wrappers, and the 15 `_derivedInputs15`

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.SingularPrescribedGridCommonParameters
-import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
-import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularPrescribedGridCommonParameters
+public import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
+public import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+
+@[expose] public section
 
 /-! # Very-good prevalence at prescribed grid points near singular roots
 

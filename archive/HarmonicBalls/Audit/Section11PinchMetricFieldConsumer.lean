@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
-import HarmonicBalls.Proofs.Sec11.PinchInnerPositivity
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
+public import HarmonicBalls.Proofs.Sec11.PinchInnerPositivity
+
+@[expose] public section
 
 /-! # Positive subsets from the staged metric-field axioms
 

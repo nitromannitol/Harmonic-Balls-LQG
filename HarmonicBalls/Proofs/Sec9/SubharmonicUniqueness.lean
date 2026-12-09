@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.ObstacleComparison
-import HarmonicBalls.Steps.Sec9.SubharmonicUniqueness
+module
+
+public import HarmonicBalls.Proofs.Sec9.ObstacleComparison
+public import HarmonicBalls.Steps.Sec9.SubharmonicUniqueness
+
+@[expose] public section
 
 /-!
 # Green test functions for Proposition 9.2

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.ReflectedDiscountedGreen
-import HarmonicBalls.Proofs.Potential.ReflectedClockUnbounded
-import HarmonicBalls.Proofs.Potential.ReflectedClockResolvent
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedDiscountedGreen
+public import HarmonicBalls.Proofs.Potential.ReflectedClockUnbounded
+public import HarmonicBalls.Proofs.Potential.ReflectedClockResolvent
+
+@[expose] public section
 
 /-!
 # The centered resolvent identity of the time change

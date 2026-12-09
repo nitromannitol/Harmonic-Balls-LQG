@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstPositive
-import HarmonicBalls.Proofs.Sec11.PinchSecondConditionalAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstPositive
+public import HarmonicBalls.Proofs.Sec11.PinchSecondConditionalAssembly
+
+@[expose] public section
 
 /-! # Joint positivity of the first and second pinch certificates -/
 

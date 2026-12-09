@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.WeylBoundaryGap
-import HarmonicBalls.Steps.Sec11.PinchSmoothWeylBump
-import HarmonicBalls.Steps.Sec11.WeylFieldZero
-import HarmonicBalls.Steps.Sec11.PinchThirdThresholds
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylBoundaryGap
+public import HarmonicBalls.Steps.Sec11.PinchSmoothWeylBump
+public import HarmonicBalls.Steps.Sec11.WeylFieldZero
+public import HarmonicBalls.Steps.Sec11.PinchThirdThresholds
+
+@[expose] public section
 
 /-! # Smooth Weyl shift for the third event
 

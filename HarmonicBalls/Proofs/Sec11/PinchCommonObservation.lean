@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchContinuousObservation
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchContinuousObservation
+
+@[expose] public section
 
 /-! # Common measurable representatives of pinch observations -/
 
@@ -34,6 +38,5 @@ theorem exists_common_pinchEvent_representative_of_continuous_observations
     exists_pinchEvent_representative_of_continuous_observation S μ D hconfig M z hr hD
   have hh := ae_add_measure_iff.mp hEq
   exact ⟨A, hA, he₀.ae_map_iff.mp hh.1, he₁.ae_map_iff.mp hh.2⟩
-
 
 end HarmonicBalls

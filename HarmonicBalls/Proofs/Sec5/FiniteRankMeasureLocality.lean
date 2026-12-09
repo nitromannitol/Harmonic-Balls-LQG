@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.FiniteRankPointRemoval
-import HarmonicBalls.Proofs.Sec5.CountableDeletionLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.FiniteRankPointRemoval
+public import HarmonicBalls.Proofs.Sec5.CountableDeletionLocality
+
+@[expose] public section
 
 /-! # Measure locality outside finite-rank point sets -/
 
@@ -58,6 +62,5 @@ theorem IsLQGLimit.regularizedFamily_eq_of_finiteRank_deletion
     (hcl : closure (Λ t) ⊆ U) : Λ t = Λ' t :=
   regularizedFamily_eq_of_restrict_sdiff_finiteRank hμ hν hVμ hVν hU hK
     (hμlim.restrict_eq hνlim (hU.sdiff hKc) hloc) ht hΛ hΛ' hcl
-
 
 end HarmonicBalls

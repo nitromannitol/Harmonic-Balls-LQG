@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.BoundaryExteriorDefect
-import Mathlib.MeasureTheory.Group.Prod
+module
+
+public import HarmonicBalls.Proofs.Sec9.BoundaryExteriorDefect
+public import Mathlib.MeasureTheory.Group.Prod
+
+@[expose] public section
 
 /-! # Generic translations of planar null sets -/
 

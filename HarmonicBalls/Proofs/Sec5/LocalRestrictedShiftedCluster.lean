@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocalRestrictedPotential
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalRestrictedPotential
+
+@[expose] public section
 
 /-! # Field-local shifted obstacle clusters for restricted measures
 

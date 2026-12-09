@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PhaseCriterionTranslation
-import HarmonicBalls.Proofs.Sec6.CriterionThreeLocalComparison
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseCriterionTranslation
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeLocalComparison
+
+@[expose] public section
 
 /-! # Phase criterion under a singular Weyl weight -/
 

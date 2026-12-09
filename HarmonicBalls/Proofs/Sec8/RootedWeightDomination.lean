@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+
+@[expose] public section
 
 /-! # Domination of localized rooted laws
 

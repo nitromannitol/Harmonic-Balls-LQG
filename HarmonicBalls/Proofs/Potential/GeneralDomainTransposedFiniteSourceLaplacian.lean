@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
-import HarmonicBalls.Proofs.Potential.GeneralDomainGreenLaplacian
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
+public import HarmonicBalls.Proofs.Potential.GeneralDomainGreenLaplacian
+
+@[expose] public section
 
 /-!
 # Distributional Laplacian of the transposed Green potential
@@ -50,6 +54,5 @@ theorem hasLaplacian_generalDomain_transposedGreenPotential {V : Set ℂ}
           have h := ((hasLaplacian_greenFunction_bounded_domain hV hVb hy).2 φ hφ).2.2
           simpa using h
     _ = (∫ x, φ x ∂(0 : Measure ℂ)) - ∫ x, φ x ∂ν := by rw [integral_zero_measure, zero_sub, integral_neg]
-
 
 end HarmonicBalls

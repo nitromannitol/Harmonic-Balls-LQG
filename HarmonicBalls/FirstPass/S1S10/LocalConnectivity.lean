@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Geometry
+module
+
+public import HarmonicBalls.Defs.Geometry
+
+@[expose] public section
 
 /-! # Pointwise local connectedness of `closure G` from crossing components
 

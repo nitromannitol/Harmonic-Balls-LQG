@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec8.RootedWeightDomination
-import HarmonicBalls.Proofs.Sec8.JointVeryGoodMeasurable
-import HarmonicBalls.Proofs.Sec11.PinchObservedRootLaw
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
-import HarmonicBalls.Proofs.Sec8.AnnulusComparisonStationarity
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedWeightDomination
+public import HarmonicBalls.Proofs.Sec8.JointVeryGoodMeasurable
+public import HarmonicBalls.Proofs.Sec11.PinchObservedRootLaw
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+public import HarmonicBalls.Proofs.Sec8.AnnulusComparisonStationarity
+
+@[expose] public section
 
 /-! # Observable rooted transfer from ball restrictions
 

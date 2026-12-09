@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
-import Mathlib.MeasureTheory.SetAlgebra
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
+public import Mathlib.MeasureTheory.SetAlgebra
+
+@[expose] public section
 
 /-! # Normalized restrictions from local mass-ratio versions -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.DiscRecurrenceVolumeGrowth
-import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
+module
+
+public import HarmonicBalls.Proofs.Sec6.DiscRecurrenceVolumeGrowth
+public import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
+
+@[expose] public section
 
 /-! # Translation invariance of disc potential ratios
 
@@ -63,7 +67,6 @@ theorem identDistrib_fineSupportDisc_ratio_translate_of_volumeGrowth
         sub_add_cancel z c⟩
   rw [hb, hk] at ht
   exact ht.symm
-
 
 /-- The lower-tail probability of the disc ratio is independent of its centre. -/
 theorem fineSupportDisc_ratio_lower_tail_eq_of_volumeGrowth

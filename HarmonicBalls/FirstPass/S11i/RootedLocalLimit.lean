@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.RootedLocality
-import HarmonicBalls.FirstPass.S11i.TranslationCanonical
+module
+
+public import HarmonicBalls.FirstPass.S11i.RootedLocality
+public import HarmonicBalls.FirstPass.S11i.TranslationCanonical
+
+@[expose] public section
 
 /-!
 # Almost sure local window frequency at a fixed root (write-up Step 11.5)

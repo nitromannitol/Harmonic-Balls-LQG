@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S11m.CertificateAssembly
-import HarmonicBalls.FirstPass.S11t
-import HarmonicBalls.FirstPass.S11x
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
-import HarmonicBalls.Proofs.Sec2.SingularAtomAtZero
-import HarmonicBalls.FirstPass.S11v.Affine
+module
+
+public import HarmonicBalls.FirstPass.S11m.CertificateAssembly
+public import HarmonicBalls.FirstPass.S11t
+public import HarmonicBalls.FirstPass.S11x
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+public import HarmonicBalls.Proofs.Sec2.SingularAtomAtZero
+public import HarmonicBalls.FirstPass.S11v.Affine
+
+@[expose] public section
 
 /-!
 # Lemma 11.12 (corrected): final assembly from named inputs

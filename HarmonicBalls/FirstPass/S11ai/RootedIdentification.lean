@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11ai
-import HarmonicBalls.FirstPass.S11ai.ShiftCutoff
+module
+
+public import HarmonicBalls.FirstPass.S11ai
+public import HarmonicBalls.FirstPass.S11ai.ShiftCutoff
+
+@[expose] public section
 
 /-!
 # Rooted decoder identification `hId` from the termwise certificate identity

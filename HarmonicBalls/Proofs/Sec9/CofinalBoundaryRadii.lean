@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.BoundaryRadii
+module
+
+public import HarmonicBalls.Proofs.Sec9.BoundaryRadii
+
+@[expose] public section
 
 /-!
 # Reduction of boundary nullity to cofinal radii

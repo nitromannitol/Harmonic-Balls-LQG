@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.FixedSquareFrontierNull
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.FixedSquareFrontierNull
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-!
 # Expectation-level local domination of the zero-charge LQG measure

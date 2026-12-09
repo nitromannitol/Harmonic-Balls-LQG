@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscHorizon
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveHalfDiscConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscHorizon
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveHalfDiscConvergence
+
+@[expose] public section
 
 /-! # Nonpositive half-disc clock convergence on finite horizons
 

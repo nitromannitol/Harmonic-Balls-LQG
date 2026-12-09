@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CountableContinuityExceptions
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import HarmonicBalls.Proofs.Sec5.CountableContinuityExceptions
+public import Mathlib.MeasureTheory.Measure.Prod
+
+@[expose] public section
 
 /-! # Time rescaling and fixed-time continuity
 

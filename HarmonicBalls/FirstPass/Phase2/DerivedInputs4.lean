@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-! # Counted results with the derived inputs removed
 

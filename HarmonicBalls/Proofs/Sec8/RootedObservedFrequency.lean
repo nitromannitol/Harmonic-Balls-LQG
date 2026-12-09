@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
-import HarmonicBalls.Proofs.Sec8.ObservedFrequencyApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
+public import HarmonicBalls.Proofs.Sec8.ObservedFrequencyApproximation
+
+@[expose] public section
 
 /-! # Observable frequency under a normalized rooted law
 

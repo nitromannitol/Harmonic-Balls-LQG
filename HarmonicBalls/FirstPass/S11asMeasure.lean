@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-!
 # Measure half of the rooted local rescaling: observation identity and local proportionality

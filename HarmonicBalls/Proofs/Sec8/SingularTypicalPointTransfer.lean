@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.SingularRootedFrequencyExistingMeasure
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
+module
+
+public import HarmonicBalls.Proofs.Sec8.SingularRootedFrequencyExistingMeasure
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
+
+@[expose] public section
 
 /-! # Typical points of singular LQG measures
 

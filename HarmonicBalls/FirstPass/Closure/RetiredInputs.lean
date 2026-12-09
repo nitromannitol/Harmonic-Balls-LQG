@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Closure.C1112Clean
-import HarmonicBalls.FirstPass.Closure.Main12Canonical
-import HarmonicBalls.FirstPass.Closure.PaperExponent
-import HarmonicBalls.FirstPass.Closure.Sec11Canonical
-import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived2
-import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
+module
+
+public import HarmonicBalls.FirstPass.Closure.C1112Clean
+public import HarmonicBalls.FirstPass.Closure.Main12Canonical
+public import HarmonicBalls.FirstPass.Closure.PaperExponent
+public import HarmonicBalls.FirstPass.Closure.Sec11Canonical
+public import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived2
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
+
+@[expose] public section
 
 /-!
 # Closure theorems from the circle-average limit and whole-plane field existence

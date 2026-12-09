@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellLeftLimit
-import HarmonicBalls.FirstPass.Phase2.CampbellRegularized
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmDMSConstant
-import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
-import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellLeftLimit
+public import HarmonicBalls.FirstPass.Phase2.CampbellRegularized
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmDMSConstant
+public import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+public import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+
+@[expose] public section
 
 /-!
 # Campbell identity for product tests (Duplantier-Miller-Sheffield, Lemma A.10)

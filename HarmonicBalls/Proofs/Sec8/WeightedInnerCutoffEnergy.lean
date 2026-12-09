@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.LogarithmicCutoffEnergy
+module
+
+public import HarmonicBalls.Proofs.Sec8.LogarithmicCutoffEnergy
+
+@[expose] public section
 
 /-! # Weighted energy of the inner logarithmic cutoff
 

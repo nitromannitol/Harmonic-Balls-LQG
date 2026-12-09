@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianSingularWeightEnvelope
-import HarmonicBalls.Proofs.Potential.LQGClockArbitraryRadiusIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSingularWeightEnvelope
+public import HarmonicBalls.Proofs.Potential.LQGClockArbitraryRadiusIncrement
+
+@[expose] public section
 
 /-! # Field increments with singular occupation weights
 

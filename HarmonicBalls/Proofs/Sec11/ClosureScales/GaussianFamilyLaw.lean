@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! # Finite families of a Gaussian process as Gaussian vectors (Route (A), Palm identity)
 

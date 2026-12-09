@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ClosedCrossingContinuum
-import HarmonicBalls.Proofs.Sec10.CenteredBoundaryCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.ClosedCrossingContinuum
+public import HarmonicBalls.Proofs.Sec10.CenteredBoundaryCrossings
+
+@[expose] public section
 
 /-!
 # Complementary crossings from compact-continuum boundary bumping

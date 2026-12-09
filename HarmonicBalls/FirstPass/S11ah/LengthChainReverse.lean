@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11ah.LengthChainCode
-import HarmonicBalls.FirstPass.S11ah.FineChainPath
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11ah.LengthChainCode
+public import HarmonicBalls.FirstPass.S11ah.FineChainPath
+
+@[expose] public section
 
 /-!
 # The chain code gives the length clause

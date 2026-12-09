@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Annuli
-import Mathlib.MeasureTheory.Integral.Indicator
+module
+
+public import HarmonicBalls.Defs.Annuli
+public import Mathlib.MeasureTheory.Integral.Indicator
+
+@[expose] public section
 
 /-! # Continuity of annulus mass
 

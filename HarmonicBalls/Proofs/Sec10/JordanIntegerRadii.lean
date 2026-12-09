@@ -1,9 +1,13 @@
-import HarmonicBalls.Draft.Section10
-import HarmonicBalls.Draft.Section5
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+module
+
+public import HarmonicBalls.Draft.Section10
+public import HarmonicBalls.Draft.Section5
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+
+@[expose] public section
 
 /-!
 # Complementary boundaries at integer radii

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.ActualLQGSignedTestTransfer
-import HarmonicBalls.Proofs.Potential.BoundedJensenPotentialIntegrability
-import HarmonicBalls.Audit.GreenSubharmonicTestClass
+module
+
+public import HarmonicBalls.Proofs.Sec9.ActualLQGSignedTestTransfer
+public import HarmonicBalls.Proofs.Potential.BoundedJensenPotentialIntegrability
+public import HarmonicBalls.Audit.GreenSubharmonicTestClass
+
+@[expose] public section
 
 /-! # Bounded literal signed tests
 

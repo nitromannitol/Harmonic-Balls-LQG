@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11j.CertificateTransfer
-import HarmonicBalls.FirstPass.Frozen.S11c
-import Mathlib.Analysis.Calculus.BumpFunction.Basic
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.MeasureTheory.Integral.CircleAverage
+module
+
+public import HarmonicBalls.FirstPass.S11j.CertificateTransfer
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.MeasureTheory.Integral.CircleAverage
+
+@[expose] public section
 
 /-!
 # Cameron-Martin shift of the log insertion, for the unrooted identity (18)
@@ -111,6 +115,5 @@ theorem ae_mem_addFunPairing_of_ae_mem (hCM : CameronMartinGFFMutualAbsCont.{u})
   have h1 : P {ω | addFunPairing (hC ω) f ∈ Bᶜ} = 0 := hiff.2 h0
   filter_upwards [measure_eq_zero_iff_ae_notMem.1 h1] with ω hω
   simpa using hω
-
 
 end HarmonicBalls

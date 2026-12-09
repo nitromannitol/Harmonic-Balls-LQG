@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.AlmostDisjointFrontierUniqueness
-import HarmonicBalls.Proofs.Sec9.SharpHausdorffComparison
+module
+
+public import HarmonicBalls.Proofs.Sec9.AlmostDisjointFrontierUniqueness
+public import HarmonicBalls.Proofs.Sec9.SharpHausdorffComparison
+
+@[expose] public section
 
 /-!
 # Families with small-dimensional frontier intersections

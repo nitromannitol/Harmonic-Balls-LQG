@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section2
+module
+
+public import HarmonicBalls.Draft.Section2
+
+@[expose] public section
 
 /-!
 # Proposition 2.6: the cited heat kernel continuity theorem of Kigami

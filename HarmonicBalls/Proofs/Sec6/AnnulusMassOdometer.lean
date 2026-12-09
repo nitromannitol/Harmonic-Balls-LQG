@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.DiscMassOdometer
+module
+
+public import HarmonicBalls.Proofs.Sec6.DiscMassOdometer
+
+@[expose] public section
 
 /-! # Annular mass and truncated odometers
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GreenPotentialStoppedReduction
-import MarkovProcess.Trajectory.ExitLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenPotentialStoppedReduction
+public import MarkovProcess.Trajectory.ExitLaw
+
+@[expose] public section
 
 /-!
 # Integrability of stopped potentials

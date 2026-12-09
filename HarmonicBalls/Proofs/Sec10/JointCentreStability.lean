@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.OdometerCentreLowerStability
+module
+
+public import HarmonicBalls.Proofs.Sec5.OdometerCentreLowerStability
+
+@[expose] public section
 
 /-! # Joint spatial and pole stability of clusters away from the pole -/
 

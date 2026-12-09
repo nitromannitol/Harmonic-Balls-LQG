@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
-import HarmonicBalls.FirstPass.S11j.CertificateTransfer
+module
+
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+public import HarmonicBalls.FirstPass.S11j.CertificateTransfer
+
+@[expose] public section
 
 /-!
 # Window frequency under a smooth Cameron-Martin shift (write-up Step 11)

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.Certificate
+module
+
+public import HarmonicBalls.FirstPass.S11i.Certificate
+
+@[expose] public section
 
 /-!
 # Locality of the common certificate (Lemma 11.13)

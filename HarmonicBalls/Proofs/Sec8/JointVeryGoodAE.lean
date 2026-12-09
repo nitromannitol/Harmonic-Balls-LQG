@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.JointVeryGoodMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec8.JointVeryGoodMeasurable
+
+@[expose] public section
 
 /-! # Joint measurability of the very-good comparable-scale event
 

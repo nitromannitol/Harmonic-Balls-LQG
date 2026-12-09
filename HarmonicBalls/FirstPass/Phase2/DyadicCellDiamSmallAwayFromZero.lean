@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.ClosedSquareDiamAwayFromZero
-import HarmonicBalls.FirstPass.Phase2.EnlargedDyadicCellGrid
-import LatticeProb.LQG.InternalMetric.ClosedDyadicGridRectangleSmall
+module
+
+public import HarmonicBalls.FirstPass.Phase2.ClosedSquareDiamAwayFromZero
+public import HarmonicBalls.FirstPass.Phase2.EnlargedDyadicCellGrid
+public import LatticeProb.LQG.InternalMetric.ClosedDyadicGridRectangleSmall
+
+@[expose] public section
 
 /-!
 # Small internal diameters of the clipped enlarged dyadic cells away from the singularity

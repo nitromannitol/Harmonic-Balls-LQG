@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.VIdentity
+module
+
+public import HarmonicBalls.FirstPass.S11r.VIdentity
+
+@[expose] public section
 
 /-!
 # The rooted disk identity with an explicit scalar

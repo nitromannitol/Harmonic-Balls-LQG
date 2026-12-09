@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitL1Limit
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularStoppedUniformLimit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitL1Limit
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularStoppedUniformLimit
+
+@[expose] public section
 
 /-! # Integrable bounds for annular clocks
 

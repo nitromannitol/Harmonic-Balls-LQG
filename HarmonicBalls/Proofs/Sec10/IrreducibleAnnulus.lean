@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.DirectedContinuumIntersection
-import HarmonicBalls.Defs.Geometry
+module
+
+public import HarmonicBalls.Proofs.Sec10.DirectedContinuumIntersection
+public import HarmonicBalls.Defs.Geometry
+
+@[expose] public section
 
 /-!
 # Irreducible continua in an annulus

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.LowMass
-import HarmonicBalls.Proofs.Sec6.PrevalenceGridCard
+module
+
+public import HarmonicBalls.Proofs.Sec6.LowMass
+public import HarmonicBalls.Proofs.Sec6.PrevalenceGridCard
+
+@[expose] public section
 
 /-! # Quantitative lattice covers of the unit disc -/
 

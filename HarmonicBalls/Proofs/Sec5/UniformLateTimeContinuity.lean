@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.UniformCentreExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec5.UniformCentreExhaustion
+
+@[expose] public section
 
 /-! # Uniform late-time control of cluster growth
 

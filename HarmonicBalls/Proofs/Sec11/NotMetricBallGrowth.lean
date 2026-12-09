@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.NotMetricBall
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
-import HarmonicBalls.Steps.Sec3.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec11.NotMetricBall
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+public import HarmonicBalls.Steps.Sec3.Basic
+
+@[expose] public section
 
 /-! # Non-atomicity from LQG volume growth -/
 

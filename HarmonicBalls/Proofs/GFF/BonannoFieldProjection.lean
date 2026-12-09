@@ -1,10 +1,14 @@
-import HarmonicBalls.Proofs.GFF.CoordinateModification
-import LatticeProb.LQG.Metric.Field.GFFInvariance
-import LatticeProb.LQG.Metric.Field.CircleAvgRate
-import LatticeProb.LQG.Metric.Field.MeasurableAvg
-import LatticeProb.LQG.Metric.Field.Measurable
-import HarmonicBalls.Proofs.GFF.FullTestDistributionVersion
-import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+module
+
+public import HarmonicBalls.Proofs.GFF.CoordinateModification
+public import LatticeProb.LQG.Metric.Field.GFFInvariance
+public import LatticeProb.LQG.Metric.Field.CircleAvgRate
+public import LatticeProb.LQG.Metric.Field.MeasurableAvg
+public import LatticeProb.LQG.Metric.Field.Measurable
+public import HarmonicBalls.Proofs.GFF.FullTestDistributionVersion
+public import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+
+@[expose] public section
 
 /-!
 # A whole-plane GFF plus a continuous function, in project coordinates

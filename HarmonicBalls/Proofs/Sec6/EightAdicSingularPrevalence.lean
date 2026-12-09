@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.EightAdicGoodPrevalence
-import HarmonicBalls.Proofs.Sec6.AlmostSureSingularPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.EightAdicGoodPrevalence
+public import HarmonicBalls.Proofs.Sec6.AlmostSureSingularPrevalence
+
+@[expose] public section
 
 /-! # Eight-adic prevalence for logarithmic singularities
 

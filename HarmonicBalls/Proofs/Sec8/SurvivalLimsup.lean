@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.ThresholdAtomMeasurability
-import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+module
+
+public import HarmonicBalls.Proofs.Sec8.ThresholdAtomMeasurability
+public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+
+@[expose] public section
 
 /-! # Limsup witnesses for survival probabilities -/
 

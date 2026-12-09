@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.FieldLocalExactHorizon
-import HarmonicBalls.Proofs.Sec5.UniformContainment
+module
+
+public import HarmonicBalls.Proofs.Sec5.FieldLocalExactHorizon
+public import HarmonicBalls.Proofs.Sec5.UniformContainment
+
+@[expose] public section
 
 /-! # Exact uniform containment at arbitrary horizons -/
 

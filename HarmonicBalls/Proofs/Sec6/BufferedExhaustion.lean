@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.AnnularContinuityExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnularContinuityExhaustion
+
+@[expose] public section
 
 /-! # Buffered exhaustions at a vanishing scale -/
 

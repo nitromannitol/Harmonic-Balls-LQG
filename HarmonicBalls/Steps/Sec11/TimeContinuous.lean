@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.TimeLawAE
+module
+
+public import HarmonicBalls.Steps.Sec11.TimeLawAE
+
+@[expose] public section
 
 /-! # Continuity of the entry time away from rational-time frontiers -/
 

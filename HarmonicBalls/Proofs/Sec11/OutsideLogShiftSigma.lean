@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalMassDiameterCore
-import HarmonicBalls.Proofs.Sec6.AnnulusIteration
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalMassDiameterCore
+public import HarmonicBalls.Proofs.Sec6.AnnulusIteration
+
+@[expose] public section
 
 /-! # Outside sigma algebra under the logarithmic field shift -/
 

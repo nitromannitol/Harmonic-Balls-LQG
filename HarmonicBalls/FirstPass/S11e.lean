@@ -1,8 +1,12 @@
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.S11e.Include
-import HarmonicBalls.FirstPass.S11e.FirstPositive
-import HarmonicBalls.FirstPass.Frozen.S11e
+module
+
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.S11e.Include
+public import HarmonicBalls.FirstPass.S11e.FirstPositive
+public import HarmonicBalls.FirstPass.Frozen.S11e
+
+@[expose] public section
 
 /-!
 # Section 11 pinch positivity
@@ -83,7 +87,5 @@ theorem firstPass_11_15 (hfr : LQGMetricPointwiseAEMeasurableFrozen) : PinchFirs
   refine ⟨_, _, _, _, _, _, _, isCorrectedPinchConfiguration_fixed.toIsPinchPointProofConfiguration, ?_⟩
   intro γ ξ hγ hγ2 Ω _ P hC hcirc D hgff hD
   exact pinchFirst_positive_of_frozen hfr isCorrectedPinchConfiguration_fixed hγ hγ2 P hC hcirc D hgff hD
-
-
 
 end HarmonicBalls

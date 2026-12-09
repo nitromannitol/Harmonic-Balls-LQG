@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec5.ScaleInvariance
-import HarmonicBalls.Proofs.Sec2.AffineField
+module
+
+public import HarmonicBalls.Steps.Sec5.ScaleInvariance
+public import HarmonicBalls.Proofs.Sec2.AffineField
+
+@[expose] public section
 
 /-! # Normalized LQG measures under rescaling -/
 

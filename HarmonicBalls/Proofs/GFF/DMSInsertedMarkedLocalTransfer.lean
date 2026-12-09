@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.DMSActualRootedMarkedIdentity
+module
+
+public import HarmonicBalls.Proofs.GFF.DMSActualRootedMarkedIdentity
+
+@[expose] public section
 
 /-!
 # Marked local identity with an insertion

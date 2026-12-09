@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.ActualLQGWholePlaneLiteralRepresentative
-import HarmonicBalls.Proofs.Potential.GeneralDomainObservationCorrection
-import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+module
+
+public import HarmonicBalls.Proofs.Sec9.ActualLQGWholePlaneLiteralRepresentative
+public import HarmonicBalls.Proofs.Potential.GeneralDomainObservationCorrection
+public import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+
+@[expose] public section
 
 /-! # Restriction of whole-plane potentials
 

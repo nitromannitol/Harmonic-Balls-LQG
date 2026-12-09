@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.ArbitraryRadiusGoodAnnulus
-import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
+module
+
+public import HarmonicBalls.Proofs.Sec6.ArbitraryRadiusGoodAnnulus
+public import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
+
+@[expose] public section
 
 /-! # Simultaneous positive good-annulus thresholds
 

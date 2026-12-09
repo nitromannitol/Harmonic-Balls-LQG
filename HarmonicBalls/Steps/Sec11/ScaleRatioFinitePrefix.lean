@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.CompactDiameterSpecialization
+module
+
+public import HarmonicBalls.Steps.Sec11.CompactDiameterSpecialization
+
+@[expose] public section
 
 /-! # Finite prefixes of scale ratios
 
@@ -44,6 +48,5 @@ theorem exists_uniform_exponential_scale_ratio_of_eventually_le
   apply exists_finite_uniform_bound_of_eventually_le _ _ C hC h
   intro n
   exact ENNReal.div_ne_top (ha n) (ENNReal.ofReal_pos.mpr (Real.exp_pos _)).ne'
-
 
 end HarmonicBalls

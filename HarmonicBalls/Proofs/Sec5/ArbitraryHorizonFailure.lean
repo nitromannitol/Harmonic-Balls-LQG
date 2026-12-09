@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ExactContainmentHorizon
-import HarmonicBalls.Proofs.Sec5.ContainmentEventNullMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec5.ExactContainmentHorizon
+public import HarmonicBalls.Proofs.Sec5.ContainmentEventNullMeasurable
+
+@[expose] public section
 
 /-! # Uniform containment at arbitrary time horizons -/
 
@@ -132,6 +136,5 @@ theorem uniformScale_containmentFailure_smallTime
             rw [← hd.map_eq]
             exact hn)).symm
       _ = L (unitClusterContainmentUntil T)ᶜ := by rw [← hd.map_eq]
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.BoundaryJumpAttachment
-import HarmonicBalls.Proofs.Sec5.BoundaryJumpCount
-import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
+module
+
+public import HarmonicBalls.Proofs.Sec5.BoundaryJumpAttachment
+public import HarmonicBalls.Proofs.Sec5.BoundaryJumpCount
+public import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
+
+@[expose] public section
 
 /-! # Quantitative control of possible continuity exceptions
 

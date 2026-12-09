@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11j.C42Connectivity
+module
+
+public import HarmonicBalls.FirstPass.S11j.C42Connectivity
+
+@[expose] public section
 
 /-!
 # Section 11: F4 and F5 from [C42]

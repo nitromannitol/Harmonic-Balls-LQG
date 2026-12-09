@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
-import HarmonicBalls.Proofs.Sec8.LQGUniversalApproximationLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
+public import HarmonicBalls.Proofs.Sec8.LQGUniversalApproximationLaw
+
+@[expose] public section
 
 /-! # Law of whole-plane GFF observables
 

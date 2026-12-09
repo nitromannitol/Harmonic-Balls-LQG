@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11s.Uniqueness
-import HarmonicBalls.FirstPass.S11s.Inverse
-import HarmonicBalls.FirstPass.S11n
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.FirstPass.S11s.Uniqueness
+public import HarmonicBalls.FirstPass.S11s.Inverse
+public import HarmonicBalls.FirstPass.S11n
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-!
 # The measurable covariance event

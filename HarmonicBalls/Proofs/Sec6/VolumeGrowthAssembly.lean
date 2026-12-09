@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec6.Assembly
-import HarmonicBalls.Proofs.Sec6.AnnulusOdometerAssembly
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusDecayAssembly
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingTruncation
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+module
+
+public import HarmonicBalls.Proofs.Sec6.Assembly
+public import HarmonicBalls.Proofs.Sec6.AnnulusOdometerAssembly
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusDecayAssembly
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingTruncation
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+
+@[expose] public section
 
 /-! # Section 6 assembly under LQG volume growth
 

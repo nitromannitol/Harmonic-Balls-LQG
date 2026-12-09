@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.ConeOpen
-import HarmonicBalls.Steps.Sec11.ConeNonzero
-import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeOpen
+public import HarmonicBalls.Steps.Sec11.ConeNonzero
+public import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
+
+@[expose] public section
 
 /-! # Full support in an annular cone -/
 

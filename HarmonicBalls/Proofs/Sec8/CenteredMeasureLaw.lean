@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.UniversalPhaseProbability
-import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
+module
+
+public import HarmonicBalls.Proofs.Sec8.UniversalPhaseProbability
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
+
+@[expose] public section
 
 /-! # Measurable recentering of locally finite random measures -/
 

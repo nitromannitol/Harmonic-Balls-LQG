@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.PlanarHarnack
+module
+
+public import HarmonicBalls.Proofs.Sec6.PlanarHarnack
+
+@[expose] public section
 
 /-! # Reverse local planar Harnack inequality -/
 

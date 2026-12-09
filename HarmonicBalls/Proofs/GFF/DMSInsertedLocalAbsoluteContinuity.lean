@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.DMSInsertedMarkedEventTransfer
-import HarmonicBalls.Proofs.Sec8.RootedSmoothShiftEquivalence
+module
+
+public import HarmonicBalls.Proofs.GFF.DMSInsertedMarkedEventTransfer
+public import HarmonicBalls.Proofs.Sec8.RootedSmoothShiftEquivalence
+
+@[expose] public section
 
 /-! # Local absolute continuity for inserted marked fields
 
@@ -104,7 +108,6 @@ theorem IsWholePlaneGFF.inserted_marked_local_law_equivalence
     rfl
   rw [hA, hB] at ha hb
   exact ⟨ha, hb⟩
-
 
 /-- The comparison holds at every positive radius whose closed disk avoids the
 origin and the unit circle. -/

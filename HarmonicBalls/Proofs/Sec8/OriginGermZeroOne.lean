@@ -1,5 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.WeightedPuncturedCutoffEnergy
-import HarmonicBalls.Proofs.Sec8.PuncturedFieldGeneration
+module
+
+public import HarmonicBalls.Proofs.Sec8.WeightedPuncturedCutoffEnergy
+public import HarmonicBalls.Proofs.Sec8.PuncturedFieldGeneration
+
+@[expose] public section
+
 /-! # Triviality of the whole-plane field germ
 
 The imported Section 8 reduction uses Leonardo Bonanno's LatticeProb formalization. -/

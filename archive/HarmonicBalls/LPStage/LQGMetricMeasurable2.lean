@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGMetric
-import HarmonicBalls.LPStage.LQGMassInner
-import HarmonicBalls.LPStage.LQGMetricMeasurable
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGMetric
+public import HarmonicBalls.LPStage.LQGMassInner
+public import HarmonicBalls.LPStage.LQGMetricMeasurable
+
+@[expose] public section
 
 /-!
 # Inner measurability of the LQG metric (PointwiseAE and internal diameter)

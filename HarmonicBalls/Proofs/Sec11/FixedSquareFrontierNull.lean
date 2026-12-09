@@ -1,12 +1,16 @@
-import HarmonicBalls.Proofs.Sec5.CircleAverageMeasurability
-import HarmonicBalls.Proofs.Sec8.ConcentricCircleCovariance
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
-import HarmonicBalls.Proofs.Sec11.SquareFrontierLines
-import HarmonicBalls.Defs.LBM
-import Mathlib.Probability.Distributions.Gaussian.Real
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
-import Mathlib.Topology.UrysohnsLemma
-import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
+module
+
+public import HarmonicBalls.Proofs.Sec5.CircleAverageMeasurability
+public import HarmonicBalls.Proofs.Sec8.ConcentricCircleCovariance
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+public import HarmonicBalls.Proofs.Sec11.SquareFrontierLines
+public import HarmonicBalls.Defs.LBM
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
+public import Mathlib.Topology.UrysohnsLemma
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
+
+@[expose] public section
 
 /-!
 # Zero-charge LQG measures do not charge deterministic Lebesgue-null compact sets

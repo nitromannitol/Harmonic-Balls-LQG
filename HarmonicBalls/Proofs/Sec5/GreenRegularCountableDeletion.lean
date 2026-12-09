@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
-import HarmonicBalls.Proofs.Sec5.CompactComponentRemoval
+module
+
+public import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
+public import HarmonicBalls.Proofs.Sec5.CompactComponentRemoval
+
+@[expose] public section
 
 /-! # Countable deletion on Green-regular pole components
 

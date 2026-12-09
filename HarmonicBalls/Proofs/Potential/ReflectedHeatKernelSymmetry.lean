@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.ReflectedClockGreenBound
-import HarmonicBalls.Proofs.Potential.LaplaceTransformUniqueness
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelL2Semigroup
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelUniqueness
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedClockGreenBound
+public import HarmonicBalls.Proofs.Potential.LaplaceTransformUniqueness
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelL2Semigroup
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelUniqueness
+
+@[expose] public section
 
 /-!
 # Symmetry of the heat kernel of the time change

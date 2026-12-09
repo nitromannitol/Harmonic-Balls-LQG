@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec3.ConservationOfMass
-import Mathlib.Topology.Piecewise
-import Mathlib.Topology.Connected.LocallyConnected
+module
+
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMass
+public import Mathlib.Topology.Piecewise
+public import Mathlib.Topology.Connected.LocallyConnected
+
+@[expose] public section
 
 /-! # Subharmonicity after componentwise truncation
 

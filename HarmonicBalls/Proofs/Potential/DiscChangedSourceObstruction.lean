@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Potential.DiscSourceFreeHarmonicity
-import HarmonicBalls.Proofs.Potential.TranslatedDiscFiniteSourceLaplacian
-import HarmonicBalls.Proofs.Potential.BoundedSubharmonicRepresentatives
-import HarmonicBalls.Proofs.Sec5.PuncturePotentialShift
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+module
+
+public import HarmonicBalls.Proofs.Potential.DiscSourceFreeHarmonicity
+public import HarmonicBalls.Proofs.Potential.TranslatedDiscFiniteSourceLaplacian
+public import HarmonicBalls.Proofs.Potential.BoundedSubharmonicRepresentatives
+public import HarmonicBalls.Proofs.Sec5.PuncturePotentialShift
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+
+@[expose] public section
 
 /-! # Source-free potentials on translated discs
 
@@ -139,6 +143,5 @@ theorem no_changed_source_translatedDisc_for_large_observation
     hsub hK₂ hK₂V inferInstance hη₂K hq
     (h₁c.continuousAt (isOpen_ball.mem_nhds h0))
     (h₂c.continuousAt (isOpen_ball.mem_nhds h0)) hΔ heq
-
 
 end HarmonicBalls

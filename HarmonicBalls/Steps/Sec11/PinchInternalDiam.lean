@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import HarmonicBalls.Steps.Sec11.InternalPinchScales
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import HarmonicBalls.Steps.Sec11.InternalPinchScales
+
+@[expose] public section
 
 /-! # Internal diameters at closure points
 

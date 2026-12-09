@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureDecoder
-import HarmonicBalls.Proofs.Sec11.BufferedPinchContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureDecoder
+public import HarmonicBalls.Proofs.Sec11.BufferedPinchContinuity
+
+@[expose] public section
 
 /-! # Shifted normalized measures on an enclosing ball
 
@@ -46,7 +50,6 @@ theorem IsWholePlaneGFF.exists_referenceBall_shifted_mass_decoders_between
   refine ⟨R, T, hR, hcount, hpi, hopen, hgen, F, hFm, ?_⟩
   filter_upwards [ae_all_iff.mpr hFeq] with ω hω B g hg
   simpa only [hAunion] using hω B g hg
-
 
 theorem IsWholePlaneGFF.exists_shifted_normalized_measure_decoder_between
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} {a ε α γ : ℝ}
@@ -175,6 +178,5 @@ theorem IsWholePlaneGFF.exists_shifted_normalized_measure_decoder_between
         Measure.restrict_apply (hopen V hV).measurableSet]
       exact ENNReal.div_eq_inv_mul
   · simp
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LBM
-import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
+module
+
+public import HarmonicBalls.Defs.LBM
+public import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
+
+@[expose] public section
 
 /-! # Occupation identity for the regularized Liouville clock
 

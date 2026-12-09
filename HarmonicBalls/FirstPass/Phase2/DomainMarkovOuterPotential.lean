@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.CoordinateModification
+module
+
+public import HarmonicBalls.Proofs.GFF.CoordinateModification
+
+@[expose] public section
 
 /-! # The covariance potential of a pairing of the whole-plane GFF
 

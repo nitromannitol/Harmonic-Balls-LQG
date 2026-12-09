@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Closure.Bridge12
+module
+
+public import HarmonicBalls.FirstPass.Closure.Bridge12
+
+@[expose] public section
 
 /-!
 # Canonical-exponent form of Lemma 11.13 for the closures of 1.2 and 11.11

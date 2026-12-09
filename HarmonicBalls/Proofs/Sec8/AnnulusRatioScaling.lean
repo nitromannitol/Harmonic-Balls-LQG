@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LQGAnnulusComparison
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.LQGAnnulusComparison
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-! # Scale invariance of annulus-to-ball mass ratios -/
 

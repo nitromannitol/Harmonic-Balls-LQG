@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.JointContinuousBaseMetricShift
-import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointContinuousBaseMetricShift
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+
+@[expose] public section
 
 /-! # Internal base-metric distances under smooth shifts
 
@@ -129,6 +133,5 @@ theorem IsWholePlaneGFF.exists_joint_measure_internal_baseMetric_shift_decoder
   · have hh := hb.map hK
     rw [Measure.map_map hK (hG.comp hX), Measure.map_map hK (hG.comp hY)] at hh
     exact hh
-
 
 end HarmonicBalls

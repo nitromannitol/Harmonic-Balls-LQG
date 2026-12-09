@@ -1,6 +1,10 @@
-import HarmonicBalls.Draft.Section6
-import HarmonicBalls.Proofs.Sec7.OriginAvoidingCircle
-import HarmonicBalls.Proofs.Sec7.ShellBarrier
+module
+
+public import HarmonicBalls.Draft.Section6
+public import HarmonicBalls.Proofs.Sec7.OriginAvoidingCircle
+public import HarmonicBalls.Proofs.Sec7.ShellBarrier
+
+@[expose] public section
 
 /-!
 # Approximation by the planar lattice

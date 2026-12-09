@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CofinalIntervals
-import HarmonicBalls.Proofs.Sec5.LargeCircleAverage
+module
+
+public import HarmonicBalls.Proofs.Sec5.CofinalIntervals
+public import HarmonicBalls.Proofs.Sec5.LargeCircleAverage
+
+@[expose] public section
 
 /-! # Cofinal intervals at dyadic radii -/
 

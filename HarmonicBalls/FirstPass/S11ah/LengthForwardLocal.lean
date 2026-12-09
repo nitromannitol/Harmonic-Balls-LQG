@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11ah.LengthBorelClauses
-import HarmonicBalls.FirstPass.S11ah.LengthTransport
-import HarmonicBalls.FirstPass.S11ah.LQGDecoder
-import HarmonicBalls.FirstPass.S11r.RootedTriangle
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11ah.LengthBorelClauses
+public import HarmonicBalls.FirstPass.S11ah.LengthTransport
+public import HarmonicBalls.FirstPass.S11ah.LQGDecoder
+public import HarmonicBalls.FirstPass.S11r.RootedTriangle
+
+@[expose] public section
 
 /-!
 # Uniform near-geodesics in a length metric

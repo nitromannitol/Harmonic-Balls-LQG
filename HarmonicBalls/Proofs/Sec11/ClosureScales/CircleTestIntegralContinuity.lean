@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.Laplacian
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CountableCircleDecoder
+module
+
+public import HarmonicBalls.Defs.Laplacian
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CountableCircleDecoder
+
+@[expose] public section
 
 /-!
 # Continuity of the circle-test integrals on the carrier `C(CircleDomain, ℝ)`

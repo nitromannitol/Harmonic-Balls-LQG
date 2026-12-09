@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec10.FrontierMinimalSeparation
-import HarmonicBalls.Proofs.Sec10.UniqueComplementFrontier
-import Mathlib.Topology.MetricSpace.HausdorffDimension
-import Mathlib.MeasureTheory.Measure.Hausdorff
+module
+
+public import HarmonicBalls.Proofs.Sec10.FrontierMinimalSeparation
+public import HarmonicBalls.Proofs.Sec10.UniqueComplementFrontier
+public import Mathlib.Topology.MetricSpace.HausdorffDimension
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+
+@[expose] public section
 
 /-! # Hausdorff length of a cluster's exterior frontier -/
 

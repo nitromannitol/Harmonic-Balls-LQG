@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.NestedContinuumCrossing
+module
+
+public import HarmonicBalls.Proofs.Sec10.NestedContinuumCrossing
+
+@[expose] public section
 
 /-!
 # Finite families of annular components

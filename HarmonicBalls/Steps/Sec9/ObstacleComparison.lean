@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section9
+module
+
+public import HarmonicBalls.Draft.Section9
+
+@[expose] public section
 
 /-!
 # Lemma 9.1: the quadrature inequality for subharmonic and harmonic balls

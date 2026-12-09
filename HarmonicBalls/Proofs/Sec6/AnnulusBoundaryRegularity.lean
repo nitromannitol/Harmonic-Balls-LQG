@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.BrownianConeInstantHit
-import HarmonicBalls.Proofs.Sec6.BoundaryRegularityRestart
-import HarmonicBalls.Proofs.Sec6.CollarReturnAnnulusTranslation
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianConeInstantHit
+public import HarmonicBalls.Proofs.Sec6.BoundaryRegularityRestart
+public import HarmonicBalls.Proofs.Sec6.CollarReturnAnnulusTranslation
+
+@[expose] public section
 
 /-! # Brownian regularity at annulus boundaries
 

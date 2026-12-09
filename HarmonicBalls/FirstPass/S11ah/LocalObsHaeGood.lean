@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11ah.LocalObsHae
-import HarmonicBalls.FirstPass.S11ah.LengthBorelFinal
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11ah.LocalObsHae
+public import HarmonicBalls.FirstPass.S11ah.LengthBorelFinal
+
+@[expose] public section
 
 /-!
 # Discharging `hGood` of the almost-sure length property

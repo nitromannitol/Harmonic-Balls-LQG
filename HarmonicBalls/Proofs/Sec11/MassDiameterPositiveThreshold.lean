@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterScaleSelection
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterScaleSelection
+
+@[expose] public section
 
 /-! # Positive mass thresholds for the mass-diameter construction -/
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.ContinuousCircleAffineLaw
-import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
-import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+module
+
+public import HarmonicBalls.Proofs.GFF.ContinuousCircleAffineLaw
+public import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+public import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+
+@[expose] public section
 
 /-! # Joint law of continuous circle profiles and LQG approximations
 

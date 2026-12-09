@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11h.CertScalars11_17
-import HarmonicBalls.FirstPass.Frozen.S11d
+module
+
+public import HarmonicBalls.FirstPass.S11h.CertScalars11_17
+public import HarmonicBalls.FirstPass.Frozen.S11d
+
+@[expose] public section
 
 /-!
 # Lemma 11.17: the mass coordinate of the pinch certificate

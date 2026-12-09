@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11s
-import HarmonicBalls.FirstPass.S11v.Homog
+module
+
+public import HarmonicBalls.FirstPass.S11s
+public import HarmonicBalls.FirstPass.S11v.Homog
+
+@[expose] public section
 
 /-!
 # Coordinatewise B1 identity without pathwise homogeneity

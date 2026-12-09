@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proofs.Brownian.PlanarHeatSemigroup
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatSemigroup
+
+@[expose] public section
 
 /-! # Feller property of the planar heat semigroup
 

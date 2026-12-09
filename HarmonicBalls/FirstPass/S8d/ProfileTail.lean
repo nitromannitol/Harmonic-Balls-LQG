@@ -1,13 +1,17 @@
-import HarmonicBalls.FirstPass.S8d.ProfileVersion
-import HarmonicBalls.FirstPass.S8d.DilationIdentity
-import HarmonicBalls.FirstPass.S8d.ProfileHid
-import HarmonicBalls.FirstPass.S8d.ProfileBound
-import HarmonicBalls.FirstPass.S8d.PhaseBound
-import HarmonicBalls.FirstPass.S8d.AeHid
-import HarmonicBalls.FirstPass.Frozen.S8d
-import HarmonicBalls.FirstPass.Frozen.S8c
-import HarmonicBalls.Proofs.GFF.ContinuousCircleDilationMixing
-import HarmonicBalls.Steps.Sec5.ScaleInvariance
+module
+
+public import HarmonicBalls.FirstPass.S8d.ProfileVersion
+public import HarmonicBalls.FirstPass.S8d.DilationIdentity
+public import HarmonicBalls.FirstPass.S8d.ProfileHid
+public import HarmonicBalls.FirstPass.S8d.ProfileBound
+public import HarmonicBalls.FirstPass.S8d.PhaseBound
+public import HarmonicBalls.FirstPass.S8d.AeHid
+public import HarmonicBalls.FirstPass.Frozen.S8d
+public import HarmonicBalls.FirstPass.Frozen.S8c
+public import HarmonicBalls.Proofs.GFF.ContinuousCircleDilationMixing
+public import HarmonicBalls.Steps.Sec5.ScaleInvariance
+
+@[expose] public section
 
 /-! # helper: the eventual phase count of one Omega, from the profile space
 

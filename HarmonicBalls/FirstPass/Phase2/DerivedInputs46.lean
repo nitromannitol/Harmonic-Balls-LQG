@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Closure.Main12Canonical
-import HarmonicBalls.FirstPass.Main
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs36
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
-import HarmonicBalls.FirstPass.Phase2.TorhorstDerived
-import HarmonicBalls.FirstPass.S1S10.CrossingLemma
+module
+
+public import HarmonicBalls.FirstPass.Closure.Main12Canonical
+public import HarmonicBalls.FirstPass.Main
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs36
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
+public import HarmonicBalls.FirstPass.Phase2.TorhorstDerived
+public import HarmonicBalls.FirstPass.S1S10.CrossingLemma
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 46: proved inputs supplied

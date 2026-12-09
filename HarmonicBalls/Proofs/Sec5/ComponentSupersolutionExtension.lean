@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.GreenConnectedComponent
-import HarmonicBalls.Proofs.Sec5.CountableDiscCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.GreenConnectedComponent
+public import HarmonicBalls.Proofs.Sec5.CountableDiscCompatibility
+
+@[expose] public section
 
 /-! # Supersolutions on connected components -/
 
@@ -139,7 +143,5 @@ theorem regularizedFamily_strongCompatibility_of_connectedComponentIn_eq_ball
     (by simp) (by simp)
     (by simpa using hzR) ht hΛ (by simpa using hcompact)
   simpa only [sdiff_empty, clusterOn_ball μ hR.ne', hc] using h
-
-
 
 end HarmonicBalls

@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstNormalizedTransfer
-import HarmonicBalls.Proofs.Sec11.ContinuousBaseMetricShiftDecoder
-import HarmonicBalls.Proofs.Sec11.SingularSmoothShiftPairing
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstNormalizedTransfer
+public import HarmonicBalls.Proofs.Sec11.ContinuousBaseMetricShiftDecoder
+public import HarmonicBalls.Proofs.Sec11.SingularSmoothShiftPairing
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+
+@[expose] public section
 
 /-! Transfer of the first pinch certificate under a smooth field shift.
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Frozen.S11k
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.MassMoments.LQGMassInner
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11k
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.MassMoments.LQGMassInner
+
+@[expose] public section
 
 /-!
 # LP-stage bridge for the inner measurability of the LQG mass

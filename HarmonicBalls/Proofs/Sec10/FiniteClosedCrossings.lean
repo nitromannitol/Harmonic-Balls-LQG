@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.FiniteContinuumCrossings
-import HarmonicBalls.Proofs.Sec10.ClosedCrossingContinuum
+module
+
+public import HarmonicBalls.Proofs.Sec10.FiniteContinuumCrossings
+public import HarmonicBalls.Proofs.Sec10.ClosedCrossingContinuum
+
+@[expose] public section
 
 /-! # Closed-set crossings with finitely many interior crossings -/
 

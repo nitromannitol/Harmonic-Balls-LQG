@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGKernelBorel
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGKernelBorel
+
+@[expose] public section
 
 /-! # Route (A), Step M: sections of the random LQG measure on pairing × Borel
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.SingularCollarGoodAnnulusCounts
-import HarmonicBalls.Proofs.Sec6.RootedCollarCountTransfer
-import HarmonicBalls.Proofs.Sec6.SingularAnnulusGeometry
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularCollarGoodAnnulusCounts
+public import HarmonicBalls.Proofs.Sec6.RootedCollarCountTransfer
+public import HarmonicBalls.Proofs.Sec6.SingularAnnulusGeometry
+
+@[expose] public section
 
 /-! # Singular good-annulus counts for localized roots
 

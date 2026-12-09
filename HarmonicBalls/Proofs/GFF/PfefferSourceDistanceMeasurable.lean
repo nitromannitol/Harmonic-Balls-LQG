@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.PfefferRandomNormalizationConsumer
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferRandomNormalizationConsumer
+
+@[expose] public section
 
 /-! # Point distances of Pfeffer weak LQG metrics
 

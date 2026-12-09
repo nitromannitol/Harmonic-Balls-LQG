@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.CanonicalDecoderIdentity
-import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferDerived
-import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
-import HarmonicBalls.FirstPass.Frozen.S11i
-import HarmonicBalls.FirstPass.Phase2.DMSJointPosOfFinite
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CanonicalDecoderIdentity
+public import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferDerived
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
+public import HarmonicBalls.FirstPass.Frozen.S11i
+public import HarmonicBalls.FirstPass.Phase2.DMSJointPosOfFinite
+
+@[expose] public section
 
 /-! # Canonical form of the rooted domination
 

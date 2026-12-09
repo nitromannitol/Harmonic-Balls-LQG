@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.CountableNearbyAnnulusIteration
+module
+
+public import HarmonicBalls.Proofs.Sec6.CountableNearbyAnnulusIteration
+
+@[expose] public section
 
 /-! # Radius-dependent selectors of nearby annuli
 

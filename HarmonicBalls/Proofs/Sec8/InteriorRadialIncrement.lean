@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.InteriorRadialIndependence
-import HarmonicBalls.Proofs.Sec8.CircleAverageBrownian
+module
+
+public import HarmonicBalls.Proofs.Sec8.InteriorRadialIndependence
+public import HarmonicBalls.Proofs.Sec8.CircleAverageBrownian
+
+@[expose] public section
 
 /-! # Interior field and earlier radial increments -/
 

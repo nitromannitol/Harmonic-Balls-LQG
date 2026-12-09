@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8d.CriterionThreeTransfer
-import HarmonicBalls.FirstPass.S8c.Locality
+module
+
+public import HarmonicBalls.FirstPass.S8d.CriterionThreeTransfer
+public import HarmonicBalls.FirstPass.S8c.Locality
+
+@[expose] public section
 
 /-! # helper: the singular phase event as a translated very-good event
 
@@ -142,6 +146,5 @@ theorem translated_density_bounds (ν lam : Measure ℂ) (γ : ℝ) (q : ℂ)
           rw [smul_smul, e2, one_smul]
       _ ≤ ENNReal.ofReal ((c1)⁻¹) • (lam.map (fun w : ℂ => w - q)).restrict (annulus (-q) (1 / 4) (2 * 1)) :=
           measure_smul_mono _ hB
-
 
 end HarmonicBalls

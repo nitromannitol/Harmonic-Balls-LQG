@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedGreenPotentialBound
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedGreenPotentialBound
+
+@[expose] public section
 
 /-!
 # The Neumann heat kernel of reflected Brownian motion in the unit square

@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Proofs.Potential.SmoothDomainExteriorSphere
-import HarmonicBalls.Proposed.GilbargTrudinger
+module
+
+public import Mathlib
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Proofs.Potential.SmoothDomainExteriorSphere
+public import HarmonicBalls.Proposed.GilbargTrudinger
+
+@[expose] public section
 
 /-!
 # Uniform boundary estimate for the Dirichlet solution on a smooth bounded open set

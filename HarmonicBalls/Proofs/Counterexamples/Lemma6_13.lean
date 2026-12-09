@@ -1,8 +1,12 @@
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Draft.Section3
-import HarmonicBalls.Draft.Section5
-import HarmonicBalls.Draft.Section6
-import HarmonicBalls.Proofs.Potential.GreenBall
+module
+
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Draft.Section3
+public import HarmonicBalls.Draft.Section5
+public import HarmonicBalls.Draft.Section6
+public import HarmonicBalls.Proofs.Potential.GreenBall
+
+@[expose] public section
 
 /-!
 # The pole hypothesis in Lemma 6.13 ([C64])

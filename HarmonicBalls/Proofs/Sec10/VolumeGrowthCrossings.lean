@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec10.CrossingsAssembly
-import HarmonicBalls.Proofs.Sec10.ComplementFrontierAssembly
-import HarmonicBalls.Proofs.Sec10.NullPerfectFrontier
-import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingsAssembly
+public import HarmonicBalls.Proofs.Sec10.ComplementFrontierAssembly
+public import HarmonicBalls.Proofs.Sec10.NullPerfectFrontier
+public import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+
+@[expose] public section
 
 /-! # Section 10 consequences of volume growth
 

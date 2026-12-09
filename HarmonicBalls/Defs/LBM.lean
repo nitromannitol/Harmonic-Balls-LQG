@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Defs.Brownian
-import HarmonicBalls.Defs.LQG
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.Brownian
+public import HarmonicBalls.Defs.LQG
+
+@[expose] public section
 
 /-! # Liouville Brownian motion
 

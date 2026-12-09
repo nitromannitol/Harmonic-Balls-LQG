@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.HoleExitTimeMass
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleExitTimeMass
+
+@[expose] public section
 
 /-! # Atoms of hole exit times
 

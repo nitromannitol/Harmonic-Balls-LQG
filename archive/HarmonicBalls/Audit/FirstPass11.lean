@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11m.Final11_12
-import HarmonicBalls.FirstPass.S11i.Corrected11_13
-import HarmonicBalls.FirstPass.Closure.Sec11
+module
+
+public import HarmonicBalls.FirstPass.S11m.Final11_12
+public import HarmonicBalls.FirstPass.S11i.Corrected11_13
+public import HarmonicBalls.FirstPass.Closure.Sec11
+
+@[expose] public section
 
 /-! # Section 11 proof imports
 

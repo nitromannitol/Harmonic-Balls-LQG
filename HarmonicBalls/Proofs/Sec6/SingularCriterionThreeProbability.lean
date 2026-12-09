@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CriterionThreeOffCenterScaling
-import HarmonicBalls.Proofs.Sec6.UniversalSizeWindows
+module
+
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeOffCenterScaling
+public import HarmonicBalls.Proofs.Sec6.UniversalSizeWindows
+
+@[expose] public section
 
 /-! # Criterion-three probabilities for a singular field -/
 

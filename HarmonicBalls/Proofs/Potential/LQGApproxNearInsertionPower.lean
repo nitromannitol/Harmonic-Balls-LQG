@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGApproxInsertionGeometric
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGApproxInsertionGeometric
+
+@[expose] public section
 
 /-!
 # Singular approximation masses near the insertion

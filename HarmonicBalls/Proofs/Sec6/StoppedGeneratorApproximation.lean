@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.StoppedPotentialIntegrability
-import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
-import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
-import MarkovProcess.Trajectory.HarmonicRepresentation
+module
+
+public import HarmonicBalls.Proofs.Sec6.StoppedPotentialIntegrability
+public import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+public import MarkovProcess.Trajectory.HarmonicRepresentation
+
+@[expose] public section
 
 /-! # Stopped expectations from generator approximations
 
@@ -67,7 +71,6 @@ theorem le_integral_exitTime_of_generator_approximation
   have hxapprox := hfapprox x (subset_closure hx)
   dsimp [g] at hle
   linarith [abs_le.mp hxapprox]
-
 
 /-- The restricted Green potential satisfies the stopped representation when
 it can be uniformly approximated by generator-harmonic functions on the

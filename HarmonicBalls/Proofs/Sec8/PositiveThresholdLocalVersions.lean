@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
-import HarmonicBalls.Proofs.Sec8.AENormalizedRestriction
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
+public import HarmonicBalls.Proofs.Sec8.AENormalizedRestriction
+
+@[expose] public section
 
 /-! # Local good-scale indicators at positive mass thresholds -/
 

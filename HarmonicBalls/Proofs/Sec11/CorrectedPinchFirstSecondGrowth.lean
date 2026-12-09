@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstSecond
-import HarmonicBalls.Steps.Sec11.PinchGreenFinite
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstSecond
+public import HarmonicBalls.Steps.Sec11.PinchGreenFinite
+
+@[expose] public section
 
 /-! # First and second pinch certificates under LQG volume growth -/
 

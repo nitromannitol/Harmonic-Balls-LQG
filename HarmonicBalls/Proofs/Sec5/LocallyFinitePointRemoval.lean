@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.FinitePointRemoval
-import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureGreen
+module
+
+public import HarmonicBalls.Proofs.Sec5.FinitePointRemoval
+public import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureGreen
+
+@[expose] public section
 
 /-! # Removal of locally finite point sets for continuous supersolutions -/
 

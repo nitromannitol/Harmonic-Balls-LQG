@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11ah.LengthBorel
-import HarmonicBalls.FirstPass.S11ah.LengthTransport
-import HarmonicBalls.FirstPass.S11ah.LQGDecoder
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11ah.LengthBorel
+public import HarmonicBalls.FirstPass.S11ah.LengthTransport
+public import HarmonicBalls.FirstPass.S11ah.LQGDecoder
+
+@[expose] public section
 
 /-!
 # Borel code of the clauses of `IsLengthMetricOn B (decoderOn B d)`

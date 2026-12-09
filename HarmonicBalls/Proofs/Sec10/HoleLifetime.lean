@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.LateTimeHoles
-import HarmonicBalls.Proofs.Sec10.SimultaneousHolePersistence
-import HarmonicBalls.Proofs.Sec5.DiscClusterExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec10.LateTimeHoles
+public import HarmonicBalls.Proofs.Sec10.SimultaneousHolePersistence
+public import HarmonicBalls.Proofs.Sec5.DiscClusterExhaustion
+
+@[expose] public section
 
 /-! # Lifetime of a bounded complementary component
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HoleExtinctionCoverage
-import HarmonicBalls.Proofs.Sec9.WeakUniquenessInclusions
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleExtinctionCoverage
+public import HarmonicBalls.Proofs.Sec9.WeakUniquenessInclusions
+
+@[expose] public section
 
 /-! # Hole extinction and remaining mass
 

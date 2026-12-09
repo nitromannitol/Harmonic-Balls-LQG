@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGWeylScaling
-import HarmonicBalls.LPStage.LQGMeasureInputs
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGWeylScaling
+public import HarmonicBalls.LPStage.LQGMeasureInputs
+
+@[expose] public section
 
 /-!
 # Non-atomicity at the logarithmic singularity (chain)

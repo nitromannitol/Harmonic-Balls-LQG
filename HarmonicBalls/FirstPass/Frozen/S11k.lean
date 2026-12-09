@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-! # Conditional mass and metric diameter
 

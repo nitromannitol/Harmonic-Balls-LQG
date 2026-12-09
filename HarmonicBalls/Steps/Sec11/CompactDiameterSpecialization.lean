@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ScaleNormalizedDiameterCriterion
-import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
+module
+
+public import HarmonicBalls.Steps.Sec11.ScaleNormalizedDiameterCriterion
+public import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
+
+@[expose] public section
 
 /-! # Compact-set specialization for normalized diameters
 
@@ -132,6 +136,5 @@ theorem exists_scaled_ball_criterion_of_compact_diameter_moments
   refine ⟨C, hCfin, ?_⟩
   intro n
   exact (scaledBallDiameterWithScale_lintegral_le_compact P D hcirc s ξ ε c a n i).trans (hbound n)
-
 
 end HarmonicBalls

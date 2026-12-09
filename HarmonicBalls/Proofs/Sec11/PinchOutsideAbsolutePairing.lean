@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideRadialTests
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideRadialTests
+
+@[expose] public section
 
 /-! # Absolute local field pairings outside the pinch core
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.DyadicPhaseCriterionProbability
-import HarmonicBalls.Proofs.Sec6.SingularDyadicSizeWindows
-import HarmonicBalls.Proofs.Sec8.SingularPhaseCriterionComparison
+module
+
+public import HarmonicBalls.Proofs.Sec6.DyadicPhaseCriterionProbability
+public import HarmonicBalls.Proofs.Sec6.SingularDyadicSizeWindows
+public import HarmonicBalls.Proofs.Sec8.SingularPhaseCriterionComparison
+
+@[expose] public section
 
 /-! # Very-good annuli for singular fields at dyadic scales
 

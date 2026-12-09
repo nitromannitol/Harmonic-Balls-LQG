@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.CountableContinuityExceptions
+module
+
+public import HarmonicBalls.Proofs.Sec5.CountableContinuityExceptions
+
+@[expose] public section
 
 /-! # The right-continuous envelope of an increasing cluster family
 

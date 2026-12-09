@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.AffineObservablesGaussian
-import Mathlib.Analysis.Complex.Isometry
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import HarmonicBalls.Proofs.Sec9.AffineObservablesGaussian
+public import Mathlib.Analysis.Complex.Isometry
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+
+@[expose] public section
 
 /-! # Planar affine changes of variables
 

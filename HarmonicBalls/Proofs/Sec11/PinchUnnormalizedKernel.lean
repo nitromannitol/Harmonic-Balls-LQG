@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchReferenceLaw
-import Mathlib.Probability.Kernel.WithDensity
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchReferenceLaw
+public import Mathlib.Probability.Kernel.WithDensity
+
+@[expose] public section
 
 /-! # Unnormalized weighted sampling kernels
 
@@ -101,6 +105,5 @@ theorem ae_ae_of_unnormalized_shiftedRootReferenceLaw
       (measurableSet_weightedLocalization hw n) w hw hmass).trans (hrooted n)
   · exact hac
   · exact hfixed
-
 
 end HarmonicBalls

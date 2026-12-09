@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
-import HarmonicBalls.Proofs.Sec3.ConservationOfMass
-import HarmonicBalls.Proofs.Sec3.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMass
+public import HarmonicBalls.Proofs.Sec3.Basic
+
+@[expose] public section
 
 /-!
 # eq:laplacian-of-v and Lemma 3.2

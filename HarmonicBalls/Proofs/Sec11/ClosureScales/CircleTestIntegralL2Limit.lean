@@ -1,10 +1,14 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec8.OpenBallDensity
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestFubiniLimit
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageSmoothTestConvergence
-import HarmonicBalls.Proofs.Sec11.ClosureScales.GaussianCircleTestIntegral
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAKernelBox
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestFubiniLimit
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageSmoothTestConvergence
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.GaussianCircleTestIntegral
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAKernelBox
+
+@[expose] public section
 
 /-!
 # Circle-average test integrals of the whole-plane GFF converge in `L²(P)`

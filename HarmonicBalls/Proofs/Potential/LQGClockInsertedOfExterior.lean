@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscAtInsertionPoint
-import HarmonicBalls.Defs.LBM
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscAtInsertionPoint
+public import HarmonicBalls.Defs.LBM
+
+@[expose] public section
 
 /-! # LQG clocks of the inserted field from exterior limits
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.InternalDiameterLaw
-import HarmonicBalls.Steps.Sec11.NormalizedDiameterPositiveMoment
+module
+
+public import HarmonicBalls.Proofs.Sec11.InternalDiameterLaw
+public import HarmonicBalls.Steps.Sec11.NormalizedDiameterPositiveMoment
+
+@[expose] public section
 
 /-! # Positive moments of normalized internal diameters
 
@@ -138,6 +142,5 @@ theorem IsWholePlaneGFF.exists_puncture_criterion_of_fixed_diameter_positive_mom
           hcirc s ξ η ε c (fun n => ENNReal.ofReal ((Real.exp (-(s + n))) ^
             (ξ * lqgQ γ))) n i ω hle) hp.le
     _ ≤ C := hbound n i hi
-
 
 end HarmonicBalls

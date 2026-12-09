@@ -1,12 +1,16 @@
-import HarmonicBalls.FirstPass.S11s.Transfer
-import HarmonicBalls.FirstPass.S11s.Covariance
-import HarmonicBalls.FirstPass.S11v.Affine
-import HarmonicBalls.FirstPass.S11v.DilOpCoord
-import HarmonicBalls.FirstPass.S11v.Decoders
-import HarmonicBalls.FirstPass.S11i.CertDilate
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
-import HarmonicBalls.FirstPass.S11af
-import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+module
+
+public import HarmonicBalls.FirstPass.S11s.Transfer
+public import HarmonicBalls.FirstPass.S11s.Covariance
+public import HarmonicBalls.FirstPass.S11v.Affine
+public import HarmonicBalls.FirstPass.S11v.DilOpCoord
+public import HarmonicBalls.FirstPass.S11v.Decoders
+public import HarmonicBalls.FirstPass.S11i.CertDilate
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+public import HarmonicBalls.FirstPass.S11af
+public import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+
+@[expose] public section
 
 /-!
 # Step 8 of Lemma 11.13: the certificate frequency at the origin at insertion `γ`

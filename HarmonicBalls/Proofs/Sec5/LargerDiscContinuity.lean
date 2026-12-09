@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.MassSaturationContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.MassSaturationContinuity
+
+@[expose] public section
 
 /-! # Right continuity when disc clusters agree -/
 
@@ -65,7 +69,6 @@ theorem ae_cluster_right_continuity_of_closure_eq_radius_two
     hA ht hsc' (hunit ((2 : ℝ)⁻¹ • z) hz' (t / A) (div_pos ht hA)) hcontained
   exact cluster_right_continuity_of_larger_disc_closure_eq (by norm_num : (1 : ℝ) < 2)
     hz ht.le hclusters hright
-
 
 /-- Equality of the cluster closures in the unit disc and the disc of radius
 two implies Hausdorff continuity at the given positive time. -/

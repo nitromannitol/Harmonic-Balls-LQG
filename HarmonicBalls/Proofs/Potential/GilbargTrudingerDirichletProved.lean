@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Proposed.GilbargTrudinger
-import HarmonicBalls.Proofs.Potential.PerronBoundary
+module
+
+public import Mathlib
+public import HarmonicBalls.Proposed.GilbargTrudinger
+public import HarmonicBalls.Proofs.Potential.PerronBoundary
+
+@[expose] public section
 
 /-!
 # Gilbarg–Trudinger, Theorem 2.14, in the plane

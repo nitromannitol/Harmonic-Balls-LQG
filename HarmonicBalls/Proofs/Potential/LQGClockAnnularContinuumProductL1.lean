@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularContinuumUniformL1
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularCellSecondMoment
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularContinuumUniformL1
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularCellSecondMoment
+
+@[expose] public section
 
 /-! # Product convergence of annular clocks
 
@@ -90,7 +94,6 @@ theorem exists_lintegral_prod_stopped_annular_clock_sq_le
         δ p.2 hT.le ENNReal.toReal_nonneg
     _ ≤ _ := by simpa using hbound hε hεδ 0 T le_rfl hT
 
-
 /-- For each positive smoothing radius, the actual exit-stopped annular clock
 at a fixed time is measurable for the product law. -/
 theorem aemeasurable_stopped_annular_clock_prod
@@ -147,7 +150,6 @@ theorem aemeasurable_stopped_annular_clock_prod
   · rw [hω ε (p.2 t.toNNReal), hω 1 0, hrec ε (p.2 t.toNNReal) hε]
   · rfl
   · rfl
-
 
 private theorem uniformIntegrable_of_eLpNorm_two_le
     {X ι : Type*} [MeasurableSpace X] {μ : Measure X} [IsProbabilityMeasure μ]

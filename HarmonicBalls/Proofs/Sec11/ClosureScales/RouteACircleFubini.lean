@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteACircleSymmetry
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteACircleSymmetry
+
+@[expose] public section
 
 /-! # Route (A), C3 (deterministic core): Fubini identity for circle averages
 

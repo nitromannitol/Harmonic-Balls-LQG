@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.MassContinuity
-import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+module
+
+public import HarmonicBalls.Proofs.Sec9.MassContinuity
+public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+
+@[expose] public section
 
 /-! # Pointwise convergence along summable mass sequences
 

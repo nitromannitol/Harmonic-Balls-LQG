@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Frozen.S11d
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11d
+
+@[expose] public section
 
 /-!
 # Cameron-Martin transfer through one common field event

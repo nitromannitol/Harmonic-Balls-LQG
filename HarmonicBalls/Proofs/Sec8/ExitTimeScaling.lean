@@ -1,7 +1,11 @@
-import MarkovProcess.Trajectory.Equivariance
-import HarmonicBalls.Proofs.Sec8.GoodAnnulusScaling
-import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
-import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+module
+
+public import MarkovProcess.Trajectory.Equivariance
+public import HarmonicBalls.Proofs.Sec8.GoodAnnulusScaling
+public import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+
+@[expose] public section
 
 /-! # Exit times under path rescaling -/
 

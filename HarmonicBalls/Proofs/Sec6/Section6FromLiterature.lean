@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.Section6FromVolumeGrowth
-import HarmonicBalls.Proofs.Sec2.Assembly
-import HarmonicBalls.Proofs.Sec6.NonpositiveSingularityNonatomic
+module
+
+public import HarmonicBalls.Proofs.Sec6.Section6FromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec2.Assembly
+public import HarmonicBalls.Proofs.Sec6.NonpositiveSingularityNonatomic
+
+@[expose] public section
 
 /-! # Section 6 from literature inputs
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section8
+module
+
+public import HarmonicBalls.Draft.Section8
+
+@[expose] public section
 
 /-!
 # Frequencies on comparable scales

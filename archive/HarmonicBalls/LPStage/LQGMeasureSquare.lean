@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
-import HarmonicBalls.LPStage.LQGMeasure
-import HarmonicBalls.LPStage.PlaneTopology
-import HarmonicBalls.LPStage.LQGMeasureLocality
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+public import HarmonicBalls.LPStage.LQGMeasure
+public import HarmonicBalls.LPStage.PlaneTopology
+public import HarmonicBalls.LPStage.LQGMeasureLocality
+
+@[expose] public section
 
 /-! # Square measurability of the γ-Liouville quantum gravity area measure
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.FinitePunctureStrongCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureStrongCompatibility
+
+@[expose] public section
 
 /-! # Admissibility after removing finitely many points -/
 
@@ -152,7 +156,5 @@ theorem not_mem_supersolutionsOn_finset_punctured_of_compact_containment
   have hboundary : a ∈ closure (clusterOn μ (ball (0 : ℂ) R \ (K : Set ℂ)) z t) :=
     heq.symm ▸ subset_closure hac
   exact (hcl hboundary).2 ha
-
-
 
 end HarmonicBalls

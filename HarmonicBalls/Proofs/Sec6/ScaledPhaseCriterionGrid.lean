@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeGrid
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeGrid
+
+@[expose] public section
 
 /-! # Rescaling an annular lattice with a prescribed phase -/
 

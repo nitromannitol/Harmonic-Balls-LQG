@@ -1,8 +1,12 @@
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.Annuli
-import HarmonicBalls.Steps.Sec11.PinchGreenFinite
+module
+
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.Annuli
+public import HarmonicBalls.Steps.Sec11.PinchGreenFinite
+
+@[expose] public section
 
 /-!
 # Almost sure finiteness at insertion `α`

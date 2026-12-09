@@ -1,12 +1,16 @@
-import Mathlib.Algebra.Order.Archimedean.Basic
-import Mathlib.Algebra.Order.Floor.Semiring
-import Mathlib.Analysis.Normed.Group.Basic
-import Mathlib.Order.Filter.Finite
-import Mathlib.Order.Interval.Set.Basic
-import Mathlib.Topology.ContinuousOn
-import Mathlib.Topology.MetricSpace.Pseudo.Defs
-import Mathlib.Topology.Order.Compact
-import Mathlib.Topology.UniformSpace.HeineCantor
+module
+
+public import Mathlib.Algebra.Order.Archimedean.Basic
+public import Mathlib.Algebra.Order.Floor.Semiring
+public import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.Order.Filter.Finite
+public import Mathlib.Order.Interval.Set.Basic
+public import Mathlib.Topology.ContinuousOn
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Topology.UniformSpace.HeineCantor
+
+@[expose] public section
 
 /-!
 # Uniform convergence of monotone clocks on compact time intervals

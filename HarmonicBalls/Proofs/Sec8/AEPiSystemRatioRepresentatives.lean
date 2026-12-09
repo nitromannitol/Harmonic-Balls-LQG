@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.GermConditionalKernel
+module
+
+public import HarmonicBalls.Proofs.Sec8.GermConditionalKernel
+
+@[expose] public section
 
 /-! # Normalized restrictions from countable local ratio versions -/
 

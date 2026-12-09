@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedFiniteSourceLaplacian
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedFiniteSourceLaplacian
+
+@[expose] public section
 
 /-!
 # Transposed Green potentials with unrestricted finite sources
@@ -50,6 +54,5 @@ theorem hasLaplacian_transposedGreen_unrestricted_source {V : Set ℂ}
   have hν : ∀ᵐ y ∂(ν.restrict V), y ∈ V := ae_restrict_mem hV.measurableSet
   have h := hasLaplacian_generalDomain_transposedGreenPotential hV hVb hν
   simpa only [transposedGreen_integral_restrict_source] using h
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.IntervalRestriction
+module
+
+public import HarmonicBalls.Proofs.Sec5.IntervalRestriction
+
+@[expose] public section
 
 /-! # Local cluster conditions before any common containment horizon -/
 

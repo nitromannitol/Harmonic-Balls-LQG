@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
-import HarmonicBalls.Proofs.Sec9.DominatedGreenPotential
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+public import HarmonicBalls.Proofs.Sec9.DominatedGreenPotential
+
+@[expose] public section
 
 /-! # Field-local potential of a restricted LQG measure
 

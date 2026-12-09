@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedBindTypicalPoint
-import HarmonicBalls.Proofs.Sec11.PinchReferenceLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedBindTypicalPoint
+public import HarmonicBalls.Proofs.Sec11.PinchReferenceLaw
+
+@[expose] public section
 
 /-! # Typical points from observed rooted reference laws
 

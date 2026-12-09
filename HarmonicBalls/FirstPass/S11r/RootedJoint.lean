@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.RootedNull
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedNull
+
+@[expose] public section
 
 /-!
 # Joint measurability of the rooted observation; the rooted null transfer without `hmeas`
@@ -72,6 +76,5 @@ theorem ae_root_rootedObs_eq_zero_of_obs_null_noMeas (hI1 : LocalMarkedRootingId
       (measurable_campbellReferenceObs_joint P hC hcirc hGFF γ α₀ (ball c₂ r₂))
   exact ae_root_rootedObs_eq_zero_of_obs_null hI1 hγ0 hγ2 hα Ω P hC hcirc μ hGFF hμ hr₁ hr₂ hsub h0 A hA hnull
     (hG.lintegral_prod_right'.aemeasurable)
-
 
 end HarmonicBalls

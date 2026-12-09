@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PrevalenceCrossingAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec10.PrevalenceCrossingAssembly
+
+@[expose] public section
 
 /-! # Conditional verification of the Section 10 crossing exports
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8c
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+module
+
+public import HarmonicBalls.FirstPass.S8c
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+
+@[expose] public section
 
 /-! # Result 8.2 without the Weyl hypothesis
 

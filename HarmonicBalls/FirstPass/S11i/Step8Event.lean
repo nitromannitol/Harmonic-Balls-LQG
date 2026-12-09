@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.Assembly13
-import HarmonicBalls.FirstPass.S11i.CanonicalLawUniversal
-import HarmonicBalls.FirstPass.S11ap
+module
+
+public import HarmonicBalls.FirstPass.S11i.Assembly13
+public import HarmonicBalls.FirstPass.S11i.CanonicalLawUniversal
+public import HarmonicBalls.FirstPass.S11ap
+
+@[expose] public section
 
 /-!
 # The 11.12 event at the insertion `γ` and the model-independent probability

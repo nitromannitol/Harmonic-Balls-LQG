@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.LocalCountableDeletion
-import HarmonicBalls.Defs.Geometry
-import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
-import Mathlib.Analysis.Normed.Module.Connected
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalCountableDeletion
+public import HarmonicBalls.Defs.Geometry
+public import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
+public import Mathlib.Analysis.Normed.Module.Connected
+
+@[expose] public section
 
 /-! # Countable deletions and planar crossing components -/
 

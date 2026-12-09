@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GermConditionalKernel
-import HarmonicBalls.Proofs.Sec8.PositiveThresholdOriginAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec8.GermConditionalKernel
+public import HarmonicBalls.Proofs.Sec8.PositiveThresholdOriginAssembly
+
+@[expose] public section
 
 /-! # Origin good scales from local mass-ratio versions
 
@@ -80,8 +84,5 @@ theorem origin_many_good_scales_of_ae_open_ratio_versions
     dyadicScale_pos dyadicScale_germ_cofinal.2 dyadicScale_germ_cofinal.1
     (monotone_fieldSigmaAlgebraModConst_ball α₀ hC 0) hrep htrivial hδ.1.le hδζ
     (hfail Ω P hC hcirc μ hGFF hμ hAff hCC 0)
-
-
-
 
 end HarmonicBalls

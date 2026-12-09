@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
-import HarmonicBalls.FirstPass.S11i.Faithful
+module
+
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+public import HarmonicBalls.FirstPass.S11i.Faithful
+
+@[expose] public section
 
 /-! # Identities for the canonically normalized field
 

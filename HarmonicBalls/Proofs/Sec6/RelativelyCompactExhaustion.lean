@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ExitTimeExhaustion
-import Mathlib.Topology.Compactness.SigmaCompact
+module
+
+public import HarmonicBalls.Proofs.Sec6.ExitTimeExhaustion
+public import Mathlib.Topology.Compactness.SigmaCompact
+
+@[expose] public section
 
 /-! # Relatively compact open exhaustions
 

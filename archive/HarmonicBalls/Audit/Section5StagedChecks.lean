@@ -1,5 +1,9 @@
-import Lean
-import HarmonicBalls.Proofs.Sec5.StagedInputAssembly
+module
+
+public import Lean
+public import HarmonicBalls.Proofs.Sec5.StagedInputAssembly
+
+@[expose] public section
 
 /-!
 # Section 5 staged-input checks

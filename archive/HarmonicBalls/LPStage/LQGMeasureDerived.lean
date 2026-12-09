@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGMeasure
-import HarmonicBalls.LPStage.GFF
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGMeasure
+public import HarmonicBalls.LPStage.GFF
+
+@[expose] public section
 
 /-!
 # Measurability of the LQG measure as a function of its circle-average profile

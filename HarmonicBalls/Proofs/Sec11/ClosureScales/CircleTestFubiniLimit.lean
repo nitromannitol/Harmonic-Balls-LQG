@@ -1,10 +1,14 @@
-import Mathlib
-import HarmonicBalls.Defs.Laplacian
-import HarmonicBalls.Proofs.Potential.Fundamental
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteACircleSmooth
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CirclePotential
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.Laplacian
+public import HarmonicBalls.Proofs.Potential.Fundamental
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteACircleSmooth
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CirclePotential
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+
+@[expose] public section
 
 /-!
 # Deterministic test-integral limit of circle averages

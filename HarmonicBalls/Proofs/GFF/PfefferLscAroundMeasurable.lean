@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.PfefferAroundJointMeasurable
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferAroundJointMeasurable
+
+@[expose] public section
 
 /-! # Around distances for lower semicontinuous distance fields
 

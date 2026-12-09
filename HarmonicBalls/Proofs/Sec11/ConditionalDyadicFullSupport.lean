@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalDyadicCore
-import HarmonicBalls.Proofs.Sec11.ConditionalAbsoluteMass
-import HarmonicBalls.Proofs.Sec11.OutsideLogShiftSigma
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalDyadicCore
+public import HarmonicBalls.Proofs.Sec11.ConditionalAbsoluteMass
+public import HarmonicBalls.Proofs.Sec11.OutsideLogShiftSigma
+
+@[expose] public section
 
 /-! # Dyadic core contraction under full support
 

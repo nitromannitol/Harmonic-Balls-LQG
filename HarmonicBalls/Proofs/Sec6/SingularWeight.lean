@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusComparison
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusComparison
+
+@[expose] public section
 
 /-!
 # Singular weights on admissible annuli

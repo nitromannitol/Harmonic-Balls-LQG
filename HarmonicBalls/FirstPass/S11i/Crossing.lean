@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-!
 # Crossing and chaining for an ambient length metric (Lemma 11.13, step 4)

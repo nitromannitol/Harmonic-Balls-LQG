@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterFullSupportShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterFullSupportShift
+
+@[expose] public section
 
 /-! # Mass amplification on a prescribed event -/
 

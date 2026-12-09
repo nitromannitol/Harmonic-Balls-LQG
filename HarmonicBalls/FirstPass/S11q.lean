@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.Notation
-import HarmonicBalls.Proposed.LQG
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.Notation
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-! # Step 12, singular measure identity
 

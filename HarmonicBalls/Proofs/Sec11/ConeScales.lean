@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ConeAnnulus
-import HarmonicBalls.Proofs.Sec11.PinchScales
-import HarmonicBalls.Steps.Sec11.ConeNonzero
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConeAnnulus
+public import HarmonicBalls.Proofs.Sec11.PinchScales
+public import HarmonicBalls.Steps.Sec11.ConeNonzero
+
+@[expose] public section
 
 /-! # Cone-condition contradiction at infinitely many scales -/
 

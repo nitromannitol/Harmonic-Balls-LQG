@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.LaplacianTranslation
-import HarmonicBalls.Proofs.Sec9.AuxiliaryPotential
+module
+
+public import HarmonicBalls.Proofs.Sec6.LaplacianTranslation
+public import HarmonicBalls.Proofs.Sec9.AuxiliaryPotential
+
+@[expose] public section
 
 /-! # Translation of disc-potential regularity
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
-import HarmonicBalls.FirstPass.S11e.CondPos
-import HarmonicBalls.FirstPass.S11f.SecondThresholds
+module
+
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
+public import HarmonicBalls.FirstPass.S11e.CondPos
+public import HarmonicBalls.FirstPass.S11f.SecondThresholds
+
+@[expose] public section
 
 /-! # Conditional assembly of the second pinch event
 
@@ -69,6 +73,5 @@ theorem pinchSecondEvent_of_openSteps (h : PinchSecondOpenSteps.{u}) : PinchSeco
   rcases hFsub hω.1 with ⟨hF1, hF2, hF3⟩
   rcases hHsub hω.2 with ⟨hH1, hH2⟩
   exact ⟨hF1, pinchSecondEvent_of_thresholds hc₁ hc₂ hH2 hF2 hF3 hH1⟩
-
 
 end HarmonicBalls

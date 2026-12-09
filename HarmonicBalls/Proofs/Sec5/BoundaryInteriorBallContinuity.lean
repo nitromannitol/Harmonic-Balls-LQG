@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.InteriorTimeContinuity
-import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
+module
+
+public import HarmonicBalls.Proofs.Sec5.InteriorTimeContinuity
+public import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
+
+@[expose] public section
 
 /-! # Interior balls and boundary continuity
 
@@ -104,6 +108,5 @@ theorem ae_cluster_right_continuity_of_boundary_interior_ball
   exact cluster_right_continuity_of_boundary_interior_ball (hvol.2 1 zero_lt_one) ht
     (fun s s' hs hss' => hmono s s' 1 hs hss' zero_lt_one z hz)
     (hmass t ht z hz) (hinter t ht z hz) hball
-
 
 end HarmonicBalls

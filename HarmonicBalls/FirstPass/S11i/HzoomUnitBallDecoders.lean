@@ -1,12 +1,16 @@
-import HarmonicBalls.FirstPass.S11i.Step8Modified
-import HarmonicBalls.FirstPass.S11i.Step8Exhaustion
-import HarmonicBalls.FirstPass.S11asLocal
-import HarmonicBalls.FirstPass.S11ap
-import HarmonicBalls.FirstPass.S11ae
-import HarmonicBalls.FirstPass.S11at
-import HarmonicBalls.FirstPass.S11r.RootedHe
-import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
-import HarmonicBalls.FirstPass.S11r.Frozen
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8Modified
+public import HarmonicBalls.FirstPass.S11i.Step8Exhaustion
+public import HarmonicBalls.FirstPass.S11asLocal
+public import HarmonicBalls.FirstPass.S11ap
+public import HarmonicBalls.FirstPass.S11ae
+public import HarmonicBalls.FirstPass.S11at
+public import HarmonicBalls.FirstPass.S11r.RootedHe
+public import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
+public import HarmonicBalls.FirstPass.S11r.Frozen
+
+@[expose] public section
 
 /-!
 # Per-ball decoders of the unit-ball frequency (Step 8)

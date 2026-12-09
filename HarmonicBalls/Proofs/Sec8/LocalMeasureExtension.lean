@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.RegularLocalVersions
-import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
-import Mathlib.MeasureTheory.Measure.GiryMonad
+module
+
+public import HarmonicBalls.Proofs.Sec8.RegularLocalVersions
+public import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
+public import Mathlib.MeasureTheory.Measure.GiryMonad
+
+@[expose] public section
 
 /-! # Full-support extensions of local measure representatives -/
 

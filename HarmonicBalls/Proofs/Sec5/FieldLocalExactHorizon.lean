@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocalExactContainment
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalExactContainment
+
+@[expose] public section
 
 /-! # A field-local horizon for exact uniform containment -/
 

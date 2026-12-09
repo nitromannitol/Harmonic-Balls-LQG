@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.ContactMassContinuity
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Proofs.Sec10.ExteriorComponent
+module
+
+public import HarmonicBalls.Proofs.Sec5.ContactMassContinuity
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Proofs.Sec10.ExteriorComponent
+
+@[expose] public section
 
 /-! # Persistence of complementary holes
 

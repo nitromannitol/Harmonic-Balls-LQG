@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootGridVeryGood
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootGridVeryGood
+
+@[expose] public section
 
 /-! # Threshold monotonicity for very-good annuli
 

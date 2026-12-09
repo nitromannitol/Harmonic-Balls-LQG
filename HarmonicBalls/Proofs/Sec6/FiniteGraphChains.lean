@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.ConnectedAnnulusCover
+module
+
+public import HarmonicBalls.Proofs.Sec6.ConnectedAnnulusCover
+
+@[expose] public section
 
 /-! # Uniform chains in a finite connected graph -/
 

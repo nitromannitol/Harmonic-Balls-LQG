@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExpectationConvergence
-import HarmonicBalls.Proofs.Potential.LQGClockExitQuenchedUniformIntegrability
-import HarmonicBalls.Proofs.Potential.LQGClockEveryStart
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveUniformL1
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExpectationConvergence
+public import HarmonicBalls.Proofs.Potential.LQGClockExitQuenchedUniformIntegrability
+public import HarmonicBalls.Proofs.Potential.LQGClockEveryStart
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveUniformL1
+
+@[expose] public section
 
 /-!
 # Lower bound for expected exit times from every start by the Markov property

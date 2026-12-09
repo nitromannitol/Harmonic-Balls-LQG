@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11i.Corrected11_13
-import HarmonicBalls.FirstPass.S11i.Step8Event
-import HarmonicBalls.FirstPass.S11i.Step8ZoomFrequency
-import HarmonicBalls.FirstPass.S11i.HzoomScale
-import HarmonicBalls.FirstPass.S11i.ZoomMetricAlpha0
+module
+
+public import HarmonicBalls.FirstPass.S11i.Corrected11_13
+public import HarmonicBalls.FirstPass.S11i.Step8Event
+public import HarmonicBalls.FirstPass.S11i.Step8ZoomFrequency
+public import HarmonicBalls.FirstPass.S11i.HzoomScale
+public import HarmonicBalls.FirstPass.S11i.ZoomMetricAlpha0
+
+@[expose] public section
 
 /-!
 # Step 8 physical frequency with an existential event
@@ -269,6 +273,4 @@ theorem step8Identity_given_pinchEvent_canonical_of_route1
   step8Identity_given_pinchEvent_canonical_of_physExists (step8PhysExists_of_route1 hCCα hCal hK0)
 
 end HarmonicBalls.FirstPassS11iStep8PhysExists
-
-
 

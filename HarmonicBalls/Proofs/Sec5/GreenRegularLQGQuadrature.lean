@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.GreenRegularNestedDomains
-import HarmonicBalls.Proofs.Sec5.GeneralDomainGreenQuadrature
-import HarmonicBalls.Proofs.Sec9.DyadicGlobalUniqueness
+module
+
+public import HarmonicBalls.Proofs.Sec5.GreenRegularNestedDomains
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainGreenQuadrature
+public import HarmonicBalls.Proofs.Sec9.DyadicGlobalUniqueness
+
+@[expose] public section
 
 /-!
 # LQG quadrature in Green-regular domains

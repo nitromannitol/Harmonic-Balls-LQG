@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.FiniteLargeDiscontinuities
-import Mathlib.Data.Set.Card.Arithmetic
+module
+
+public import HarmonicBalls.Proofs.Sec5.FiniteLargeDiscontinuities
+public import Mathlib.Data.Set.Card.Arithmetic
+
+@[expose] public section
 
 /-! # A uniform packing bound for large continuity failures -/
 

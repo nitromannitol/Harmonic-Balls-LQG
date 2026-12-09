@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ConeGeometry
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeGeometry
+
+@[expose] public section
 
 /-! # Nonzero points in cones -/
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.Obstacle
-import HarmonicBalls.Defs.HarmonicBall
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.Obstacle
+public import HarmonicBalls.Defs.HarmonicBall
+
+@[expose] public section
 
 /-! # Subharmonic balls and the obstacle problem
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingBoundarySup
-import MarkovProcess.Path.Exhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingBoundarySup
+public import MarkovProcess.Path.Exhaustion
+
+@[expose] public section
 
 /-! # Good-annulus decay for pole-avoiding components -/
 

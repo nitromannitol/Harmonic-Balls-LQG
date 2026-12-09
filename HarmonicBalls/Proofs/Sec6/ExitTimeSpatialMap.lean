@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.InstantHitGerm
+module
+
+public import HarmonicBalls.Proofs.Sec6.InstantHitGerm
+
+@[expose] public section
 
 /-! # Exit times under spatial maps
 

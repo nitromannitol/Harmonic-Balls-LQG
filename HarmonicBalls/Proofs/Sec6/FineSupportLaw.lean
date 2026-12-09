@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.GreenDilation
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenDilation
+
+@[expose] public section
 
 /-! # Affine laws for fine-support annuli -/
 

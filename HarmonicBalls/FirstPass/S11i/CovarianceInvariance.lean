@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.DilationMixing
-import HarmonicBalls.Defs.GFF
+module
+
+public import HarmonicBalls.FirstPass.S11i.DilationMixing
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-!
 # Step 8 helper: dilation invariance of the covariance of mean-zero pairings

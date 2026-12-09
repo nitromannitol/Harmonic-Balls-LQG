@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.DirectedContinuumIntersection
+module
+
+public import HarmonicBalls.Proofs.Sec10.DirectedContinuumIntersection
+
+@[expose] public section
 
 /-!
 # Separation of proper compact subsets of an irreducible continuum

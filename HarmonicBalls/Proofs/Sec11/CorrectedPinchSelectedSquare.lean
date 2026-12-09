@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchDyadicExistence
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchSquareContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchDyadicExistence
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchSquareContinuity
+
+@[expose] public section
 
 /-! # Dyadic pinch positivity for a selected continuity square
 

@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11r.RootedLocality
-import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import HarmonicBalls.Steps.Sec11.WeylPathReverse
-import HarmonicBalls.Steps.Sec11.PinchInequalities
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedLocality
+public import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import HarmonicBalls.Steps.Sec11.WeylPathReverse
+public import HarmonicBalls.Steps.Sec11.PinchInequalities
+
+@[expose] public section
 
 /-!
 # Localization of internal metrics by an exit cost

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HolePointTimeInterval
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+module
+
+public import HarmonicBalls.Proofs.Sec10.HolePointTimeInterval
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+
+@[expose] public section
 
 /-! # Measurability of the set of hole times
 

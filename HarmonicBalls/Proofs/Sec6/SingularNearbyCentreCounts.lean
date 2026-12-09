@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.UniformFixedCentreCover
-import HarmonicBalls.Proofs.Sec6.CriterionThreeLocalComparison
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.UniformFixedCentreCover
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeLocalComparison
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-! # Nearby-centre counts under a singular Weyl weight
 

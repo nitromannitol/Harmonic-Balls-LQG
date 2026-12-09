@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
-import HarmonicBalls.Proofs.Sec2.AffineField
-import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+module
+
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+public import HarmonicBalls.Proofs.Sec2.AffineField
+public import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+
+@[expose] public section
 
 /-! # Normalization of the whole-plane LQG base metric -/
 
@@ -84,6 +88,5 @@ theorem IsWholePlaneGFF.ae_normalized_affine_baseMetric
       ξ * (hcirc ω k 0 + lqgQ γ * Real.log k) = 0 by ring,
     Real.exp_zero, one_mul]
   rfl
-
 
 end HarmonicBalls

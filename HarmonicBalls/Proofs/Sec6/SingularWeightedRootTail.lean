@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularWeightedRootNormalization
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularWeightedRootNormalization
+
+@[expose] public section
 
 /-! # Singular-weight rooted annulus tails
 
@@ -59,7 +63,6 @@ theorem exists_singularWeighted_unitDisc_root_goodAnnuli_polynomial_tail
   exact ht _ (measurable_ofReal_norm_rpow _)
     (ae_subcritical_singularWeight_unitDisc_mass_pos_ne_top hgrowth hγ hγ2 hα h hμ hE)
     ε hε hε1 hlog
-
 
 /-- The fixed-threshold polynomial tail holds simultaneously over the weights
 for nonpositive singularities, without a separate existence hypothesis. The

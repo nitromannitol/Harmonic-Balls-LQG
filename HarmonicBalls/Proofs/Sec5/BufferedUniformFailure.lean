@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Proofs.Sec5.ContainmentEventLaw
+module
+
+public import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Proofs.Sec5.ContainmentEventLaw
+
+@[expose] public section
 
 /-! # A measurable buffered horizon and uniform failure estimates -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # Lemma 11.7: applying the frozen local Campbell input to a measurable bad set (sections 6-7)

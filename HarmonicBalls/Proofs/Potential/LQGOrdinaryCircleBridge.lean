@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
-import LatticeProb.LQG.Metric.Field.CircleAvgBridge
+module
+
+public import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+public import LatticeProb.LQG.Metric.Field.CircleAvgBridge
+
+@[expose] public section
 
 /-! # Continuous circle averages of the whole-plane field
 

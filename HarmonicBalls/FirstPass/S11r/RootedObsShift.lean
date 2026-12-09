@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.CMShift
+module
+
+public import HarmonicBalls.FirstPass.S11r.CMShift
+
+@[expose] public section
 
 /-!
 # Rooted observation as an α = 0 observation of a shifted field

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.WholePlaneSmoothShift
-import HarmonicBalls.Proofs.Sec8.RootedShiftMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec8.WholePlaneSmoothShift
+public import HarmonicBalls.Proofs.Sec8.RootedShiftMeasurability
+
+@[expose] public section
 
 /-! # Root-dependent logarithmic perturbations
 

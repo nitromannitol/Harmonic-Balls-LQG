@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootCommonRadii
-import HarmonicBalls.Proofs.Sec6.CommonWindowCount
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootCommonRadii
+public import HarmonicBalls.Proofs.Sec6.CommonWindowCount
+
+@[expose] public section
 
 /-! # A bounded fine-grid coefficient for singular roots
 
@@ -62,7 +66,6 @@ theorem exists_unitDisc_common_singular_goodAnnulus_fineGrid_le_one
     have hsqrt := Real.sqrt_nonneg (c*ε)
     nlinarith
   exact ⟨z, hz, hnear, hω z hz w hzlo hwlo hnear⟩
-
 
 /-- With polynomially high probability a normalized singular-mass root and
 one nearby fine-grid centre share the same good-annulus radii. -/
@@ -136,7 +139,6 @@ theorem exists_singular_root_common_goodAnnulus_fineGrid_le_one
     have hce : 0 ≤ c * ε := by positivity
     nlinarith [haway]
   exact hp'.1.1 p.2 hp'.2 hsep
-
 
 /-- At every positive physical scale, a normalized singular root and a
 nearby centre on the prescribed grid share a logarithmic count of good radii

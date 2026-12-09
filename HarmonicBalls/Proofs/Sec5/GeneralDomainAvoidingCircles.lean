@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainHarmonicComparison
-import Mathlib.Topology.TietzeExtension
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainHarmonicComparison
+public import Mathlib.Topology.TietzeExtension
+
+@[expose] public section
 
 /-! # Circles avoiding locally finite-rank deletions -/
 
@@ -198,10 +202,5 @@ theorem exists_local_harmonic_replacement_of_locallyFiniteRankOn
   obtain ⟨q, hq, _, heq⟩ := exists_harmonic_replacement_of_locallyFiniteRankOn_ball
     hr.1 hball hKclosed hK hdis hh' hbound'
   exact ⟨r, hr.1, q, hq, heq⟩
-
-
-
-
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11ah.LengthBorelClauses
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11ah.LengthBorelClauses
+
+@[expose] public section
 
 /-!
 # The corrected countable length code

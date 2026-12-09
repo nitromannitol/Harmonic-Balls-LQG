@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularMiddleAnnulusSmallTolerance
-import HarmonicBalls.Proofs.Sec6.SingularMassTypicalDyadicAnnuli
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularMiddleAnnulusSmallTolerance
+public import HarmonicBalls.Proofs.Sec6.SingularMassTypicalDyadicAnnuli
+
+@[expose] public section
 
 /-! # Simultaneous dyadic singular annulus counts
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proposed.PfefferMetricScaling
-import HarmonicBalls.Steps.Sec11.PathLengthMeasurable
+module
+
+public import HarmonicBalls.Proposed.PfefferMetricScaling
+public import HarmonicBalls.Steps.Sec11.PathLengthMeasurable
+
+@[expose] public section
 
 /-! # Measurability of countable families of separating loops
 

@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.Laplacian
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CutoffFourierSummability
-import HarmonicBalls.Proofs.Sec11.ClosureScales.BorelCircleLimitDecoder
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.Laplacian
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CutoffFourierSummability
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.BorelCircleLimitDecoder
+
+@[expose] public section
 
 /-!
 # Borel measurability of the Fourier finiteness test on the raw pairing carrier

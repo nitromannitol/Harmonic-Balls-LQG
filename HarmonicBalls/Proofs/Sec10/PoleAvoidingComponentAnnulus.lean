@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusSupremum
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusSupremum
+
+@[expose] public section
 
 /-! # Annular mass of a pole-avoiding local cluster component -/
 

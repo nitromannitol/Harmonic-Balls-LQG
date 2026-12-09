@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularConvergence
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularGridBound
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularConvergence
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularGridBound
+
+@[expose] public section
 
 /-! # Regularity of the annular clock limit
 

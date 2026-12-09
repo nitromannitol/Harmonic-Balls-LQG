@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PathClearancePartition
-import HarmonicBalls.Steps.Sec11.BoundaryClearanceChains
-import HarmonicBalls.Steps.Sec11.PinchLocalContraction
+module
+
+public import HarmonicBalls.Steps.Sec11.PathClearancePartition
+public import HarmonicBalls.Steps.Sec11.BoundaryClearanceChains
+public import HarmonicBalls.Steps.Sec11.PinchLocalContraction
+
+@[expose] public section
 
 /-! # Contraction through short paths
 

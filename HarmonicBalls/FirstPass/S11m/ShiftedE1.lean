@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11m.E1Event
-import HarmonicBalls.FirstPass.S11m.SmoothBumps
-import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
+module
+
+public import HarmonicBalls.FirstPass.S11m.E1Event
+public import HarmonicBalls.FirstPass.S11m.SmoothBumps
+public import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
+
+@[expose] public section
 
 /-!
 # The first event of the shifted metric (paper `lem:E1`, on the event `F`)

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11r.RootedHe
-import HarmonicBalls.Steps.Sec11.WeylPathSegments
-import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedHe
+public import HarmonicBalls.Steps.Sec11.WeylPathSegments
+public import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
+
+@[expose] public section
 
 /-!
 # root continuity of the internal physical metric (R2 Steps E-F)

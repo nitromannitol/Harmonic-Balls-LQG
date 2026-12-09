@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CompactGeneralDomainCompatibility
-import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.CompactGeneralDomainCompatibility
+public import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
+
+@[expose] public section
 
 /-! # Comparison with a relatively compact Green-regular domain
 

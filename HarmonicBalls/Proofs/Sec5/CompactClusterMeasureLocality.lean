@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainMeasureLocality
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainMeasureLocality
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+
+@[expose] public section
 
 /-! # Locality of compactly contained disc clusters
 

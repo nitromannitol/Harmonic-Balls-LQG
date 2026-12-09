@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.CanonicalDecodersCanonXi
-import HarmonicBalls.FirstPass.S11ak.BaseComparison
-import HarmonicBalls.FirstPass.S11i.Final11_13
-import HarmonicBalls.FirstPass.S11r.FrozenCanonDecoders
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CanonicalDecodersCanonXi
+public import HarmonicBalls.FirstPass.S11ak.BaseComparison
+public import HarmonicBalls.FirstPass.S11i.Final11_13
+public import HarmonicBalls.FirstPass.S11r.FrozenCanonDecoders
+
+@[expose] public section
 
 /-! # Canonical-exponent decoder consumers
 

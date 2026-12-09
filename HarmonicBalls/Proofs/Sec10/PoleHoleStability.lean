@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.CentreMassStability
-import HarmonicBalls.Proofs.Sec10.JointCentreStability
-import HarmonicBalls.Proofs.Sec5.InteriorClusterBoundary
+module
+
+public import HarmonicBalls.Proofs.Sec10.CentreMassStability
+public import HarmonicBalls.Proofs.Sec10.JointCentreStability
+public import HarmonicBalls.Proofs.Sec5.InteriorClusterBoundary
+
+@[expose] public section
 
 /-! # Persistence of holes under motion of the pole
 

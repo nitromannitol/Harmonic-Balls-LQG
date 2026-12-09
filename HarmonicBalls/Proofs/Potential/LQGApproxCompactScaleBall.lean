@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGApproxFiniteBallMass
-import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumConvergence
-import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGApproxFiniteBallMass
+public import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumConvergence
+public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+
+@[expose] public section
 
 /-! # Ball bounds over compact smoothing intervals
 

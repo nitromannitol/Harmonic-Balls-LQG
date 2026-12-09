@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.WeylInternalComparison
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylInternalComparison
+
+@[expose] public section
 
 /-! # Point removal under nonpositive Weyl shifts
 
@@ -126,6 +130,5 @@ theorem ae_singularField_nonpositive_weyl_point_removal
   intro f hf hc hn V hV R q hR hq hq1 c hdiam hsum x y hx hy
   exact hm.internalMetric_sdiff_zero_eq_of_nonpositive_weyl (hi f hf hc hn).1 hξ hn hV
     (fun u v => (hfinite f hn u v).2) hR hq hq1 c hdiam hsum hx hy
-
 
 end HarmonicBalls

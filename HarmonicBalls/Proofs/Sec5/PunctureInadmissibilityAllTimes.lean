@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.UniformPunctureInadmissibility
-import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureAdmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.UniformPunctureInadmissibility
+public import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureAdmissibility
+
+@[expose] public section
 
 /-! # Persistence of puncture inadmissibility
 

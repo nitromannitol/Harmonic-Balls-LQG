@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11ah.LengthChainCode
-import HarmonicBalls.FirstPass.S11ah.LengthForwardLocal
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11ah.LengthChainCode
+public import HarmonicBalls.FirstPass.S11ah.LengthForwardLocal
+
+@[expose] public section
 
 /-!
 # Discretising a path into a fine chain

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.GoodAnnulusLocality
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
-import HarmonicBalls.Proofs.Sec8.AEGermTriviality
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodAnnulusLocality
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+public import HarmonicBalls.Proofs.Sec8.AEGermTriviality
+
+@[expose] public section
 
 /-! # Spatial locality of very-good annuli
 

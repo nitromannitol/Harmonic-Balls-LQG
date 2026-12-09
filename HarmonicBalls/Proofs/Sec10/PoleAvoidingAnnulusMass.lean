@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingDiscPotential
-import HarmonicBalls.Proofs.Sec6.AnnulusMassCover
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingDiscPotential
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassCover
+
+@[expose] public section
 
 /-! # Annular mass of pole-avoiding component unions
 

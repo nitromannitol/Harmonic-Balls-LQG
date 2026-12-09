@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11r.RootedBufferKernel
-import HarmonicBalls.FirstPass.S11r.RootedBufferKernelGuarded
-import HarmonicBalls.FirstPass.S11ai.RootedInstance
-import HarmonicBalls.FirstPass.S11ai.RootedTransfer
-import HarmonicBalls.FirstPass.S11at
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedBufferKernel
+public import HarmonicBalls.FirstPass.S11r.RootedBufferKernelGuarded
+public import HarmonicBalls.FirstPass.S11ai.RootedInstance
+public import HarmonicBalls.FirstPass.S11ai.RootedTransfer
+public import HarmonicBalls.FirstPass.S11at
+
+@[expose] public section
 
 /-!
 # Steps 6-7 assembly: the covariance clause from the decoded wrapper
@@ -165,7 +169,6 @@ theorem ae_quantum_bad_mass_eq_zero_of_rootedLocalIdent
   exact ae_quantum_bad_mass_eq_zero_of_identification hCM hB hCamp hγ0 hγ2 hα hh hμ hE hr₁ hr₂ hsub h0 A Ostar U V W T Q' Q η M
     κ (FirstPassS11at.windowMetric (ball c₂ r₂) mD) c hSeq Dμ Dd hF hCov hG hS hSfail
 
-
 /-- **Steps 6-7 entry, guarded length clause.** The same conclusion as
 `ae_quantum_bad_mass_eq_zero_of_rootedLocalIdent`, with the length-metric binder `hLenAll` in the guarded form
 `z ∈ A → …`. The families `uc dc ur dr κj mj` and the clauses `hbuf`, `hwin`,
@@ -298,6 +301,5 @@ theorem ae_quantum_bad_mass_eq_zero_of_rootedLocalIdent_guarded
     (hRLIm := hRLIm') (hLenC := hLenAll)
   exact ae_quantum_bad_mass_eq_zero_of_identification hCM hB hCamp hγ0 hγ2 hα hh hμ hE hr₁ hr₂ hsub h0 A Ostar U V W T Q' Q η M
     κ (FirstPassS11at.windowMetric (ball c₂ r₂) mD) c hSeq Dμ Dd hF hCov hG hS hSfail
-
 
 end FirstPassS11ai

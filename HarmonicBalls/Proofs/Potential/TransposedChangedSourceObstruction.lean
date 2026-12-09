@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.DiscChangedSourceObstruction
-import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedFiniteSourceLaplacian
-import HarmonicBalls.Proofs.Potential.FiniteSourceTransposedSourceFreeHarmonicity
+module
+
+public import HarmonicBalls.Proofs.Potential.DiscChangedSourceObstruction
+public import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedFiniteSourceLaplacian
+public import HarmonicBalls.Proofs.Potential.FiniteSourceTransposedSourceFreeHarmonicity
+
+@[expose] public section
 
 /-! # Changed-source obstruction for transposed Green integrals
 
@@ -126,7 +130,5 @@ theorem no_transposed_changed_source_for_large_observation
     integrable_dirac enorm_lt_top
   rw [hsplit, integral_add_measure hd hi, integral_dirac] at hx
   linarith
-
-
 
 end HarmonicBalls

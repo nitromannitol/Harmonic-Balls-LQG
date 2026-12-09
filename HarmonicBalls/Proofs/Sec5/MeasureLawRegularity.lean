@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.UniformBufferedContainment
-import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+module
+
+public import HarmonicBalls.Proofs.Sec5.UniformBufferedContainment
+public import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+
+@[expose] public section
 
 /-! # Measurable regularity events for LQG measure laws -/
 

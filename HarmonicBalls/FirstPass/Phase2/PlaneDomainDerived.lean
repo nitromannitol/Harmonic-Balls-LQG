@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11d
-import LatticeProb.Topology.ComponentsOfCompactSets.PlaneDomainConvexCompact
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import LatticeProb.Topology.ComponentsOfCompactSets.PlaneDomainConvexCompact
+
+@[expose] public section
 
 /-! # The plane-domain input of result 11.9 is derived (Phase 2, item B, module M0)
 

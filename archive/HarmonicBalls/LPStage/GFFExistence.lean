@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
-import LatticeProb.Prob.KolmogorovChentsovContinuity.ChentsovPiModification
-import HarmonicBalls.LPStage.KolmogorovExtension
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+public import LatticeProb.Prob.KolmogorovChentsovContinuity.ChentsovPiModification
+public import HarmonicBalls.LPStage.KolmogorovExtension
+
+@[expose] public section
 
 /-!
 # Existence of the whole-plane GFF: named ingredients and the elementary moment bound

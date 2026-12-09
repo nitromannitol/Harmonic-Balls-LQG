@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.Closure
-import HarmonicBalls.FirstPass.Closure.SecA45
-import HarmonicBalls.FirstPass.Closure.Sec78910
-import HarmonicBalls.FirstPass.Closure.PaperExponentOf13
-import HarmonicBalls.FirstPass.S8dNoWeyl
-import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+module
+
+public import HarmonicBalls.FirstPass.Closure
+public import HarmonicBalls.FirstPass.Closure.SecA45
+public import HarmonicBalls.FirstPass.Closure.Sec78910
+public import HarmonicBalls.FirstPass.Closure.PaperExponentOf13
+public import HarmonicBalls.FirstPass.S8dNoWeyl
+public import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+
+@[expose] public section
 
 /-!
 # Phase 2: counted results 1.x to 10.x without the frozen inputs `BirkhoffPointwiseErgodic` and

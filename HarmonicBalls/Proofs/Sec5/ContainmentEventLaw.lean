@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.CofinalUniformFailure
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
-import HarmonicBalls.Steps.Sec5.ClusterBounds
+module
+
+public import HarmonicBalls.Proofs.Sec5.CofinalUniformFailure
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+public import HarmonicBalls.Steps.Sec5.ClusterBounds
+
+@[expose] public section
 
 /-! # The law of the uniform containment event -/
 

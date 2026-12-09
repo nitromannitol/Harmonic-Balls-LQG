@@ -1,7 +1,11 @@
-import HarmonicBalls.Defs.LQGGraphDistance
-import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
-import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived2
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+module
+
+public import HarmonicBalls.Defs.LQGGraphDistance
+public import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
+public import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived2
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+
+@[expose] public section
 
 /-!
 # Uniqueness of the whole-plane Liouville graph-distance dimension

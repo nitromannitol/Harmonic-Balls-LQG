@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11c.Identify
-import HarmonicBalls.FirstPass.S11c.Cover
+module
+
+public import HarmonicBalls.FirstPass.S11c.Identify
+public import HarmonicBalls.FirstPass.S11c.Cover
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the piece hypothesis of the pointwise shifted bound

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricExhaustion
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricExhaustion
+
+@[expose] public section
 
 /-!
 # Punctured internal distances as a limit over an exhaustion

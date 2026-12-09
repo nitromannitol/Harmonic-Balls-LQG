@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellDerivedWrappers
-import HarmonicBalls.FirstPass.Phase2.ConeBadScalesHolds
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs44
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellDerivedWrappers
+public import HarmonicBalls.FirstPass.Phase2.ConeBadScalesHolds
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs44
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 45: unused hypotheses removed

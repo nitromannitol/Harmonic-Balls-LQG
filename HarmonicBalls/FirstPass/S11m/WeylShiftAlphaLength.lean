@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.Frozen.S11m
-import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.Frozen.S11m
+public import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
+
+@[expose] public section
 
 /-!
 # The α-metric Weyl-shift length property is derived

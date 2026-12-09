@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11d.ShiftBound
+module
+
+public import HarmonicBalls.FirstPass.S11d.ShiftBound
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, smooth cutoff for the shift

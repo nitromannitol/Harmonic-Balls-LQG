@@ -1,9 +1,13 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11i.Step8PhysicalWindow
-import HarmonicBalls.FirstPass.S11i.Step8CorrectedMarked
-import HarmonicBalls.FirstPass.S11i.AnnularWeylAbsCont
-import HarmonicBalls.FirstPass.S11i.HzoomScale
-import HarmonicBalls.FirstPass.S11r.MarkedObs
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11i.Step8PhysicalWindow
+public import HarmonicBalls.FirstPass.S11i.Step8CorrectedMarked
+public import HarmonicBalls.FirstPass.S11i.AnnularWeylAbsCont
+public import HarmonicBalls.FirstPass.S11i.HzoomScale
+public import HarmonicBalls.FirstPass.S11r.MarkedObs
+
+@[expose] public section
 
 /-!
 # Exhaustion of the punctured unit disc and the unit-ball frequency (Step 8)

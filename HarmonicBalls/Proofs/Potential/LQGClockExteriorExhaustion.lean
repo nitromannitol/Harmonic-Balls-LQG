@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockOfLocallyUniformLimit
-import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockOfLocallyUniformLimit
+public import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
+
+@[expose] public section
 
 /-! # Unstopped clocks from clocks stopped at the exit of large balls
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-!
 # Constant shifts and monotonicity of the Weyl scaling

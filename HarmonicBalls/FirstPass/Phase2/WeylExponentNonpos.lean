@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
+module
+
+public import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
+
+@[expose] public section
 
 /-! # No γ-LQG metric has a nonpositive Weyl exponent
 

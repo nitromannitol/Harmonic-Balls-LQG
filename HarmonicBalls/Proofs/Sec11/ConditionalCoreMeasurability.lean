@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalCoreContainment
-import HarmonicBalls.Proofs.Sec11.InternalDiameterLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalCoreContainment
+public import HarmonicBalls.Proofs.Sec11.InternalDiameterLaw
+
+@[expose] public section
 
 /-! # Measurability of conditional mass and diameter events
 

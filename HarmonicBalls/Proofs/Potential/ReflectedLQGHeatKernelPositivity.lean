@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelL2Semigroup
-import HarmonicBalls.Proofs.Potential.ReflectedClockStartPositivity
-import HarmonicBalls.Proofs.Potential.ReflectedLQGRevuzMeasure
-import HarmonicBalls.Proofs.Potential.LQGClockStrictEveryStart
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelL2Semigroup
+public import HarmonicBalls.Proofs.Potential.ReflectedClockStartPositivity
+public import HarmonicBalls.Proofs.Potential.ReflectedLQGRevuzMeasure
+public import HarmonicBalls.Proofs.Potential.LQGClockStrictEveryStart
+
+@[expose] public section
 
 /-!
 # Positivity of the reflected Liouville heat kernel

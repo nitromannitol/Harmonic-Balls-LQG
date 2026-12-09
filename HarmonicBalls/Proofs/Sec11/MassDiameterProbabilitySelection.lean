@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterFullSupport
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterFullSupport
+
+@[expose] public section
 
 /-! # Selecting a mass-carrying class from convergence in probability -/
 

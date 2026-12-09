@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ConnectedSphereCrossings
-import Mathlib.Geometry.Manifold.Instances.Sphere
+module
+
+public import HarmonicBalls.Proofs.Sec10.ConnectedSphereCrossings
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+
+@[expose] public section
 
 /-! # Crossing bounds from sparse circular frontier contacts -/
 

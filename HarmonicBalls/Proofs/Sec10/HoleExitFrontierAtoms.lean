@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HoleExitTimeAtoms
-import HarmonicBalls.Proofs.Sec10.HoleExitExistenceAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleExitTimeAtoms
+public import HarmonicBalls.Proofs.Sec10.HoleExitExistenceAssembly
+
+@[expose] public section
 
 /-! # Exit-time atoms and cluster frontiers
 

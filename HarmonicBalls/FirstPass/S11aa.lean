@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-!
 # Universe lift of the LQG metric axioms I and III

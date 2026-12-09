@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.TimeClosure
-import HarmonicBalls.Steps.Sec11.TimeContinuous
+module
+
+public import HarmonicBalls.Steps.Sec11.TimeClosure
+public import HarmonicBalls.Steps.Sec11.TimeContinuous
+
+@[expose] public section
 
 /-! # First entry in a harmonic-ball family -/
 

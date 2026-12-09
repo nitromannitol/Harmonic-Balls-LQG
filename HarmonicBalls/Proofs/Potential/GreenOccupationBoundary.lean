@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
+
+@[expose] public section
 
 /-! # Occupation measures at exterior starting points
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CircleDensityDoubleLog
-import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
+module
+
+public import HarmonicBalls.Proofs.Sec8.CircleDensityDoubleLog
+public import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
+
+@[expose] public section
 
 /-! # Linearity of GFF pairing covariances
 
@@ -198,6 +202,5 @@ theorem IsWholePlaneGFF.ae_centeredTestPairing_eq_countable
     ∀ᵐ ω ∂P, ∀ i, centeredTestPairing (hC ω) ψ (φ i) =
       hC ω (φ i) - (∫ x, φ i x) * hC ω ψ := by
   exact ae_all_iff.mpr (fun i => h.ae_centeredTestPairing_eq (hφ i) hψ)
-
 
 end HarmonicBalls

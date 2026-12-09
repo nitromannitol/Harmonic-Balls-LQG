@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.OdometerMaximum
-import HarmonicBalls.Proofs.Sec5.RegularizedMeasure
+module
+
+public import HarmonicBalls.Steps.Sec11.OdometerMaximum
+public import HarmonicBalls.Proofs.Sec5.RegularizedMeasure
+
+@[expose] public section
 
 /-!
 # Regularization in the comparison chain

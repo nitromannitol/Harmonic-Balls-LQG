@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BoundedDensityGreenStability
+module
+
+public import HarmonicBalls.Proofs.Potential.BoundedDensityGreenStability
+
+@[expose] public section
 
 /-!
 # The Green potential of a pole as a continuous functional on `L∞`

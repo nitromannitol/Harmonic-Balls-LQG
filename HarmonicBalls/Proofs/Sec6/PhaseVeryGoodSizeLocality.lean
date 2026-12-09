@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.VeryGoodAnnulusSizeLocality
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.VeryGoodAnnulusSizeLocality
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
+
+@[expose] public section
 
 /-! # Locality of phase-shifted very-good annuli on the size annulus
 

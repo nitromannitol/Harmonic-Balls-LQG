@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.DMSInsertedMarkedLocalTransfer
-import HarmonicBalls.Proofs.Sec8.SingularTypicalPointTransfer
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+module
+
+public import HarmonicBalls.Proofs.GFF.DMSInsertedMarkedLocalTransfer
+public import HarmonicBalls.Proofs.Sec8.SingularTypicalPointTransfer
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+
+@[expose] public section
 
 /-!
 # Marked local identity for a singular Liouville measure

@@ -1,15 +1,19 @@
-import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureBetween
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
-import HarmonicBalls.FirstPass.S11j.PositiveWeylInverse
-import HarmonicBalls.Steps.Sec11.WeylLocalComposition
-import HarmonicBalls.Proofs.Sec11.SingularCutoffWeylComparison
-import HarmonicBalls.Steps.Sec11.InternalMetricExhaustion
-import HarmonicBalls.Proofs.Sec11.ExhaustionDecoder
-import HarmonicBalls.Proofs.Sec11.SingularWeylExhaustion
-import HarmonicBalls.Proofs.Sec11.JointPuncturedSingularShift
-import HarmonicBalls.Proofs.Sec11.PuncturedMetricExhaustionLocality
-import HarmonicBalls.Steps.Sec11.WeylPointRemoval
-import HarmonicBalls.FirstPass.S11m.DecodedDomain
+module
+
+public import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureBetween
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
+public import HarmonicBalls.FirstPass.S11j.PositiveWeylInverse
+public import HarmonicBalls.Steps.Sec11.WeylLocalComposition
+public import HarmonicBalls.Proofs.Sec11.SingularCutoffWeylComparison
+public import HarmonicBalls.Steps.Sec11.InternalMetricExhaustion
+public import HarmonicBalls.Proofs.Sec11.ExhaustionDecoder
+public import HarmonicBalls.Proofs.Sec11.SingularWeylExhaustion
+public import HarmonicBalls.Proofs.Sec11.JointPuncturedSingularShift
+public import HarmonicBalls.Proofs.Sec11.PuncturedMetricExhaustionLocality
+public import HarmonicBalls.Steps.Sec11.WeylPointRemoval
+public import HarmonicBalls.FirstPass.S11m.DecodedDomain
+
+@[expose] public section
 
 /-! # Local field and normalized measure under smooth shifts
 
@@ -117,7 +121,6 @@ theorem IsWholePlaneGFF.exists_local_field_normalizedMeasure_shift_law_of_subcri
               (fun z => ENNReal.ofReal (Real.exp (γ * g z)))) (ball 0 R))) := by
   exact hGFF.exists_local_field_normalizedMeasure_shift_law hμ
     (lqgMeasureFullSupportStmt_holds γ α hγ hγ2 hα Ω P hC hcirc μ hGFF hμ) hε
-
 
 /-- A continuous compactly supported Weyl shift of a Euclidean length metric
 is a Euclidean length metric. -/
@@ -517,8 +520,6 @@ theorem IsWholePlaneGFF.exists_punctured_singularMetric_compactShift_decoder
     filter_upwards [hs g hg hc] with ω hω n
     simpa only [hunion] using hω n
 
-
-
 /-- The normalized measure and punctured singular internal distances have
     a common whole-plane field decoder for compact smooth shifts. -/
 theorem IsWholePlaneGFF.exists_joint_punctured_singular_compact_weyl_shift_decoder
@@ -623,8 +624,6 @@ theorem IsWholePlaneGFF.exists_joint_punctured_singular_compact_weyl_shift_decod
     · funext n
       exact hg' n
 
-
-
 /-- Countably many punctured internal distances have a local field decoder
 with the normalization determined by a fixed unit-integral test function. -/
 theorem IsWholePlaneGFF.exists_local_punctured_singularMetric_decoder
@@ -669,7 +668,6 @@ theorem IsWholePlaneGFF.exists_local_punctured_singularMetric_decoder
     _ = G ω (p n).1 (p n).2 := congrFun hh n
     _ = _ := (hg (p n).1 (p n).2).symm
     _ = _ := hs _ _ _
-
 
 /-- The local decoder of normalized punctured distances also represents the
 Weyl-shifted distances for every fixed smooth compactly supported shift. -/
@@ -751,7 +749,6 @@ theorem IsWholePlaneGFF.exists_local_punctured_singularMetric_compactShift_decod
     F (localModConstPairings α (fun ω => addFunPairing (hC ω) g) U ω) n at he'
   rw [← he']
   simpa using hs n
-
 
 /-- The local centered field, normalized measure, and normalized punctured
 internal distances have equivalent joint laws under smooth compact shifts. -/
@@ -1032,7 +1029,6 @@ theorem IsWholePlaneGFF.exists_local_joint_smooth_shift_law_of_point_removal
   rw [hbase, hshift] at hh
   exact hh
 
-
 /-- A positive finite multiple of the internal root distance is determined by
 countably many punctured distances. -/
 theorem IsEuclideanLengthMetric.root_eq_limsup_punctured_scaled
@@ -1106,8 +1102,6 @@ theorem IsEuclideanLengthMetric.puncturedRootFrom_eq
   · rw [iInf_pos hz, iInf_pos hz, hF n z hz]
   · rw [iInf_neg hz, iInf_neg hz]
 
-
-
 /-- Reconstruct full internal distances from punctured distances. -/
 noncomputable def puncturedDistanceFrom (C : ℕ → Set ℂ) (F : ℂ → ℂ → ℝ≥0∞) (x y : ℂ) : ℝ≥0∞ :=
   if x = 0 then
@@ -1167,8 +1161,6 @@ theorem IsEuclideanLengthMetric.puncturedDistanceFrom_eq
       rw [hFxy hx0 hy0, hroot x hx hx0 (hFx hx0), hroot y hy hy0 (hFy hy0)]
       exact (hD.internalMetric_eq_min_punctured_scaled O c x y).symm
 
-
-
 /-- A local punctured-distance decoder can be indexed by any nonempty
 countable set of endpoint pairs with nonzero first endpoint in the domain. -/
 theorem IsWholePlaneGFF.exists_local_punctured_singularMetric_compactShift_decoder_countable
@@ -1215,7 +1207,6 @@ theorem IsWholePlaneGFF.exists_local_punctured_singularMetric_compactShift_decod
   · intro g hg
     filter_upwards [hFs g hg] with ω hs q hq
     simpa only [hi q hq] using hs (i q)
-
 
 /-- Countably many local full internal distances have a common decoder,
 provided the punctured coordinate set contains the required circle and
@@ -1288,7 +1279,6 @@ theorem IsWholePlaneGFF.exists_local_singularMetric_compactShift_decoder_of_coor
     · exact ENNReal.ofReal_ne_zero_iff.mpr (Real.exp_pos _)
     · exact ENNReal.ofReal_ne_top
     · exact hs'
-
 
 /-- Countable circles and endpoints have a countable family of punctured
 coordinate pairs containing all pairs used in full-distance reconstruction. -/
@@ -2241,7 +2231,6 @@ theorem exists_countable_admissible_metric_coordinates
     have heq : (e n).1 = t := congrArg Subtype.val hn
     exact ⟨n, congrArg Prod.fst heq, congrArg Prod.snd heq⟩
 
-
 /-- Read a listed metric coordinate from a sequence, using zero outside the list. -/
 noncomputable def coordinateReadout (V : ℕ → Set ℂ) (p : ℕ → ℂ × ℂ)
     (t : Set ℂ × (ℂ × ℂ)) (a : ℕ → ℝ≥0∞) : ℝ≥0∞ :=
@@ -2265,7 +2254,6 @@ theorem coordinateReadout_apply (V : ℕ → Set ℂ) (p : ℕ → ℂ × ℂ)
     coordinateReadout V p t (fun n => F (V n, p n)) = F t := by
   classical
   simp [coordinateReadout, ht, Classical.choose_spec ht]
-
 
 /-- A single decoder and reference radius give the joint observation identities,
 equivalent laws and almost-everywhere measurability for every smooth shift. -/
@@ -2365,6 +2353,5 @@ theorem IsWholePlaneGFF.exists_joint_smooth_shift_decoder_law_on_domains_between
   rw [Measure.map_congr hbase, Measure.map_congr hshiftEq] at hf hb
   exact ⟨hshiftEq, hf, hb, (hF.comp hX).aemeasurable.congr hbase,
     (hF.comp hY).aemeasurable.congr hshiftEq⟩
-
 
 end HarmonicBalls

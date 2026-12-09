@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Notation
+module
+
+public import HarmonicBalls.Defs.Notation
+
+@[expose] public section
 
 /-!
 # The mixing measure on the dyadic scales

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.UniformCentreExhaustion
-import Mathlib.Topology.MetricSpace.HausdorffDistance
+module
+
+public import HarmonicBalls.Proofs.Sec5.UniformCentreExhaustion
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
+
+@[expose] public section
 
 /-! # Uniform late-time Hausdorff bounds -/
 

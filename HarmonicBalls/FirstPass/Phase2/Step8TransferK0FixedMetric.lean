@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.Step8TransferK0Unrooted
-import HarmonicBalls.FirstPass.Phase2.Step8InsertionZeroUnitFixedMetric
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8TransferK0Unrooted
+public import HarmonicBalls.FirstPass.Phase2.Step8InsertionZeroUnitFixedMetric
+
+@[expose] public section
 
 /-!
 # Step 8 of Lemma 11.13: insertion transfer at unit scale for one fixed LQG metric

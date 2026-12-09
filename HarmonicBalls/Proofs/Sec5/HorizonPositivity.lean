@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CountableHorizonLaw
-import HarmonicBalls.Steps.Sec5.ClusterBounds
+module
+
+public import HarmonicBalls.Proofs.Sec5.CountableHorizonLaw
+public import HarmonicBalls.Steps.Sec5.ClusterBounds
+
+@[expose] public section
 
 /-! # Positive horizons from the uniform cluster bound -/
 
@@ -56,7 +60,6 @@ theorem ae_countableCentresHorizon_pos_of_upperBound
   have hp := denseSequenceBallHorizon_pos htest
   exact ENNReal.toReal_pos (ne_of_gt hp)
     (ne_top_of_le_ne_top (by simp) (denseSequenceBallHorizon_le_one _ _))
-
 
 /-- The dyadically rescaled horizons have a common law and are positive
 almost surely. Proposition 7.1 supplies positivity; fixed-centre family

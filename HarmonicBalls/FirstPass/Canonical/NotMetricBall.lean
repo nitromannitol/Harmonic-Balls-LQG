@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Canonical.Stmts
-import HarmonicBalls.FirstPass.Closure.Bridge12Canonical
-import HarmonicBalls.Proofs.Sec11.NotMetricBallGrowth
+module
+
+public import HarmonicBalls.FirstPass.Canonical.Stmts
+public import HarmonicBalls.FirstPass.Closure.Bridge12Canonical
+public import HarmonicBalls.Proofs.Sec11.NotMetricBallGrowth
+
+@[expose] public section
 
 /-! # Canonical-exponent copies of Proposition 11.11
 
@@ -152,6 +156,5 @@ theorem firstPass_11_11_canonical (h6: AnnulusMassBoundByHarmonicChainStmt.{u})
         IsWholePlaneGFF P hC hcirc → LQGMetricFieldAxioms P γ ξ α₀ hC hcirc) :
     HarmonicBallNotMetricBallCanonicalStmt.{u} :=
   harmonicBallNotMetricBallCanonicalStmt_of_comparison_pinch_and_volumeGrowth h6 h13 hI2 hmetricAxioms
-
 
 end HarmonicBalls

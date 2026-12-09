@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.RestrictedClusterLocality
-import HarmonicBalls.Steps.Sec5.StrongCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.RestrictedClusterLocality
+public import HarmonicBalls.Steps.Sec5.StrongCompatibility
+
+@[expose] public section
 
 /-! # Representation of compactly contained families using restricted measures
 

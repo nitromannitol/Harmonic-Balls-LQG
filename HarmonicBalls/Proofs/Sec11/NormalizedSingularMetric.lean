@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.NormalizedBaseMetric
-import HarmonicBalls.Steps.Sec11.SingularWeylAffineScaling
+module
+
+public import HarmonicBalls.Proofs.Sec11.NormalizedBaseMetric
+public import HarmonicBalls.Steps.Sec11.SingularWeylAffineScaling
+
+@[expose] public section
 
 /-! # Normalization of a logarithmically singular LQG metric -/
 
@@ -103,6 +107,5 @@ theorem IsWholePlaneGFF.ae_normalized_affine_singularMetric_representation
   refine ⟨mul_nonneg (mul_nonneg hc.le hdpos) (hd (k • u) (k • v)).1, ?_⟩
   rw [ENNReal.ofReal_mul (mul_nonneg hc.le hdpos), ENNReal.ofReal_mul hc.le]
   exact hscaled.symm
-
 
 end HarmonicBalls

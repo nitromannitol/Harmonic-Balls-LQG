@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.BoundaryInteriorBallContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.BoundaryInteriorBallContinuity
+
+@[expose] public section
 
 /-! # Necessity of the boundary interior-ball criterion
 
@@ -102,6 +106,5 @@ theorem cluster_right_continuity_iff_boundary_interior_ball
   constructor
   · exact boundary_interior_ball_of_cluster_right_continuity ht hmono hopen
   · exact cluster_right_continuity_of_boundary_interior_ball hV ht hmono hmass hinter
-
 
 end HarmonicBalls

@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Potential.LQGClockOriginDivergence
-import HarmonicBalls.Proofs.Potential.LQGClockMeasurableVersion
-import HarmonicBalls.Proofs.Potential.LQGClockApproxPathDecoder
-import HarmonicBalls.Proofs.Sec5.GaussianProcessLaw
-import LatticeProb.Gauss.GFFAffineInvariance
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockOriginDivergence
+public import HarmonicBalls.Proofs.Potential.LQGClockMeasurableVersion
+public import HarmonicBalls.Proofs.Potential.LQGClockApproxPathDecoder
+public import HarmonicBalls.Proofs.Sec5.GaussianProcessLaw
+public import LatticeProb.Gauss.GFFAffineInvariance
+
+@[expose] public section
 
 /-! # Divergence of the LQG clock from the origin from its positivity
 

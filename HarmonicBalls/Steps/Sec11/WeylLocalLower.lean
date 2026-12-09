@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.Steps.Sec11.WeylLocalEdges
-import HarmonicBalls.Steps.Sec11.WeylBumpTopology
+module
+
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+public import HarmonicBalls.Steps.Sec11.WeylBumpTopology
+
+@[expose] public section
 
 /-! # Local lower comparison for Weyl scaling
 
@@ -131,6 +135,5 @@ theorem IsEuclideanLengthMetric.weylScaling_local_comparison
       (lt_of_lt_of_le hz (min_le_left _ _)),
     h₂ y z (lt_of_lt_of_le hy (min_le_right _ _))
       (lt_of_lt_of_le hz (min_le_right _ _))⟩
-
 
 end HarmonicBalls

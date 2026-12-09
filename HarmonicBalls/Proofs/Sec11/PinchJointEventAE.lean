@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchJointEvent
-import HarmonicBalls.Proofs.Sec11.PinchLocallyFiniteKernel
-import HarmonicBalls.Steps.Sec11.PinchBlockMeasurable
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchJointEvent
+public import HarmonicBalls.Proofs.Sec11.PinchLocallyFiniteKernel
+public import HarmonicBalls.Steps.Sec11.PinchBlockMeasurable
+
+@[expose] public section
 
 /-! # Jointly measurable representatives of pinch events -/
 
@@ -64,6 +68,5 @@ theorem exists_jointlyMeasurable_internal_pinch_block_density
     ext n
     simp only [mem_ofPred_eq, hω n z]
   simp only [hsets]
-
 
 end HarmonicBalls

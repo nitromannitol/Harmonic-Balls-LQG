@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
-import HarmonicBalls.Steps.Sec5.RegularizedCluster
-import HarmonicBalls.Steps.Sec5.CompactContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
+public import HarmonicBalls.Steps.Sec5.RegularizedCluster
+public import HarmonicBalls.Steps.Sec5.CompactContinuity
+
+@[expose] public section
 
 /-!
 # Density of earlier sets

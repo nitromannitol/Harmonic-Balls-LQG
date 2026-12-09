@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.LQGCompactRadialOscillation
-import HarmonicBalls.Proofs.Potential.LQGActualApproximantPower
-import HarmonicBalls.Proofs.Potential.LQGFineScaleHalfMesh
-import HarmonicBalls.Proofs.Potential.LQGApproxCompactScaleBall
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGCompactRadialOscillation
+public import HarmonicBalls.Proofs.Potential.LQGActualApproximantPower
+public import HarmonicBalls.Proofs.Potential.LQGFineScaleHalfMesh
+public import HarmonicBalls.Proofs.Potential.LQGApproxCompactScaleBall
+
+@[expose] public section
 
 /-! # Comparison of GMC masses at nearby smoothing scales
 

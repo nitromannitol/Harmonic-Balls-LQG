@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.Frozen.S11i
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.Frozen.S11i
+
+@[expose] public section
 
 /-!
 # Singular Weyl change of the γ-LQG measure (write-up Step 12, identities (1)-(2))

@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
-import HarmonicBalls.FirstPass.S11i.CanonicalLawUniversal
-import HarmonicBalls.FirstPass.S11i.RootedLocality
+module
+
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+public import HarmonicBalls.FirstPass.S11i.CanonicalLawUniversal
+public import HarmonicBalls.FirstPass.S11i.RootedLocality
+
+@[expose] public section
 
 /-!
 # Positivity of the canonical certificate probability (write-up Step 7 / Section 4)

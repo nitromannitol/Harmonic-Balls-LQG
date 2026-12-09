@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularReturnMoment
-import HarmonicBalls.Proofs.Sec8.ExitTimeScaling
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularReturnMoment
+public import HarmonicBalls.Proofs.Sec8.ExitTimeScaling
+
+@[expose] public section
 
 /-! # One visit to a grid square, compared with the reference square
 

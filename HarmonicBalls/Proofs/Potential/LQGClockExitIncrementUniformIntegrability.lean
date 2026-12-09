@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExitIncrementDecomposition
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExitIncrementDecomposition
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
+
+@[expose] public section
 
 /-! # Uniform integrability of exit-time clocks from unit-horizon increments
 
@@ -207,7 +211,6 @@ theorem ae_uniformIntegrable_exit_clockApprox_of_unit_increments
   · refine ⟨(eLpNorm Yr 1 μ).toNNReal, fun k => ?_⟩
     rw [ENNReal.coe_toNNReal hYr.eLpNorm_lt_top.ne]
     exact eLpNorm_mono_ae (hAm k).aestronglyMeasurable (hdomr k)
-
 
 /-- Under summable unit-horizon increment bounds, uniform over starts in a smooth bounded
 domain, for almost every field every LQG clock from a fixed start in the domain that is almost

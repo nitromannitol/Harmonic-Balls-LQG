@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs26
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs26
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveDerived
+
+@[expose] public section
 
 /-!
 # Binder trade hPos10

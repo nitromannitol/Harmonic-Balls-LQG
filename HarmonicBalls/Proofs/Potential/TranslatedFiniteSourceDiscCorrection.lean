@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.FiniteSourceDiscCorrection
-import HarmonicBalls.Proofs.Sec6.GreenTranslation
+module
+
+public import HarmonicBalls.Proofs.Potential.FiniteSourceDiscCorrection
+public import HarmonicBalls.Proofs.Sec6.GreenTranslation
+
+@[expose] public section
 
 /-! # Finite-source correction for translated discs
 
@@ -170,6 +174,5 @@ theorem ae_greenPotential_univ_eq_translatedDisc_add_correction
     exact ht
   exact ⟨hu, hb, hatom,
     greenPotential_univ_eq_translatedDisc_add_correction hR hν hxball hatom hu hb⟩
-
 
 end HarmonicBalls

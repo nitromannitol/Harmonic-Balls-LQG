@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.JointTimeMeasurableDecoder
-import HarmonicBalls.Proofs.Sec5.RightContinuousEnvelope
+module
+
+public import HarmonicBalls.Proofs.Sec5.JointTimeMeasurableDecoder
+public import HarmonicBalls.Proofs.Sec5.RightContinuousEnvelope
+
+@[expose] public section
 
 /-! # Joint measurability of the closed right envelope -/
 

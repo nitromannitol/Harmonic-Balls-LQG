@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SevenAdicProbabilityReduction
+module
+
+public import HarmonicBalls.Proofs.Sec6.SevenAdicProbabilityReduction
+
+@[expose] public section
 
 /-! # Good-annulus probability on dyadic phases
 

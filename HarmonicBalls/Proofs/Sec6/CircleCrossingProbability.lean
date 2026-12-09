@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CircleCrossingStability
-import HarmonicBalls.Proofs.Sec6.AvoidanceStoppingComparison
+module
+
+public import HarmonicBalls.Proofs.Sec6.CircleCrossingStability
+public import HarmonicBalls.Proofs.Sec6.AvoidanceStoppingComparison
+
+@[expose] public section
 
 /-! # Quantitative events for Brownian circle crossings -/
 

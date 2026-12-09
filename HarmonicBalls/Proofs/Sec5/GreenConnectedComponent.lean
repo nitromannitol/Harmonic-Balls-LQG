@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
-import HarmonicBalls.Proofs.Sec5.IrregularLeastSupersolution
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
+public import HarmonicBalls.Proofs.Sec5.IrregularLeastSupersolution
+
+@[expose] public section
 
 /-! # Green functions on connected components
 

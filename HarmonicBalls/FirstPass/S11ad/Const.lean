@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11m.FirstPos
+module
+
+public import HarmonicBalls.FirstPass.S11m.FirstPos
+
+@[expose] public section
 
 /-!
 # Positive-probability choice of the constants `c, d` (note §6.4)

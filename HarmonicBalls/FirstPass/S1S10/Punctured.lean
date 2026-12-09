@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Geometry
+module
+
+public import HarmonicBalls.Defs.Geometry
+
+@[expose] public section
 
 /-! # Connectedness after removing a point from a planar open set
 

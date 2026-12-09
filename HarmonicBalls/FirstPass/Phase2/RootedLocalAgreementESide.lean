@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.RootedInternalDiagonal
-import HarmonicBalls.FirstPass.Phase2.InternalMetricFineChains
-import HarmonicBalls.FirstPass.S11r.RootedRootFinite
-import LatticeProb.Topology.UnboundedRayCurveClasses.LocalAgreementChainsAt
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedInternalDiagonal
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricFineChains
+public import HarmonicBalls.FirstPass.S11r.RootedRootFinite
+public import LatticeProb.Topology.UnboundedRayCurveClasses.LocalAgreementChainsAt
+
+@[expose] public section
 
 /-!
 # The rooted internal metric of a disk: metric properties for the gluing

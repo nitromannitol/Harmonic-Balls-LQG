@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
+module
+
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
+
+@[expose] public section
 
 /-! # Local observations for the rooted comparison of Lemma 8.2
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.ExponentialAnnulusCorridors
-import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import HarmonicBalls.Steps.Sec11.ExponentialAnnulusCorridors
+public import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 /-! # Finite ball covers at exponential annular scales
 
@@ -156,6 +160,5 @@ theorem exists_scaled_finite_ball_cover :
     obtain ⟨y, hy, rfl⟩ := hx
     rw [← hcorr]
     exact ⟨y, hball hy, rfl⟩
-
 
 end HarmonicBalls

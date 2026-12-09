@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.ScalingAssembly
-import HarmonicBalls.Proofs.Sec8.ClusterBoundary
-import HarmonicBalls.Proofs.Sec6.Assembly
+module
+
+public import HarmonicBalls.Proofs.Sec9.ScalingAssembly
+public import HarmonicBalls.Proofs.Sec8.ClusterBoundary
+public import HarmonicBalls.Proofs.Sec6.Assembly
+
+@[expose] public section
 
 /-!
 # Weak uniqueness from typical-point good scales

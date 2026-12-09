@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.CompactCenterCrossings
-import HarmonicBalls.Proofs.Sec7.ClusterUpperBound
+module
+
+public import HarmonicBalls.Proofs.Sec10.CompactCenterCrossings
+public import HarmonicBalls.Proofs.Sec7.ClusterUpperBound
+
+@[expose] public section
 
 /-!
 # Small-mass annular crossings

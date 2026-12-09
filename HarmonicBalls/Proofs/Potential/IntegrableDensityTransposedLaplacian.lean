@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.WeightedTransposedLaplacian
+module
+
+public import HarmonicBalls.Proofs.Potential.WeightedTransposedLaplacian
+
+@[expose] public section
 
 /-! # Integrable density transposed Green potentials
 
@@ -150,6 +154,5 @@ theorem hasLaplacian_integrable_density_transposedGreen {V : Set ℂ}
     hV.measurableSet
   filter_upwards [hae] with x hx
   exact hx.2.symm
-
 
 end HarmonicBalls

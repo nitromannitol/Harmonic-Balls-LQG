@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenGeneralIdentification
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenGeneralIdentification
+
+@[expose] public section
 
 /-!
 # Local control of Green integrals

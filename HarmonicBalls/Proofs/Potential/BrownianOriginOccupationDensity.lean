@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
-import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+module
+
+public import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+
+@[expose] public section
 
 /-! # Occupation density of planar Brownian motion from the origin
 

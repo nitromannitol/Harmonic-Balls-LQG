@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.ObstacleApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.ObstacleApproximation
+
+@[expose] public section
 
 /-! # Small-ball hitting and polar points
 

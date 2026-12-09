@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInnerOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInnerOccupation
+
+@[expose] public section
 
 /-! # Product measurability of inner clock increments
 

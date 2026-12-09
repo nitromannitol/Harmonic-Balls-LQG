@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.DiscRecurrenceVolumeGrowth
-import HarmonicBalls.Proofs.Sec6.GoodPrevalenceBall
+module
+
+public import HarmonicBalls.Proofs.Sec6.DiscRecurrenceVolumeGrowth
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalenceBall
+
+@[expose] public section
 
 /-! # Good-annulus prevalence from disc volume growth
 
@@ -136,7 +140,6 @@ theorem veryGoodAnnulusProbabilityStmt_of_disc_volumeGrowth_and_submean
     (goodAnnuliSubRangeStep_of_disc_volumeGrowth_and_submean hgrowth hatom hAff hCC
       hC0 hCtop hsubmean) hAff hCC hex hW
 
-
 /-- Good-annulus prevalence follows from the explicit LQG hypotheses. -/
 theorem goodAnnuliSubRangeStep_of_disc_volumeGrowth
     (hgrowth : LQGVolumeGrowthAllScalesStmt.{u})
@@ -196,6 +199,5 @@ theorem veryGoodAnnulusProbabilityStmt_of_disc_volumeGrowth
   obtain ⟨C, hC0, hCtop, hsubmean⟩ := unit_goodAnnulus_avoidance_ball_submean
   exact veryGoodAnnulusProbabilityStmt_of_disc_volumeGrowth_and_submean
     hgrowth hatom hAff hCC hC0 hCtop hsubmean hex hW
-
 
 end HarmonicBalls.Section6

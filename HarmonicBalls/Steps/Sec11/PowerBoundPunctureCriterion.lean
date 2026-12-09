@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ScalePowerBounds
+module
+
+public import HarmonicBalls.Steps.Sec11.ScalePowerBounds
+
+@[expose] public section
 
 /-! # Puncture removal from scaling and compact-diameter bounds
 
@@ -48,6 +52,5 @@ theorem exists_scaled_ball_criterion_of_power_and_compact_moments
   obtain ⟨A, hAfin, hratio⟩ :=
     exists_uniform_scale_ratio_of_eventually_power_bound a s η θ hθ hafin C hCfin hpower
   exact hcriterion a A ha0 hafin hAfin hratio hmom
-
 
 end HarmonicBalls

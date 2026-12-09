@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11y.ShiftE3
-import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
+module
+
+public import HarmonicBalls.FirstPass.S11y.ShiftE3
+public import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
+
+@[expose] public section
 
 /-!
 # The shifted length metric in Lemma 11.12 (E3)

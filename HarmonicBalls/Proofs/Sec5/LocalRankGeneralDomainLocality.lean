@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.LocalRankHarmonicExtension
-import HarmonicBalls.Proofs.Sec5.CompactStrongCompatibility
-import HarmonicBalls.Proofs.Sec5.CompactFamilyMeasureLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalRankHarmonicExtension
+public import HarmonicBalls.Proofs.Sec5.CompactStrongCompatibility
+public import HarmonicBalls.Proofs.Sec5.CompactFamilyMeasureLocality
+
+@[expose] public section
 
 /-! # Compact-containment locality after locally finite-rank deletion -/
 

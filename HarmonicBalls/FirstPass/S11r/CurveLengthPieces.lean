@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-! # Curve-length facts for an arbitrary `D : ℂ → ℂ → ℝ`
 

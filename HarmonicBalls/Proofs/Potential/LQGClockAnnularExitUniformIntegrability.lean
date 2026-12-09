@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformIntegrability
-import HarmonicBalls.Proofs.Potential.BrownianExpectedExitGreen
-import MarkovProcess.Trajectory.ExitTimeExponentialMoment
-import MarkovProcess.Path.ExitTimeShift
-import LatticeProb.LQG.MassMoments.LQGCircleMoments
-import HarmonicBalls.Proofs.Potential.BrownianIncrementRieszMoment
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformIntegrability
+public import HarmonicBalls.Proofs.Potential.BrownianExpectedExitGreen
+public import MarkovProcess.Trajectory.ExitTimeExponentialMoment
+public import MarkovProcess.Path.ExitTimeShift
+public import LatticeProb.LQG.MassMoments.LQGCircleMoments
+public import HarmonicBalls.Proofs.Potential.BrownianIncrementRieszMoment
+
+@[expose] public section
 
 /-! # Annular clock integrability at Brownian exit
 
@@ -652,7 +656,6 @@ private theorem uniform_block_exp_bound_algebra {u p d a q B C M I A : ℝ}
         ring
       linear_combination (B*C/2)*h1 + (1/2)*h2 + (2*M)*h3
 
-
 private theorem uniform_block_field_increment_le_rate
     (hh : LatticeProb.Gauss.IsWholePlaneGFF P hC hcirc) {ε γ θ d C M : ℝ}
     (hε : 0 < ε) (ν : Measure ℂ) [SFinite ν] {g : ℂ → ℝ}
@@ -756,9 +759,6 @@ private theorem uniform_block_annular_weight_bound {δ γ α : ℝ} (hδ : 0 < �
   · rw [Set.indicator_of_notMem hz, abs_zero]
     exact le_max_right K 0
 
-
-
-
 theorem ae_brownian_stopped_annular_increment_le_riesz_energy_uniform_start
     (hh : LatticeProb.Gauss.IsWholePlaneGFF P hC hcirc) {γ : ℝ}
     (hγ0 : 0 < γ) (hγ2 : γ < 2) (α : ℝ) {δ : ℝ} (hδ : 0 < δ) :
@@ -821,8 +821,6 @@ theorem ae_brownian_stopped_annular_increment_le_riesz_energy_uniform_start
     ring
   · rw [show A.indicator _ z = _ from Set.indicator_of_notMem hz _,
       show g z = _ from Set.indicator_of_notMem hz _, zero_mul]
-
-
 
 /-- Events holding for Brownian motion from every start also hold after a time shift. -/
 theorem ae_planarBrownianMotion_shift_of_forall_ae (x : ℂ) (s : ℝ≥0) (S : Set (ContinuousPath ℂ)) (hS : MeasurableSet S)
@@ -1862,7 +1860,6 @@ theorem exists_annular_exit_sample_annealed_le_horizon_add_tails {Ω : Type*} [M
       exact abs_nonneg _
   rwa [hGreal, htailU, htailV] at hbase
 
-
 /-- Both positive exit tails have finite sums along a common dyadic tail. -/
 theorem exists_summable_dyadic_annular_exit_tails {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
@@ -1920,7 +1917,6 @@ theorem exists_summable_dyadic_annular_exit_tails {Ω : Type*} [MeasurableSpace 
   · simpa only [Function.comp_apply, max_eq_left (Nat.le_add_left N _)] using ha'.trans_lt ha
   · simpa only [Function.comp_apply, max_eq_left (Nat.le_add_left N _)] using hb'.trans_lt hb
 
-
 /-- The annealed norms of actual exit increments have a finite dyadic tail sum. -/
 theorem exists_summable_annular_exit_samples {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
@@ -1963,7 +1959,6 @@ theorem exists_summable_annular_exit_samples {Ω : Type*} [MeasurableSpace Ω] {
     _ < ⊤ := by
       rw [ENNReal.tsum_add, ENNReal.tsum_add]
       exact ENNReal.add_lt_top.mpr ⟨ENNReal.add_lt_top.mpr ⟨hs', ht1⟩, ht2⟩
-
 
 /-- Actual exit increments have summable Brownian norms for almost every field. -/
 theorem ae_summable_brownian_annular_exit_increments {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
@@ -2013,7 +2008,6 @@ theorem ae_summable_brownian_annular_exit_increments {Ω : Type*} [MeasurableSpa
   apply integral_congr_ae
   filter_upwards with b
   rw [hFω k b]
-
 
 /-- Actual-exit annular clocks are uniformly integrable for almost every field. -/
 theorem ae_uniformIntegrable_annular_clock_exit {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.BoundaryJumpAttachment
-import HarmonicBalls.Proofs.Sec5.BoundaryJumpCount
+module
+
+public import HarmonicBalls.Proofs.Sec5.BoundaryJumpAttachment
+public import HarmonicBalls.Proofs.Sec5.BoundaryJumpCount
+
+@[expose] public section
 
 /-! # Components of a possible boundary jump
 
@@ -112,6 +116,5 @@ theorem ae_countable_boundary_jump_components
     exact le_antisymm (mem_closedBall.mp hclosed)
       (le_of_not_gt (by simpa only [mem_ball] using hnot))
   · exact hpos t ht z hz
-
 
 end HarmonicBalls

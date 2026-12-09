@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.GreenDomainExhaustion
-import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenDomainExhaustion
+public import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! # Observer convergence of transposed Green potentials along open exhaustions
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideAbsolutePairing
-import HarmonicBalls.Proofs.Sec11.PinchOutsideSphereDistance
-import HarmonicBalls.Proofs.Sec11.MeasurableCenteredBaseLocality
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideAbsolutePairing
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideSphereDistance
+public import HarmonicBalls.Proofs.Sec11.MeasurableCenteredBaseLocality
+
+@[expose] public section
 
 /-! # Absolute base-metric locality outside the core
 
@@ -60,6 +64,5 @@ theorem IsCorrectedPinchConfiguration.exists_outside_internal_baseMetric_on_comp
     have hz : ξ * hC ω ψ + ξ * (-hC ω ψ) = 0 := by ring
     rw [hz]
     simp [B]
-
 
 end HarmonicBalls

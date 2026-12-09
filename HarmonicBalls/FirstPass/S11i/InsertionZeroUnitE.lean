@@ -1,14 +1,18 @@
-import HarmonicBalls.FirstPass.S11i.Step8PhysExists
-import HarmonicBalls.FirstPass.S11i.HzoomUnitBallDoubled
-import HarmonicBalls.FirstPass.S11af
-import HarmonicBalls.FirstPass.Frozen.S11i
-import HarmonicBalls.FirstPass.S11i.HFdefOnG
-import HarmonicBalls.FirstPass.S11i.CertificateCanonical
-import HarmonicBalls.FirstPass.S11i.OnGTermwise
-import HarmonicBalls.FirstPass.S11r.GlobalG
-import HarmonicBalls.FirstPass.S11s.B1Covariance
-import HarmonicBalls.FirstPass.S11ap
-import HarmonicBalls.FirstPass.S11b
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8PhysExists
+public import HarmonicBalls.FirstPass.S11i.HzoomUnitBallDoubled
+public import HarmonicBalls.FirstPass.S11af
+public import HarmonicBalls.FirstPass.Frozen.S11i
+public import HarmonicBalls.FirstPass.S11i.HFdefOnG
+public import HarmonicBalls.FirstPass.S11i.CertificateCanonical
+public import HarmonicBalls.FirstPass.S11i.OnGTermwise
+public import HarmonicBalls.FirstPass.S11r.GlobalG
+public import HarmonicBalls.FirstPass.S11s.B1Covariance
+public import HarmonicBalls.FirstPass.S11ap
+public import HarmonicBalls.FirstPass.S11b
+
+@[expose] public section
 
 /-!
 # Insertion-zero unit frequency of a coding event
@@ -77,7 +81,6 @@ theorem insertionZeroUnit_of_href {γ δ M : ℝ} {U V W T Q' Q : Set ℂ} {E : 
       (hHref Ω P q hq)
   have hmod := unitBallFrequencyModels_of_inputs2 hγ0 hγ2 inp
   exact hmod hC hcirc μ D hG hμ hD
-
 
 /-- **Insertion-zero unit frequency of the Lemma 11.12 coding set, with `hFdef` on `G`.** For
 `E := decodedPinchRuleBall I (decodedFamily Ψc) (decGreen Φμ) (decMassU Φμ U) M`, the href field of

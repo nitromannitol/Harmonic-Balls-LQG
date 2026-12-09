@@ -1,13 +1,17 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Defs.Notation
-import HarmonicBalls.Proposed.LQG
-import LatticeProb.Gauss.GFF
-import LatticeProb.LQG.MeasureConstruction.LQGMeasure
-import LatticeProb.LQG.WeylScalingAndLengthMetrics.LengthMetric
-import LatticeProb.LQG.MetricAndGraphDistance.LQGMetric
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M5a
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Defs.Notation
+public import HarmonicBalls.Proposed.LQG
+public import LatticeProb.Gauss.GFF
+public import LatticeProb.LQG.MeasureConstruction.LQGMeasure
+public import LatticeProb.LQG.WeylScalingAndLengthMetrics.LengthMetric
+public import LatticeProb.LQG.MetricAndGraphDistance.LQGMetric
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M5a
+
+@[expose] public section
 
 /-!
 # Bridge to the staged random half of the γ-LQG metric (module M5b)

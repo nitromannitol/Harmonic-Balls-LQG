@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.FirstPass.S11d.CountableSup
-import HarmonicBalls.FirstPass.S11d.ExteriorBound
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.FirstPass.S11d.CountableSup
+public import HarmonicBalls.FirstPass.S11d.ExteriorBound
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, the measurable exterior bound

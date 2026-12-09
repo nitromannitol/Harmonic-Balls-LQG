@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ConeCountable
-import HarmonicBalls.Steps.Sec11.ConeCofinal
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConeCountable
+public import HarmonicBalls.Steps.Sec11.ConeCofinal
+
+@[expose] public section
 
 /-! # Simultaneous bad scales for all cones -/
 

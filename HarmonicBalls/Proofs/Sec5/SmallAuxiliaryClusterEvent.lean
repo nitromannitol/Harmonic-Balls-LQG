@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.PunctureInadmissibilityAllTimes
-import HarmonicBalls.Proofs.Sec5.OpenHorizonPositivity
+module
+
+public import HarmonicBalls.Proofs.Sec5.PunctureInadmissibilityAllTimes
+public import HarmonicBalls.Proofs.Sec5.OpenHorizonPositivity
+
+@[expose] public section
 
 /-! # Small auxiliary clusters of radius four, for every pole of the closed unit disc
 

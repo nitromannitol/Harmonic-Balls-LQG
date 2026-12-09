@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.WholePlaneMetricLocality
+module
+
+public import HarmonicBalls.Proofs.Sec11.WholePlaneMetricLocality
+
+@[expose] public section
 
 /-!
 # Metric bridge at zero log-charge (Section 11)
@@ -64,6 +68,5 @@ theorem ae_isEuclideanLengthMetric_of_isLQGMetricOfField_zero {Ω : Type} [Measu
   filter_upwards [hbridge, hbase'] with ω hω1 hω2
   rw [hω1]
   exact hω2
-
 
 end HarmonicBalls

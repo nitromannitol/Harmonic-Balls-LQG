@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
+
+@[expose] public section
 
 /-! # Local two-sided comparison of Weyl-scaled internal metrics
 
@@ -68,6 +72,5 @@ theorem ae_singularField_internalMetric_weylScaling_two_sided
   intro f hf hc hn U hU L B hl hu x y
   exact hm.internalMetric_weylScaling_two_sided (hi f hf hc hn).1 hU
     (fun u v => (hfinite f hn u v).2) (hi f hf hc hn).2.2 hl hu x y
-
 
 end HarmonicBalls

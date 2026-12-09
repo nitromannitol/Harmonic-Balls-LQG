@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylHomeomorph
-import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylHomeomorph
+public import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+
+@[expose] public section
 
 /-! # Dilation of a logarithmically singular Weyl weight
 
@@ -62,7 +66,6 @@ theorem weylScaling_log_comp_real_smul (D : ℂ → ℂ → ℝ) (ξ α : ℝ)
       weylScaling_add_const _ _ _ _ _ _
     _ = _ := by rw [weylScaling_comp_homeomorph]
 
-
 /-- The zero-occupation condition may be checked for paths in the original
 metric before pulling it back by dilation. -/
 theorem weylScaling_log_comp_real_smul_of_base_zero_occupation
@@ -85,6 +88,5 @@ theorem weylScaling_log_comp_real_smul_of_base_zero_occupation
   intro hpt
   apply ht
   rw [hpt, smul_zero]
-
 
 end HarmonicBalls

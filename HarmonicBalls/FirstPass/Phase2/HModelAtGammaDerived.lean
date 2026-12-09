@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11r
-import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived2
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
-import HarmonicBalls.Proofs.GFF.LQGMetricUniquenessDerived
+module
+
+public import HarmonicBalls.FirstPass.S11r
+public import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived2
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+public import HarmonicBalls.Proofs.GFF.LQGMetricUniquenessDerived
+
+@[expose] public section
 
 /-!
 # Realization of the whole-plane model at insertion `γ`, without inputs

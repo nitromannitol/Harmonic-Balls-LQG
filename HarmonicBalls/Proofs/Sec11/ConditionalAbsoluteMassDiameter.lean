@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.JointAbsoluteMassMetricDecoder
-import HarmonicBalls.Proofs.Sec11.ConditionalObservableVersions
-import HarmonicBalls.Steps.Sec11.InternalDiameterDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointAbsoluteMassMetricDecoder
+public import HarmonicBalls.Proofs.Sec11.ConditionalObservableVersions
+public import HarmonicBalls.Steps.Sec11.InternalDiameterDecoder
+
+@[expose] public section
 
 /-! # Conditional positivity of absolute mass and diameter
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchThirdThresholds
-import HarmonicBalls.Proofs.Sec11.CorrectedLocalThirdPositive
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchThirdThresholds
+public import HarmonicBalls.Proofs.Sec11.CorrectedLocalThirdPositive
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+
+@[expose] public section
 
 /-! # Threshold selection for the third local pinch event -/
 

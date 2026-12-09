@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11i.HzoomUnitBallFit
-import HarmonicBalls.FirstPass.S11al
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.S11h.Faithful
+module
+
+public import HarmonicBalls.FirstPass.S11i.HzoomUnitBallFit
+public import HarmonicBalls.FirstPass.S11al
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.S11h.Faithful
+
+@[expose] public section
 
 /-!
 # Containments of the buffered pinch geometry

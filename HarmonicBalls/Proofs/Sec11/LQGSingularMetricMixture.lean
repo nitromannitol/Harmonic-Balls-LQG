@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.LQGSingularMetricObservable
-import HarmonicBalls.Proofs.Sec2.Mixture
-import HarmonicBalls.Steps.Sec11.GFFMeasurePreserving
+module
+
+public import HarmonicBalls.Proofs.Sec11.LQGSingularMetricObservable
+public import HarmonicBalls.Proofs.Sec2.Mixture
+public import HarmonicBalls.Steps.Sec11.GFFMeasurePreserving
+
+@[expose] public section
 
 /-! # A common singular metric observable on a mixture
 
@@ -58,6 +62,5 @@ theorem exists_common_singularMetric_observable_of_mixture
   refine ⟨F, hF, fun k => ?_⟩
   exact ae_slice_of_ae_mix (P := P)
     (p := fun k ω => F (fun o => o.1.eval (hC k ω) (hcirc k ω)) = D k ω) hEq k
-
 
 end HarmonicBalls

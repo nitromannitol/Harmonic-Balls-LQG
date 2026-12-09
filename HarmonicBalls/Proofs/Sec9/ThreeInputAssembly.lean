@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
-import HarmonicBalls.Proofs.Sec9.ObstacleComparison
+module
+
+public import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
+public import HarmonicBalls.Proofs.Sec9.ObstacleComparison
+
+@[expose] public section
 
 /-! # Section 9 numbered results from the three staged LQG inputs
 

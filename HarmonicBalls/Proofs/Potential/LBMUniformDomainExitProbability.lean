@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LBMUniformDomainExit
+module
+
+public import HarmonicBalls.Proofs.Potential.LBMUniformDomainExit
+
+@[expose] public section
 
 /-! # Uniform convergence in probability of enclosed-domain exit times
 

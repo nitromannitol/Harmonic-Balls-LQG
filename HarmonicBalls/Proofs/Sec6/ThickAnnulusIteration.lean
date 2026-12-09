@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GeometricAnnulusIteration
-import HarmonicBalls.Proofs.Sec6.ExponentialScaleDecay
+module
+
+public import HarmonicBalls.Proofs.Sec6.GeometricAnnulusIteration
+public import HarmonicBalls.Proofs.Sec6.ExponentialScaleDecay
+
+@[expose] public section
 
 /-! # Iteration for events in thick annuli
 

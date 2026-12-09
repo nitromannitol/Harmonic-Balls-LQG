@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.NormalizedDiameterAlmostEverywhere
+module
+
+public import HarmonicBalls.Steps.Sec11.NormalizedDiameterAlmostEverywhere
+
+@[expose] public section
 
 /-! # Explicit normalized local internal diameters
 
@@ -78,6 +82,5 @@ theorem exists_scaled_ball_criterion_of_explicit_diameter_moments
   · exact hmoment
   · intro n i _
     exact Filter.Eventually.of_forall (hnorm n i).2
-
 
 end HarmonicBalls

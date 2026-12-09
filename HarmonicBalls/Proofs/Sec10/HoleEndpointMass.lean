@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.HoleLifetime
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleLifetime
+
+@[expose] public section
 
 /-! # Hole persistence and mass at the lifetime endpoint
 

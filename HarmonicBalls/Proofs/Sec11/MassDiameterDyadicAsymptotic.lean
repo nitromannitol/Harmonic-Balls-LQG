@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterDyadicCount
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterDyadicCount
+
+@[expose] public section
 
 /-! # Asymptotic dyadic square estimates -/
 
@@ -35,7 +39,6 @@ theorem square_diameter_exponent_gt_two
   · rw [lt_div_iff₀ hden]
     nlinarith
 
-
 /-- A vanishing exponent error can be absorbed into any smaller fixed
 exponent along dyadic scales. -/
 theorem dyadic_power_error_eventually_le (p p' : ℝ) (hp : p' < p)
@@ -55,7 +58,6 @@ theorem dyadic_power_error_eventually_le (p p' : ℝ) (hp : p' < p)
     _ = _ := by
       rw [Real.rpow_mul (by norm_num : (0 : ℝ) ≤ 1 / 2), Real.rpow_natCast,
         ENNReal.ofReal_pow (by positivity)]
-
 
 /-- Only sufficiently fine scales need satisfy the per-square geometric
 estimate; the finitely many coarser scales do not affect the limit. -/
@@ -100,7 +102,6 @@ theorem tendsto_dyadic_square_failure_sum_of_power_error
   filter_upwards [hbound, dyadic_power_error_eventually_le p p' hlt e he] with n hn he'
   intro i
   simpa only [one_mul] using (hn i).trans he'
-
 
 /-- A sufficiently fine-scale geometric estimate gives simultaneous control
 of all dyadic square observables for a pinned whole-plane GFF. -/

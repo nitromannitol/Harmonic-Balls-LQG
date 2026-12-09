@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.PinchNormalizedUnitFrequency
-import HarmonicBalls.Proofs.Sec11.BufferedPinchShiftLaw
-import HarmonicBalls.Steps.Sec11.PinchBufferCompatibility
-import HarmonicBalls.Steps.Sec11.ScalePowerBounds
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchNormalizedUnitFrequency
+public import HarmonicBalls.Proofs.Sec11.BufferedPinchShiftLaw
+public import HarmonicBalls.Steps.Sec11.PinchBufferCompatibility
+public import HarmonicBalls.Steps.Sec11.ScalePowerBounds
+
+@[expose] public section
 
 /-! # Buffered singular-field pinch frequency
 
@@ -71,6 +75,5 @@ theorem IsPinchPointProofConfiguration.ae_internal_pinch_frequency_of_radial_pro
     hC hcirc D μ haxioms hweyl hgff hγ hγ₂ hα hD hμ hshift hp
   exact hgff.ae_positive_internal_pinch_frequency_of_normalized_metric P hμ hfull hm
     h.toIsPinchPointConfiguration M hmetric hstat hunit
-
 
 end HarmonicBalls

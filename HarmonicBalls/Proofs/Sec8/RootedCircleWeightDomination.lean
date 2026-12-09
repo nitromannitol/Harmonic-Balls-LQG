@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.RootedCircleMeasurableVersion
-import HarmonicBalls.Proofs.Sec8.RootedSamplingEquivalence
-import HarmonicBalls.Proofs.Sec8.RootedWeightDomination
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedCircleMeasurableVersion
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingEquivalence
+public import HarmonicBalls.Proofs.Sec8.RootedWeightDomination
+
+@[expose] public section
 
 /-! # Domination of rooted circle observation laws
 

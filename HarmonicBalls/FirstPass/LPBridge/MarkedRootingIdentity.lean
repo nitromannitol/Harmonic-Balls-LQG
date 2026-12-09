@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11r.FrozenMetricReplacement
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.RadialSplicesAndMarkedRooting.MarkedRootingCov
-import LatticeProb.LQG.RadialSplicesAndMarkedRooting.MarkedRootingMeasurable
-import LatticeProb.LQG.RadialSplicesAndMarkedRooting.MarkedRootingSingular
-import LatticeProb.Prob.HittingAndExitTimes.RandomMeasureIntensityCylinder
+module
+
+public import HarmonicBalls.FirstPass.S11r.FrozenMetricReplacement
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.RadialSplicesAndMarkedRooting.MarkedRootingCov
+public import LatticeProb.LQG.RadialSplicesAndMarkedRooting.MarkedRootingMeasurable
+public import LatticeProb.LQG.RadialSplicesAndMarkedRooting.MarkedRootingSingular
+public import LatticeProb.Prob.HittingAndExitTimes.RandomMeasureIntensityCylinder
+
+@[expose] public section
 
 /-!
 # Bridge: the marked rooting identity with the root density

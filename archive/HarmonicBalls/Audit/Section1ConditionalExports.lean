@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Sec1.LocalityCompatibilityAssembly
-import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
-import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
-import HarmonicBalls.Proofs.Sec10.JordanIntegerRadii
-import HarmonicBalls.Proofs.Sec11.NotLipschitz
-import HarmonicBalls.Proofs.Sec11.NotMetricBallGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec1.LocalityCompatibilityAssembly
+public import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
+public import HarmonicBalls.Proofs.Sec10.JordanIntegerRadii
+public import HarmonicBalls.Proofs.Sec11.NotLipschitz
+public import HarmonicBalls.Proofs.Sec11.NotMetricBallGrowth
+
+@[expose] public section
 
 /-! # Section 1 conditional interface checks
 

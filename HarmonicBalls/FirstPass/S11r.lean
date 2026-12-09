@@ -1,7 +1,11 @@
-import HarmonicBalls.Defs.Notation
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.S11r.Frozen
+module
+
+public import HarmonicBalls.Defs.Notation
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.S11r.Frozen
+
+@[expose] public section
 
 /-!
 # Realization of the LQG model at insertion `γ`
@@ -58,6 +62,5 @@ theorem hmodel_at_gamma (hGFF : WholePlaneGFFExistsFrozen.{u})
   filter_upwards [hI] with ω hω
   intro u v
   exact ⟨ENNReal.toReal_nonneg, ENNReal.ofReal_toReal (ne_top_of_lt (hω.1 u v))⟩
-
 
 end HarmonicBalls

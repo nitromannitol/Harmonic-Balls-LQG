@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Fubini glue for the rooted (marked) transfer of pinch frequencies (Section 11)

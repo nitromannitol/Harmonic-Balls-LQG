@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.AnnulusCoverConnectivity
-import HarmonicBalls.Steps.Sec11.AnnulusCoverProbability
+module
+
+public import HarmonicBalls.Steps.Sec11.AnnulusCoverConnectivity
+public import HarmonicBalls.Steps.Sec11.AnnulusCoverProbability
+
+@[expose] public section
 
 /-! # Puncture removal from scaled-ball estimates
 
@@ -49,6 +53,5 @@ theorem exists_scaled_ball_criterion_for_puncture_removal
     (z s) p hξ hα hgap V hball hD hE hDnonneg hEnonneg hA hzero hscale
     (fun n => (hgeometry s n).1) (fun n => (hgeometry s n).2.1)
     (fun n => (hgeometry s n).2.2) hlocal hp
-
 
 end HarmonicBalls

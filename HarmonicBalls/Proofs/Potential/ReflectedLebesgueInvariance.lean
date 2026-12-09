@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedClockIdentification
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedClockIdentification
+
+@[expose] public section
 
 /-!
 # Lebesgue measure on the unit square is invariant for reflected Brownian motion

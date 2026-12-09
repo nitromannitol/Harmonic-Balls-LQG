@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscHorizon
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularGlobalMeasurableLimit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscHorizon
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularGlobalMeasurableLimit
+
+@[expose] public section
 
 /-! # Measurable half-disc clock limit
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularWeight
-import HarmonicBalls.Proofs.Sec2.SingularWeight
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularWeight
+public import HarmonicBalls.Proofs.Sec2.SingularWeight
+
+@[expose] public section
 
 /-!
 # Removing the logarithmic singularity in Lemma 6.4

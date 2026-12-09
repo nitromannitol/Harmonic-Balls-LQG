@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.BoundedDomainGreenMeasurability
-import HarmonicBalls.Proofs.Potential.DiscFiniteSourceLaplacian
-import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+module
+
+public import HarmonicBalls.Proofs.Potential.BoundedDomainGreenMeasurability
+public import HarmonicBalls.Proofs.Potential.DiscFiniteSourceLaplacian
+public import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+
+@[expose] public section
 
 /-!
 # Integrability of the Green kernel on a bounded domain
@@ -45,6 +49,5 @@ theorem locallyIntegrableOn_generalDomain_transposedGreenPotential {V : Set ℂ}
     {ν : Measure ℂ} [IsFiniteMeasure ν] (hν : ∀ᵐ y ∂ν, y ∈ V) :
     LocallyIntegrableOn (fun x => ∫ y, greenFunction V y x ∂ν) V :=
   (integrableOn_generalDomain_transposedGreenPotential hV hVb hν).locallyIntegrableOn
-
 
 end HarmonicBalls

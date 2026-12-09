@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQG
+module
+
+public import HarmonicBalls.Defs.LQG
+
+@[expose] public section
 
 /-!
 # Almost sure finiteness of the LQG mass of a ball

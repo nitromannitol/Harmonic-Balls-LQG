@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section6
+module
+
+public import HarmonicBalls.Draft.Section6
+
+@[expose] public section
 
 /-! # Union bound for the three very-good annulus criteria -/
 

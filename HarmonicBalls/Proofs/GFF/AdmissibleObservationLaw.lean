@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.GaussianProcessLaw
+module
+
+public import HarmonicBalls.Proofs.Sec5.GaussianProcessLaw
+
+@[expose] public section
 
 /-! # Law of the admissible whole-plane GFF observations
 
@@ -40,6 +44,5 @@ theorem IsWholePlaneGFF.map_admissibleObservationProcess_eq
   intro I
   rw [isProjectiveLimit_map h'.measurable_admissibleObservationProcess.aemeasurable I]
   exact (h.identDistrib_finite_observables h' Subtype.val).map_eq.symm
-
 
 end HarmonicBalls

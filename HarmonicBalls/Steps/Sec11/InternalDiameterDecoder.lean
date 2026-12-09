@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.CountableClearanceChains
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+module
+
+public import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+
+@[expose] public section
 
 /-! # A common measurable decoder for internal diameters
 
@@ -66,6 +70,5 @@ theorem exists_measurable_internalDiameter_decoder {U K : Set ℂ}
   simp_rw [heq]
   simp only [iSup_subtype]
   exact (hD.iSup_internalMetric_eq_of_dense_subset hnonneg hU hKU hQK hKQ).symm
-
 
 end HarmonicBalls

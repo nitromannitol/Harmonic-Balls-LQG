@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.FineGridJointCounts
-import HarmonicBalls.Proofs.Sec6.JointCollarNearbyCounts
-import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
+module
+
+public import HarmonicBalls.Proofs.Sec6.FineGridJointCounts
+public import HarmonicBalls.Proofs.Sec6.JointCollarNearbyCounts
+public import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
+
+@[expose] public section
 
 /-! # Nearby-centre counts on finer grids
 
@@ -76,7 +80,6 @@ theorem exists_nearby_goodAnnulus_fineGrid
   apply (hω.1 z hz).trans
   simp only [T, Set.mem_ofPred_eq, and_assoc] at hcount
   exact_mod_cast hcount
-
 
 /-- A point in the middle annulus is close to a point of the fine
 prevalence grid, once the grid scale is sufficiently small. -/

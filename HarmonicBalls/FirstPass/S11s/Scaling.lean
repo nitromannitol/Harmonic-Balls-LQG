@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11q
-import HarmonicBalls.FirstPass.S11s
+module
+
+public import HarmonicBalls.FirstPass.S11q
+public import HarmonicBalls.FirstPass.S11s
+
+@[expose] public section
 
 /-!
 # B1 scaling identities for the dilation by `r = 1/2`

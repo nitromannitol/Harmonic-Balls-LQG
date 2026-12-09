@@ -1,9 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.B2ShiftedProfileDecoder
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.S11at.Producers
+module
+
+public import HarmonicBalls.FirstPass.Phase2.B2ShiftedProfileDecoder
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.S11at.Producers
+
+@[expose] public section
 
 /-! # B2 shifted-profile decoder, part 2
-
 
 * `ae_canonicalSel_posPart_eq_field`: the canonical selector (`canonicalProfileSelector`, step 3) returns the field's own
   continuous profile on the positive part of the field, almost surely (from `IsWholePlaneGFF.ae_continuousOn_circle`).

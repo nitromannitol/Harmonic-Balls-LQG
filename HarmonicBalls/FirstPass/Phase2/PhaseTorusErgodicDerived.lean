@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Frozen.S8d
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S8d
+
+@[expose] public section
 
 /-!
 # Ergodicity of the doubling map of the phase torus times an ergodic map

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DyadicCellDiamSmallAwayFromZero
-import LatticeProb.LQG.InternalMetric.GridRectangleSmallOfSubsquare
-import LatticeProb.LQG.InternalMetric.InternalMetricWeylScalingCornerDyadic
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DyadicCellDiamSmallAwayFromZero
+public import LatticeProb.LQG.InternalMetric.GridRectangleSmallOfSubsquare
+public import LatticeProb.LQG.InternalMetric.InternalMetricWeylScalingCornerDyadic
+
+@[expose] public section
 
 /-!
 # Small internal diameters of the clipped enlarged dyadic cells of a square containing the singularity

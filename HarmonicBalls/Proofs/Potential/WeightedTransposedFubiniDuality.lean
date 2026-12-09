@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
+module
+
+public import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
+
+@[expose] public section
 
 /-! # Signed weighted transposed Green duality
 
@@ -74,6 +78,5 @@ theorem weighted_transposedGreen_fubini_duality
   · simpa only [heq₁] using hFG.integral_prod_right
   · simpa only [heq₂] using hFG.integral_prod_left
   · simpa only [heq₁, heq₂] using (integral_integral_swap (f := fun y x => f y * g x * greenFunction V y x) hFG).symm
-
 
 end HarmonicBalls

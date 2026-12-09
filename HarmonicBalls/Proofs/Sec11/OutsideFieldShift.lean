@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalPositivityShift
-import HarmonicBalls.Steps.Sec11.LocalPairingLaw
-import HarmonicBalls.Proofs.Sec11.SingularSmoothShiftPairing
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalPositivityShift
+public import HarmonicBalls.Steps.Sec11.LocalPairingLaw
+public import HarmonicBalls.Proofs.Sec11.SingularSmoothShiftPairing
+
+@[expose] public section
 
 /-! # Outside-field invariance under an interior shift -/
 

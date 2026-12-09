@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11n
+module
+
+public import HarmonicBalls.FirstPass.S11n
+
+@[expose] public section
 
 /-!
 # Canonical good set by kernel integration (Lemma 11.13, sections 5-6, eqs. (33)-(35))

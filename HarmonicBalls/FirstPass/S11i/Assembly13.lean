@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11i.CertAssemble
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.S11i.CertificateCanonical
-import HarmonicBalls.FirstPass.S11i.GammaModel
-import HarmonicBalls.FirstPass.S11af
+module
+
+public import HarmonicBalls.FirstPass.S11i.CertAssemble
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.S11i.CertificateCanonical
+public import HarmonicBalls.FirstPass.S11i.GammaModel
+public import HarmonicBalls.FirstPass.S11af
+
+@[expose] public section
 
 /-!
 # Lemma 11.13 (corrected): conditional assembly from the Step 12 identity

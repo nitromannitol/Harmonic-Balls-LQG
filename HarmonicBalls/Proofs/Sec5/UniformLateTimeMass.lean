@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.UniformCompactExhaustion
-import Mathlib.MeasureTheory.Measure.RegularityCompacts
+module
+
+public import HarmonicBalls.Proofs.Sec5.UniformCompactExhaustion
+public import Mathlib.MeasureTheory.Measure.RegularityCompacts
+
+@[expose] public section
 
 /-! # Uniform late-time control of cluster mass
 

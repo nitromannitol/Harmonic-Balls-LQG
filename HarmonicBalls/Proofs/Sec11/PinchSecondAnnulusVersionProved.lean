@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11t
-import HarmonicBalls.FirstPass.S11k.BundleParts
-import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
-import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
-import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.FirstPass.S11t
+public import HarmonicBalls.FirstPass.S11k.BundleParts
+public import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+public import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+public import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-!
 # Section 11: the exterior version of the annular Green-potential supremum

@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGKernelMeasurable
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGKernelMeasurable
+
+@[expose] public section
 
 /-! # Route (A), Step M: the LQG measure as a random measure (open and Borel sets)
 

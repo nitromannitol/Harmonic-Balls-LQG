@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.ScaledAnnularReturn
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledAnnularReturn
+
+@[expose] public section
 
 /-! # Uniform annular return for arbitrary interior cores
 
@@ -77,6 +81,5 @@ theorem exists_scale_and_centre_uniform_radial_core_return_of_interior
     {y | k * s ≤ dist y 0 ∧ dist y 0 ≤ k * S}
   rw [hAnn, hAnn, hCore] at h
   simpa only [mem_ofPred_eq] using h.trans_lt (hbound k hk x hx)
-
 
 end HarmonicBalls.Section6

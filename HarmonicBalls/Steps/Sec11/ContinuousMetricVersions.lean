@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
-import Mathlib.Topology.Sequences
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+public import Mathlib.Topology.Sequences
+
+@[expose] public section
 
 /-! # Continuous internal metric versions
 
@@ -61,6 +65,5 @@ theorem exists_internalMetric_version_of_countable
       (p (k (⟨x, hx⟩, ⟨y, hy⟩) n)).1 (p (k (⟨x, hx⟩, ⟨y, hy⟩) n)).2) atTop = _ at heq
     simp only [hEq] at heq
     simpa only [G, hx, hy, ↓reduceDIte] using heq.symm
-
 
 end HarmonicBalls

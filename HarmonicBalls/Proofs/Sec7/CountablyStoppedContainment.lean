@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec7.StoppedLocalContainment
+module
+
+public import HarmonicBalls.Proofs.Sec7.StoppedLocalContainment
+
+@[expose] public section
 
 /-! # Countably selected local containment
 

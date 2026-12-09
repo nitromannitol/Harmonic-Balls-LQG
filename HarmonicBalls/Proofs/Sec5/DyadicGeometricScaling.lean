@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ClusterGeometricScaling
-import HarmonicBalls.Proofs.Sec5.DyadicIntervals
+module
+
+public import HarmonicBalls.Proofs.Sec5.ClusterGeometricScaling
+public import HarmonicBalls.Proofs.Sec5.DyadicIntervals
+
+@[expose] public section
 
 /-! # Dyadic local cluster estimates from normalized pullbacks -/
 

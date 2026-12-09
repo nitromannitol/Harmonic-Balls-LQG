@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovDualElement
-import HarmonicBalls.Proofs.Sec8.LogarithmicPotential
-import HarmonicBalls.Proofs.Sec8.LaplacianCovarianceEnergy
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovDualElement
+public import HarmonicBalls.Proofs.Sec8.LogarithmicPotential
+public import HarmonicBalls.Proofs.Sec8.LaplacianCovarianceEnergy
+
+@[expose] public section
 
 /-!
 # Caccioppoli identity for the dual element

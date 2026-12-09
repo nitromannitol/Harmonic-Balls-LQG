@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.BoundaryFreeFrontierCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.BoundaryFreeFrontierCrossings
+
+@[expose] public section
 
 /-!
 # Crossing components and connected circular sections

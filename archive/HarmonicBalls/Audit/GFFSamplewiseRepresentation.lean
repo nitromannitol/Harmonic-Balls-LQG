@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.RawRecenteredPairing
-import HarmonicBalls.Proofs.Sec8.RecenteredPhaseLocalEvents
-import HarmonicBalls.Proofs.Sec8.CanonicalPhaseCertificate
+module
+
+public import HarmonicBalls.Proofs.Sec8.RawRecenteredPairing
+public import HarmonicBalls.Proofs.Sec8.RecenteredPhaseLocalEvents
+public import HarmonicBalls.Proofs.Sec8.CanonicalPhaseCertificate
+
+@[expose] public section
 
 /-! # Raw observations at sampled roots
 

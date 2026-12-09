@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LargerDiscMassEquivalence
-import HarmonicBalls.Proofs.Sec6.WholePlaneNonatomic
+module
+
+public import HarmonicBalls.Proofs.Sec5.LargerDiscMassEquivalence
+public import HarmonicBalls.Proofs.Sec6.WholePlaneNonatomic
+
+@[expose] public section
 
 /-! # Larger-disc comparison for a logarithmically singular field -/
 

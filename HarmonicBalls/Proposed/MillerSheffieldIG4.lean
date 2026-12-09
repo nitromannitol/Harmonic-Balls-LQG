@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! # Literature input: Miller-Sheffield, Imaginary Geometry IV, Proposition 2.9 (proposed)
 

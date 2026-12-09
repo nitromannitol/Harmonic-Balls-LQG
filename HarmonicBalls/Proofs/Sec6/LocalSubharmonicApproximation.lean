@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ExitTimeExhaustion
-import HarmonicBalls.Proofs.Sec6.GeneratorHarmonicMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec6.ExitTimeExhaustion
+public import HarmonicBalls.Proofs.Sec6.GeneratorHarmonicMeasure
+
+@[expose] public section
 
 /-! # Subharmonic approximation on an open exhaustion -/
 

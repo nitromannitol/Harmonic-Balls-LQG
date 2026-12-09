@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GermTriviality
-import Mathlib.Probability.Independence.ZeroOne
+module
+
+public import HarmonicBalls.Proofs.Sec8.GermTriviality
+public import Mathlib.Probability.Independence.ZeroOne
+
+@[expose] public section
 
 /-!
 # Trivial germs from independent layers

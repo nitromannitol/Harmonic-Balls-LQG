@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
-import HarmonicBalls.Steps.Sec2.GreenFunctionBall
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+public import HarmonicBalls.Steps.Sec2.GreenFunctionBall
+
+@[expose] public section
 
 /-! # Fixed-pole Green Laplacian on bounded domains
 
@@ -51,6 +55,5 @@ theorem hasLaplacian_greenFunction_bounded_domain {V : Set ℂ}
   rw [he, integral_add (integrable_mul_laplacian_of_test hd.1 hφ)
     (integrable_mul_laplacian_of_test hhL.1 hφ), hhφ, add_zero]
   exact hdφ
-
 
 end HarmonicBalls

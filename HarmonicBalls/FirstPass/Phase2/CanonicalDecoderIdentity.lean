@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferDerived
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferLaw
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferDerived
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.Phase2.RootedShiftedNullTransferLaw
+
+@[expose] public section
 
 /-!
 # Canonical decoder identity
@@ -35,7 +39,6 @@ def CanonicalDecoderIdentityStmt : Prop :=
     IsWholePlaneGFF P hC hcirc → 0 < γ → γ < 2 → α₀ < lqgQ γ →
     IsLQGMeasureOfField P γ α₀ hcirc μ → LQGMeasureExistence P γ α₀ hC hcirc →
     ∀ᵐ ω ∂P, μ ω = ProfileDecoderDerived.decoder canonicalTest γ α₀ (canonicalSel (posPart (hcirc ω)))
-
 
 /-- **Almost sure identification of an α-LQG measure with the decoder of the selected profile**
 (the α-version of `ae_reference_eq_decoder`, with the LQG parameter `γ` and the

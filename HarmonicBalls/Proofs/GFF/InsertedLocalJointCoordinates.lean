@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.GFF.InsertedLocalJointShiftLaw
-import HarmonicBalls.FirstPass.S11am
-import HarmonicBalls.FirstPass.S11ba
-import HarmonicBalls.FirstPass.S11ap
-import HarmonicBalls.FirstPass.S11m.DecodedMass
+module
+
+public import HarmonicBalls.Proofs.GFF.InsertedLocalJointShiftLaw
+public import HarmonicBalls.FirstPass.S11am
+public import HarmonicBalls.FirstPass.S11ba
+public import HarmonicBalls.FirstPass.S11ap
+public import HarmonicBalls.FirstPass.S11m.DecodedMass
+
+@[expose] public section
 
 /-!
 # Coordinates for local pinch events

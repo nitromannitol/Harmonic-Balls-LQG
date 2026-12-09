@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.LocalContactFamily
-import HarmonicBalls.Proofs.Sec5.ContactDiscComparison
-import HarmonicBalls.Proofs.Sec5.ExitTime
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalContactFamily
+public import HarmonicBalls.Proofs.Sec5.ContactDiscComparison
+public import HarmonicBalls.Proofs.Sec5.ExitTime
+
+@[expose] public section
 
 /-! # First contact from compact continuity -/
 

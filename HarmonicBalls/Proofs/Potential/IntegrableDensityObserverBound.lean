@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
-import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
+public import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! # Integrable densities observed by measures of upper growth
 

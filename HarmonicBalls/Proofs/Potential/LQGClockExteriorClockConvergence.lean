@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockStoppedDomainHalfDiscGluing
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularScaleRecursion
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockStoppedDomainHalfDiscGluing
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularScaleRecursion
+
+@[expose] public section
 
 /-! # Convergence of the exterior, exit-stopped and unstopped clocks
 

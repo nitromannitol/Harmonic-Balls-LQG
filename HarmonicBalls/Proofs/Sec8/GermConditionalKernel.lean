@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.AEMassRatioRepresentatives
-import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
-import Mathlib.Probability.Kernel.CondDistrib
+module
+
+public import HarmonicBalls.Proofs.Sec8.AEMassRatioRepresentatives
+public import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
+public import Mathlib.Probability.Kernel.CondDistrib
+
+@[expose] public section
 
 /-! # Conditional kernels over a local sigma-algebra -/
 

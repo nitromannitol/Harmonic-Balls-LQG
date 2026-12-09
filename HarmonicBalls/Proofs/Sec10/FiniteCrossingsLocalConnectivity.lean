@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ContinuumBoundaryBumping
-import HarmonicBalls.Proofs.Sec10.LocalConnectivityBoundary
+module
+
+public import HarmonicBalls.Proofs.Sec10.ContinuumBoundaryBumping
+public import HarmonicBalls.Proofs.Sec10.LocalConnectivityBoundary
+
+@[expose] public section
 
 /-!
 # Finite crossing families and local connectivity

@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section5
+module
+
+public import HarmonicBalls.Draft.Section5
+
+@[expose] public section
 
 /-!
 # Lemma 5.7: scale invariance of clusters

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8c.Measurability
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
+module
+
+public import HarmonicBalls.FirstPass.S8c.Measurability
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
+
+@[expose] public section
 
 /-! # The recentred good set (step G: local finiteness and measurability)
 
@@ -156,6 +160,5 @@ theorem measurableSet_recentredGoodSet (β : ℝ) (N₀ : ℕ) (a b C₁m C₁p 
     MeasurableSet.iInter fun _ => hS N
 
 end GoodSet
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ContainmentEventNullMeasurable
-import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+module
+
+public import HarmonicBalls.Proofs.Sec5.ContainmentEventNullMeasurable
+public import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+
+@[expose] public section
 
 /-! # Field-local representation of exact uniform containment -/
 

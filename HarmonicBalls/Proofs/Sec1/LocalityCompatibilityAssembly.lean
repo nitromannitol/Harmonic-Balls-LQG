@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec1.ClusterContainmentLocality
-import HarmonicBalls.Proofs.Sec5.StrongCompatibilityAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec1.ClusterContainmentLocality
+public import HarmonicBalls.Proofs.Sec5.StrongCompatibilityAssembly
+
+@[expose] public section
 
 /-! # Locality from volume growth
 
@@ -24,6 +28,5 @@ theorem harmonicBallLocalSet_of_volumeGrowth_existence_uniqueness_and_measureLoc
       LQGMeasureLocality P γ α₀ hC hcirc) : HarmonicBallLocalSetStmt.{u} :=
   harmonicBallLocalSet_of_volumeGrowth_and_compatibility hI2 h55 h56
     (clusterStrongCompatibilityStmt_of_volumeGrowth hI2) hmeasure
-
 
 end HarmonicBalls

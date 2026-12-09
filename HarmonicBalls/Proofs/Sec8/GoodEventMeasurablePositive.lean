@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.MeasurableCompactTests
-import HarmonicBalls.Proofs.Sec8.PointPolarityApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.MeasurableCompactTests
+public import HarmonicBalls.Proofs.Sec8.PointPolarityApproximation
+
+@[expose] public section
 
 /-! # Measurability of good annuli with positive mass threshold -/
 

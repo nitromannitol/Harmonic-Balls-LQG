@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusAssembly
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingRiesz
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusAssembly
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingRiesz
+
+@[expose] public section
 
 /-! # LQG annular mass bounds for pole-avoiding components -/
 

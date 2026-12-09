@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.SecA.Basic
+module
+
+public import HarmonicBalls.Steps.SecA.Basic
+
+@[expose] public section
 
 /-!
 # Lemma A.1 (lemma:appendix-basic-properties, line 3589): carving of the proof

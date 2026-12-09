@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec7.StoppedLocalFamily
-import HarmonicBalls.Proofs.Sec5.LeftContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec7.StoppedLocalFamily
+public import HarmonicBalls.Proofs.Sec5.LeftContinuity
+
+@[expose] public section
 
 /-! # Local regularized families at arbitrary positive times
 

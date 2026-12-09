@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec5.ContinuityAssembly
-import HarmonicBalls.Steps.Sec5.StrongCompatibility
+module
+
+public import HarmonicBalls.Steps.Sec5.ContinuityAssembly
+public import HarmonicBalls.Steps.Sec5.StrongCompatibility
+
+@[expose] public section
 
 /-! # Conditional continuity and compatibility checks
 

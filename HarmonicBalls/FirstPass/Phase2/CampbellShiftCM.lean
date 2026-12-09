@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellObsTransfer
-import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftHolds
-import HarmonicBalls.FirstPass.S11c.ShiftCM11_7
-import HarmonicBalls.FirstPass.S11i.DilationMixing
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellObsTransfer
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftHolds
+public import HarmonicBalls.FirstPass.S11c.ShiftCM11_7
+public import HarmonicBalls.FirstPass.S11i.DilationMixing
+
+@[expose] public section
 
 /-!
 # Cameron-Martin step of the rooted (Campbell) identity on a translated disc

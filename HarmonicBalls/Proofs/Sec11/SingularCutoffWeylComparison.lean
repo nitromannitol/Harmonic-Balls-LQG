@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.WeylLocalComposition
-import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpLength
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylLocalComposition
+public import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpLength
+
+@[expose] public section
 
 /-! # Singular Weyl shifts via continuous cutoffs
 
@@ -82,6 +86,5 @@ theorem IsWholePlaneGFF.ae_internal_singularMetric_weylShift_eq_cutoff
     (hU n) (fun z hz => by simp only [f, max_eq_left (haway n z hz)]) x y
   rw [hcomp] at heq
   rwa [hsumcomp]
-
 
 end HarmonicBalls

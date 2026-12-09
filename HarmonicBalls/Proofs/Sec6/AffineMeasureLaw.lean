@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.PotentialRatioLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.PotentialRatioLaw
+
+@[expose] public section
 
 /-! # Laws of affine images of whole-plane LQG measures
 

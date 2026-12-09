@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.CrossingPrevalence
-import HarmonicBalls.Proofs.Sec7.LatticeApproximation
-import HarmonicBalls.Proofs.Sec7.DyadicInterpolation
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingPrevalence
+public import HarmonicBalls.Proofs.Sec7.LatticeApproximation
+public import HarmonicBalls.Proofs.Sec7.DyadicInterpolation
+
+@[expose] public section
 
 /-!
 # Localized crossing bounds at all small scales

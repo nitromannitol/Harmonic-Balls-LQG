@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.ObservedLocalRootTransfer
-import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
-import HarmonicBalls.Proofs.Sec8.AEPiSystemRatioRepresentatives
+module
+
+public import HarmonicBalls.Proofs.Sec8.ObservedLocalRootTransfer
+public import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
+public import HarmonicBalls.Proofs.Sec8.AEPiSystemRatioRepresentatives
+
+@[expose] public section
 
 /-! # Frequency events observed through local measure versions
 

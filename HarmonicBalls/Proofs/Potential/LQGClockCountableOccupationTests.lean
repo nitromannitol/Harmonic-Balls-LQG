@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockBrownianRadiusSummability
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockBrownianRadiusSummability
+
+@[expose] public section
 
 /-! # Countable occupation tests
 

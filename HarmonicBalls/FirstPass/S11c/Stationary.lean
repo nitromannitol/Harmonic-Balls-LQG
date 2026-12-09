@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11c.Vague
-import HarmonicBalls.FirstPass.S11c.Event
+module
+
+public import HarmonicBalls.FirstPass.S11c.Vague
+public import HarmonicBalls.FirstPass.S11c.Event
+
+@[expose] public section
 
 /-!
 # Proposition 11.7, stationarity of the scale events under the normalized dilation

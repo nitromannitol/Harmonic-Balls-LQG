@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.RootedReverseGoodAnnulusContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedReverseGoodAnnulusContinuity
+
+@[expose] public section
 
 /-! # Dense-centre transfer to mass-typical centres -/
 

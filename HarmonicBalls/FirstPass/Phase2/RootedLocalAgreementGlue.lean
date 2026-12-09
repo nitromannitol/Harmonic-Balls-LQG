@@ -1,13 +1,17 @@
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementESide
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementChains
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementCover
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementUnrootedWiring
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementAssemblyAE
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementTransfer
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementNear
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.S11r.Frozen
-import LatticeProb.Topology.UnboundedRayCurveClasses.LocalAgreementDense
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementESide
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementChains
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementCover
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementUnrootedWiring
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementAssemblyAE
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementTransfer
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementNear
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.S11r.Frozen
+public import LatticeProb.Topology.UnboundedRayCurveClasses.LocalAgreementDense
+
+@[expose] public section
 
 /-!
 # Gluing a measurable decoder to the rooted internal metric of a disk

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.ClusterBoundary
+module
+
+public import HarmonicBalls.Proofs.Sec8.ClusterBoundary
+
+@[expose] public section
 
 /-!
 # Interior boundary mass of a cluster

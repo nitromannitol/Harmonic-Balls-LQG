@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainDeletionComparison
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainDeletionComparison
+
+@[expose] public section
 
 /-! # Local harmonic comparison across a thin deletion -/
 
@@ -81,7 +85,5 @@ theorem harmonicOnNhd_eq_of_locallyFiniteRankOn_ball
     (hh.sub (hq.mono sdiff_subset)) hM hbound
     (fun y hy hyK => sub_eq_zero.mpr (hbd y hy hyK)) hx
   exact sub_eq_zero.mp heq
-
-
 
 end HarmonicBalls

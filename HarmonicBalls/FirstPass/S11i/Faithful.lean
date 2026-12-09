@@ -1,8 +1,12 @@
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Draft.Section6
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.Defs.LQGGraphDistance
+module
+
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Draft.Section6
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.Defs.LQGGraphDistance
+
+@[expose] public section
 
 /-!
 # Faithful forms of Lemmas 11.12 and 11.13 (corrected paper)

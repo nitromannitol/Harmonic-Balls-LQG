@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.UnitBallRootedFrequency
-import HarmonicBalls.Proofs.Sec8.RootedObservedFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec8.UnitBallRootedFrequency
+public import HarmonicBalls.Proofs.Sec8.RootedObservedFrequency
+
+@[expose] public section
 
 /-! # Unit-ball observed frequency certificates
 

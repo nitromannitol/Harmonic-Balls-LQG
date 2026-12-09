@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proofs.Potential.PerronHarmonic
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Potential.PerronHarmonic
+
+@[expose] public section
 
 /-!
 # Boundary behaviour of the Perron function at exterior-sphere points

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.DMSWholePlaneUnnormalizedProved
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedComparison
+module
+
+public import HarmonicBalls.Proofs.GFF.DMSWholePlaneUnnormalizedProved
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedComparison
+
+@[expose] public section
 
 /-!
 # First moments of the whole-plane LQG measure

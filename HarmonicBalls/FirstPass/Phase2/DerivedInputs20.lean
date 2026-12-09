@@ -1,13 +1,17 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs16
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.Phase2.PlaneDomainDerived
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedMassDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
-import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
-import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs16
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.Phase2.PlaneDomainDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedMassDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+public import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
+
+@[expose] public section
 
 /-! Binder-hygiene wrappers.
 The 23 counted wrappers of `DerivedInputs18.lean` are restated with the same conclusions. In all 23, `hDiam`

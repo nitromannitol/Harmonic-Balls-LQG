@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.UniqueComplementFrontier
+module
+
+public import HarmonicBalls.Proofs.Sec10.UniqueComplementFrontier
+
+@[expose] public section
 
 /-! # The two sides of a complementary frontier
 

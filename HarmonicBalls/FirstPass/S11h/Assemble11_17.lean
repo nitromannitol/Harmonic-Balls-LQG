@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S11h.Cover11_17
-import HarmonicBalls.FirstPass.S11h.AsFacts11_17
-import HarmonicBalls.FirstPass.S11h.Select11_17
-import HarmonicBalls.FirstPass.S11h.O2Bump
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11h.PinchCertificate11_17
+module
+
+public import HarmonicBalls.FirstPass.S11h.Cover11_17
+public import HarmonicBalls.FirstPass.S11h.AsFacts11_17
+public import HarmonicBalls.FirstPass.S11h.Select11_17
+public import HarmonicBalls.FirstPass.S11h.O2Bump
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11h.PinchCertificate11_17
+
+@[expose] public section
 
 /-!
 # Lemma 11.17 (corrected form): assembly from the 11.16 pinch event

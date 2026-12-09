@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.IrregularCompatibilityObstruction
+module
+
+public import HarmonicBalls.Proofs.Sec5.IrregularCompatibilityObstruction
+
+@[expose] public section
 
 /-! # A punctured-disc reduction for irregular-domain compatibility
 

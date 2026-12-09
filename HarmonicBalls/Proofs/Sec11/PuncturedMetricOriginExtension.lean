@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PuncturedMetricExhaustionLocality
-import HarmonicBalls.Steps.Sec11.DenseInternalMetricVersions
+module
+
+public import HarmonicBalls.Proofs.Sec11.PuncturedMetricExhaustionLocality
+public import HarmonicBalls.Steps.Sec11.DenseInternalMetricVersions
+
+@[expose] public section
 
 /-! # Conditional extension across the puncture
 
@@ -48,6 +52,5 @@ theorem IsWholePlaneGFF.exists_modConst_internal_singularMetric_of_point_removal
   obtain ⟨G, hG, hGeq⟩ := exists_internalMetric_version_of_dense
     (Section6.fieldSigmaAlgebraModConst α hC U) hV hdense hmetric' F hF hFeq'
   exact ⟨c, G, hc, hG, hGeq⟩
-
 
 end HarmonicBalls

@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11r.UnrootedFixed
-import HarmonicBalls.FirstPass.S11r.LogSingularCutoff
-import HarmonicBalls.FirstPass.S11r.RootedObsShift
-import HarmonicBalls.FirstPass.S11r.RootedLocality
+module
+
+public import HarmonicBalls.FirstPass.S11r.UnrootedFixed
+public import HarmonicBalls.FirstPass.S11r.LogSingularCutoff
+public import HarmonicBalls.FirstPass.S11r.RootedObsShift
+public import HarmonicBalls.FirstPass.S11r.RootedLocality
+
+@[expose] public section
 
 /-!
 # The disk identity for a continuous shift

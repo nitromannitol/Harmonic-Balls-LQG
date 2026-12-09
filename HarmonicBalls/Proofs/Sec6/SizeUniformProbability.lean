@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.BallMassUniformProbability
-import HarmonicBalls.Proofs.Sec6.GreenUniformProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.BallMassUniformProbability
+public import HarmonicBalls.Proofs.Sec6.GreenUniformProbability
+
+@[expose] public section
 
 /-! # Uniform very-good annulus size windows
 

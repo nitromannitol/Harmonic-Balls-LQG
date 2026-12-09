@@ -1,14 +1,18 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs5
-import HarmonicBalls.FirstPass.Phase2.DerivedInputsSec1to10
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedMassDerived
-import HarmonicBalls.FirstPass.Phase2.PlaneDomainDerived
-import HarmonicBalls.FirstPass.Phase2.WeylScaledEuclideanDerived
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs5
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputsSec1to10
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedMassDerived
+public import HarmonicBalls.FirstPass.Phase2.PlaneDomainDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylScaledEuclideanDerived
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-! Binder-hygiene wrappers.
 Scope: counted results outside the DerivedInputs15 family (11.11, 11.12, 11.13, 1.2 are not here).

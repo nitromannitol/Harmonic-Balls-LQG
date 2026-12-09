@@ -1,4 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.OriginGermAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec8.OriginGermAssembly
+
+@[expose] public section
+
 /-! # Reduction of the origin good-scales statement
 
 The imported Section 8 argument uses Leonardo Bonanno's LatticeProb

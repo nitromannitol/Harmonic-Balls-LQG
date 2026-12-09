@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.GreenDomainExhaustion
-import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenDomainExhaustion
+public import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! # Transposed Green potentials along open exhaustions
 

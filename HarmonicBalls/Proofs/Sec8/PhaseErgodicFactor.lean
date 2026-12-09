@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.PhaseErgodicFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseErgodicFrequency
+
+@[expose] public section
 
 /-! # Ergodic factors for the phase-shifted scale process
 

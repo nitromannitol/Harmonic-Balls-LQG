@@ -1,11 +1,15 @@
-import HarmonicBalls.FirstPass.S11e.FirstEvent
-import HarmonicBalls.FirstPass.S11e.GFFTransfer
-import HarmonicBalls.FirstPass.S11e.MeasurableVersion
-import HarmonicBalls.FirstPass.Frozen.S11e
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstPositive
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstMeasurable
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
-import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+module
+
+public import HarmonicBalls.FirstPass.S11e.FirstEvent
+public import HarmonicBalls.FirstPass.S11e.GFFTransfer
+public import HarmonicBalls.FirstPass.S11e.MeasurableVersion
+public import HarmonicBalls.FirstPass.Frozen.S11e
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstPositive
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstMeasurable
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+public import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+
+@[expose] public section
 
 /-!
 # Positivity of the first pinch event
@@ -176,6 +180,5 @@ theorem pinchFirst_positive_of_frozen (hfr : LQGMetricPointwiseAEMeasurableFroze
       _ ≤ P A + (P (Φ ⁻¹' M) + P N) := add_le_add le_rfl (measure_union_le _ _)
       _ = P A := by rw [hPM, hN0]; simp
   exact ⟨A, hAsub, hAm, hPA⟩
-
 
 end HarmonicBalls

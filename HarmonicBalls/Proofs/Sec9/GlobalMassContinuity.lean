@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
-import HarmonicBalls.Proofs.Sec9.CountableNestedBalls
-import HarmonicBalls.Proofs.Sec9.MonotoneMassConvergence
+module
+
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+public import HarmonicBalls.Proofs.Sec9.CountableNestedBalls
+public import HarmonicBalls.Proofs.Sec9.MonotoneMassConvergence
+
+@[expose] public section
 
 /-! # Global mass ordering and continuity of subharmonic balls -/
 
@@ -136,7 +140,6 @@ theorem ae_massParametrized_bounded_subharmonicBall_continuous_in_measure
   have hm := ENNReal.tendsto_ofReal hreal
   simpa only [ENNReal.ofReal_zero] using hm.congr' hfinite
 
-
 /-- Almost surely, every mass-increasing sequence of same-centre subharmonic
 bounded balls in the plane eventually agrees pointwise
 almost everywhere with any such ball whose real mass is its limiting mass.
@@ -227,6 +230,5 @@ theorem ae_bounded_subharmonicBall_eventually_mem_iff_of_antitone_mass_limit
       (ENNReal.toReal_le_toReal hBfin (hfin n)).1 (hanti.le_of_tendsto hlim n)
     exact horder B (A n) z hBcl (hA n).1 hB (hA n).2 hle
   · exact hdistlim
-
 
 end HarmonicBalls

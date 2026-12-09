@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-! # Section 6 from all-scales volume growth
 

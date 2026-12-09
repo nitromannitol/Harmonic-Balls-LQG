@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
+
+@[expose] public section
 
 /-!
 # Source truncation of transposed Green potentials
@@ -80,6 +84,5 @@ theorem transposedGreen_source_truncation {V : Set ℂ}
     (hpoint.mono fun x hx => by
       simpa using (hx.2.2.sub tendsto_const_nhds).norm)
   simpa using hlim
-
 
 end HarmonicBalls

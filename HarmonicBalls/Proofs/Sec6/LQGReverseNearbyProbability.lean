@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ReverseNearbyGoodAnnulusProbability
-import HarmonicBalls.Proofs.Sec6.NearbyGoodAnnulusProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.ReverseNearbyGoodAnnulusProbability
+public import HarmonicBalls.Proofs.Sec6.NearbyGoodAnnulusProbability
+
+@[expose] public section
 
 /-! # Reverse nearby good-annulus probabilities for LQG
 

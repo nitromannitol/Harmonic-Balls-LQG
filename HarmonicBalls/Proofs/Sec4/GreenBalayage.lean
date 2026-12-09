@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec4.Sweep
-import HarmonicBalls.Proofs.Potential.GreenBall
-import HarmonicBalls.Steps.Sec4.ClusterSubharmonicBall
+module
+
+public import HarmonicBalls.Proofs.Sec4.Sweep
+public import HarmonicBalls.Proofs.Potential.GreenBall
+public import HarmonicBalls.Steps.Sec4.ClusterSubharmonicBall
+
+@[expose] public section
 
 /-!
 # Lemma 4.3, Step 2: the harmonic correction of the Green function of an open set

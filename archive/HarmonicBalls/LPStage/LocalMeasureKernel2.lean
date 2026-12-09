@@ -1,8 +1,12 @@
-import HarmonicBalls.LPStage.LocalMeasureKernel
-import HarmonicBalls.LPStage.CircleAverageApprox2
-import HarmonicBalls.LPStage.LQGMeasureDerived
-import HarmonicBalls.LPStage.GFF
-import HarmonicBalls.LPStage.GFFAffineInvariance
+module
+
+public import HarmonicBalls.LPStage.LocalMeasureKernel
+public import HarmonicBalls.LPStage.CircleAverageApprox2
+public import HarmonicBalls.LPStage.LQGMeasureDerived
+public import HarmonicBalls.LPStage.GFF
+public import HarmonicBalls.LPStage.GFFAffineInvariance
+
+@[expose] public section
 
 /-! # Local Gaussian field observations and their countable coordinates -/
 
@@ -45,7 +49,6 @@ theorem integrable_mul_wholePlaneCov {g : ℂ → ℝ} (hg : Continuous g)
     norm_sub_rev]
   simp only [wholePlaneNormalization]
   ring
-
 
 section PairingLinear
 
@@ -171,7 +174,6 @@ theorem ae_pairing_linear_combination
   change hC ω θ - (a * hC ω φ + b * hC ω ψ) = 0 at he
   exact sub_eq_zero.mp he
 
-
 end PairingLinear
 
 theorem tendsto_unitCircleDensity_mul_log {r : ℝ} (hr : 0 < r) {δ : ℕ → ℝ} (hδ : ∀ j, 0 < δ j)
@@ -195,7 +197,6 @@ theorem tendsto_unitCircleDensity_mul_log {r : ℝ} (hr : 0 < r) {δ : ℕ → �
   unfold unitCircleDensity
   rw [Real.dist_eq]
   exact lt_of_le_of_lt (hb.trans (hl.trans h4)) (by linarith)
-
 
 theorem exists_dense_decode_polish (X : Type*) [TopologicalSpace X] [PolishSpace X] [LocallyCompactSpace X]
     [Nonempty X] :

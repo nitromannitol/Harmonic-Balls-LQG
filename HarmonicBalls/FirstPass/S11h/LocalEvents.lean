@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-!
 # Section 11: the local events of [C44] and their inclusions
@@ -117,6 +121,5 @@ theorem pinchSecondEventLocal_subset (μ : Measure ℂ) (D : ℂ → ℂ → ℝ
 theorem pinchThirdEventLocal_subset (D : ℂ → ℂ → ℝ) (V W : Set ℂ) (δ : ℝ)
     (h : pinchThirdEventLocal D V W δ) : pinchThirdEvent D V W δ :=
   (internalDiam_le_closure D δ _).trans_lt h
-
 
 end HarmonicBalls

@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Phase2.Step8RootedModelCert
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
-import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
-import HarmonicBalls.FirstPass.Phase2.CampbellDerivedWrappers
-import HarmonicBalls.FirstPass.S11i.InsertionZeroUnitE
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8RootedModelCert
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
+public import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+public import HarmonicBalls.FirstPass.Phase2.CampbellDerivedWrappers
+public import HarmonicBalls.FirstPass.S11i.InsertionZeroUnitE
+
+@[expose] public section
 
 /-!
 # Step 8 of Lemma 11.13: insertion-zero unit frequency from the seed of Lemma 11.12

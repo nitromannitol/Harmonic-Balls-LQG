@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.OuterAnnulusDilation
-import HarmonicBalls.Proofs.Sec11.IntegerAnnulusMass
+module
+
+public import HarmonicBalls.Steps.Sec11.OuterAnnulusDilation
+public import HarmonicBalls.Proofs.Sec11.IntegerAnnulusMass
+
+@[expose] public section
 
 /-!
 # Outer odometer estimates at all integer radii

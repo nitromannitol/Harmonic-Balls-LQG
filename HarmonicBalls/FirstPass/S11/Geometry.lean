@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Geometry
+module
+
+public import HarmonicBalls.Defs.Geometry
+
+@[expose] public section
 
 /-!
 # Section 11 geometry: Lipschitz domains satisfy the cone condition
@@ -227,6 +231,5 @@ theorem isLipschitzDomain_satisfiesConeCondition {A : Set ℂ} (hA : IsLipschitz
   exact ⟨hint, hext⟩
 
 end FirstPassS11
-
 
 end HarmonicBalls

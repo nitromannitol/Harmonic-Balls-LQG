@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.MeasurableContinuousCircleVersion
-import HarmonicBalls.Defs.LQG
+module
+
+public import HarmonicBalls.Proofs.GFF.MeasurableContinuousCircleVersion
+public import HarmonicBalls.Defs.LQG
+
+@[expose] public section
 
 /-! # Common continuous circle version and LQG approximations
 

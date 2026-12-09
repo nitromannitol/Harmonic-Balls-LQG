@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianSharpStoppedBallOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSharpStoppedBallOccupation
+
+@[expose] public section
 
 /-! # Sharp occupation up to bounded-domain exit
 

@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11i.Step8LocalCompat
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11i.Step8LocalCompat
+
+@[expose] public section
 
 /-!
 # Almost-sure local-to-physical window limit (Step 8)

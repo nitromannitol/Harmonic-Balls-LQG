@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S8d.CriteriaComparison
+module
+
+public import HarmonicBalls.FirstPass.S8d.CriteriaComparison
+
+@[expose] public section
 
 /-! # helper: ratio and Green-potential comparison under a density
 
@@ -78,6 +82,5 @@ theorem s8d_annulusGreenPotentialSup_comparable (lam μ : Measure ℂ) (x₀ : �
     refine iSup_mono fun x => iSup_mono fun hx => ?_
     rw [← smul_eq_mul, ← lintegral_smul_measure]
     exact lintegral_mono' hup le_rfl
-
 
 end HarmonicBalls

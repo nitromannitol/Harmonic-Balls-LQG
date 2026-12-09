@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
-import HarmonicBalls.Proofs.Potential.BrownianOccupationRieszEnergy
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
+public import HarmonicBalls.Proofs.Potential.BrownianOccupationRieszEnergy
+
+@[expose] public section
 
 /-! # Shifted Gaussian inverse moments
 

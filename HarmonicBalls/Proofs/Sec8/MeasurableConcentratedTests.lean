@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.SurvivalLimsup
+module
+
+public import HarmonicBalls.Proofs.Sec8.SurvivalLimsup
+
+@[expose] public section
 
 /-! # Measurable tests for concentrated survival -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.LogPotential
+module
+
+public import HarmonicBalls.FirstPass.S11i.LogPotential
+
+@[expose] public section
 
 /-!
 # Step 8 helper: Fubini for the logarithmic potential of test functions

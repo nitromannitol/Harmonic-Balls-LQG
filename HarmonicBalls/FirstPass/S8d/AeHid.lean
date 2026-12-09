@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S8c.PhaseTailConvert
+module
+
+public import HarmonicBalls.FirstPass.S8c.PhaseTailConvert
+
+@[expose] public section
 
 /-! # helper: the phase tail with the dilation identity almost surely
 
@@ -100,6 +104,5 @@ theorem localPhaseTail_ae_of_dilation_ae (hB : BirkhoffPointwiseErgodic.{u}) {Ω
   refine le_trans hN (le_of_eq ?_)
   refine Eq.trans ?_ (ncard_block_eq_sum _ N).symm
   exact Finset.sum_congr rfl fun n _ => hind n
-
 
 end HarmonicBalls

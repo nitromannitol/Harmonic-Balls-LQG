@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.SingularBufferedPinchShift
-import HarmonicBalls.Proofs.Sec11.PinchShiftLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.SingularBufferedPinchShift
+public import HarmonicBalls.Proofs.Sec11.PinchShiftLaw
+
+@[expose] public section
 
 /-! # Transfer of a buffered pinch event through a field shift
 
@@ -58,6 +62,5 @@ theorem IsPinchPointProofConfiguration.positive_singular_internal_pinch_of_buffe
     rw [hm, hd]
   have hp' : 0 < P (τ ⁻¹' A) := by rw [measure_congr heq]; exact hp
   exact measure_pos_of_preimage_pos_of_quasiMeasurePreserving P τ hτ A hp'
-
 
 end HarmonicBalls

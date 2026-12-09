@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.ComponentwiseCountableDeletion
+module
+
+public import HarmonicBalls.Proofs.Sec5.ComponentwiseCountableDeletion
+
+@[expose] public section
 
 /-! # Countable removal from an arbitrary pole component -/
 
@@ -130,6 +134,5 @@ theorem regularizedFamily_strongCompatibility_of_countable_on_component
       ⟨mem_connectedComponentIn hz.1, hz.2⟩ hw hopenU hboundary hΛ hopen (Or.inl hsmall)
   · exact regularizedFamily_closure_eq_of_countable_on_component
       hμ hV hU hUK hUb ht hz hK hw hopenU hΛ hopen hcl
-
 
 end HarmonicBalls

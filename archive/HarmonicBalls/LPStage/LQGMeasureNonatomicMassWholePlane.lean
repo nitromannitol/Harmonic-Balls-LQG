@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassScaled
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassWeight
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassPoly
-import HarmonicBalls.LPStage.LQGMeasureInputs
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassScaled
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassWeight
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassPoly
+public import HarmonicBalls.LPStage.LQGMeasureInputs
+
+@[expose] public section
 
 /-!
 # Non-atomicity of the LQG measure off the origin from the multiscale mass bound

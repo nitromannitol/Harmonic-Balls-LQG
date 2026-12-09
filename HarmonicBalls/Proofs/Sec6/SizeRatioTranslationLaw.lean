@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.SizeRatioScalingLaw
-import HarmonicBalls.Proofs.Sec6.BallMassTranslation
-import HarmonicBalls.Proofs.Sec6.GreenSizeTranslation
+module
+
+public import HarmonicBalls.Proofs.Sec6.SizeRatioScalingLaw
+public import HarmonicBalls.Proofs.Sec6.BallMassTranslation
+public import HarmonicBalls.Proofs.Sec6.GreenSizeTranslation
+
+@[expose] public section
 
 /-! # Translation laws for very-good-annulus size ratios -/
 

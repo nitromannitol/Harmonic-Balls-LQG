@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalRealization
-import HarmonicBalls.Proofs.Sec5.GaussianProcessLaw
-import HarmonicBalls.Proofs.GFF.CoordinateModification
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalRealization
+public import HarmonicBalls.Proofs.Sec5.GaussianProcessLaw
+public import HarmonicBalls.Proofs.GFF.CoordinateModification
+
+@[expose] public section
 
 /-!
 # The universal law of the circle averages on `J`

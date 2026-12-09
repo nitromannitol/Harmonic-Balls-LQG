@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
-import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveCountedForms
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
+public import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveCountedForms
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 44: unused hypotheses removed

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.CanonicalLawUniversal
+module
+
+public import HarmonicBalls.FirstPass.S11i.CanonicalLawUniversal
+
+@[expose] public section
 
 /-! # Observable laws and the two-copy mixture of whole-plane GFF models
 

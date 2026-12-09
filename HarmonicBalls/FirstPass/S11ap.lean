@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11al
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.S11j.C42Six
+module
+
+public import HarmonicBalls.FirstPass.S11al
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.S11j.C42Six
+
+@[expose] public section
 
 /-!
 # Certificate containments for the paper's pinch geometry

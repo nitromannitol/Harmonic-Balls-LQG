@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Proofs.Sec2.LQGLimitLocality
+module
+
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Proofs.Sec2.LQGLimitLocality
+
+@[expose] public section
 
 /-!
 # The log singularity of `h = h^ℂ - α₀ log |·|` off the origin

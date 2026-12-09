@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockIncrementL1Rate
-import LatticeProb.Prob.SummableIncrementsL1
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCDyadicLimit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockIncrementL1Rate
+public import LatticeProb.Prob.SummableIncrementsL1
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCDyadicLimit
+
+@[expose] public section
 
 /-! # Positivity of the clock increments from one start for `0 < γ < 2`
 

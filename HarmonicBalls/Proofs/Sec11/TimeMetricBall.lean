@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.TypicalBoundary
-import HarmonicBalls.Steps.Sec11.TimeTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec11.TypicalBoundary
+public import HarmonicBalls.Steps.Sec11.TimeTransfer
+
+@[expose] public section
 
 /-! # Transferring the metric-ball exclusion to time -/
 

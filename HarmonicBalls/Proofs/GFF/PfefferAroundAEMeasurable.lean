@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.PfefferAroundRepresentation
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferAroundRepresentation
+
+@[expose] public section
 
 /-! # Almost everywhere measurable around distances
 

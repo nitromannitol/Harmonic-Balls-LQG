@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.RegularizedMeasure
-import HarmonicBalls.Draft.Section4
+module
+
+public import HarmonicBalls.Proofs.Sec5.RegularizedMeasure
+public import HarmonicBalls.Draft.Section4
+
+@[expose] public section
 
 /-! # Subharmonic balls and regularization -/
 

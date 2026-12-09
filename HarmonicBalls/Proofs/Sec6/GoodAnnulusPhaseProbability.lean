@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.UniformGoodAnnulusFineSupport
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusProbabilityZeroExistence
+module
+
+public import HarmonicBalls.Proofs.Sec6.UniformGoodAnnulusFineSupport
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusProbabilityZeroExistence
+
+@[expose] public section
 
 /-! # Phase-uniform good-annulus probability
 

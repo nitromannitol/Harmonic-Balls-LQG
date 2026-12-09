@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.UniversalClock
-import HarmonicBalls.Proofs.Potential.ReflectedBrownianFoldInvariance
-import HarmonicBalls.Proofs.Potential.LQGClockAllStarts
+module
+
+public import HarmonicBalls.Proofs.Potential.UniversalClock
+public import HarmonicBalls.Proofs.Potential.ReflectedBrownianFoldInvariance
+public import HarmonicBalls.Proofs.Potential.LQGClockAllStarts
+
+@[expose] public section
 
 /-!
 # One clock of reflected Brownian motion in the unit square for the LQG clocks of a square

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.LocalizedSingularRootNormalization
-import HarmonicBalls.Proofs.Sec6.SingularMassRootCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.LocalizedSingularRootNormalization
+public import HarmonicBalls.Proofs.Sec6.SingularMassRootCollar
+
+@[expose] public section
 
 /-! # Singular good-annulus counts for a finite window
 

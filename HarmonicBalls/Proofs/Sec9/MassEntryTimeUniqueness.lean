@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.MassEntryTime
+module
+
+public import HarmonicBalls.Proofs.Sec9.MassEntryTime
+
+@[expose] public section
 
 /-! # Uniqueness of mass entry times
 

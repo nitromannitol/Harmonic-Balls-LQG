@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.LocalizedSingularRootCounts
-import HarmonicBalls.Proofs.Sec6.RootedMassTypicalEventTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec6.LocalizedSingularRootCounts
+public import HarmonicBalls.Proofs.Sec6.RootedMassTypicalEventTransfer
+
+@[expose] public section
 
 /-! # Localized weighted sampling kernels
 

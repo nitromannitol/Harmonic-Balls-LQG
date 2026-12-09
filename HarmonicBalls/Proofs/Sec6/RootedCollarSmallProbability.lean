@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootRelativeCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootRelativeCollar
+
+@[expose] public section
 
 /-! # Small relative-collar failure probability at a rooted scale
 

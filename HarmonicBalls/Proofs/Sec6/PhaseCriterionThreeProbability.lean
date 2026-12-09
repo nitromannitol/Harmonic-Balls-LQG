@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
-import HarmonicBalls.Proofs.Sec6.CriterionThreeOffCenter
+module
+
+public import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeOffCenter
+
+@[expose] public section
 
 /-! # Uniform probability for arbitrary lattice phases -/
 

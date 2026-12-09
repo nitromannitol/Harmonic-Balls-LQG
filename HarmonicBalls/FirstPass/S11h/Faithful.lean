@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-!
 # Section 11 faithful forms of Lemmas 11.15-11.17
@@ -101,6 +105,5 @@ def PinchThirdEventFaithfulStmt : Prop :=
   ∀ M : ℝ, 0 < M →
     ∃ A ⊆ {ω | pinchFirstEvent (D ω) W T Q' Q δ ∧ pinchSecondEvent (μ ω) (D ω) U V δ M ∧
       pinchThirdEvent (D ω) V W δ}, MeasurableSet A ∧ 0 < P A
-
 
 end HarmonicBalls

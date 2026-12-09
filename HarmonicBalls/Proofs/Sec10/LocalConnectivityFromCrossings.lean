@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.IrreducibleTwoSidedConnected
-import HarmonicBalls.Proofs.Sec10.LocalConnectivityAwayFromOrigin
-import HarmonicBalls.Proofs.Sec10.CenteredLocalConnectivity
+module
+
+public import HarmonicBalls.Proofs.Sec10.IrreducibleTwoSidedConnected
+public import HarmonicBalls.Proofs.Sec10.LocalConnectivityAwayFromOrigin
+public import HarmonicBalls.Proofs.Sec10.CenteredLocalConnectivity
+
+@[expose] public section
 
 /-!
 # Local connectivity from annular crossings

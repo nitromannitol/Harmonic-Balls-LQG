@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.CanonicalLawUniversal
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11i.CanonicalLawUniversal
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Affine invariance of the canonical law (identities (26)-(30))

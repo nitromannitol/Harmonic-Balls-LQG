@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.QuadraticShiftAnnulusComparison
-import HarmonicBalls.Proofs.Metric.CompactDistanceMeasurable
+module
+
+public import HarmonicBalls.Proofs.GFF.QuadraticShiftAnnulusComparison
+public import HarmonicBalls.Proofs.Metric.CompactDistanceMeasurable
+
+@[expose] public section
 
 /-! # Measurability of normalized annular crossings
 

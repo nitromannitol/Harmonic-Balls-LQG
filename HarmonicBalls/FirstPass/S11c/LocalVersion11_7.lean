@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.Proofs.Sec8.ContinuousLocalVersions
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.Proofs.Sec8.ContinuousLocalVersions
+
+@[expose] public section
 
 /-! # Jointly measurable local circle averages from pointwise approximations -/
 

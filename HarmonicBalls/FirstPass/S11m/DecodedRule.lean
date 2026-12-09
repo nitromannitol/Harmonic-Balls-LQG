@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11m.DecodedRoot
-import HarmonicBalls.FirstPass.S11m.ClearanceLocal
+module
+
+public import HarmonicBalls.FirstPass.S11m.DecodedRoot
+public import HarmonicBalls.FirstPass.S11m.ClearanceLocal
+
+@[expose] public section
 
 /-!
 # Measurability of the decoded clearance quantities

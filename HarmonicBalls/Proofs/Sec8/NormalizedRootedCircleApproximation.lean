@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LocalCirclePairingApproximation
-import HarmonicBalls.Proofs.Sec8.RootedCircleSamplingComparison
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalCirclePairingApproximation
+public import HarmonicBalls.Proofs.Sec8.RootedCircleSamplingComparison
+
+@[expose] public section
 
 /-! # Rooted circle approximation under normalized sampling
 

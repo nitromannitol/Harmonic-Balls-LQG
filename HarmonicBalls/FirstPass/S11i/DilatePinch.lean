@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.PinchAffine
-import HarmonicBalls.FirstPass.S11n
+module
+
+public import HarmonicBalls.FirstPass.S11i.PinchAffine
+public import HarmonicBalls.FirstPass.S11n
+
+@[expose] public section
 
 /-!
 # Dilation of the pinch event (deterministic part of Step 13 of the proof of Lemma 11.13)

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11v.Affine
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11v.Affine
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Derived inputs, batch 11

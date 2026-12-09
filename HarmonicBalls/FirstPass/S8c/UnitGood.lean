@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+
+@[expose] public section
 
 /-! # The unit good-annulus event is measurable for a positive threshold (L2)
 
@@ -15,6 +19,5 @@ namespace HarmonicBalls
 theorem measurableSet_unitGoodAnnulus (a b : ℝ) (ha : 0 < a) :
     MeasurableSet {ν : Measure ℂ | IsGoodAnnulus ν 1 0 a b} :=
   measurableSet_isGoodAnnulus_of_pos 1 one_pos 0 a b ha
-
 
 end HarmonicBalls

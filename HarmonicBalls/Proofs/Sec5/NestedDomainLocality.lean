@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocalFamilyThroughContact
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalFamilyThroughContact
+
+@[expose] public section
 
 /-! # Consistency of first-contact stopping across nested open domains -/
 

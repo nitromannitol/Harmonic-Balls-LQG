@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.ContinuousLocalVersions
-import HarmonicBalls.Proofs.Sec3.PositiveDistribution
+module
+
+public import HarmonicBalls.Proofs.Sec8.ContinuousLocalVersions
+public import HarmonicBalls.Proofs.Sec3.PositiveDistribution
+
+@[expose] public section
 
 /-! # Local field sigma algebras after centering
 
@@ -144,6 +148,5 @@ theorem fieldSigmaAlgebra_sub_reference_eq_modConst
   congr 1
   funext ω
   simp only [fieldPairing, centeredTestPairing_eq_of_linearOnTests (hC ω) (hlin ω) hψ hφ]
-
 
 end HarmonicBalls

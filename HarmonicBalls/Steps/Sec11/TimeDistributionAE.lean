@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.TimeMeasurable
+module
+
+public import HarmonicBalls.Steps.Sec11.TimeMeasurable
+
+@[expose] public section
 
 /-! # Distribution of positive first-entry times -/
 

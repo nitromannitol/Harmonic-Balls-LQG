@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmStepM
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmStepM
+
+@[expose] public section
 
 /-! # The coded Palm identity in the λ-form (λ = the law of the actual profile)
 

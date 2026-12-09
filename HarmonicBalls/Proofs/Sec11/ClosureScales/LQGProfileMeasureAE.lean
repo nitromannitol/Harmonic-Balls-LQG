@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasurable
+
+@[expose] public section
 
 /-!
 # The LQG measure is the Borel map of the canonical profile almost surely

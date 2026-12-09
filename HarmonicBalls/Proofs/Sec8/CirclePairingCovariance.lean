@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.ContinuousLocalVersions
+module
+
+public import HarmonicBalls.Proofs.Sec8.ContinuousLocalVersions
+
+@[expose] public section
 
 /-! # Covariance criterion for local circle-average approximations
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchReferenceLaw
-import HarmonicBalls.Proofs.Sec8.LocalSmoothShiftLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchReferenceLaw
+public import HarmonicBalls.Proofs.Sec8.LocalSmoothShiftLaw
+
+@[expose] public section
 
 /-! # Integrating fixed-root field comparisons
 

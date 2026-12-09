@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchLocalMeasure
-import HarmonicBalls.Steps.Sec11.PinchMeasurable
-import HarmonicBalls.Steps.Sec11.MetricField
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchLocalMeasure
+public import HarmonicBalls.Steps.Sec11.PinchMeasurable
+public import HarmonicBalls.Steps.Sec11.MetricField
+
+@[expose] public section
 
 /-! # Local representatives of the strengthened pinch event -/
 

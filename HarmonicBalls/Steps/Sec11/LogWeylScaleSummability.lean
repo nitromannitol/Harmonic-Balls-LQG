@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 /-! # Summability of logarithmic Weyl weights
 
@@ -73,6 +77,5 @@ theorem IsEuclideanLengthMetric.internalMetric_sdiff_zero_eq_of_log_scale_bounds
     (fun n => C * ENNReal.ofReal (Real.exp (-β * (n : ℝ))))
     hWopen hWsub (fun _ => Real.exp_pos _) hinner hbase ?_ hx hy
   exact logWeyl_weighted_exponential_tsum_ne_top hgap hC
-
 
 end HarmonicBalls

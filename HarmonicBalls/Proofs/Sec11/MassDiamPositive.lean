@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11k
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
-import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovConditionalPositiveHolds
+module
+
+public import HarmonicBalls.FirstPass.S11k
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
+public import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovConditionalPositiveHolds
+
+@[expose] public section
 
 /-!
 # Lemma 11.18 for every geometry of concentric disks

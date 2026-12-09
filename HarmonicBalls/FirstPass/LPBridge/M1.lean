@@ -1,12 +1,16 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.Laplacian
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.Notation
-import HarmonicBalls.Proofs.GFF.MeasurableContinuousCircleVersion
-import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
-import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
-import LatticeProb.Gauss.GFF
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.Laplacian
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.Notation
+public import HarmonicBalls.Proofs.GFF.MeasurableContinuousCircleVersion
+public import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+public import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
+public import LatticeProb.Gauss.GFF
+
+@[expose] public section
 
 /-!
 # Bridge to the staged whole-plane GFF definitions (module M1)

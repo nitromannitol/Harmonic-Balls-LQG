@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.OdometerScaling
+module
+
+public import HarmonicBalls.Steps.Sec11.OdometerScaling
+
+@[expose] public section
 
 /-!
 # Dilation of annular mass and odometer suprema

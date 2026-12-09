@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.Step8UniformInsertionProved
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8UniformInsertionProved
+
+@[expose] public section
 
 /-! # Positive probability of the first local pinch event -/
 

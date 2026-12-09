@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.PhaseCriterionThreeProbability
-import HarmonicBalls.Proofs.Sec6.SizeRatioTranslationLaw
-import HarmonicBalls.Proofs.Sec6.CriterionThreeOffCenterScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.PhaseCriterionThreeProbability
+public import HarmonicBalls.Proofs.Sec6.SizeRatioTranslationLaw
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeOffCenterScaling
+
+@[expose] public section
 
 /-! # Translation of the very-good lattice criterion
 

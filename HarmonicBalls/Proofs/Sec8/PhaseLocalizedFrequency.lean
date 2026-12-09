@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodLocality
-import HarmonicBalls.Proofs.Sec8.JointGoodScaleMean
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodProbability
-import HarmonicBalls.Proofs.Sec8.PhaseTorusLebesgue
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodLocality
+public import HarmonicBalls.Proofs.Sec8.JointGoodScaleMean
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodProbability
+public import HarmonicBalls.Proofs.Sec8.PhaseTorusLebesgue
+
+@[expose] public section
 
 /-! # Phase frequency for localized LQG measures
 

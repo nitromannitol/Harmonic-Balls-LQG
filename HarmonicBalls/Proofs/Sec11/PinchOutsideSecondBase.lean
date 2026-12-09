@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideBaseMetric
-import HarmonicBalls.Proofs.Sec11.PinchOutsideAnnulusMass
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideBaseMetric
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideAnnulusMass
+
+@[expose] public section
 
 /-! # Conditional second pinch for the base metric
 

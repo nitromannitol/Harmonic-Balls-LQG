@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
-import HarmonicBalls.Proofs.Sec8.PhaseTorus
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.FirstPass.S8c.TorusTail
+module
+
+public import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+public import HarmonicBalls.Proofs.Sec8.PhaseTorus
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.FirstPass.S8c.TorusTail
+
+@[expose] public section
 
 /-! # Frozen inputs of the Lemma 8.2 route
 

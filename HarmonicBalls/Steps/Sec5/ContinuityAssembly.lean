@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec5.ClusterContinuity
-import HarmonicBalls.Steps.Sec5.CompactContinuity
+module
+
+public import HarmonicBalls.Steps.Sec5.ClusterContinuity
+public import HarmonicBalls.Steps.Sec5.CompactContinuity
+
+@[expose] public section
 
 /-!
 # Proposition 5.2 and the boundary-touching case

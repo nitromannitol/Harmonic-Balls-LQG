@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchTailExponent
-import HarmonicBalls.Proofs.Sec11.ClosedSquareDiameterConvergence
-import HarmonicBalls.Steps.Sec11.NormalizedDiameterMoment
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchTailExponent
+public import HarmonicBalls.Proofs.Sec11.ClosedSquareDiameterConvergence
+public import HarmonicBalls.Steps.Sec11.NormalizedDiameterMoment
+
+@[expose] public section
 
 /-! # Power-scale moment bounds and diameter tails
 

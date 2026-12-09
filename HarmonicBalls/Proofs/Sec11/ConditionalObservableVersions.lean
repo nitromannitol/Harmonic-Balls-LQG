@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalObservableShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalObservableShift
+
+@[expose] public section
 
 /-! # Conditional positivity for almost-sure observable versions -/
 
@@ -42,7 +46,6 @@ theorem condExp_indicator_pos_of_shifted_observable_versions
     inferInstance) hi] with ω hp he
   rw [he]
   exact hp
-
 
 /-- Conditional positivity for geometric events with a common
 modulo-constant field representation under every fixed smooth shift. -/

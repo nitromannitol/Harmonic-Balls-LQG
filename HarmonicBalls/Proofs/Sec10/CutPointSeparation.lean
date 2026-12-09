@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.FrontierMinimalSeparation
+module
+
+public import HarmonicBalls.Proofs.Sec10.FrontierMinimalSeparation
+
+@[expose] public section
 
 /-!
 # Cut points and minimal separators
@@ -85,7 +89,6 @@ theorem cut_point_yields_nonseparating_frontier_decomposition
   refine ⟨A, B, hAc, hBc, hAB, hABa, hsep.2 A hAc hAs hAproper,
     hsep.2 B hBc hBs hBproper, ?_⟩
   simpa only [hAB] using hsep.1
-
 
 /-- Almost surely, a cut point on a complementary cluster frontier would
 produce two closed nonseparating pieces whose union does separate. -/

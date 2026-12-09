@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterPositiveThreshold
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterPositiveThreshold
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-! # Full support and positive mass thresholds -/
 

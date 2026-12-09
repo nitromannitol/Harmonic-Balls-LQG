@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S5S7S8
-import HarmonicBalls.FirstPass.S6
-import HarmonicBalls.FirstPass.S8d
-import HarmonicBalls.FirstPass.S9c
-import HarmonicBalls.FirstPass.S2S3S4S9SA
-import HarmonicBalls.FirstPass.S1S10
-import HarmonicBalls.FirstPass.S1S10.CrossingLemma
+module
+
+public import HarmonicBalls.FirstPass.S5S7S8
+public import HarmonicBalls.FirstPass.S6
+public import HarmonicBalls.FirstPass.S8d
+public import HarmonicBalls.FirstPass.S9c
+public import HarmonicBalls.FirstPass.S2S3S4S9SA
+public import HarmonicBalls.FirstPass.S1S10
+public import HarmonicBalls.FirstPass.S1S10.CrossingLemma
+
+@[expose] public section
 
 /-!
 # Closure of the counted numbered results of Sections 7-10

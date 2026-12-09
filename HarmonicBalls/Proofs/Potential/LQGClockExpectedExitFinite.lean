@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Potential.LQGActualContinuousGreenConvergence
-import HarmonicBalls.Proofs.Potential.LQGClockExpectationLimit
-import HarmonicBalls.Proofs.Potential.LQGClockOfLocallyUniformLimit
-import HarmonicBalls.Proofs.Potential.GreenPoleL1Continuity
-import HarmonicBalls.Proofs.Sec6.GreenIntegrability
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGActualContinuousGreenConvergence
+public import HarmonicBalls.Proofs.Potential.LQGClockExpectationLimit
+public import HarmonicBalls.Proofs.Potential.LQGClockOfLocallyUniformLimit
+public import HarmonicBalls.Proofs.Potential.GreenPoleL1Continuity
+public import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+
+@[expose] public section
 
 /-! # Finite expected exit times of Liouville Brownian motion from every start
 

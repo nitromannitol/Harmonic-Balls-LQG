@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs42
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
-import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
-import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+module
+
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs42
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
+public import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
+public import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+
+@[expose] public section
 
 /-!
 # Counted forms of Lemma 11.10 (closed squares) and Proposition 11.16 with the proved LQG inputs supplied

@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPosDerived
-import HarmonicBalls.FirstPass.Frozen.S11i
-import HarmonicBalls.FirstPass.S11at.Producers
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.Phase2.B2ShiftedProfileDecoder
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPosDerived
+public import HarmonicBalls.FirstPass.Frozen.S11i
+public import HarmonicBalls.FirstPass.S11at.Producers
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.Phase2.B2ShiftedProfileDecoder
+
+@[expose] public section
 
 /-! # Finite-family marked tilt identity from the Sub input
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.LocalSubharmonicApproximation
-import HarmonicBalls.Proofs.Sec6.RelativelyCompactExhaustion
-import HarmonicBalls.Steps.Sec4.Basic
-import HarmonicBalls.Steps.Sec3.LeastSupersolutionMem
+module
+
+public import HarmonicBalls.Proofs.Sec6.LocalSubharmonicApproximation
+public import HarmonicBalls.Proofs.Sec6.RelativelyCompactExhaustion
+public import HarmonicBalls.Steps.Sec4.Basic
+public import HarmonicBalls.Steps.Sec3.LeastSupersolutionMem
+
+@[expose] public section
 
 /-! # Odometer comparison via local generator approximations -/
 
@@ -109,7 +113,6 @@ theorem odometer_le_harmonicMeasure_of_local_generator_approximation
   have hresult := ofReal_le_boundary_mul_harmonicMeasure_of_local_generator_approximation
     hopen hmono hA hAb hDA hqc hqmeas hqnonneg hM' hzero' hbound' hxD happrox
   simpa only [hunion] using hresult
-
 
 /-- Compact-local nonnegative-generator approximations suffice for the
 odometer harmonic-measure comparison on a pole-avoiding domain. -/

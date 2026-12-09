@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+
+@[expose] public section
 
 /-! # Topology of a bounded nonpositive Weyl shift
 

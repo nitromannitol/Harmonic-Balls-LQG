@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.WeylLocalLower
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylLocalLower
+
+@[expose] public section
 
 /-! # Local curve-length comparison under Weyl scaling
 
@@ -194,6 +198,5 @@ theorem IsEuclideanLengthMetric.cumulative_curveLength_lipschitzOn
     rw [abs_of_nonneg (by linarith : 0 ≤ (curveLength E p 0 a).toReal - (curveLength E p 0 b).toReal),
       abs_of_nonneg (sub_nonneg.mpr hba)]
     exact hbound
-
 
 end HarmonicBalls

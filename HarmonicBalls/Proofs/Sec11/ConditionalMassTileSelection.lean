@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalAbsoluteMass
-import HarmonicBalls.Proofs.Sec11.MassDiameterTileUnionBound
-import HarmonicBalls.Proofs.Sec11.MassDiameterScaleSelection
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalAbsoluteMass
+public import HarmonicBalls.Proofs.Sec11.MassDiameterTileUnionBound
+public import HarmonicBalls.Proofs.Sec11.MassDiameterScaleSelection
+
+@[expose] public section
 
 /-! # Selecting tiles from conditional mass positivity
 
@@ -61,7 +65,6 @@ theorem exists_mass_tile_class_of_conditional_mass_and_union_bound
   obtain ⟨n, j, hj⟩ := exists_positive_measure_scale_and_four_tile_class_of_failure_bound
     P μ univ S C (fun n => {ω | ∀ i : ι n, ω ∈ E n i}) c hcover hsmall
   exact ⟨n, j, by simpa using hj⟩
-
 
 /-- For every prescribed finite mass threshold, conditional LQG mass
 positivity and the tile union bound select one positive-probability class. -/

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchThresholdTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchThresholdTransfer
+
+@[expose] public section
 
 /-! Selection of the two positive Weyl heights from deterministic bounds. -/
 
@@ -47,6 +51,5 @@ theorem exists_first_pinch_weyl_heights {ξ : ℝ} (hξ : 0 < ξ)
     rw [ENNReal.ofReal_mul (Real.exp_nonneg _), ENNReal.ofReal_inv_of_pos hk',
       ENNReal.ofReal_natCast, ENNReal.ofReal_natCast] at hh'
     exact hh'
-
 
 end HarmonicBalls

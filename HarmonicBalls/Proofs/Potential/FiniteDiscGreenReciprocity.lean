@@ -1,10 +1,14 @@
-import HarmonicBalls.Proofs.Potential.GreenRegularBoundaryGeometry
-import HarmonicBalls.Proofs.Sec6.DiscGreenMass
-import HarmonicBalls.Proofs.Sec6.GreenDilation
-import HarmonicBalls.Proofs.Sec5.LocalCountableDeletion
-import HarmonicBalls.Proofs.Sec6.AvoidanceDiscRestart
-import HarmonicBalls.Proofs.Potential.GeneralDomainGreenLaplacian
-import HarmonicBalls.Proofs.Potential.GreenReciprocityExhaustionTransfer
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenRegularBoundaryGeometry
+public import HarmonicBalls.Proofs.Sec6.DiscGreenMass
+public import HarmonicBalls.Proofs.Sec6.GreenDilation
+public import HarmonicBalls.Proofs.Sec5.LocalCountableDeletion
+public import HarmonicBalls.Proofs.Sec6.AvoidanceDiscRestart
+public import HarmonicBalls.Proofs.Potential.GeneralDomainGreenLaplacian
+public import HarmonicBalls.Proofs.Potential.GreenReciprocityExhaustionTransfer
+
+@[expose] public section
 
 /-! # Green reciprocity for finite disc families
 
@@ -850,7 +854,5 @@ theorem greenFunction_bounded_open_comm {U : Set ℂ}
     greenFunction U x y = greenFunction U y x :=
   greenFunction_reciprocity_of_finite_disc_reciprocity
     greenFunction_finite_discs_comm hU hUb x y
-
-
 
 end HarmonicBalls

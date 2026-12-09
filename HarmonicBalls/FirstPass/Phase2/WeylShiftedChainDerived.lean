@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.LocalityInternalMetricDerived
-import HarmonicBalls.FirstPass.LPBridge.M5a
-import LatticeProb.LQG.WeylScalingAndLengthMetrics.LengthMetricDerived
-import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylChainMeasurable
+module
+
+public import HarmonicBalls.FirstPass.Phase2.LocalityInternalMetricDerived
+public import HarmonicBalls.FirstPass.LPBridge.M5a
+public import LatticeProb.LQG.WeylScalingAndLengthMetrics.LengthMetricDerived
+public import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylChainMeasurable
+
+@[expose] public section
 
 /-!
 # The internal diameter of a closed dyadic square for the Weyl-shifted LQG metric is a.s. measurable

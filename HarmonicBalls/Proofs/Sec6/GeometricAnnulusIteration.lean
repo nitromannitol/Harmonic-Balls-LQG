@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
-import HarmonicBalls.Proofs.Sec6.GeometricCounts
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
+public import HarmonicBalls.Proofs.Sec6.GeometricCounts
+
+@[expose] public section
 
 /-! # Annulus iteration for geometric radii
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11c.ShiftBump
-import HarmonicBalls.FirstPass.S11d.ShiftBound
+module
+
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11c.ShiftBump
+public import HarmonicBalls.FirstPass.S11d.ShiftBound
+
+@[expose] public section
 
 /-!
 # Section 11: the corrected set `O₂` and the final bump of Lemma 11.17

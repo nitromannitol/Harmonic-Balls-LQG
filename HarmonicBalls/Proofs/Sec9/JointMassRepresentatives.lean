@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.GlobalMassContinuity
-import Mathlib.Topology.Instances.Real.Lemmas
+module
+
+public import HarmonicBalls.Proofs.Sec9.GlobalMassContinuity
+public import Mathlib.Topology.Instances.Real.Lemmas
+
+@[expose] public section
 
 /-! # Jointly measurable monotone mass representatives -/
 

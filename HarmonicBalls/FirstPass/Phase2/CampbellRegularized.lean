@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellCovariance
-import HarmonicBalls.FirstPass.Phase2.CampbellJointMeasurable
-import LatticeProb.Gauss.GaussianTilt
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellCovariance
+public import HarmonicBalls.FirstPass.Phase2.CampbellJointMeasurable
+public import LatticeProb.Gauss.GaussianTilt
+
+@[expose] public section
 
 /-!
 # Regularized Campbell identity for the circle-average approximation of the LQG measure

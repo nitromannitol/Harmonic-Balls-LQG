@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11i.InsertionTransfer
-import HarmonicBalls.FirstPass.Phase2.Step8TransferK0Derived
-import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.FirstPass.Phase2.InternalMetricWeylAeMeasurableDerived
-import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
-import HarmonicBalls.FirstPass.Phase2.FixedMetricDecoderUniv
+module
+
+public import HarmonicBalls.FirstPass.S11i.InsertionTransfer
+public import HarmonicBalls.FirstPass.Phase2.Step8TransferK0Derived
+public import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricWeylAeMeasurableDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
+public import HarmonicBalls.FirstPass.Phase2.FixedMetricDecoderUniv
+
+@[expose] public section
 
 /-!
 # Insertion transfer at unit scale (Lemma 11.13, Step 8) from the normalized decoder of a fixed LQG metric

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.CrossingLocalization
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingLocalization
+
+@[expose] public section
 
 /-!
 # Crossing components and intermediate circles

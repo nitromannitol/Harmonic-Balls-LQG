@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
-import HarmonicBalls.Proofs.Sec5.BufferedUniformFailure
-import HarmonicBalls.Proofs.Sec5.StrongCompatibilityAssembly
-import HarmonicBalls.Proofs.Sec5.ArbitraryHorizonFailure
-import HarmonicBalls.Proofs.Sec5.UniformOpenHorizon
+module
+
+public import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec5.BufferedUniformFailure
+public import HarmonicBalls.Proofs.Sec5.StrongCompatibilityAssembly
+public import HarmonicBalls.Proofs.Sec5.ArbitraryHorizonFailure
+public import HarmonicBalls.Proofs.Sec5.UniformOpenHorizon
+
+@[expose] public section
 
 /-! # Conditional Section 5 exports
 

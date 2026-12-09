@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterFullSupport
-import HarmonicBalls.Proofs.Sec11.MassDiameterMassIncrease
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterFullSupport
+public import HarmonicBalls.Proofs.Sec11.MassDiameterMassIncrease
+
+@[expose] public section
 
 /-! # Mass amplification from full support -/
 

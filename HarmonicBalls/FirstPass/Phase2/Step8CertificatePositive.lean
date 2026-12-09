@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.Step8CalibrationCanonical
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8CalibrationCanonical
+
+@[expose] public section
 
 /-!
 # Positivity of the scale-one certificate probability at insertion `γ`

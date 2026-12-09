@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.SecA.ObstacleMonotone
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+module
+
+public import HarmonicBalls.Steps.SecA.ObstacleMonotone
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+
+@[expose] public section
 
 /-!
 # Lemma A.3: proof of Step 1 (the truncated competitor) and of Lemma A.3

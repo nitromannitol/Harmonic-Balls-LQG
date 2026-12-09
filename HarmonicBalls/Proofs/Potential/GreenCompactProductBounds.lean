@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenComponentPositivity
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenComponentPositivity
+
+@[expose] public section
 
 /-! # Green bounds on disjoint compact sets
 
@@ -91,6 +95,5 @@ theorem exists_pos_lower_bound_greenPotential_of_ae_mem_compact
   refine ⟨c, hc, hmass, ?_⟩
   intro z hz
   simpa only [Measure.restrict_eq_self_of_ae_mem hsupport] using hbound z hz
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S8c.RootCover
-import HarmonicBalls.FirstPass.Frozen.S8c
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S8c.RootCover
+public import HarmonicBalls.FirstPass.Frozen.S8c
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-! # The Weyl comparison off the origin and the final root-side statement (step W)
 
@@ -97,6 +101,5 @@ theorem localRoot_ae_eventually_count_final (hL1 : LocalRootedFieldMeasureDomina
     (hN hGFF hγ0 hγ2 hα μ hμ).mono fun ω h => h 0
   exact localRoot_ae_eventually_count_of_weyl hL1 hfull P γ α₀ hC hcirc μ ν lam hGFF hγ0 hγ2 hα
     hμ hν hlam β N₀ a b C₁m C₁p C₂m C₂p C₃ m ζ ha hL3 hW hN0
-
 
 end HarmonicBalls

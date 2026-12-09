@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
-import HarmonicBalls.Proofs.Sec8.RecenteredPhaseLocalEvents
-import HarmonicBalls.Proofs.Sec8.BufferedNormalizedRestriction
-import HarmonicBalls.Proofs.Sec8.PhaseLocalLawTransfer
-import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
+public import HarmonicBalls.Proofs.Sec8.RecenteredPhaseLocalEvents
+public import HarmonicBalls.Proofs.Sec8.BufferedNormalizedRestriction
+public import HarmonicBalls.Proofs.Sec8.PhaseLocalLawTransfer
+public import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
+
+@[expose] public section
 
 /-! # A local phase-frequency event for the origin insertion
 

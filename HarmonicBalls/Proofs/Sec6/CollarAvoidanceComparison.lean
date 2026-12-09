@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.NearbyAnnulusCollar
-import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
+module
+
+public import HarmonicBalls.Proofs.Sec6.NearbyAnnulusCollar
+public import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
+
+@[expose] public section
 
 /-! # Avoidance comparison through a boundary collar
 

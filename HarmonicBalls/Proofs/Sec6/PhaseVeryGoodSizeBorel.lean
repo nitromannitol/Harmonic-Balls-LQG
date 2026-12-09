@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodVersions
-import HarmonicBalls.Proofs.Sec6.VeryGoodSizeBorel
+module
+
+public import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodVersions
+public import HarmonicBalls.Proofs.Sec6.VeryGoodSizeBorel
+
+@[expose] public section
 
 /-! # Borel representatives for fixed phase
 

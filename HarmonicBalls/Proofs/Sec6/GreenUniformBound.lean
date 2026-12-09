@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.HarmonicIntegral
-import HarmonicBalls.Proofs.Sec3.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec6.HarmonicIntegral
+public import HarmonicBalls.Proofs.Sec3.Basic
+
+@[expose] public section
 
 /-! # Uniform bounds for the Green kernel away from the diagonal
 

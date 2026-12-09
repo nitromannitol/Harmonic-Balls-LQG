@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureDecoder
-import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
-import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureDecoder
+public import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
+public import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+
+@[expose] public section
 
 /-! # Pinching data from a normalized local measure
 
@@ -39,6 +43,5 @@ theorem measurable_mass_green_metric (A : Set ℂ) (hA : MeasurableSet A)
       ((p.1 A, annulusGreenPotentialSup p.1 z a b), p.2)) := by
   exact (((Measure.measurable_coe hA).comp measurable_fst).prodMk
     ((measurable_annulusGreenPotentialSup z a b).comp measurable_fst)).prodMk measurable_snd
-
 
 end HarmonicBalls

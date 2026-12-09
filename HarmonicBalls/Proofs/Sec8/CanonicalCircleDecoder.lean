@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CanonicalPhaseCertificate
-import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec8.CanonicalPhaseCertificate
+public import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
+
+@[expose] public section
 
 /-! # Canonical local decoders at sampled roots
 

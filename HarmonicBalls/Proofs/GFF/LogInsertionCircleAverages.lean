@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.LogInsertionReconstruction
-import HarmonicBalls.Proofs.GFF.BonannoNormalizedVersion
-import LatticeProb.LQG.Metric.Field.CircleAvgKolm
+module
+
+public import HarmonicBalls.Proofs.GFF.LogInsertionReconstruction
+public import HarmonicBalls.Proofs.GFF.BonannoNormalizedVersion
+public import LatticeProb.LQG.Metric.Field.CircleAvgKolm
+
+@[expose] public section
 
 /-! # Circle averages of logarithmic insertions
 

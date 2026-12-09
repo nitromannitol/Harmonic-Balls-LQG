@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11asLocal
-import HarmonicBalls.FirstPass.S11ah.Cutoff
-import HarmonicBalls.FirstPass.S11i.Step8Locality
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11asLocal
+public import HarmonicBalls.FirstPass.S11ah.Cutoff
+public import HarmonicBalls.FirstPass.S11i.Step8Locality
+
+@[expose] public section
 
 /-!
 # Centred fitting identity of the decoded certificate (Step 8)

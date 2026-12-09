@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.LQGMetricUniqueness
-import LatticeProb.Prob.HittingAndExitTimes.AeEqOfGenerators
+module
+
+public import HarmonicBalls.Proofs.GFF.LQGMetricUniqueness
+public import LatticeProb.Prob.HittingAndExitTimes.AeEqOfGenerators
+
+@[expose] public section
 
 /-!
 # Existence and uniqueness of the γ-LQG metric on pairing functionals

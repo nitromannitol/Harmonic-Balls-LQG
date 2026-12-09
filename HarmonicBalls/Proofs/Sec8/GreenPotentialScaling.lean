@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.GreenScaling
-import HarmonicBalls.Proofs.Sec8.AnnulusRatioScaling
+module
+
+public import HarmonicBalls.Proofs.Sec5.GreenScaling
+public import HarmonicBalls.Proofs.Sec8.AnnulusRatioScaling
+
+@[expose] public section
 
 /-! # Dilation of annular Green potentials -/
 

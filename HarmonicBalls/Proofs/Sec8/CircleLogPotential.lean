@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.CircleDensityLocal
+module
+
+public import HarmonicBalls.Proofs.Sec8.CircleDensityLocal
+
+@[expose] public section
 
 /-! # Logarithmic potential of a circle
 

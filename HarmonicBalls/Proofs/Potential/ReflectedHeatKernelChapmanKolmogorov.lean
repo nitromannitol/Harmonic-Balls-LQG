@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.ReflectedTimeChangeSemigroup
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelUniqueness
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedTimeChangeSemigroup
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelUniqueness
+
+@[expose] public section
 
 /-!
 # The Chapman–Kolmogorov identity for continuous heat kernels of a time change

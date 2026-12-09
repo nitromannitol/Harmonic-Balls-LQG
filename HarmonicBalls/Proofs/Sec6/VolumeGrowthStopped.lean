@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GreenUniformBound
-import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenUniformBound
+public import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+
+@[expose] public section
 
 /-! # Stopped Green potentials under volume growth
 

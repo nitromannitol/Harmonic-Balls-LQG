@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.CurveLengthPieces
+module
+
+public import HarmonicBalls.FirstPass.S11r.CurveLengthPieces
+
+@[expose] public section
 
 /-! # Deleting one point from a length metric (section 4.3)
 

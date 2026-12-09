@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.LogWeylScaleSummability
-import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
-import Mathlib.Analysis.Normed.Module.Connected
+module
+
+public import HarmonicBalls.Steps.Sec11.LogWeylScaleSummability
+public import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
+public import Mathlib.Analysis.Normed.Module.Connected
+
+@[expose] public section
 
 /-! # Exponential annular corridors
 
@@ -146,6 +150,5 @@ theorem IsEuclideanLengthMetric.internalMetric_sdiff_zero_eq_of_exponential_annu
     exact ⟨hball h.1, h.2⟩
   · intro n z hz
     simpa only [add_assoc] using hz.1.le
-
 
 end HarmonicBalls

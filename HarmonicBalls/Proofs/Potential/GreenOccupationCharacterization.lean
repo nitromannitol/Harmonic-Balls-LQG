@@ -1,21 +1,25 @@
-import HarmonicBalls.Proofs.Potential.Fundamental
-import HarmonicBalls.Proofs.Potential.GreenPoleL1Continuity
-import HarmonicBalls.Proofs.Potential.GreenGeneralIdentification
-import HarmonicBalls.Proofs.Sec6.BoundedHarmonicExit
-import Mathlib.Topology.TietzeExtension
-import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
-import Mathlib.MeasureTheory.Measure.OpenPos
-import Mathlib.Geometry.Manifold.SmoothApprox
-import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.NNReal
-import Mathlib.Analysis.Calculus.ContDiff.Convolution
-import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
-import HarmonicBalls.Proofs.Sec6.StoppedPotentialIntegrability
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep3
-import MarkovProcess.Trajectory.DynkinStopping
-import MarkovProcess.Trajectory.ExpectedExitTime
-import MarkovProcess.Trajectory.FeynmanKacFunctional
-import MarkovProcess.Killed.ExitTimeIdentification
-import MarkovProcess.Killed.GluingPotential
+module
+
+public import HarmonicBalls.Proofs.Potential.Fundamental
+public import HarmonicBalls.Proofs.Potential.GreenPoleL1Continuity
+public import HarmonicBalls.Proofs.Potential.GreenGeneralIdentification
+public import HarmonicBalls.Proofs.Sec6.BoundedHarmonicExit
+public import Mathlib.Topology.TietzeExtension
+public import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
+public import Mathlib.MeasureTheory.Measure.OpenPos
+public import Mathlib.Geometry.Manifold.SmoothApprox
+public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.NNReal
+public import Mathlib.Analysis.Calculus.ContDiff.Convolution
+public import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+public import HarmonicBalls.Proofs.Sec6.StoppedPotentialIntegrability
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep3
+public import MarkovProcess.Trajectory.DynkinStopping
+public import MarkovProcess.Trajectory.ExpectedExitTime
+public import MarkovProcess.Trajectory.FeynmanKacFunctional
+public import MarkovProcess.Killed.ExitTimeIdentification
+public import MarkovProcess.Killed.GluingPotential
+
+@[expose] public section
 
 /-! # Brownian occupation and the logarithmic potential
 
@@ -795,7 +799,6 @@ theorem occupation_density_eq_green_off_pole {D : Set ℂ} (hD : IsSmoothBounded
   exact (ENNReal.continuous_ofReal.continuousAt.comp
     ((continuousAt_const.mul (hcont.comp (continuousAt_const.prodMk continuousAt_id))))).continuousWithinAt
 
-
 /-- A continuous occupation density can be integrated against any measure with
 no atom at the pole, including measures singular to planar volume. Its potential
 is twice the potential in the Laplacian normalization. -/
@@ -821,6 +824,5 @@ theorem occupation_density_potential_eq_green {D : Set ℂ} (hD : IsSmoothBounde
   · calc
       _ = ∫ y in D, (2 * greenFunction D x y) * f y ∂μ := integral_congr_ae hae
       _ = _ := by simp only [mul_assoc, integral_const_mul]
-
 
 end HarmonicBalls.GreenOccupation

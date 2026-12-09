@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SizeRatioGeneralComparison
-import HarmonicBalls.Proofs.Sec6.SingularWeight
+module
+
+public import HarmonicBalls.Proofs.Sec6.SizeRatioGeneralComparison
+public import HarmonicBalls.Proofs.Sec6.SingularWeight
+
+@[expose] public section
 
 /-! # Singular weight on a very good annulus -/
 
@@ -95,7 +99,6 @@ theorem isComparableOnWith_size_annulus_of_weight {μ ν : Measure ℂ} {ρ e : 
     have hId : t ^ 2 * (‖p‖ ^ e / t) = t * ‖p‖ ^ e := by field_simp
     change ‖x‖ ^ e ≤ t * ‖p‖ ^ e at hxp
     simpa only [hId] using hxp
-
 
 /-- Both size windows transfer across the Weyl density with a uniform distortion. -/
 theorem size_windows_of_singular_weight {μ ν : Measure ℂ} {ρ e β : ℝ} {x₀ : ℂ}

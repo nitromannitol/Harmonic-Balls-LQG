@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CriterionThreeLocalComparison
-import HarmonicBalls.Proofs.Sec6.Prevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeLocalComparison
+public import HarmonicBalls.Proofs.Sec6.Prevalence
+
+@[expose] public section
 
 /-! # The third criterion from prevalence of good annuli -/
 
@@ -79,7 +83,6 @@ theorem ae_exists_criterionThree_of_subrange_prevalence
   refine ⟨max N 9, fun n hn => ?_⟩
   exact criterionThree_count_of_subrange_prevalence hc ((le_max_right N 9).trans hn)
     (hN n ((le_max_left N 9).trans hn))
-
 
 /-- Subrange prevalence gives criterion three with arbitrarily high probability
 at unit scale, without assuming measurability of the individual events. -/

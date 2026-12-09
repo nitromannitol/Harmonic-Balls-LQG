@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LBM
-import HarmonicBalls.Proofs.Sec6.CompactHittingStopping
+module
+
+public import HarmonicBalls.Defs.LBM
+public import HarmonicBalls.Proofs.Sec6.CompactHittingStopping
+
+@[expose] public section
 
 /-! # Clock approximation at Brownian exit
 

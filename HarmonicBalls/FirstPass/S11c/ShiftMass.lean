@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the mass step of the Weyl shift

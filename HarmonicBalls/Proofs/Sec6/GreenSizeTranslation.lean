@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GreenTranslation
-import HarmonicBalls.Proofs.Sec8.GreenPotentialScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenTranslation
+public import HarmonicBalls.Proofs.Sec8.GreenPotentialScaling
+
+@[expose] public section
 
 /-! # Translation of annular Green-potential sizes -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusCollarGrid
-import HarmonicBalls.Proofs.Sec2.PolyHighProb
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusCollarGrid
+public import HarmonicBalls.Proofs.Sec2.PolyHighProb
+
+@[expose] public section
 
 /-! # Joint annular counts on finer grids
 

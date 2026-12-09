@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.Step8Fitting
-import HarmonicBalls.FirstPass.S11ai.RootedCertSpecialized
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8Fitting
+public import HarmonicBalls.FirstPass.S11ai.RootedCertSpecialized
+
+@[expose] public section
 
 /-!
 # Normalized local kernel and the transfer of `hT`

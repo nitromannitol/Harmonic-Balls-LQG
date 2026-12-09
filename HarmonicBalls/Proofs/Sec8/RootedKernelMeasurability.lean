@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.MeanZeroTestEquivalence
-import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
-import Mathlib.Probability.Kernel.Composition.Prod
+module
+
+public import HarmonicBalls.Proofs.Sec8.MeanZeroTestEquivalence
+public import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+public import Mathlib.Probability.Kernel.Composition.Prod
+
+@[expose] public section
 
 /-! # Measurability of the unnormalized rooted pairing kernel
 

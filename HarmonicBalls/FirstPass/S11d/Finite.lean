@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Steps.Sec11.PinchConstrainedFiniteness
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Steps.Sec11.PinchConstrainedFiniteness
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, finiteness of the internal metric on a preconnected open set

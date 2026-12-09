@@ -1,7 +1,11 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # Frozen inputs: whole-plane GFF existence and the normalised local metric decoder

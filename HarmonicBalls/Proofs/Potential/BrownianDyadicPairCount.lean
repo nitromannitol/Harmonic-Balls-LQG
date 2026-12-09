@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.BrownianScaling
-import LatticeProb.Prob.BrownianPathLaws.BrownianModulus
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianScaling
+public import LatticeProb.Prob.BrownianPathLaws.BrownianModulus
+
+@[expose] public section
 
 /-! # Brownian modulus estimates
 

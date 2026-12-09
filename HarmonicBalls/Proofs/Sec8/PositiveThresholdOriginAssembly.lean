@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PositiveThresholdFrequency
-import HarmonicBalls.Proofs.Sec8.AEOriginScaleAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec8.PositiveThresholdFrequency
+public import HarmonicBalls.Proofs.Sec8.AEOriginScaleAssembly
+
+@[expose] public section
 
 /-! # Uniform origin good-scale parameters at positive thresholds
 
@@ -65,7 +69,5 @@ theorem origin_many_good_scales_of_positive_threshold
     dyadicScale_pos dyadicScale_germ_cofinal.2 dyadicScale_germ_cofinal.1
     (monotone_fieldSigmaAlgebraModConst_ball α₀ hC 0) hrep htrivial hδ.1.le hδζ
     (hfail Ω P hC hcirc μ hGFF hμ hAff hCC 0)
-
-
 
 end HarmonicBalls

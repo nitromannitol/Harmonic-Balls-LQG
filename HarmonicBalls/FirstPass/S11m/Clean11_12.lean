@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.S11ap
-import HarmonicBalls.FirstPass.S11m.Final11_12
+module
+
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.S11ap
+public import HarmonicBalls.FirstPass.S11m.Final11_12
+
+@[expose] public section
 
 /-!
 # Lemma 11.12 in the corrected form, without the component premise (clean statement)

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
-import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
+module
+
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+public import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
+
+@[expose] public section
 
 /-! # Constant shifts of a singular LQG metric
 
@@ -89,6 +93,5 @@ theorem IsWholePlaneGFF.ae_internal_singularMetric_add_random_constant
     rw [hs, ← (hd x y).2, ENNReal.toReal_mul,
       ENNReal.toReal_ofReal (Real.exp_nonneg _), ENNReal.toReal_ofReal (hd x y).1]
   rw [heq, internalMetric_const_mul (D ω) (Real.exp_pos _)]
-
 
 end HarmonicBalls

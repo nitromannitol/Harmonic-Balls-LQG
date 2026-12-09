@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerSequences
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerSequences
+
+@[expose] public section
 
 /-! # Inner clock occupation for finite smoothing families
 

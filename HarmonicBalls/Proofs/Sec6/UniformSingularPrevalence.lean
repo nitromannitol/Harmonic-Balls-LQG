@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.Prevalence
-import HarmonicBalls.Proofs.Sec6.CanonicalSingularMeasures
+module
+
+public import HarmonicBalls.Proofs.Sec6.Prevalence
+public import HarmonicBalls.Proofs.Sec6.CanonicalSingularMeasures
+
+@[expose] public section
 
 /-! # Simultaneous prevalence for bounded singularities
 

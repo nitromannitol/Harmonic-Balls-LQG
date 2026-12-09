@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.RootedUnitDiscAnnulusTail
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedUnitDiscAnnulusTail
+
+@[expose] public section
 
 /-! # Polynomial annulus-count tails for roots in the unit disc
 

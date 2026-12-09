@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec4.GreenPotentialBallHolderStep
-import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+module
+
+public import HarmonicBalls.Steps.Sec4.GreenPotentialBallHolderStep
+public import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+
+@[expose] public section
 
 /-!
 # Gap G4 discharged: `GreenPotentialBallHolderStep` from `VolumeGrowth.greenPotential_ball_holder`

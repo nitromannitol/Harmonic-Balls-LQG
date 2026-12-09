@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.CircleAverageApprox
-import HarmonicBalls.LPStage.CameronMartinDerived2
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.CircleAverageApprox
+public import HarmonicBalls.LPStage.CameronMartinDerived2
+
+@[expose] public section
 
 /-! # Circle-average approximants and their almost sure convergence
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusCollarGrid
-import HarmonicBalls.Proofs.Sec6.ScaleUniformRelativeCollar
-import HarmonicBalls.Proofs.Sec6.Localization
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusCollarGrid
+public import HarmonicBalls.Proofs.Sec6.ScaleUniformRelativeCollar
+public import HarmonicBalls.Proofs.Sec6.Localization
+
+@[expose] public section
 
 /-! # Nearby-centre counts from joint annular collars
 
@@ -44,7 +48,6 @@ theorem jointCollar_count_le_nearby_goodAnnulus_count
   exact ⟨hr.1, ht μ (s*r) (mul_pos hs hrpos) z w hdist a a' amid b b' d
     (hpos r hrlo) (hfin r hrlo) hr.2.1 hbudget hmid hslack hr.2.2⟩
 
-
 /-- For a positive mass threshold below one, concrete smaller thresholds
 leave room for the relative collar comparison. -/
 theorem goodAnnulus_collar_threshold_slack {a b : ℝ}
@@ -68,7 +71,6 @@ theorem goodAnnulus_collar_threshold_slack {a b : ℝ}
       ← ENNReal.ofReal_add (by positivity : 0 ≤ a/8) (by positivity : 0 ≤ (a/8+1)*(a/8))]
     apply ENNReal.ofReal_le_ofReal
     nlinarith [sq_nonneg (a-1)]
-
 
 /-- With polynomially high probability, every prescribed grid centre and
 all centres within a fixed multiple of the smallest window radius share the

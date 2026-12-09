@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ConeScales
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConeScales
+
+@[expose] public section
 
 /-! # Finiteness of the Green potential at cone-mass scales -/
 

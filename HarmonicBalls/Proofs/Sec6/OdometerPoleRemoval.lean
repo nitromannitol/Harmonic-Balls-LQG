@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.BoundaryHarmonicMeasureMonotonicity
-import HarmonicBalls.Proofs.Sec6.LocalOdometerApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec6.BoundaryHarmonicMeasureMonotonicity
+public import HarmonicBalls.Proofs.Sec6.LocalOdometerApproximation
+
+@[expose] public section
 
 /-! # Removing the pole from the closure of a comparison domain -/
 

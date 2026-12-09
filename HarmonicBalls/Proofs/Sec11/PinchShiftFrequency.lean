@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchInitialScale
-import HarmonicBalls.Proofs.Sec11.PinchShiftLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchInitialScale
+public import HarmonicBalls.Proofs.Sec11.PinchShiftLaw
+
+@[expose] public section
 
 /-! # Fixed-point pinch frequency after a singular-field Weyl shift
 
@@ -56,6 +60,5 @@ theorem IsPinchPointProofConfiguration.ae_positive_pinchBlockDensity_of_shiftMap
     haxioms hweyl hgff hγ hγ₂ hα hD hμ hshift hA
   exact ae_positive_pinchBlockDensity_of_unitScale_stationary_lqg_event
     h.toIsPinchPointConfiguration M 0 hγ hγ₂ hα hgff hμ hD hmloc haxioms htrivial hstat hp
-
 
 end HarmonicBalls

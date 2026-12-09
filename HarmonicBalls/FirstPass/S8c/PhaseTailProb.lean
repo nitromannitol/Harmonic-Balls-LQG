@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.UniformPhasePrevalenceAssembly
-import HarmonicBalls.FirstPass.S8c.PhaseTail
+module
+
+public import HarmonicBalls.Proofs.Sec8.UniformPhasePrevalenceAssembly
+public import HarmonicBalls.FirstPass.S8c.PhaseTail
+
+@[expose] public section
 
 /-! # The probability part (9) of the phase tail (G-8-2 section 3)
 
@@ -64,6 +68,5 @@ theorem localPhaseTail_failure_le (hgrowth : LQGVolumeGrowthAllScalesStmt.{u})
     congr 1
     ring
   exact hbound.trans hsum.le
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ScaledGoodAnnulusIteration
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusUniformProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledGoodAnnulusIteration
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusUniformProbability
+
+@[expose] public section
 
 /-! # Scaled seven-adic good-annulus counts
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchLocalEvent
-import HarmonicBalls.Steps.Sec11.CountableClearanceChains
-import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchLocalEvent
+public import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+public import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+
+@[expose] public section
 
 /-! # Measurable pinch events from continuous metric observations -/
 
@@ -55,6 +59,5 @@ theorem exists_pinchEvent_representative_of_continuous_observation
   refine ⟨A, hA, ?_⟩
   filter_upwards [hEq] with ω hω
   simpa only [← hAE, mem_preimage, obs] using hω
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ScaledBallPunctureRemoval
+module
+
+public import HarmonicBalls.Steps.Sec11.ScaledBallPunctureRemoval
+
+@[expose] public section
 
 /-! # Exponential normalization of local metric estimates
 
@@ -79,6 +83,5 @@ theorem exists_scaled_ball_criterion_of_log_normalization
   · intro n i hi
     exact measure_internalMetric_exceedance_le_of_log_normalization P D A
       (fun ω => H ω n i) _ _ κ β n (p n) (q n) (htail n i hi) (hlog n i hi)
-
 
 end HarmonicBalls

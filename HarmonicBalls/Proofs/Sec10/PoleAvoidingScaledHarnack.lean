@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingHarnackAnchor
-import HarmonicBalls.Proofs.Sec6.HarnackChainScaling
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingHarnackAnchor
+public import HarmonicBalls.Proofs.Sec6.HarnackChainScaling
+
+@[expose] public section
 
 /-! # Scale-invariant Harnack bounds for pole-avoiding components -/
 

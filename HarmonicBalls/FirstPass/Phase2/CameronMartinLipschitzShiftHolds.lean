@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftDerived
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
-import HarmonicBalls.Proofs.Potential.Fundamental
-import LatticeProb.Analysis.LipschitzApproximation.LipschitzMollification
-import LatticeProb.Analysis.LipschitzApproximation.LocallyLipschitzCompactSupport
-import LatticeProb.Gauss.CameronMartinLimitShift
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftDerived
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
+public import HarmonicBalls.Proofs.Potential.Fundamental
+public import LatticeProb.Analysis.LipschitzApproximation.LipschitzMollification
+public import LatticeProb.Analysis.LipschitzApproximation.LocallyLipschitzCompactSupport
+public import LatticeProb.Gauss.CameronMartinLimitShift
+
+@[expose] public section
 
 /-! # Cameron-Martin for locally Lipschitz compactly supported shifts of the whole-plane GFF
 

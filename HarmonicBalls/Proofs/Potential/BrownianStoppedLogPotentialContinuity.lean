@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianStoppedOccupationNoAtoms
-import HarmonicBalls.Proofs.Potential.LogPotentialExceptionalSet
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianStoppedOccupationNoAtoms
+public import HarmonicBalls.Proofs.Potential.LogPotentialExceptionalSet
+
+@[expose] public section
 
 /-! # Logarithmic potentials of stopped Brownian occupation
 

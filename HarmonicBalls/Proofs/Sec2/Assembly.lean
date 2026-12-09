@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec2.BallMassReduction
-import HarmonicBalls.Proofs.Sec2.ScaledBallMass
-import HarmonicBalls.Proofs.Sec2.CircleAverageTail
-import HarmonicBalls.Proofs.Sec2.RescaledUniform
-import HarmonicBalls.Proofs.Sec2.MixtureGFF
+module
+
+public import HarmonicBalls.Proofs.Sec2.BallMassReduction
+public import HarmonicBalls.Proofs.Sec2.ScaledBallMass
+public import HarmonicBalls.Proofs.Sec2.CircleAverageTail
+public import HarmonicBalls.Proofs.Sec2.RescaledUniform
+public import HarmonicBalls.Proofs.Sec2.MixtureGFF
+
+@[expose] public section
 
 /-!
 # Lemma 2.4, I2 and I1: assembly

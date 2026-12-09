@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.MeanZeroDistributionVersion
-import LatticeProb.LQG.Metric.Field.MeasurableAvg
+module
+
+public import HarmonicBalls.Proofs.Sec8.MeanZeroDistributionVersion
+public import LatticeProb.LQG.Metric.Field.MeasurableAvg
+
+@[expose] public section
 
 /-! # Measurability of translated distribution pairings
 

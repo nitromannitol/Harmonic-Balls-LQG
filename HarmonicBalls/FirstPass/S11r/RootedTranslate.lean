@@ -1,14 +1,18 @@
-import HarmonicBalls.FirstPass.S11h.WeylShiftUniv
-import HarmonicBalls.FirstPass.S11at.Producers
-import HarmonicBalls.FirstPass.S11c.TranslateField11_7
-import HarmonicBalls.FirstPass.S11c.CoordRooted11_7
-import HarmonicBalls.Steps.Sec11.WeylLocality
-import HarmonicBalls.Steps.Sec11.WeylHomeomorph
-import HarmonicBalls.Steps.Sec11.WeylScalingOrder
-import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
-import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
-import HarmonicBalls.Steps.Sec11.MetricConstantScaling
-import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+module
+
+public import HarmonicBalls.FirstPass.S11h.WeylShiftUniv
+public import HarmonicBalls.FirstPass.S11at.Producers
+public import HarmonicBalls.FirstPass.S11c.TranslateField11_7
+public import HarmonicBalls.FirstPass.S11c.CoordRooted11_7
+public import HarmonicBalls.Steps.Sec11.WeylLocality
+public import HarmonicBalls.Steps.Sec11.WeylHomeomorph
+public import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+public import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
+public import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
+public import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+
+@[expose] public section
 
 /-!
 # The rooted Weyl metric at translated points (the metric clause `hLoc` of Lemma 11.13)

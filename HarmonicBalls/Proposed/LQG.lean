@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-! # Literature inputs on the GFF, the LQG measure and the LQG metric (proposed)
 

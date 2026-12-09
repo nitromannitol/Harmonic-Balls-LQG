@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.ReflectedCenteredGreenKernel
-import HarmonicBalls.Proofs.Potential.ReflectedClockResolventSymmetry
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedCenteredGreenKernel
+public import HarmonicBalls.Proofs.Potential.ReflectedClockResolventSymmetry
+
+@[expose] public section
 
 /-!
 # The discounted Green kernels and their limit

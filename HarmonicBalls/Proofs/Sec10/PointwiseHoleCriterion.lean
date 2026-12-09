@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HolePersistenceAtBoundaryContact
-import HarmonicBalls.Proofs.Sec10.ExteriorComponent
+module
+
+public import HarmonicBalls.Proofs.Sec10.HolePersistenceAtBoundaryContact
+public import HarmonicBalls.Proofs.Sec10.ExteriorComponent
+
+@[expose] public section
 
 /-! # Pointwise detection of holes
 

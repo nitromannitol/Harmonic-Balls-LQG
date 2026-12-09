@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section11Corrected
-import HarmonicBalls.Steps.Sec11.PinchConstrainedFiniteness
+module
+
+public import HarmonicBalls.Draft.Section11Corrected
+public import HarmonicBalls.Steps.Sec11.PinchConstrainedFiniteness
+
+@[expose] public section
 
 /-! # The corrected obstacle-free pinch corridor -/
 
@@ -173,6 +177,5 @@ theorem IsCorrectedPinchConfiguration.corridor_internalMetric_lt_top
       (fun hw => Or.inr (subset_closure hw)))
   exact iSup_le fun y => iSup_le fun hy =>
     le_iSup_of_le y (le_iSup_of_le hy (internalMetric_anti D hsub 0 y))
-
 
 end HarmonicBalls

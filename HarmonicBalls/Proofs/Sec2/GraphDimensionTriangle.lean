@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec2.GraphDistanceTriangle
-import HarmonicBalls.Proofs.Sec2.GraphDimensionScaleInterpolation
+module
+
+public import HarmonicBalls.Proofs.Sec2.GraphDistanceTriangle
+public import HarmonicBalls.Proofs.Sec2.GraphDimensionScaleInterpolation
+
+@[expose] public section
 
 /-!
 # Triangle inequality for graph-distance dimensions
@@ -89,6 +93,5 @@ theorem IsLiouvilleGraphDimension.min_le {μ : Measure ℂ} {z v w : ℂ} {d₁ 
       simpa only [one_div] using (inv_le_inv₀ h₁.1 h₂.1).2 h'
     rw [max_eq_right hi] at hle
     exact (inv_le_inv₀ h₃.1 h₂.1).1 (by simpa only [one_div] using hle)
-
 
 end HarmonicBalls

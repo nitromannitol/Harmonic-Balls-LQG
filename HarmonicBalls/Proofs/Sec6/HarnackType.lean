@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section6
-import HarmonicBalls.Proofs.Sec2.PolyHighProb
+module
+
+public import HarmonicBalls.Draft.Section6
+public import HarmonicBalls.Proofs.Sec2.PolyHighProb
+
+@[expose] public section
 
 /-!
 # Propositions 6.1 and 6.2 from Lemmas 6.6 and 6.11

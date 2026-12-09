@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockUniformIncrementMeasurable
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockUniformIncrementMeasurable
+
+@[expose] public section
 
 /-! # Measurable uniform clock increments
 

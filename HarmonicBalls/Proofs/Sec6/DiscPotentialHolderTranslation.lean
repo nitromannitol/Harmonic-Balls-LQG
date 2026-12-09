@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
-import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+module
+
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
+public import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+
+@[expose] public section
 
 /-! # Hölder regularity of Green potentials on translated discs -/
 

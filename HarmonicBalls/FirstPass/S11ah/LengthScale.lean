@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11ah.LengthTransport
+module
+
+public import HarmonicBalls.FirstPass.S11ah.LengthTransport
+
+@[expose] public section
 
 /-!
 # Scaling of a local length metric

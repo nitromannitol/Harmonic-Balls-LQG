@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerUncappedExpectation
-import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscMeasurableLimit
-import HarmonicBalls.Proofs.Potential.LQGClockExteriorExhaustion
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerUncappedExpectation
+public import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscMeasurableLimit
+public import HarmonicBalls.Proofs.Potential.LQGClockExteriorExhaustion
+
+@[expose] public section
 
 /-! # Half-disc clocks for positive insertions with `γ ^ 2 / 2 < 2 - γ * α`
 

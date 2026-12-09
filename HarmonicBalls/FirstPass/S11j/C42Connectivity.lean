@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.Draft.Section11Corrected
+module
+
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.Draft.Section11Corrected
+
+@[expose] public section
 
 /-!
 # Section 11: connectivity consequences of [C42]

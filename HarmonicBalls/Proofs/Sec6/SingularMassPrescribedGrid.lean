@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootBoundedFineGrid
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootBoundedFineGrid
+
+@[expose] public section
 
 /-! # Prescribed-grid counts at singular-mass-typical centres
 
@@ -61,7 +65,6 @@ theorem scaled_common_criterionThree_count_of_sqrt
       T.ncard = ((fun r : ℝ => s*r) '' T).ncard := hinj.injOn.ncard_image.symm
       _ ≤ U.ncard := Set.ncard_le_ncard hsub hfin
   exact h.trans (by exact_mod_cast hcard)
-
 
 /-- For a countable family of physical scales, singular-mass-typical centres
 and a nearby prescribed-grid centre share many good radii eventually along dyadic

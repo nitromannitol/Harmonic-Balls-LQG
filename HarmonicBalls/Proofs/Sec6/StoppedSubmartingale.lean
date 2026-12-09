@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.StoppedPotentialIntegrability
-import Mathlib.Probability.Martingale.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec6.StoppedPotentialIntegrability
+public import Mathlib.Probability.Martingale.Basic
+
+@[expose] public section
 
 /-!
 # Stopped submartingales and exit expectations

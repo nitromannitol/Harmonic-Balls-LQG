@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11p.GreenMeasurable
-import HarmonicBalls.FirstPass.S11q
+module
+
+public import HarmonicBalls.FirstPass.S11p.GreenMeasurable
+public import HarmonicBalls.FirstPass.S11q
+
+@[expose] public section
 
 /-!
 # A.s. finiteness of the annular Green potential under a bounded density

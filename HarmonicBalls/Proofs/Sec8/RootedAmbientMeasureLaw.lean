@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CenteredMeasureLaw
-import HarmonicBalls.Proofs.Sec8.UniformRootedPrevalenceAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec8.CenteredMeasureLaw
+public import HarmonicBalls.Proofs.Sec8.UniformRootedPrevalenceAssembly
+
+@[expose] public section
 
 /-! # Rooted frequency from centered ambient measure laws
 

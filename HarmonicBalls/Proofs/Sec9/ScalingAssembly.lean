@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.BoundaryScaleField
-import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
-import HarmonicBalls.Proofs.Sec2.Assembly
+module
+
+public import HarmonicBalls.Proofs.Sec9.BoundaryScaleField
+public import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+public import HarmonicBalls.Proofs.Sec2.Assembly
+
+@[expose] public section
 
 /-!
 # Weak uniqueness with proved cluster scaling

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.CircleAverageLogRadiusFourthMoment
-import HarmonicBalls.Proofs.GFF.CircleAverageGaussianTail
-import Mathlib.Probability.Moments.SubGaussian
+module
+
+public import HarmonicBalls.Proofs.GFF.CircleAverageLogRadiusFourthMoment
+public import HarmonicBalls.Proofs.GFF.CircleAverageGaussianTail
+public import Mathlib.Probability.Moments.SubGaussian
+
+@[expose] public section
 
 /-! # Sub-Gaussian log-radius circle-average increments
 
@@ -115,6 +119,5 @@ theorem IsWholePlaneGFF.measure_logRadius_circle_increment_abs_gt_self
     (_h : IsWholePlaneGFF P hC hcirc) (s : ℝ) {a : ℝ} (ha : 0 ≤ a) :
     P {ω | a < |hcirc ω (Real.exp s) 0 - hcirc ω (Real.exp s) 0|} = 0 := by
   simp only [sub_self, abs_zero, not_lt_of_ge ha, Set.ofPred_false, measure_empty]
-
 
 end HarmonicBalls

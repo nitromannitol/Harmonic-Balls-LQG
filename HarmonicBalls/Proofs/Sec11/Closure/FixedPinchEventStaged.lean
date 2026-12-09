@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveOutside
-import HarmonicBalls.Proofs.Sec11.Closure.PinchEventTypeZero
-import HarmonicBalls.Proofs.Sec11.ClosureMeasureMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveOutside
+public import HarmonicBalls.Proofs.Sec11.Closure.PinchEventTypeZero
+public import HarmonicBalls.Proofs.Sec11.ClosureMeasureMeasurable
+
+@[expose] public section
 
 /-!
 # Type-zero body of Lemma 11.12 from the staged inputs (Section 11)
@@ -60,6 +64,5 @@ theorem exists_pinchEvent_typeZero_fixed_of_staged_inputs
           MeasurableSet A ∧ 0 < P A :=
   exists_pinchEvent_typeZero_fixed_of_raw_gff
     (rawCanonicalPositiveStmt_fixed_of_staged_inputs hDG hCC hE hdata)
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+
+@[expose] public section
 
 /-! # Local representation of the positive-time disc cluster family -/
 

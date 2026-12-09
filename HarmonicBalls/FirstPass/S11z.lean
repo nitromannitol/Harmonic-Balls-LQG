@@ -1,10 +1,13 @@
-import HarmonicBalls.FirstPass.S11i.CertCanonMeasurable
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
-import HarmonicBalls.FirstPass.Frozen.S11n
+module
+
+public import HarmonicBalls.FirstPass.S11i.CertCanonMeasurable
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+public import HarmonicBalls.FirstPass.Frozen.S11n
+
+@[expose] public section
 
 /-!
 # Canonical certificate event with a Euclidean length decoder metric for every field
-
 
 The canonical decoders `d L` of `LQGCanonicalDecodersMeasurableExistStmt` (`FirstPass/Frozen/S11n.lean`) are Euclidean
 length metrics only for `L` in a measurable conull set `G`. The canonical metric `canonMetric G d` agrees with `d` on `G`

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ProperMetricIntermediate
+module
+
+public import HarmonicBalls.Steps.Sec11.ProperMetricIntermediate
+
+@[expose] public section
 
 /-!
 # Dyadic limits in proper length metrics

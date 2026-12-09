@@ -1,5 +1,9 @@
-import Mathlib
-import LatticeProb.Analysis.AnnuliAndCircleIntegrals.SuperharmonicMinimumPrinciple
+module
+
+public import Mathlib
+public import LatticeProb.Analysis.AnnuliAndCircleIntegrals.SuperharmonicMinimumPrinciple
+
+@[expose] public section
 
 /-!
 # Locally sub-mean-valued functions in the plane and their maximum principles

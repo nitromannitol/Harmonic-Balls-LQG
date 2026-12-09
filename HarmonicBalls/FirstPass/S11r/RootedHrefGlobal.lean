@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11r.RootedBallMetric
-import HarmonicBalls.FirstPass.S11r.RootedCovGiven
-import HarmonicBalls.FirstPass.S11r.RootedDex
-import HarmonicBalls.FirstPass.S11r.GlobalG
-import HarmonicBalls.FirstPass.S11i.HFdefOnG
-import HarmonicBalls.FirstPass.S11i.OnGTermwise
-import HarmonicBalls.FirstPass.S11i.Step8CalibrationCanonical
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedBallMetric
+public import HarmonicBalls.FirstPass.S11r.RootedCovGiven
+public import HarmonicBalls.FirstPass.S11r.RootedDex
+public import HarmonicBalls.FirstPass.S11r.GlobalG
+public import HarmonicBalls.FirstPass.S11i.HFdefOnG
+public import HarmonicBalls.FirstPass.S11i.OnGTermwise
+public import HarmonicBalls.FirstPass.S11i.Step8CalibrationCanonical
+
+@[expose] public section
 
 /-!
 # The rooted `href` with the global decoders on the agreement set

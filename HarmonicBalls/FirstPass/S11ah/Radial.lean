@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Radial homeomorphism `ℂ ≃ₜ ball c R`, the identity on `closedBall c ρ`.

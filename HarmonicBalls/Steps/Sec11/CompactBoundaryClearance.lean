@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.BoundaryClearanceStability
-import Mathlib.Topology.MetricSpace.HausdorffDistance
+module
+
+public import HarmonicBalls.Steps.Sec11.BoundaryClearanceStability
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
+
+@[expose] public section
 
 /-! # Uniform boundary clearance for compact subsets -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.RootedPolynomialAnnulusTail
-import HarmonicBalls.Proofs.Sec8.RawRootedApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedPolynomialAnnulusTail
+public import HarmonicBalls.Proofs.Sec8.RawRootedApproximation
+
+@[expose] public section
 
 /-! # Annulus-count tails under unit-disc LQG sampling
 

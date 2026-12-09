@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchSetDistMeasurable
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThresholds
-import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchSetDistMeasurable
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThresholds
+public import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+
+@[expose] public section
 
 /-! Measurability of the open-corridor first pinch certificate. -/
 
@@ -57,6 +61,5 @@ theorem IsCorrectedPinchConfiguration.measurableSet_open_first_certificate
   convert hc using 1
   ext ω
   simp only [mem_inter_iff, mem_ofPred_eq, iSup_singleton, internalDiam, F, A]
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.TruncatedOdometerLaplacian
+module
+
+public import HarmonicBalls.Proofs.Sec6.TruncatedOdometerLaplacian
+
+@[expose] public section
 
 /-! # Riesz measure of a truncated odometer
 

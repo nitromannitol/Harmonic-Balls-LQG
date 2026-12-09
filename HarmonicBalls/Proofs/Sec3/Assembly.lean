@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec2.Assembly
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+module
+
+public import HarmonicBalls.Proofs.Sec2.Assembly
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+
+@[expose] public section
 
 /-!
 # Section 3 from the literature inputs
@@ -18,7 +22,6 @@ namespace HarmonicBalls
 universe u
 
 section FromLiterature
-
 
 variable
   (hDG : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (γ : ℝ) (hC : Ω → (ℂ → ℝ) → ℝ)

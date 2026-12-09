@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.GermConditionalKernel
+module
+
+public import HarmonicBalls.Proofs.Sec8.GermConditionalKernel
+
+@[expose] public section
 
 /-! # Measure decoders from local scalar observations
 
@@ -75,6 +79,5 @@ theorem exists_measure_decoder_of_piSystem
     infer_instance
   · filter_upwards [hall] with ω hω
     exact ext_of_generate_finite S hgen hpi hω (hω univ huniv)
-
 
 end HarmonicBalls

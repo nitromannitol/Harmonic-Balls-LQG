@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11h.GreenField11_17
+module
+
+public import HarmonicBalls.FirstPass.S11h.GreenField11_17
+
+@[expose] public section
 
 /-!
 # Measurable versions of the annular Green potential supremum

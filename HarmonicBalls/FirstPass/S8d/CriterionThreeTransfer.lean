@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S8d.RatioComparison
+module
+
+public import HarmonicBalls.FirstPass.S8d.RatioComparison
+
+@[expose] public section
 
 /-! # helper: the very-good annulus event under a density comparison
 
@@ -163,6 +167,5 @@ theorem isVeryGoodAnnulus_of_density (lam μ : Measure ℂ) (x₀ : ℂ) (ρ βm
   have hm2 := ratio_transfer _ _ _ _ k₁ k₂ C₂m C₂p hk₁ hk₁₂ hC₂m hC₂p h2 hG.1 hG.2 hyl hyu
   exact ⟨hm1, hm2, fun n hn z hz hlat => (h3 n hn z hz hlat).trans
     (criterion3_count_transfer lam μ x₀ z ρ hρ N₀ hN₀ a b k₁ k₂ ha hk₁ hk₁₂ hlow hup hz n hn)⟩
-
 
 end HarmonicBalls

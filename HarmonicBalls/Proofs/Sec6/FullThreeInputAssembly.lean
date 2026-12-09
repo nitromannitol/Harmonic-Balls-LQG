@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec3.DerivedInputAssembly
-import HarmonicBalls.Proofs.Sec6.Section6FromVolumeGrowth
-import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
+module
+
+public import HarmonicBalls.Proofs.Sec3.DerivedInputAssembly
+public import HarmonicBalls.Proofs.Sec6.Section6FromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
+
+@[expose] public section
 
 /-! # Section 6 from three measure inputs: the full thirteen-result conjunction
 

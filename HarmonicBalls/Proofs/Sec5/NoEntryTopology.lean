@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec5.Uniqueness
+module
+
+public import HarmonicBalls.Steps.Sec5.Uniqueness
+
+@[expose] public section
 
 /-!
 # Connected-set and measure steps for the no-entry argument

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.CircleCovarianceAffine
+module
+
+public import HarmonicBalls.Proofs.Sec9.CircleCovarianceAffine
+
+@[expose] public section
 
 /-! # Gaussianity of affine-transformed GFF observables
 

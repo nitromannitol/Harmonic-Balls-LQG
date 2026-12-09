@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.ReflectedEigenKernelTests
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelChapmanKolmogorov
-import Mathlib.Analysis.Complex.LocallyUniformLimit
-import Mathlib.Analysis.Analytic.IsolatedZeros
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedEigenKernelTests
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelChapmanKolmogorov
+public import Mathlib.Analysis.Complex.LocallyUniformLimit
+public import Mathlib.Analysis.Analytic.IsolatedZeros
+
+@[expose] public section
 
 /-!
 # The eigenfunction kernel is a strictly positive continuous heat kernel of the time change

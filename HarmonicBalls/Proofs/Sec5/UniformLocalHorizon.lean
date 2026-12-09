@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.HorizonPositivity
-import HarmonicBalls.Proofs.Sec5.IntervalRestriction
+module
+
+public import HarmonicBalls.Proofs.Sec5.HorizonPositivity
+public import HarmonicBalls.Proofs.Sec5.IntervalRestriction
+
+@[expose] public section
 
 /-! # Uniform local intervals from a countable family of centres -/
 

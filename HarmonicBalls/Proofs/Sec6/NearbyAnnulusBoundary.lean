@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusMassSandwich
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassSandwich
+
+@[expose] public section
 
 /-! # Boundary layers of nearby annuli
 

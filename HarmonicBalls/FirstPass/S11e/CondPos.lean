@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+
+@[expose] public section
 
 /-!
 # Conditional positivity
@@ -40,6 +44,5 @@ theorem measure_inter_pos_of_condExp_indicator_pos {Ω : Type*} {m₀ : Measurab
   rw [hsame, ← integral_indicator hF₀, Set.indicator_indicator, integral_indicator_one (hF₀.inter hH),
     measureReal_def] at hpos
   exact (ENNReal.toReal_pos_iff.mp hpos).1
-
 
 end HarmonicBalls

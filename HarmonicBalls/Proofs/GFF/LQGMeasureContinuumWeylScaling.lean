@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumConvergence
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
-import HarmonicBalls.Proofs.Sec8.VagueMassConvergence
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
+module
+
+public import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumConvergence
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+public import HarmonicBalls.Proofs.Sec8.VagueMassConvergence
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+
+@[expose] public section
 
 /-!
 # Weyl scaling of the continuum convergence of whole-plane GMC test integrals

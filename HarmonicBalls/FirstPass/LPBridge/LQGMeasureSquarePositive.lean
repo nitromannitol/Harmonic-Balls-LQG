@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.MeasureConstruction.LQGMeasureSquarePositive
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.MeasureConstruction.LQGMeasureSquarePositive
+
+@[expose] public section
 
 /-!
 # LP-stage bridge for the square positivity of the LQG measure

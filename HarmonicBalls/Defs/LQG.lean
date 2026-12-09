@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-! # The γ-LQG area measure
 

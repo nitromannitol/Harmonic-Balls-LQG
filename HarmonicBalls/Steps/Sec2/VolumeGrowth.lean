@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Proofs.Sec2.PolyHighProb
+module
+
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Proofs.Sec2.PolyHighProb
+
+@[expose] public section
 
 /-!
 # Lemma 2.4, I1 and I2: LQG mass of Euclidean balls

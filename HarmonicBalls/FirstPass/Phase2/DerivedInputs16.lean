@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs15
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs15
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+
+@[expose] public section
 
 /-! Binder-hygiene wrappers.
 Each wrapper `<counted>_derivedInputs16` has the statement of `<counted>_derivedInputs15` minus the binder

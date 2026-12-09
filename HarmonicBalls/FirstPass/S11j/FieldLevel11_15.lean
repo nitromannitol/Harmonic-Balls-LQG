@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11j.CertificateE1
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.S11j.Thresholds4
-import HarmonicBalls.FirstPass.S11j.ThresholdsAE
+module
+
+public import HarmonicBalls.FirstPass.S11j.CertificateE1
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.S11j.Thresholds4
+public import HarmonicBalls.FirstPass.S11j.ThresholdsAE
+
+@[expose] public section
 
 /-!
 # Section 11: field-level events for the faithful Lemma 11.15

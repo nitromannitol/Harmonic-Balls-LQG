@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedUniformAnnularBound
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedUniformAnnularBound
+
+@[expose] public section
 
 /-! # Uniform annealed annular tails
 

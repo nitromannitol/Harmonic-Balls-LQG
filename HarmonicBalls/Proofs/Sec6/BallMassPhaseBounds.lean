@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.BallMassSizePositive
+module
+
+public import HarmonicBalls.Proofs.Sec6.BallMassSizePositive
+
+@[expose] public section
 
 /-! # Ball-mass bounds over compact dyadic phases -/
 

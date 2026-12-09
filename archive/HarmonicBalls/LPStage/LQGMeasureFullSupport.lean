@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
-import HarmonicBalls.LPStage.LQGMeasure
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassPoly
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+public import HarmonicBalls.LPStage.LQGMeasure
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassPoly
+
+@[expose] public section
 
 /-!
 # Volume growth at all small scales and full support

@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.Obstacle
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.Obstacle
+
+@[expose] public section
 
 /-! # The obstacle problem on a disk
 

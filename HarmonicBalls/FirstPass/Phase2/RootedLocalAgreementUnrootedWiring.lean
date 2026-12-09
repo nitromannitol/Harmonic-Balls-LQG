@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementUnrooted
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementUnrootedConcrete
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementUnrooted
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementUnrootedConcrete
+
+@[expose] public section
 
 /-!
 # The unrooted observation lies almost surely in the concrete event: wiring of the decoder identities

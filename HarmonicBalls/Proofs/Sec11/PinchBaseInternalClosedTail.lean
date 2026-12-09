@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchBaseFirstSecondClosedTail
-import HarmonicBalls.Proofs.Sec11.PinchWholePlaneSmoothTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchBaseFirstSecondClosedTail
+public import HarmonicBalls.Proofs.Sec11.PinchWholePlaneSmoothTransfer
+
+@[expose] public section
 
 /-! # Base-metric strengthened pinch event from closed-square tails
 

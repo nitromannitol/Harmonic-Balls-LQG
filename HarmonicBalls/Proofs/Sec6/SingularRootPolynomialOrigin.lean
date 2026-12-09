@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootOriginTail
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootOriginTail
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-! # Quantitative origin control for singular LQG roots
 
@@ -48,7 +52,6 @@ theorem normalized_root_measure_le_of_field_exception
             exact hω (hsubset he))
         _ ≤ ∫⁻ _ω, c ∂P := lintegral_mono' Measure.restrict_le_self le_rfl
         _ = c := by simp
-
 
 /-- The normalized mass of a small ball is controlled by an upper mass bound
 at its radius and a lower mass bound at a larger radius. -/

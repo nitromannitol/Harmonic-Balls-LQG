@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11c.Grid
-import HarmonicBalls.FirstPass.S11c.Connect
-import Mathlib.Analysis.Convex.PathConnected
+module
+
+public import HarmonicBalls.FirstPass.S11c.Grid
+public import HarmonicBalls.FirstPass.S11c.Connect
+public import Mathlib.Analysis.Convex.PathConnected
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the exterior set as a union of unit cells

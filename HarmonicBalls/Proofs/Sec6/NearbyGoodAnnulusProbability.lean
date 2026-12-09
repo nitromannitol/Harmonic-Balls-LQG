@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.NearbyGoodAnnulusContinuity
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusJointMeasurability
-import HarmonicBalls.Proofs.Sec6.LQGNearbyAnnulusMass
-import Mathlib.MeasureTheory.Integral.Indicator
+module
+
+public import HarmonicBalls.Proofs.Sec6.NearbyGoodAnnulusContinuity
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusJointMeasurability
+public import HarmonicBalls.Proofs.Sec6.LQGNearbyAnnulusMass
+public import Mathlib.MeasureTheory.Integral.Indicator
+
+@[expose] public section
 
 /-! # Probability of good-annulus transfer along convergent centres
 

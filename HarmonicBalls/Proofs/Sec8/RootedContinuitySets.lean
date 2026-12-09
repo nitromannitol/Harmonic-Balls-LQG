@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
-import HarmonicBalls.Proofs.Sec8.ObservedFrequencyEvent
-import HarmonicBalls.Proofs.Sec8.CenteredMeasureLaw
-import HarmonicBalls.Proofs.Sec8.BufferedBallMassApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
+public import HarmonicBalls.Proofs.Sec8.ObservedFrequencyEvent
+public import HarmonicBalls.Proofs.Sec8.CenteredMeasureLaw
+public import HarmonicBalls.Proofs.Sec8.BufferedBallMassApproximation
+
+@[expose] public section
 
 /-! # Continuity sets for recentered random measures
 

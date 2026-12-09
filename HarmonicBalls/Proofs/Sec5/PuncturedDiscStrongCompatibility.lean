@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.ContinuousPointRemoval
-import HarmonicBalls.Proofs.Sec5.IrregularLeastSupersolution
-import HarmonicBalls.Proofs.Sec5.CompactFamilyMeasureLocality
-import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+module
+
+public import HarmonicBalls.Proofs.Sec5.ContinuousPointRemoval
+public import HarmonicBalls.Proofs.Sec5.IrregularLeastSupersolution
+public import HarmonicBalls.Proofs.Sec5.CompactFamilyMeasureLocality
+public import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+
+@[expose] public section
 
 /-! # Strong compatibility for a punctured disc
 

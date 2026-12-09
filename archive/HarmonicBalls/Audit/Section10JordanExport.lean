@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.ScalingAssembly
-import HarmonicBalls.Proofs.Sec10.JordanDyadicScaling
-import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec10.ScalingAssembly
+public import HarmonicBalls.Proofs.Sec10.JordanDyadicScaling
+public import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
+
+@[expose] public section
 
 /-!
 # Proposition 10.7 conditional export

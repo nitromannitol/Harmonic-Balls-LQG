@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.GFF
+module
+
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-!
 # Frozen input for Lemma 11.16: circle averages as limits of pairings

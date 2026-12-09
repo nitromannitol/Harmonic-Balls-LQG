@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodSizeLocality
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureVersion
+module
+
+public import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodSizeLocality
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureVersion
+
+@[expose] public section
 
 /-! # Measurable versions for fixed phase
 

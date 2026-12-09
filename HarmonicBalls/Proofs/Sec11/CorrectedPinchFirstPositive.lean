@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PlanarDiskRemoval
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchPositiveOpenFirst
+module
+
+public import HarmonicBalls.Proofs.Sec11.PlanarDiskRemoval
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchPositiveOpenFirst
+
+@[expose] public section
 
 /-! # Positive first pinch certificate in corrected geometry -/
 

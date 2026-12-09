@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.ReflectedOptionalTimeStrongMarkov
-import HarmonicBalls.Proofs.Potential.ReflectedRevuzFormula
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedOptionalTimeStrongMarkov
+public import HarmonicBalls.Proofs.Potential.ReflectedRevuzFormula
+
+@[expose] public section
 
 /-!
 # Additivity of a clock of reflected Brownian motion at optional times

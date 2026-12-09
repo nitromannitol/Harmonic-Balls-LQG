@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
+
+@[expose] public section
 
 /-! # Boundary contact at a positive Green limit -/
 

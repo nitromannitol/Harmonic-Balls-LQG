@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11s.Covariance
-import HarmonicBalls.FirstPass.S11v.DilOpCoord
-import HarmonicBalls.FirstPass.S11v.Decoders
-import HarmonicBalls.FirstPass.S11v.Affine
+module
+
+public import HarmonicBalls.FirstPass.S11s.Covariance
+public import HarmonicBalls.FirstPass.S11v.DilOpCoord
+public import HarmonicBalls.FirstPass.S11v.Decoders
+public import HarmonicBalls.FirstPass.S11v.Affine
+
+@[expose] public section
 
 /-!
 # B1 covariance of the decoders without pathwise homogeneity

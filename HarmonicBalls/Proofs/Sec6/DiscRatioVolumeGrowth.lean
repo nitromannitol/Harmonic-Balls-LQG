@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
-import HarmonicBalls.Proofs.Sec6.FineSupportDisc
-import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
+module
+
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+public import HarmonicBalls.Proofs.Sec6.FineSupportDisc
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
+
+@[expose] public section
 
 /-! # Positivity of disc potential ratios from volume growth -/
 

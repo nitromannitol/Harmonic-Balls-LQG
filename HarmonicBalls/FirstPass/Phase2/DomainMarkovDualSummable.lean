@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovDualConstant
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovDualConstant
+
+@[expose] public section
 
 /-!
 # Summability of the weighted variances of the dual coordinates

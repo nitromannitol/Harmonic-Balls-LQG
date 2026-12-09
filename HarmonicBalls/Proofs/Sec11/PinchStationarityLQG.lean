@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.LQGNormalizedJointDilation
-import HarmonicBalls.Proofs.Sec11.PinchStationaritySourceMetric
+module
+
+public import HarmonicBalls.Proofs.Sec11.LQGNormalizedJointDilation
+public import HarmonicBalls.Proofs.Sec11.PinchStationaritySourceMetric
+
+@[expose] public section
 
 /-! # Pinch-indicator stationarity from normalized LQG dilation -/
 
@@ -110,6 +114,5 @@ theorem IsWholePlaneGFF.identDistrib_pinchIndicators_of_normalizedLQG
     simpa only [normalizedPullbackMeasure, a, D', k, inv_inv, ENNReal.ofReal_inv_of_pos (Real.exp_pos _)] using hdist
   exact identDistrib_pinchIndicators_of_normalized_dilation_of_ae_lengthMetric P μ D D'
     hconfig M a c ha hD' hmetric hscale
-
 
 end HarmonicBalls

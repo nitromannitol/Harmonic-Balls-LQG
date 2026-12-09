@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+
+@[expose] public section
 
 /-! # The γ-Liouville quantum gravity area measure: general definitions
 

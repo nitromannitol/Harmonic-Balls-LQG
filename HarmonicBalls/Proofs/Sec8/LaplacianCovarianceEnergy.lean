@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.PuncturedFieldGeneration
+module
+
+public import HarmonicBalls.Proofs.Sec8.PuncturedFieldGeneration
+
+@[expose] public section
 
 /-! # Covariance of Laplacian pairings
 

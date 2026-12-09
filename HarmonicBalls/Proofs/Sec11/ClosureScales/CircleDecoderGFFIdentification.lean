@@ -1,9 +1,13 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CountableMollifiedCircleConvergence
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleDecoderAdditionCompatibility
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CountableMollifiedCircleConvergence
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleDecoderAdditionCompatibility
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
+
+@[expose] public section
 
 /-!
 # Identification of the named circle-limit decoder on a whole-plane GFF

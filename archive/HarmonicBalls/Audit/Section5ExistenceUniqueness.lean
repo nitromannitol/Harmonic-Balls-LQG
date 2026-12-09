@@ -1,10 +1,14 @@
-import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
-import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
-import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec9.VolumeGrowthAssembly
-import HarmonicBalls.Proofs.Sec5.FamilyUniqueness
+module
+
+public import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
+public import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+public import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec9.VolumeGrowthAssembly
+public import HarmonicBalls.Proofs.Sec5.FamilyUniqueness
+
+@[expose] public section
 
 /-! # Conditional Section 5 composition checks
 

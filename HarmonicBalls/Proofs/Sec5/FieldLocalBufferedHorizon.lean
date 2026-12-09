@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.BufferedUniformFailure
-import HarmonicBalls.Proofs.Sec5.LocalClusterFamily
-import HarmonicBalls.Proofs.Sec5.UniformContainment
+module
+
+public import HarmonicBalls.Proofs.Sec5.BufferedUniformFailure
+public import HarmonicBalls.Proofs.Sec5.LocalClusterFamily
+public import HarmonicBalls.Proofs.Sec5.UniformContainment
+
+@[expose] public section
 
 /-! # A field-local uniform buffered horizon -/
 

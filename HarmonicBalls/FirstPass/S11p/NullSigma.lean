@@ -1,11 +1,15 @@
-import Mathlib.MeasureTheory.Function.SimpleFunc
-import Mathlib.Algebra.Order.Module.Field
-import Mathlib.Data.EReal.Inv
-import Mathlib.Tactic.Measurability
-import Mathlib.Topology.Algebra.InfiniteSum.Order
-import Mathlib.Topology.MetricSpace.Bounded
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
-import Mathlib.Order.SymmDiff
+module
+
+public import Mathlib.MeasureTheory.Function.SimpleFunc
+public import Mathlib.Algebra.Order.Module.Field
+public import Mathlib.Data.EReal.Inv
+public import Mathlib.Tactic.Measurability
+public import Mathlib.Topology.Algebra.InfiniteSum.Order
+public import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+public import Mathlib.Order.SymmDiff
+
+@[expose] public section
 
 /-!
 # The σ-algebra of almost sure modifications of a sub-σ-algebra

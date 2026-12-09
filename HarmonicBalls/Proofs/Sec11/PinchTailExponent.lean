@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchBaseInternalAffine
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchBaseInternalAffine
+
+@[expose] public section
 
 /-! # Exponent margin for the square-diameter tail
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscBoundary
+module
+
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscBoundary
+
+@[expose] public section
 
 /-! # Harmonic minorants near a removed point
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Metric.PropernessOfAnnulusCrossings
-import HarmonicBalls.Proofs.Metric.GeodesicOfBoundedCompactness
+module
+
+public import HarmonicBalls.Proofs.Metric.PropernessOfAnnulusCrossings
+public import HarmonicBalls.Proofs.Metric.GeodesicOfBoundedCompactness
+
+@[expose] public section
 
 /-!
 # Compactness and geodesics from annulus crossings
@@ -44,6 +48,5 @@ theorem IsEuclideanLengthMetric.exists_geodesic_of_radialCrossing_lowerBounds
       D (p s) (p t) = |(s : ℝ) - (t : ℝ)| * D x y := by
   exact hD.exists_geodesic_of_bounded_sets
     (hD.isBounded_of_radialCrossing_lowerBounds center r R a hr hband hordered ha hdiv) x y
-
 
 end HarmonicBalls

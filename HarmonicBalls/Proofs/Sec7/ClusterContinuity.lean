@@ -1,9 +1,13 @@
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Draft.Section3
-import HarmonicBalls.Draft.Section7
-import HarmonicBalls.Draft.Section8
-import HarmonicBalls.Proofs.Sec7.PrevalenceExistence
-import HarmonicBalls.Proofs.Sec7.ContinuityScaleAssembly
+module
+
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Draft.Section3
+public import HarmonicBalls.Draft.Section7
+public import HarmonicBalls.Draft.Section8
+public import HarmonicBalls.Proofs.Sec7.PrevalenceExistence
+public import HarmonicBalls.Proofs.Sec7.ContinuityScaleAssembly
+
+@[expose] public section
 
 /-!
 # Right-continuity of clusters in the mass parameter

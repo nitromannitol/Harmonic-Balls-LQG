@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.SingularFieldWeylForward
+module
+
+public import HarmonicBalls.Steps.Sec11.SingularFieldWeylForward
+
+@[expose] public section
 
 /-!
 # Section 11: finiteness of a Weyl weight bounded above

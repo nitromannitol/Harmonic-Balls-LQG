@@ -1,17 +1,21 @@
-import HarmonicBalls.FirstPass.S11m.Corrected11_12
-import HarmonicBalls.FirstPass.S11m.DecodedLocal
-import HarmonicBalls.FirstPass.S11m.DecodedMass
-import HarmonicBalls.FirstPass.S11m.DenseInf
-import HarmonicBalls.FirstPass.S11m.MeasureDecoderBall
-import HarmonicBalls.FirstPass.S11m.LocalInclusion
-import HarmonicBalls.FirstPass.S11m.LocalRule
-import HarmonicBalls.FirstPass.S11ah.LengthScale
-import HarmonicBalls.FirstPass.S11am
-import HarmonicBalls.FirstPass.S11ax
-import HarmonicBalls.FirstPass.S11an
-import HarmonicBalls.FirstPass.S11ay
-import HarmonicBalls.FirstPass.S11ak.Seven
-import HarmonicBalls.FirstPass.S11ak.BaseComparison
+module
+
+public import HarmonicBalls.FirstPass.S11m.Corrected11_12
+public import HarmonicBalls.FirstPass.S11m.DecodedLocal
+public import HarmonicBalls.FirstPass.S11m.DecodedMass
+public import HarmonicBalls.FirstPass.S11m.DenseInf
+public import HarmonicBalls.FirstPass.S11m.MeasureDecoderBall
+public import HarmonicBalls.FirstPass.S11m.LocalInclusion
+public import HarmonicBalls.FirstPass.S11m.LocalRule
+public import HarmonicBalls.FirstPass.S11ah.LengthScale
+public import HarmonicBalls.FirstPass.S11am
+public import HarmonicBalls.FirstPass.S11ax
+public import HarmonicBalls.FirstPass.S11an
+public import HarmonicBalls.FirstPass.S11ay
+public import HarmonicBalls.FirstPass.S11ak.Seven
+public import HarmonicBalls.FirstPass.S11ak.BaseComparison
+
+@[expose] public section
 
 /-!
 # Assembly of the local certificate `PinchLocalCertificateStmt`

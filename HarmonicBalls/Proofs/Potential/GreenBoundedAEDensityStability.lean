@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BoundedDensityGreenContinuity
-import HarmonicBalls.Proofs.Potential.GreenRowL1Continuous
+module
+
+public import HarmonicBalls.Proofs.Potential.BoundedDensityGreenContinuity
+public import HarmonicBalls.Proofs.Potential.GreenRowL1Continuous
+
+@[expose] public section
 
 /-!
 # Uniform convergence of Green potentials under a.e. convergence of bounded densities

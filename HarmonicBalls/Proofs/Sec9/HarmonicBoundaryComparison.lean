@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.SubharmonicUniqueness
-import HarmonicBalls.Steps.SecA.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec9.SubharmonicUniqueness
+public import HarmonicBalls.Steps.SecA.Basic
+
+@[expose] public section
 
 /-!
 # Green-potential comparison for Lemma 9.3

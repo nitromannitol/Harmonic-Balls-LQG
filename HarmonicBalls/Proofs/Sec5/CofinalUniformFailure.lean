@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec5.UniformFailureEvents
-import HarmonicBalls.Proofs.Sec5.UniformContainment
-import HarmonicBalls.Proofs.Sec5.ClusterGeometricScaling
-import HarmonicBalls.Proofs.Sec5.DyadicIntervals
-import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec5.UniformFailureEvents
+public import HarmonicBalls.Proofs.Sec5.UniformContainment
+public import HarmonicBalls.Proofs.Sec5.ClusterGeometricScaling
+public import HarmonicBalls.Proofs.Sec5.DyadicIntervals
+public import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+
+@[expose] public section
 
 /-! # Cofinal intervals from uniform small-time cluster estimates -/
 

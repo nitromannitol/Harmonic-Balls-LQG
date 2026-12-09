@@ -1,6 +1,10 @@
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Proofs.Potential.GreenBall
-import HarmonicBalls.Proofs.Potential.Fundamental
+module
+
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Proofs.Potential.GreenBall
+public import HarmonicBalls.Proofs.Potential.Fundamental
+
+@[expose] public section
 
 /-!
 # Proposition 2.3: the Green function of a disc

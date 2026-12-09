@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.FiniteRankBarrierCover
+module
+
+public import HarmonicBalls.Proofs.Sec5.FiniteRankBarrierCover
+
+@[expose] public section
 
 /-! # Locally finite accumulation rank -/
 

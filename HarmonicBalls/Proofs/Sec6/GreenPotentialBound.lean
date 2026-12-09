@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+
+@[expose] public section
 
 /-!
 # Boundedness of Green potentials on subdomains

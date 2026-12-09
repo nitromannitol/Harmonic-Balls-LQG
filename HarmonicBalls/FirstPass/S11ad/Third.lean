@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11h.OuterDiamFinite
-import HarmonicBalls.FirstPass.S11h.SetDistPos
-import HarmonicBalls.FirstPass.S11ad.Const
+module
+
+public import HarmonicBalls.FirstPass.S11h.OuterDiamFinite
+public import HarmonicBalls.FirstPass.S11h.SetDistPos
+public import HarmonicBalls.FirstPass.S11ad.Const
+
+@[expose] public section
 
 /-!
 # Deterministic and a.s. bounds for the third local event (note §6.4, step 5 of the certificate)

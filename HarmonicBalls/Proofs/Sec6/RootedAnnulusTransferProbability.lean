@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.JointRootAnnulusRegularity
+module
+
+public import HarmonicBalls.Proofs.Sec6.JointRootAnnulusRegularity
+
+@[expose] public section
 
 /-! # Good-annulus transfer under rooted laws
 

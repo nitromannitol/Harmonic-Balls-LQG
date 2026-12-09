@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.GFF.BonannoNormalizedVersion
-import HarmonicBalls.Proofs.GFF.RandomContinuousShiftReconstruction
-import LatticeProb.LQG.Metric.Field.CircleAvgCont
-import LatticeProb.LQG.Metric.Field.CircleAvgRate
+module
+
+public import HarmonicBalls.Proofs.GFF.BonannoNormalizedVersion
+public import HarmonicBalls.Proofs.GFF.RandomContinuousShiftReconstruction
+public import LatticeProb.LQG.Metric.Field.CircleAvgCont
+public import LatticeProb.LQG.Metric.Field.CircleAvgRate
+
+@[expose] public section
 
 /-! # Continuous shifts and circle averages
 

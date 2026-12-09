@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.RecenteredAnnularNormalizedRestriction
-import HarmonicBalls.Proofs.Sec6.DeterministicCentreCollar
-import HarmonicBalls.Proofs.Sec6.ThickAnnulusIteration
-import HarmonicBalls.Proofs.Sec6.PrevalenceGridUnion
+module
+
+public import HarmonicBalls.Proofs.Sec6.RecenteredAnnularNormalizedRestriction
+public import HarmonicBalls.Proofs.Sec6.DeterministicCentreCollar
+public import HarmonicBalls.Proofs.Sec6.ThickAnnulusIteration
+public import HarmonicBalls.Proofs.Sec6.PrevalenceGridUnion
+
+@[expose] public section
 
 /-! # Field locality of relative annular collars
 

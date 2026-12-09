@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformStartCore
-import HarmonicBalls.Proofs.Potential.LQGClockEnvelopeAnnularIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformStartCore
+public import HarmonicBalls.Proofs.Potential.LQGClockEnvelopeAnnularIncrement
+
+@[expose] public section
 
 /-! # Field increments with bounded weights, uniformly over the Brownian start
 

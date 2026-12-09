@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.SingularMetricDecoderDerived
-import HarmonicBalls.FirstPass.Phase2.AxiomsUnivDerived
-import HarmonicBalls.FirstPass.LPBridge.M5a
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Phase2.EventSampleRepresentationProof
+module
+
+public import HarmonicBalls.FirstPass.Phase2.SingularMetricDecoderDerived
+public import HarmonicBalls.FirstPass.Phase2.AxiomsUnivDerived
+public import HarmonicBalls.FirstPass.LPBridge.M5a
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Phase2.EventSampleRepresentationProof
+
+@[expose] public section
 
 /-!
 # Almost sure measurability of the internal singular LQG metric, from the field axioms

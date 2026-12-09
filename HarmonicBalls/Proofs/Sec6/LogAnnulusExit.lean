@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.BoundedHarmonicExit
+module
+
+public import HarmonicBalls.Proofs.Sec6.BoundedHarmonicExit
+
+@[expose] public section
 
 /-! # Logarithmic barriers on annuli
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec3.Basic
-import HarmonicBalls.Draft.Section4
-import HarmonicBalls.Proofs.Potential.GreenPositivity
+module
+
+public import HarmonicBalls.Steps.Sec3.Basic
+public import HarmonicBalls.Draft.Section4
+public import HarmonicBalls.Proofs.Potential.GreenPositivity
+
+@[expose] public section
 
 /-!
 # Section 4: shared material for the reductions of Proposition 4.1 and Lemmas 4.2-4.3

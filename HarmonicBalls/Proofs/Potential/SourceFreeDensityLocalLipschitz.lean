@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.SourceFreeUniformDensityConvergence
-import HarmonicBalls.Proofs.Potential.DiscPoisson
+module
+
+public import HarmonicBalls.Proofs.Potential.SourceFreeUniformDensityConvergence
+public import HarmonicBalls.Proofs.Potential.DiscPoisson
+
+@[expose] public section
 
 /-! # Local Lipschitz bounds for source-free Green potentials
 
@@ -49,7 +53,6 @@ private theorem poissonKernel_center_difference {x y ζ : ℂ} {r : ℝ}
       field_simp
       nlinarith
 
-
 private theorem harmonic_difference_le {f : ℂ → ℝ} {x y : ℂ} {r M : ℝ}
     (hr : 0 < r) (hh : HarmonicOnNhd f (closedBall x r))
     (hM : ∀ z ∈ sphere x r, |f z| ≤ M)
@@ -91,7 +94,6 @@ private theorem harmonic_difference_le {f : ℂ → ℝ} {x y : ℂ} {r M : ℝ}
       exact mul_le_mul (poissonKernel_center_difference hr hy hζ) (hM ζ hζ)
         (abs_nonneg _) (by positivity)
     _ = ((4 / r) * M) * dist y x := by rw [circleAverage_const]; ring
-
 
 /-- On a uniform geometric scale around a compact set, source-free signed-density
 Green potentials are Lipschitz with constant proportional to the density's L¹ norm.

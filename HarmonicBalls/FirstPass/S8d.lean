@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S8d.TailStep
-import HarmonicBalls.FirstPass.S8c.WeylOffOrigin
-import HarmonicBalls.FirstPass.S8c.TailTransfer
-import HarmonicBalls.Draft.Section8
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S8d.TailStep
+public import HarmonicBalls.FirstPass.S8c.WeylOffOrigin
+public import HarmonicBalls.FirstPass.S8c.TailTransfer
+public import HarmonicBalls.Draft.Section8
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-! # Result 8.2: `firstPass_8_2`
 
@@ -71,6 +75,5 @@ theorem firstPass_8_2 (hL1 : LocalRootedFieldMeasureDomination.{u})
     hα hμ hν hlam (hN Ω P γ α₀ hC hcirc) βm N₀ a b C₁m C₁p C₂m C₂p C₃ m ζ ha.1
     (fun j hj => localReference_ae_mem_of_tail P ν βm N₀ a b C₁m C₁p C₂m C₂p C₃ m ζ hTailN
       hposν hlocν j hj)
-
 
 end HarmonicBalls

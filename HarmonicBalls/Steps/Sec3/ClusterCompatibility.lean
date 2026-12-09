@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec3.Basic
+module
+
+public import HarmonicBalls.Steps.Sec3.Basic
+
+@[expose] public section
 
 /-!
 # Lemma 3.5 from Appendix A (Lemma A.6 with a general pole)

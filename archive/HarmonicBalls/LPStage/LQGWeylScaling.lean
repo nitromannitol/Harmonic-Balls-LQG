@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
-import HarmonicBalls.LPStage.LQGMeasure
-import HarmonicBalls.LPStage.LQGMeasureDerived
-import HarmonicBalls.LPStage.MassFunctional
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+public import HarmonicBalls.LPStage.LQGMeasure
+public import HarmonicBalls.LPStage.LQGMeasureDerived
+public import HarmonicBalls.LPStage.MassFunctional
+
+@[expose] public section
 
 /-! # Weyl scaling of the γ-LQG measure
 

@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Measurable versions of random continuous metrics
@@ -51,6 +55,5 @@ theorem exists_measurable_version_of_continuous
     show limsup (fun n => G (seq q n) ω) atTop = D ω q
     rw [heq]
     exact hlim.limsup_eq
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedJointObservedFrequency
-import HarmonicBalls.Proofs.Sec8.RootedCircleSamplingComparison
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedJointObservedFrequency
+public import HarmonicBalls.Proofs.Sec8.RootedCircleSamplingComparison
+
+@[expose] public section
 
 /-! # Rooted frequency from an unnormalized joint comparison
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
-import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
+public import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
+
+@[expose] public section
 
 /-! # Origin good-scale assembly
 

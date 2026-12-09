@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.CanonicalSingularMeasures
+module
+
+public import HarmonicBalls.Proofs.Sec6.CanonicalSingularMeasures
+
+@[expose] public section
 
 /-! # Change of logarithmic singularity
 

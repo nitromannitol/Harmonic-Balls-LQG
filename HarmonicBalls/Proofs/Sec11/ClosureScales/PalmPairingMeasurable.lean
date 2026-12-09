@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+
+@[expose] public section
 
 /-! # Route (A), Step M: measurability of the pairing functionals
 

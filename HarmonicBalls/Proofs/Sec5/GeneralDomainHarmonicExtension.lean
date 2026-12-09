@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainAvoidingCircles
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainAvoidingCircles
+
+@[expose] public section
 
 /-! # Removable locally finite-rank sets for bounded harmonic functions -/
 
@@ -73,7 +77,5 @@ theorem harmonic_extension_unique_of_locallyFiniteRankOn
     closure_sdiff_countable_inter hU (countable_inter_open_of_locallyFiniteRankOn hU hK)
   exact heq.of_subset_closure hf.continuousOn hg.continuousOn sdiff_subset
     (by rw [hcl]; exact subset_closure)
-
-
 
 end HarmonicBalls

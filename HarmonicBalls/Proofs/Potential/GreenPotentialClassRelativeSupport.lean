@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.GreenPotentialClassSupport
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenPotentialClassSupport
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+
+@[expose] public section
 
 /-!
 # The test class of Theorem 1.1 with support closed relative to `O`

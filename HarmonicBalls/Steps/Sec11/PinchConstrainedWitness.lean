@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchConstrainedPaths
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchConstrainedPaths
+
+@[expose] public section
 
 /-! # Uniform path witnesses for the pinch comparison
 

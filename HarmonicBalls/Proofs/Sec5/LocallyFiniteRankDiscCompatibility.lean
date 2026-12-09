@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankGreen
-import HarmonicBalls.Proofs.Sec5.FiniteRankDiscCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankGreen
+public import HarmonicBalls.Proofs.Sec5.FiniteRankDiscCompatibility
+
+@[expose] public section
 
 /-! # Disc clusters after locally finite-rank point deletion -/
 

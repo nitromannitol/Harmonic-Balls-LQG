@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedClockOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedClockOccupation
+
+@[expose] public section
 
 /-!
 # The occupation identity of a clock from every start

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchSecondConditionalAssemblyNull
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchSecondConditionalAssemblyNull
+
+@[expose] public section
 
 /-! # Conditional threshold assembly with outside representatives -/
 

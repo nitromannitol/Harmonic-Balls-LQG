@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.HoleCountTimeMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleCountTimeMeasurability
+
+@[expose] public section
 
 /-! # The bounded-hole count as a measurable process
 

@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec6.BrownianGermBlocks
-import HarmonicBalls.Proofs.Sec6.BrownianScaling
-import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
-import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
-import MarkovProcess.Trajectory.Dynkin
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianGermBlocks
+public import HarmonicBalls.Proofs.Sec6.BrownianScaling
+public import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+public import MarkovProcess.Trajectory.Dynkin
+
+@[expose] public section
 
 /-! # Instantaneous entry into cones
 

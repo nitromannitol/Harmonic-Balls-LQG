@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.PfefferSourceAroundBridge
-import HarmonicBalls.Proofs.GFF.PfefferSourceDistanceMeasurable
-import HarmonicBalls.Proofs.GFF.MetricAnnulusScaleLaw
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferSourceAroundBridge
+public import HarmonicBalls.Proofs.GFF.PfefferSourceDistanceMeasurable
+public import HarmonicBalls.Proofs.GFF.MetricAnnulusScaleLaw
+
+@[expose] public section
 
 /-! # Open-infimum coordinates of the LQG metric
 

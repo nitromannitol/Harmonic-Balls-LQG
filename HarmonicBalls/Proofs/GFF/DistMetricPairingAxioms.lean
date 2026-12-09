@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.GFF.DistMetricPairingLength
-import HarmonicBalls.Proofs.GFF.DistMetricPairingLocality
-import HarmonicBalls.Proofs.GFF.DistMetricPairingWeylAxiom
-import HarmonicBalls.Proofs.GFF.DistMetricPairingCoord
+module
+
+public import HarmonicBalls.Proofs.GFF.DistMetricPairingLength
+public import HarmonicBalls.Proofs.GFF.DistMetricPairingLocality
+public import HarmonicBalls.Proofs.GFF.DistMetricPairingWeylAxiom
+public import HarmonicBalls.Proofs.GFF.DistMetricPairingCoord
+
+@[expose] public section
 
 /-! # Axiom IV, and axioms I-IV, for the metric induced on pairing functionals
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianShiftedDyadicPairCount
-import HarmonicBalls.Proofs.Sec6.BrownianScaling
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianShiftedDyadicPairCount
+public import HarmonicBalls.Proofs.Sec6.BrownianScaling
+
+@[expose] public section
 
 /-! # Brownian pair counts on finite horizons
 

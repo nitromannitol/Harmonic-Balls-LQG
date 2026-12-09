@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.OpenStoppedFamilyLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.OpenStoppedFamilyLocality
+
+@[expose] public section
 
 /-! # Contact of regularized families with open-domain boundaries -/
 

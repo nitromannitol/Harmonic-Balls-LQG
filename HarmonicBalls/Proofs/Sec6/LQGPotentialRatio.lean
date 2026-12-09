@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GreenPotentialBound
-import HarmonicBalls.Steps.Sec3.Basic
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenPotentialBound
+public import HarmonicBalls.Steps.Sec3.Basic
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Positivity of LQG Green-potential ratios
@@ -9,7 +13,6 @@ On a single almost-sure event, the Green-potential extrema ratio is positive for
 smooth bounded domain inside a ball and every nonempty compact subset of the domain.
 This supplies the positivity part of the fine-support argument.
 -/
-
 
 namespace HarmonicBalls.Section6
 

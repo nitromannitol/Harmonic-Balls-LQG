@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedGreenPositivity
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedGreenPositivity
+
+@[expose] public section
 
 /-!
 # The eigenbasis of the centered Green operator

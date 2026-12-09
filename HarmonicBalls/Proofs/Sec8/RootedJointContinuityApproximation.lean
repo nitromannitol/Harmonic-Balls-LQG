@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedJointMassApproximation
-import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedJointMassApproximation
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
+
+@[expose] public section
 
 /-! # Shared continuity systems for rooted mass approximations
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
-import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+public import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+
+@[expose] public section
 
 /-!
 # Translation identity of the normalized whole-plane kernel (Lemma 11.7)

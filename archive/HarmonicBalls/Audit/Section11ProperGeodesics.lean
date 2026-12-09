@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.MetricProperGeodesics
+module
+
+public import HarmonicBalls.Steps.Sec11.MetricProperGeodesics
+
+@[expose] public section
 
 /-! # Conditional proper metric geodesic exports
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PunctureCrossing
-import HarmonicBalls.Steps.Sec11.BoundaryClearance
+module
+
+public import HarmonicBalls.Steps.Sec11.PunctureCrossing
+public import HarmonicBalls.Steps.Sec11.BoundaryClearance
+
+@[expose] public section
 
 /-! # Locality of point removal
 
@@ -73,6 +77,5 @@ theorem IsEuclideanLengthMetric.internalMetric_sdiff_zero_eq_of_subset
   have hle : internalMetric D (W \ {0}) a b ≤ pathLength D p :=
     iInf_le_of_le p (iInf_le _ hpW0)
   exact (hle.trans_lt hplen).trans_le (by exact_mod_cast (min_le_left ε τ))
-
 
 end HarmonicBalls

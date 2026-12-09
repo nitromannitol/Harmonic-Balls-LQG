@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HoleLifetime
-import Mathlib.Order.Interval.Set.OrdConnected
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleLifetime
+public import Mathlib.Order.Interval.Set.OrdConnected
+
+@[expose] public section
 
 /-! # Times at which a point lies in a hole
 

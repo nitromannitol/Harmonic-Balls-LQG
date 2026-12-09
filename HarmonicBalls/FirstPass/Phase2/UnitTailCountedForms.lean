@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.Lemma1110LeafForms
-import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
-import HarmonicBalls.FirstPass.Phase2.DyadicCellDiamSmallNearZero
-import HarmonicBalls.FirstPass.Phase2.ClosedSquareDiamNearZero
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Lemma1110LeafForms
+public import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
+public import HarmonicBalls.FirstPass.Phase2.DyadicCellDiamSmallNearZero
+public import HarmonicBalls.FirstPass.Phase2.ClosedSquareDiamNearZero
+
+@[expose] public section
 
 /-!
 # Lemmas 11.10, 11.12, 11.13, 11.16 and 11.17 from the field axioms and the unit-square crossing tail

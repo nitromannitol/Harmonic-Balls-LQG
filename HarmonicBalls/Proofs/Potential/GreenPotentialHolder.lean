@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.GreenBall
-import HarmonicBalls.Defs.Obstacle
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenBall
+public import HarmonicBalls.Defs.Obstacle
+
+@[expose] public section
 
 /-!
 # Hölder continuity of Green potentials on a disc under an upper volume growth bound

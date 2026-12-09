@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11.Frequency
+module
+
+public import HarmonicBalls.FirstPass.S11.Frequency
+
+@[expose] public section
 
 /-! # Counting bridge for Lemma 11.7
 

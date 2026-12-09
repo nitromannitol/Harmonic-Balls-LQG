@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.AnnulusRatioScaling
+module
+
+public import HarmonicBalls.Proofs.Sec8.AnnulusRatioScaling
+
+@[expose] public section
 
 /-! # Stationarity of annulus-comparison indicators -/
 

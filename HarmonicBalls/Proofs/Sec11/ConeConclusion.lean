@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ConeAllScales
-import HarmonicBalls.Proofs.Sec11.ConeGreenPositive
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConeAllScales
+public import HarmonicBalls.Proofs.Sec11.ConeGreenPositive
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-! # Cone condition at typical boundary points -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S6
+module
+
+public import HarmonicBalls.FirstPass.S6
+
+@[expose] public section
 
 /-!
 # Phase-1 closure of Section 6

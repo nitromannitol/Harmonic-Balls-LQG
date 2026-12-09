@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.PureGFFPfefferCrossingTightness
-import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+module
+
+public import HarmonicBalls.Proofs.GFF.PureGFFPfefferCrossingTightness
+public import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+
+@[expose] public section
 
 /-! # Pfeffer's weak LQG metric axioms for the pure whole-plane GFF (Definition 1.6)
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11ah.Step5Local
-import HarmonicBalls.FirstPass.S11r.RootedJoint
+module
+
+public import HarmonicBalls.FirstPass.S11ah.Step5Local
+public import HarmonicBalls.FirstPass.S11r.RootedJoint
+
+@[expose] public section
 
 /-!
 # Step 5 for the rooted decoders, Ω-indexed form

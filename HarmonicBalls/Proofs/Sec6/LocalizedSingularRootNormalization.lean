@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.WeightedSingularRootCounts
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeightedSingularRootCounts
+
+@[expose] public section
 
 /-! # Normalized singular-mass roots in an annulus
 

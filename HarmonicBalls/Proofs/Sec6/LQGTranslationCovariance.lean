@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
-import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
-import HarmonicBalls.Proofs.Sec6.AffineMeasureLaw
-import HarmonicBalls.Proofs.Sec6.SizeRatioTranslationLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
+public import HarmonicBalls.Proofs.Sec6.AffineMeasureLaw
+public import HarmonicBalls.Proofs.Sec6.SizeRatioTranslationLaw
+
+@[expose] public section
 
 /-! # Translation covariance of LQG limits
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.OriginStatementPointPolarity
-import HarmonicBalls.Proofs.Sec6.GoodPrevalenceBall
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec8.OriginStatementPointPolarity
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalenceBall
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-! # Origin good scales from explicit Section 6 inputs
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscMeasurableLimit
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveMeasurableLimit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscMeasurableLimit
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveMeasurableLimit
+
+@[expose] public section
 
 /-! # LQG clocks from almost sure locally uniform limits
 

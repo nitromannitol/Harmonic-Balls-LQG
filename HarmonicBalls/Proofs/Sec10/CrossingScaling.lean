@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section10
+module
+
+public import HarmonicBalls.Draft.Section10
+
+@[expose] public section
 
 /-!
 # Scaling annular crossing components

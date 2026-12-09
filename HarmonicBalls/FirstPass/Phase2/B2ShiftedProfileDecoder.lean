@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.S11at.Producers
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.S11at.Producers
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+
+@[expose] public section
 
 /-! # B2 shifted-profile decoder: canonical decoder property and the success at a.e. root
 

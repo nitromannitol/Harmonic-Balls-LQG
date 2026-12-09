@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedSourceFreeHarmonicity
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainTransposedSourceFreeHarmonicity
+
+@[expose] public section
 
 /-! # Source-free transposed Green integrals for finite sources
 
@@ -112,6 +116,5 @@ theorem continuousOn_transposed_greenIntegral_of_finite_source
     (hνV : ν Vᶜ = 0) (hU : IsOpen U) (hUV : U ⊆ V) (hνU : ν U = 0) :
     ContinuousOn (fun x => ∫ y, greenFunction V y x ∂ν) U :=
   (harmonicOnNhd_transposed_greenIntegral_of_finite_source hV hVb hνV hU hUV hνU).continuousOn
-
 
 end HarmonicBalls

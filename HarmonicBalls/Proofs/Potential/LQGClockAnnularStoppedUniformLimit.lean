@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularLimitRegularity
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularLimitJointMeasurable
-import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitUniformIntegrability
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularLimitRegularity
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularLimitJointMeasurable
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitUniformIntegrability
+
+@[expose] public section
 
 /-! # Stopped annular clock limits
 

@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! # Route (A) analytic core: integrability of the logarithmic kernel on discs
 

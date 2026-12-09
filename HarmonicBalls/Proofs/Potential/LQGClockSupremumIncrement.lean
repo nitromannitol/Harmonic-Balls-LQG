@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockUniformAnnularTail
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockUniformAnnularTail
+
+@[expose] public section
 
 /-! # Supremum estimates from increments
 

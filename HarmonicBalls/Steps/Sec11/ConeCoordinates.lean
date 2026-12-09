@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ConeOpen
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeOpen
+
+@[expose] public section
 
 /-! # Coordinates for planar open sectors -/
 

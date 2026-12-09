@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S8d.ProfileDilation
-import HarmonicBalls.FirstPass.S8d.LQGLimitUnique
-import HarmonicBalls.FirstPass.Frozen.S8d
-import HarmonicBalls.Proofs.Sec5.ScalingMeasure
-import HarmonicBalls.Proofs.GFF.ContinuousCircleDilationMixing
-import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+module
+
+public import HarmonicBalls.FirstPass.S8d.ProfileDilation
+public import HarmonicBalls.FirstPass.S8d.LQGLimitUnique
+public import HarmonicBalls.FirstPass.Frozen.S8d
+public import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+public import HarmonicBalls.Proofs.GFF.ContinuousCircleDilationMixing
+public import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+
+@[expose] public section
 
 /-! # helper: the dilation identity of the profile LQG measure, almost surely
 
@@ -87,6 +91,5 @@ theorem s8d_dilation_identity_ae {Ω : Type u} [MeasurableSpace Ω] (P : Measure
     (s8d_isLQGLimit_congr_pos γ (fun ε hε z => (hcongr ε hε z).symm) _).1 hω2
   have heq := s8d_isLQGLimit_unique hU hω4 h5
   rw [heq, hων]
-
 
 end HarmonicBalls

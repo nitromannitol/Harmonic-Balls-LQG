@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs31
-import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
-import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs31
+public import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
+public import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+
+@[expose] public section
 
 /-!
 # Lemma 11.16 under mass and internal-diameter measurability

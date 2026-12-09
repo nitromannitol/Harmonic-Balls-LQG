@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.InteriorHausdorffContinuity
-import HarmonicBalls.Proofs.Sec10.HolePersistenceAtBoundaryContact
+module
+
+public import HarmonicBalls.Proofs.Sec5.InteriorHausdorffContinuity
+public import HarmonicBalls.Proofs.Sec10.HolePersistenceAtBoundaryContact
+
+@[expose] public section
 
 /-! # Compact subsets of holes persist
 

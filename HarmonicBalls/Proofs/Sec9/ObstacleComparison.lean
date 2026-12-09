@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec9.ObstacleComparison
-import HarmonicBalls.Proofs.Potential.GreenBall
+module
+
+public import HarmonicBalls.Steps.Sec9.ObstacleComparison
+public import HarmonicBalls.Proofs.Potential.GreenBall
+
+@[expose] public section
 
 /-!
 # Lemma 9.1: proof of the steps

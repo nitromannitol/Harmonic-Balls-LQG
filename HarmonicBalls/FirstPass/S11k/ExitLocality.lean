@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.LocalPathLength
-import HarmonicBalls.Steps.Sec11.LocalExtremaRepresentatives
+module
+
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+public import HarmonicBalls.Steps.Sec11.LocalExtremaRepresentatives
+
+@[expose] public section
 
 /-!
 # Outside form of the exit and crossing distances of Lemma 11.16

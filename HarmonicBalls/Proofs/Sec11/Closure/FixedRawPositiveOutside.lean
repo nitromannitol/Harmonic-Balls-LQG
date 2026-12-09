@@ -1,12 +1,16 @@
-import HarmonicBalls.Proofs.Sec11.Closure.FixedOutsideRepresentatives
-import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveDerived
-import HarmonicBalls.Proofs.Sec11.Closure.NullConditionalGrowth
-import HarmonicBalls.Proofs.Sec11.Closure.PinchedSigmaLe
-import HarmonicBalls.Proofs.Sec11.Closure.FixedMassDiameterOutside
-import HarmonicBalls.Proofs.Sec11.ConditionalPinchRepresentatives
-import HarmonicBalls.Proofs.Sec11.ConditionalCoreMeasurability
-import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedOutsideRepresentatives
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveDerived
+public import HarmonicBalls.Proofs.Sec11.Closure.NullConditionalGrowth
+public import HarmonicBalls.Proofs.Sec11.Closure.PinchedSigmaLe
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedMassDiameterOutside
+public import HarmonicBalls.Proofs.Sec11.ConditionalPinchRepresentatives
+public import HarmonicBalls.Proofs.Sec11.ConditionalCoreMeasurability
+public import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+
+@[expose] public section
 
 /-!
 # Raw positivity of the fixed configuration from outside representatives (Section 11)
@@ -230,6 +234,5 @@ theorem fixed_raw_positive_null_of_staged_volume_growth_outside
   obtain ⟨b, hb, hbe⟩ := fixed_outside_green_rep hγ hγ₂ hgrowth hgff hμ M
   exact fixed_raw_positive_outside_null_representatives hgrowth hγ hγ₂ hξ P 𝔇 h𝔇 hgff hμ M hfront
     hdata A hA hArep a b ha hb hae hbe
-
 
 end HarmonicBalls

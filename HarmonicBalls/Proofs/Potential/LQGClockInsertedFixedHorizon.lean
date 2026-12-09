@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerOccupationTransfer
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerOccupationTransfer
+
+@[expose] public section
 
 /-! # Fixed-horizon inserted clock increments
 
@@ -104,6 +108,5 @@ theorem planarBrownianMotion_ae_field_ae_summable_inserted_closedBall_increments
     (fun n => continuous_integrable_unit_path_occupation b _ (hD _ (by positivity)))
     (fun n => continuous_integrable_unit_path_occupation b _ (hD _ (hε n)))
     (fun n => hD0 _ (by positivity)) (fun n => hD0 _ (hε n)) ha' hf hi
-
 
 end HarmonicBalls

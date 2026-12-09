@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+module
+
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+
+@[expose] public section
 
 /-! # Source-free Green potentials
 
@@ -37,6 +41,5 @@ theorem integrable_greenFunction_of_source_free_open
     exact measure_union_null hν hνU
   exact integrable_greenFunction_of_compact_source hV hKU (sdiff_subset.trans hKV) hcon
     ⟨hUV hx, fun h => h.2 hx⟩
-
 
 end HarmonicBalls

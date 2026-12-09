@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PotentialMeasureMeasurable
-import Mathlib.Topology.Order.IsLUB
+module
+
+public import HarmonicBalls.Proofs.Sec6.PotentialMeasureMeasurable
+public import Mathlib.Topology.Order.IsLUB
+
+@[expose] public section
 
 /-!
 # Almost-everywhere measurability of potential ratios

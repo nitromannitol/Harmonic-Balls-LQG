@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveStaged
-import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveStaged
+public import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
+
+@[expose] public section
 
 /-!
 # The pinned σ-algebra is contained in the ambient one (Section 11)
@@ -63,6 +67,5 @@ theorem fixed_raw_positive_staged_no_hm
     0 < P {ω | pinchPointEventWithInternalBounds (μ ω) (𝔇 (hC ω)) fixedU fixedT fixedQ' fixedQ M 1 0} :=
   fixed_raw_positive_of_staged_volume_growth hDG hCC hE hγ hγ₂ hξ P 𝔇 h𝔇 hgff hμ M hfront hdata hmeasIns
     (fixedPinnedSigma_le hgff) A hA hArep ha hb
-
 
 end HarmonicBalls

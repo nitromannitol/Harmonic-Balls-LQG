@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.FrontierHausdorffDimension
-import HarmonicBalls.Proofs.Sec10.ExteriorComponent
+module
+
+public import HarmonicBalls.Proofs.Sec10.FrontierHausdorffDimension
+public import HarmonicBalls.Proofs.Sec10.ExteriorComponent
+
+@[expose] public section
 
 /-! # Length of every complementary frontier
 

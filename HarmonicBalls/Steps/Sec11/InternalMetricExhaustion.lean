@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-! # Internal metrics on increasing open domains -/
 
@@ -26,6 +30,5 @@ theorem internalMetric_iUnion_of_monotone_isOpen
     have hpath : ∀ t, p t ∈ U n := fun t => hn ⟨t, rfl⟩
     exact (iInf_le (fun n => ⨅ (q : Path x y) (_ : ∀ t, q t ∈ U n),
       pathLength D q) n).trans (iInf_le_of_le p (iInf_le_of_le hpath le_rfl))
-
 
 end HarmonicBalls

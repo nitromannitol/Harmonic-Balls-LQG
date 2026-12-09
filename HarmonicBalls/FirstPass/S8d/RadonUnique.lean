@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S8d
-import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S8d
+public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+
+@[expose] public section
 
 /-! # helper: the Radon-uniqueness input is a theorem
 

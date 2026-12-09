@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
-import LatticeProb.Analysis.LipschitzApproximation.MonotoneGridApprox
-import LatticeProb.LQG.MassMoments.LQGMassAlgebra
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
+public import LatticeProb.Analysis.LipschitzApproximation.MonotoneGridApprox
+public import LatticeProb.LQG.MassMoments.LQGMassAlgebra
+
+@[expose] public section
 
 /-! # Expected uniform increments of monotone clocks
 
@@ -89,7 +93,6 @@ theorem lintegral_iSup_le_rpow_sum_lintegral_rpow {Ω : Type*} [MeasurableSpace 
     _ = _ := by
       congr 1
       exact lintegral_finsetSum _ (fun j _ => (hX j).pow_const p)
-
 
 /-- A power bound on each cell moment controls the expected maximum by the
 corresponding mesh power. -/

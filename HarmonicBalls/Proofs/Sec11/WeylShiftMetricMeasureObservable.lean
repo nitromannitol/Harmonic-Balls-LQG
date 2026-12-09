@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.CanonicalMetricMeasureObservable
-import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
+module
+
+public import HarmonicBalls.Proofs.Sec11.CanonicalMetricMeasureObservable
+public import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
+
+@[expose] public section
 
 /-! # The metric-measure observable after a Weyl shift
 
@@ -41,6 +45,5 @@ theorem exists_canonicalWeylShiftObservable_of_metric_modification
       (fun ω => (μ ω).withDensity (fun x => ENNReal.ofReal (Real.exp (γ * f x)))) P :=
     (measurable_measure_withDensity _ hw).comp_aemeasurable (hgff.aemeasurable_lqgMeasure hμ)
   exact exists_canonicalMetricMeasureObservable hD' hEq hm hmeasure
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.UnboundedGreenMinorantFamily
-import HarmonicBalls.Proofs.Sec5.FamilyUniqueness
-import HarmonicBalls.Proofs.Sec5.RegularizedFamilyHarmonicBridge
+module
+
+public import HarmonicBalls.Proofs.Potential.UnboundedGreenMinorantFamily
+public import HarmonicBalls.Proofs.Sec5.FamilyUniqueness
+public import HarmonicBalls.Proofs.Sec5.RegularizedFamilyHarmonicBridge
+
+@[expose] public section
 
 /-! # Full subharmonic tests for the LQG measure
 

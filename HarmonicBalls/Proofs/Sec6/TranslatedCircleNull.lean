@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
-import HarmonicBalls.Proofs.Sec6.AnnulusFrontierAffine
+module
+
+public import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
+public import HarmonicBalls.Proofs.Sec6.AnnulusFrontierAffine
+
+@[expose] public section
 
 /-! # Deterministic circles are null under translation invariance
 

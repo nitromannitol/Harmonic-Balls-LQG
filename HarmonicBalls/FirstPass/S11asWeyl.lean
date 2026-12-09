@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-!
 # Weyl density step of the measure half of the rooted local rescaling

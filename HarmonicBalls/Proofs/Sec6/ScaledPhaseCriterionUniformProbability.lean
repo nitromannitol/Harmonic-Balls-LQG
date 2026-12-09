@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.ScaledPhaseCriterionProbability
-import HarmonicBalls.Proofs.Sec8.PhaseCriterionTranslation
-import HarmonicBalls.Proofs.Sec6.UniformPolynomialDyadicTail
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledPhaseCriterionProbability
+public import HarmonicBalls.Proofs.Sec8.PhaseCriterionTranslation
+public import HarmonicBalls.Proofs.Sec6.UniformPolynomialDyadicTail
+
+@[expose] public section
 
 /-! # Arbitrary-radius probability for the third criterion
 

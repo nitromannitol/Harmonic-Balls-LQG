@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpSymmetry
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpSymmetry
+
+@[expose] public section
 
 /-! # Metric properties of a singular-field Weyl bump
 

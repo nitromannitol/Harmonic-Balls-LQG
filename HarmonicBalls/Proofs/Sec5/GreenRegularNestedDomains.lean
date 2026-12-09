@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.ExhaustionClusterCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.ExhaustionClusterCompatibility
+
+@[expose] public section
 
 /-! # Comparison of nested Green-regular domains
 

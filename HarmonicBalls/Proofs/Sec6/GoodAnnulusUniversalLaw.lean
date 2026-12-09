@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusAffineLaw
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusReduction
-import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusAffineLaw
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusReduction
+public import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
+
+@[expose] public section
 
 /-! # Universality of good-annulus thresholds
 

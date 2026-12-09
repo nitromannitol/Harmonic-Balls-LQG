@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.LocalContactFamily
-import HarmonicBalls.Steps.Sec5.CompactContinuity
-import HarmonicBalls.Proofs.Sec5.ContactDiscComparison
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalContactFamily
+public import HarmonicBalls.Steps.Sec5.CompactContinuity
+public import HarmonicBalls.Proofs.Sec5.ContactDiscComparison
+
+@[expose] public section
 
 /-! # Field-local first boundary contact times -/
 

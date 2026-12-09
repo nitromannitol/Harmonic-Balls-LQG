@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.LQGMetricAxiomsUniv
-import HarmonicBalls.FirstPass.Phase2.Step8TransferK0Unrooted
+module
+
+public import HarmonicBalls.FirstPass.Phase2.LQGMetricAxiomsUniv
+public import HarmonicBalls.FirstPass.Phase2.Step8TransferK0Unrooted
+
+@[expose] public section
 
 /-!
 # The Step 8 identity (Lemma 11.13) on probability spaces of every universe

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.FrontierNoIsolatedPoints
-import Mathlib.Topology.MetricSpace.Perfect
+module
+
+public import HarmonicBalls.Proofs.Sec10.FrontierNoIsolatedPoints
+public import Mathlib.Topology.MetricSpace.Perfect
+
+@[expose] public section
 
 /-!
 # Perfect complementary frontiers

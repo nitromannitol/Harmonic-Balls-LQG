@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.SingularMetricConstantShift
-import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
+module
+
+public import HarmonicBalls.Proofs.Sec11.SingularMetricConstantShift
+public import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
+
+@[expose] public section
 
 /-! # Normalized locality of the base LQG metric
 
@@ -117,7 +121,5 @@ theorem IsWholePlaneGFF.exists_modConst_dyadic_internal_baseMetrics_of_linearOnT
     exact hlin ω φ ψ (hφ.mono_set (subset_univ _)) (hψ.mono_set (subset_univ _)) a b
   exact h.exists_modConst_internal_baseMetric_of_linearOnTests_subset 𝔇 h𝔇 isOpen_ball
     (ball_subset_ball (le_of_lt (hK n hn))) hlin' ψ hψ hψint
-
-
 
 end HarmonicBalls

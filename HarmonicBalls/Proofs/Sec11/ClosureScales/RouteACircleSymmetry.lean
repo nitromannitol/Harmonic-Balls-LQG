@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! # Route (A), C3 (deterministic core): symmetry of the circle-average kernel
 

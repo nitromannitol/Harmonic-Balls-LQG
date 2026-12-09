@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.AffineMeasureLaw
-import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
-import HarmonicBalls.Proofs.Sec6.BufferedExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec6.AffineMeasureLaw
+public import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
+public import HarmonicBalls.Proofs.Sec6.BufferedExhaustion
+
+@[expose] public section
 
 /-! # Null frontiers of deterministic annuli
 

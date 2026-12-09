@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockUniqueness
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockUniqueness
+
+@[expose] public section
 
 /-! # Independence of Liouville Brownian exit times from the clock version
 

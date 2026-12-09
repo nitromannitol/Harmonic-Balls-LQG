@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.PfefferQuadraticCrossingTightness
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferQuadraticCrossingTightness
+
+@[expose] public section
 
 /-! # Normalized quadratic crossing ratios
 

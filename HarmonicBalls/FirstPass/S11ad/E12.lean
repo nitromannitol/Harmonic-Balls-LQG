@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11ab
-import HarmonicBalls.FirstPass.S11y
-import HarmonicBalls.FirstPass.S11ad.E1Shift
-import HarmonicBalls.FirstPass.S11ad.ExteriorA
-import HarmonicBalls.FirstPass.S11ad.ExteriorE1
+module
+
+public import HarmonicBalls.FirstPass.S11ab
+public import HarmonicBalls.FirstPass.S11y
+public import HarmonicBalls.FirstPass.S11ad.E1Shift
+public import HarmonicBalls.FirstPass.S11ad.ExteriorA
+public import HarmonicBalls.FirstPass.S11ad.ExteriorE1
+
+@[expose] public section
 
 /-!
 # Positivity of `E₁ ∩ E₂` on a set measurable outside `closure W` (note §6.2-6.3)

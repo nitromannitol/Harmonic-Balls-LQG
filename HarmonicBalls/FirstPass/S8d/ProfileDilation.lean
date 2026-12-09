@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.ContinuousCircleDilationMixing
-import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
-import HarmonicBalls.Defs.LQG
+module
+
+public import HarmonicBalls.Proofs.GFF.ContinuousCircleDilationMixing
+public import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+public import HarmonicBalls.Defs.LQG
+
+@[expose] public section
 
 /-! # helper: the dilated continuous circle profile, at positive scales
 
@@ -93,6 +97,5 @@ theorem s8d_isLQGLimit_congr_pos (γ : ℝ) {h h' : ℝ → ℂ → ℝ}
   · intro H
     exact ⟨H.isLocallyFiniteMeasure, fun f hf hc => by
       simpa only [← hA] using H.tendsto_integral f hf hc⟩
-
 
 end HarmonicBalls

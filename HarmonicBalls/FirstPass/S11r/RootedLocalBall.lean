@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
-import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+module
+
+public import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
+public import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+
+@[expose] public section
 
 /-! # Local Weyl comparison near a point (R1, part 1)
 

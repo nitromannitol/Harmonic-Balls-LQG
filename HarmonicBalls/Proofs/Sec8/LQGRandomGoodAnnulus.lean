@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.RandomGoodAnnulus
-import HarmonicBalls.Proofs.Sec8.LQGAnnulusComparison
-import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.RandomGoodAnnulus
+public import HarmonicBalls.Proofs.Sec8.LQGAnnulusComparison
+public import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
+
+@[expose] public section
 
 /-! # Measurable good-annulus representatives for LQG measures -/
 

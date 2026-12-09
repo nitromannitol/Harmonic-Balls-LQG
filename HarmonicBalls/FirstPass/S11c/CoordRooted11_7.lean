@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11c.Translate11_7
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11c.Translate11_7
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Lemma 11.7, the rooted LQG measure is a translate of the origin measure (coordinate change)

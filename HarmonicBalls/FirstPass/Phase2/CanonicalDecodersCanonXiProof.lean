@@ -1,11 +1,15 @@
-import HarmonicBalls.FirstPass.Phase2.CanonicalMetricIdent
-import HarmonicBalls.FirstPass.Phase2.CanonicalMeasureKernelSupport
-import HarmonicBalls.FirstPass.Phase2.AlphaCanonLaw
-import HarmonicBalls.FirstPass.Phase2.CanonicalDecodersCanonXi
-import HarmonicBalls.Proofs.GFF.LQGMetricExistence
-import LatticeProb.LQG.Metric.Papers.LM.C1_8Len
-import LatticeProb.LQG.Metric.Papers.GM.S1.StrongWeak
-import LatticeProb.LQG.ContinuousMetrics.ContMetricLength2
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CanonicalMetricIdent
+public import HarmonicBalls.FirstPass.Phase2.CanonicalMeasureKernelSupport
+public import HarmonicBalls.FirstPass.Phase2.AlphaCanonLaw
+public import HarmonicBalls.FirstPass.Phase2.CanonicalDecodersCanonXi
+public import HarmonicBalls.Proofs.GFF.LQGMetricExistence
+public import LatticeProb.LQG.Metric.Papers.LM.C1_8Len
+public import LatticeProb.LQG.Metric.Papers.GM.S1.StrongWeak
+public import LatticeProb.LQG.ContinuousMetrics.ContMetricLength2
+
+@[expose] public section
 
 /-!
 # The measurable canonical decoders at the canonical exponent

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ExhaustionHorizon
-import HarmonicBalls.Proofs.Sec5.LocalFamilyThroughContact
+module
+
+public import HarmonicBalls.Proofs.Sec5.ExhaustionHorizon
+public import HarmonicBalls.Proofs.Sec5.LocalFamilyThroughContact
+
+@[expose] public section
 
 /-! # Field-local families along open-domain exhaustions -/
 
@@ -124,7 +128,5 @@ theorem exists_fieldLocal_families_of_plane_exhaustion
     apply (hω z).2.2.2.2.2.2.2.2 t
     rw [htop]
     exact ENNReal.ofReal_lt_top
-
-
 
 end HarmonicBalls

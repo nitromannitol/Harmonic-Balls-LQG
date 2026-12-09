@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.DyadicTailPrefactor
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicTailPrefactor
+
+@[expose] public section
 
 /-! # Random prefactors in dyadic tail estimates
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.ClusterHoleAnnulus
+module
+
+public import HarmonicBalls.Proofs.Sec10.ClusterHoleAnnulus
+
+@[expose] public section
 
 /-! # Arbitrarily small annular obstructions in complementary components
 

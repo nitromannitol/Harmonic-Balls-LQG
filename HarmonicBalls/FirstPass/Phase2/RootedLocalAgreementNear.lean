@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementEvent
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementEvent
+
+@[expose] public section
 
 /-!
 # Local agreement near a point, from agreement on a dense set (step 7 of the route for `hN2`)

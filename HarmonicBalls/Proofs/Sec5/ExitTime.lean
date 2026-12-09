@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LeftContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.LeftContinuity
+
+@[expose] public section
 
 /-! # Exit times of increasing clusters -/
 

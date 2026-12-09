@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusNullMeasurable
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusAffineLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusNullMeasurable
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusAffineLaw
+
+@[expose] public section
 
 /-! # Good-annulus laws using regular representatives
 

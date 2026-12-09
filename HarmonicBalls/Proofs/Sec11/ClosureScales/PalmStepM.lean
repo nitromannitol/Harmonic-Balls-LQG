@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasureAE
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CodedCirclePalm
+module
+
+public import Mathlib
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasureAE
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CodedCirclePalm
+
+@[expose] public section
 
 /-! # Route (A), Palm identity: the marked whole-plane identity (Step M) and the coded Palm identity
 

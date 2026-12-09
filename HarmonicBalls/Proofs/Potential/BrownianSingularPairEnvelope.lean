@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianSingularPairHolder
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSingularPairHolder
+
+@[expose] public section
 
 /-! # Singular Brownian pair envelopes
 

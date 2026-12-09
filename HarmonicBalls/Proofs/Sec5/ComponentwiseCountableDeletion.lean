@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ComponentCountableDiscCompatibility
-import HarmonicBalls.Proofs.Sec10.CountableDeletionCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec5.ComponentCountableDiscCompatibility
+public import HarmonicBalls.Proofs.Sec10.CountableDeletionCrossings
+
+@[expose] public section
 
 /-! # Componentwise countable deletion -/
 
@@ -57,6 +61,5 @@ theorem regularizedFamily_strongCompatibility_sdiff_of_component_eq_disc
   rw [hcomp] at hc
   exact regularizedFamily_strongCompatibility_of_component_eq_countable_disc
     hμ hV hUK (hUb.subset sdiff_subset) hR hz hc hK ht hΛ hcl
-
 
 end HarmonicBalls

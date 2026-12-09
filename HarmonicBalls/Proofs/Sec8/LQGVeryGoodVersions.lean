@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.GoodRadiusVersions
-import HarmonicBalls.Proofs.Sec8.LQGRandomGoodAnnulus
-import HarmonicBalls.Proofs.Sec8.BallMassCountable
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodRadiusVersions
+public import HarmonicBalls.Proofs.Sec8.LQGRandomGoodAnnulus
+public import HarmonicBalls.Proofs.Sec8.BallMassCountable
+
+@[expose] public section
 
 /-! # Measurable very-good-annulus versions for LQG measures -/
 

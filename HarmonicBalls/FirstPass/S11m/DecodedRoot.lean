@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11m.RootLimit
-import HarmonicBalls.FirstPass.S11m.DenseInf
+module
+
+public import HarmonicBalls.FirstPass.S11m.RootLimit
+public import HarmonicBalls.FirstPass.S11m.DenseInf
+
+@[expose] public section
 
 /-!
 # The root value as a limit of countable sphere infima

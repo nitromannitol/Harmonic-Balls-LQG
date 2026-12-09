@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11r.RootedFinite
-import HarmonicBalls.Steps.Sec11.WeylPathSegments
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Frozen.S11j
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedFinite
+public import HarmonicBalls.Steps.Sec11.WeylPathSegments
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Frozen.S11j
+
+@[expose] public section
 
 /-!
 # Weyl scaling by a continuous function preserves Euclidean length metrics

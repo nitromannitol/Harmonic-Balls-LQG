@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.FineSupportCompactReduction
-import MarkovProcess.Path.ExitTime
-import Mathlib.Probability.Independence.ZeroOne
+module
+
+public import HarmonicBalls.Proofs.Sec6.FineSupportCompactReduction
+public import MarkovProcess.Path.ExitTime
+public import Mathlib.Probability.Independence.ZeroOne
+
+@[expose] public section
 
 /-! # Germ measurability of instant hitting
 

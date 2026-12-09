@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.CountableNearbyAnnulusLocality
+module
+
+public import HarmonicBalls.Proofs.Sec6.CountableNearbyAnnulusLocality
+
+@[expose] public section
 
 /-! # Countable nearby-centre annulus iteration
 

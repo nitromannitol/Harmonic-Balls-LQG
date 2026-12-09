@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianStoppedLogPotentialContinuity
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianStoppedLogPotentialContinuity
+
+@[expose] public section
 
 /-! # Stopped Brownian potential as a time integral
 

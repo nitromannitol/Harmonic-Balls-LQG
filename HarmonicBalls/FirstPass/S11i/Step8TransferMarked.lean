@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.FirstPass.Frozen.S11i
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.Frozen.S11i
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-!
 # Tonelli transfer of the marked DMS identity (Lemma 11.13, Step 8)

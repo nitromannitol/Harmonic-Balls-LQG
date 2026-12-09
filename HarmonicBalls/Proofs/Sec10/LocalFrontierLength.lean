@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.FrontierHausdorffMeasure
-import HarmonicBalls.Proofs.Sec10.FrontierNoIsolatedPoints
-import Mathlib.Topology.MetricSpace.HausdorffDimension
+module
+
+public import HarmonicBalls.Proofs.Sec10.FrontierHausdorffMeasure
+public import HarmonicBalls.Proofs.Sec10.FrontierNoIsolatedPoints
+public import Mathlib.Topology.MetricSpace.HausdorffDimension
+
+@[expose] public section
 
 /-! # Local length of complementary frontiers -/
 

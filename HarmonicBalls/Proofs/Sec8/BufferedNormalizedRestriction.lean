@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
-import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
-import HarmonicBalls.Proofs.Sec8.PhaseLocalizedFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
+public import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
+public import HarmonicBalls.Proofs.Sec8.PhaseLocalizedFrequency
+
+@[expose] public section
 
 /-! # Buffered local normalized LQG restrictions
 

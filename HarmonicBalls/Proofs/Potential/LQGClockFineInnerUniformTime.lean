@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockFineInnerPathwise
-import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformTime
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockFineInnerPathwise
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformTime
+
+@[expose] public section
 
 /-! # Uniform inner occupation over time and smoothing
 

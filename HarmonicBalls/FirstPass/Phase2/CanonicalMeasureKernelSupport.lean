@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.CanonicalMeasureKernel
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CanonicalMeasureKernel
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+
+@[expose] public section
 
 /-!
 # Full support of the canonical measure kernel

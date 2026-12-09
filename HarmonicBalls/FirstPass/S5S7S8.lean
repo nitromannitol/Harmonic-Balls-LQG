@@ -1,13 +1,17 @@
-import HarmonicBalls.Proofs.Sec5.StagedInputAssembly
-import HarmonicBalls.Proofs.Sec5.BoundaryRightContinuity
-import HarmonicBalls.Proofs.Sec7.ClusterUpperBound
-import HarmonicBalls.Proofs.Sec7.ClusterContinuity
-import HarmonicBalls.Proofs.Sec8.ClusterBoundary
-import HarmonicBalls.Proofs.Sec8.OriginLiteratureAssembly
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
-import HarmonicBalls.Draft.Section5
-import HarmonicBalls.Draft.Section7
-import HarmonicBalls.Draft.Section8
+module
+
+public import HarmonicBalls.Proofs.Sec5.StagedInputAssembly
+public import HarmonicBalls.Proofs.Sec5.BoundaryRightContinuity
+public import HarmonicBalls.Proofs.Sec7.ClusterUpperBound
+public import HarmonicBalls.Proofs.Sec7.ClusterContinuity
+public import HarmonicBalls.Proofs.Sec8.ClusterBoundary
+public import HarmonicBalls.Proofs.Sec8.OriginLiteratureAssembly
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+public import HarmonicBalls.Draft.Section5
+public import HarmonicBalls.Draft.Section7
+public import HarmonicBalls.Draft.Section8
+
+@[expose] public section
 
 /-!
 # closures for Sections 5, 7 and 8
@@ -200,7 +204,5 @@ theorem firstPass_5_8
       (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : Ω → ℝ → ℂ → ℝ), LQGMeasureExistence P γ α hC hcirc) :
     ClusterStrongCompatibilityStmt.{u} :=
   section5_8_of_staged_inputs hDG hCC hE
-
-
 
 end HarmonicBalls

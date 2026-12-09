@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.JointGoodScaleProbability
-import HarmonicBalls.Proofs.Sec8.StationaryMoments
+module
+
+public import HarmonicBalls.Proofs.Sec8.JointGoodScaleProbability
+public import HarmonicBalls.Proofs.Sec8.StationaryMoments
+
+@[expose] public section
 
 /-! # From one-scale failure probability to frequency -/
 

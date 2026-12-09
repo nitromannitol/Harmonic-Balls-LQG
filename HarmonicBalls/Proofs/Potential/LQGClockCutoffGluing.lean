@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformTime
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularLimitRegularity
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformTime
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularLimitRegularity
+
+@[expose] public section
 
 /-! # Uniform limits from cutoff approximations
 
@@ -90,7 +94,6 @@ theorem exists_tendstoUniformly_of_ennreal_cutoff_approximations
     exact ⟨N, fun i hi j hj => hN i hi j hj t (Set.mem_univ t)⟩
   refine ⟨F, tendstoUniformlyOn_univ.mp ?_⟩
   exact huc.tendstoUniformlyOn_of_tendsto (fun t _ => hpoint t)
-
 
 private theorem integrable_half_disc_indicator (μ : Measure ℂ) [IsFiniteMeasure μ]
     (f : ℂ → ℝ) (hf : Continuous f) (E : Set ℂ) (hE : MeasurableSet E)
@@ -191,6 +194,5 @@ theorem ofReal_dist_halfDisc_annularClock_eq_inner
     · rw [Set.indicator_of_mem hz]
       exact hf0 z
     · simp [hz]
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.RelativeCountableMeasureLocality
-import HarmonicBalls.Proofs.Sec5.ComponentMeasureLocality
-import HarmonicBalls.Proofs.Sec5.ComponentwiseRemovalCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.RelativeCountableMeasureLocality
+public import HarmonicBalls.Proofs.Sec5.ComponentMeasureLocality
+public import HarmonicBalls.Proofs.Sec5.ComponentwiseRemovalCompatibility
+
+@[expose] public section
 
 /-! # Locality outside countable subsets of the pole component -/
 
@@ -129,6 +133,5 @@ theorem IsLQGLimit.regularizedFamily_eq_of_component_relative_countable
     (hcl : closure (Λ t) ⊆ U ∨ closure (Λ' t) ⊆ V) : Λ t = Λ' t :=
   regularizedFamily_eq_of_component_restrict_sdiff_relative_countable hμ hν hVμ hVν
     hU hcomp hK (hμlim.restrict_eq hνlim hD hloc) ht hΛ hΛ' hcl
-
 
 end HarmonicBalls

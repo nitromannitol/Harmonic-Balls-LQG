@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CanonicalCircleDecoder
-import HarmonicBalls.Proofs.Sec8.RawRootedApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.CanonicalCircleDecoder
+public import HarmonicBalls.Proofs.Sec8.RawRootedApproximation
+
+@[expose] public section
 
 /-! # Rooted normalized approximations from the canonical field
 

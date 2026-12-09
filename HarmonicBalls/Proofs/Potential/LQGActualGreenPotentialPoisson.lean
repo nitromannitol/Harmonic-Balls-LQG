@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGSmoothDomainGreenHolder
-import HarmonicBalls.Proofs.Potential.SigmaFiniteDensityGreenLaplacian
-import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGSmoothDomainGreenHolder
+public import HarmonicBalls.Proofs.Potential.SigmaFiniteDensityGreenLaplacian
+public import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+
+@[expose] public section
 
 /-! # Distributional equation for singular LQG Green potentials -/
 

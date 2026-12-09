@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.IrregularLeastSupersolution
+module
+
+public import HarmonicBalls.Proofs.Sec5.IrregularLeastSupersolution
+
+@[expose] public section
 
 /-!
 # Irregular boundary obstruction to admissible comparison

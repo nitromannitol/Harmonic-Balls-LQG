@@ -1,55 +1,60 @@
-import Mathlib
-import HarmonicBalls.LPStage.BirkhoffErgodic
-import HarmonicBalls.LPStage.CameronMartinDerived
-import HarmonicBalls.LPStage.CameronMartinDerived2
-import HarmonicBalls.LPStage.CircleAverageApprox
-import HarmonicBalls.LPStage.CircleAverageApprox2
-import HarmonicBalls.LPStage.GFF
-import HarmonicBalls.LPStage.GFFAffineInvariance
-import HarmonicBalls.LPStage.GFFCovSymm
-import HarmonicBalls.LPStage.GFFExistence
-import HarmonicBalls.LPStage.KolmogorovExtension
-import HarmonicBalls.LPStage.LQGMassInner
-import HarmonicBalls.LPStage.LQGMeasure
-import HarmonicBalls.LPStage.LQGMeasureDerived
-import HarmonicBalls.LPStage.LQGMeasureLocality
-import HarmonicBalls.LPStage.LQGMeasureLocality2
-import HarmonicBalls.LPStage.LQGMeasureSquare
-import HarmonicBalls.LPStage.LQGMetric
-import HarmonicBalls.LPStage.LQGWeylScaling
-import HarmonicBalls.LPStage.LengthMetric
-import HarmonicBalls.LPStage.LengthMetricDerived
-import HarmonicBalls.LPStage.LiouvilleGraph
-import HarmonicBalls.LPStage.LocalObservation
-import HarmonicBalls.LPStage.MassFunctional
-import HarmonicBalls.LPStage.PhaseTorus
-import HarmonicBalls.LPStage.PlanarGreen
-import HarmonicBalls.LPStage.PlaneDomainConvexCompact
-import HarmonicBalls.LPStage.PlaneTopology
-import HarmonicBalls.LPStage.WeylInternalClosed
-import HarmonicBalls.LPStage.WeylMassMeasurable
-import HarmonicBalls.LPStage.WeylOffOrigin
-import HarmonicBalls.LPStage.WeylSupMeasurable
-import HarmonicBalls.LPStage.LQGMetricMeasurable
-import HarmonicBalls.LPStage.LQGMetricMeasurable2
-import HarmonicBalls.LPStage.LQGMetricUniv
-import HarmonicBalls.LPStage.LQGMeasureInputs
-import HarmonicBalls.LPStage.WeylCompositionOuter
-import HarmonicBalls.LPStage.WeylCompositionOuter2
-import HarmonicBalls.LPStage.LQGMeasureFullSupport
-import HarmonicBalls.LPStage.LQGMeasureFullSupport2
-import HarmonicBalls.LPStage.LQGMeasureFullSupport3
-import HarmonicBalls.LPStage.LQGMeasureNonatomic
-import HarmonicBalls.LPStage.LQGMeasureNonatomicAll
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassAffine
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassLocality
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassMixture
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassPoly
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassRescaled
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassScaled
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassTail
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassWeight
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassWholePlane
-import HarmonicBalls.LPStage.LQGMeasureNonatomicOrigin
-import HarmonicBalls.LPStage.LQGMeasureSquarePositive
-import HarmonicBalls.LPStage.WeylShiftedMass
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.BirkhoffErgodic
+public import HarmonicBalls.LPStage.CameronMartinDerived
+public import HarmonicBalls.LPStage.CameronMartinDerived2
+public import HarmonicBalls.LPStage.CircleAverageApprox
+public import HarmonicBalls.LPStage.CircleAverageApprox2
+public import HarmonicBalls.LPStage.GFF
+public import HarmonicBalls.LPStage.GFFAffineInvariance
+public import HarmonicBalls.LPStage.GFFCovSymm
+public import HarmonicBalls.LPStage.GFFExistence
+public import HarmonicBalls.LPStage.KolmogorovExtension
+public import HarmonicBalls.LPStage.LQGMassInner
+public import HarmonicBalls.LPStage.LQGMeasure
+public import HarmonicBalls.LPStage.LQGMeasureDerived
+public import HarmonicBalls.LPStage.LQGMeasureLocality
+public import HarmonicBalls.LPStage.LQGMeasureLocality2
+public import HarmonicBalls.LPStage.LQGMeasureSquare
+public import HarmonicBalls.LPStage.LQGMetric
+public import HarmonicBalls.LPStage.LQGWeylScaling
+public import HarmonicBalls.LPStage.LengthMetric
+public import HarmonicBalls.LPStage.LengthMetricDerived
+public import HarmonicBalls.LPStage.LiouvilleGraph
+public import HarmonicBalls.LPStage.LocalObservation
+public import HarmonicBalls.LPStage.MassFunctional
+public import HarmonicBalls.LPStage.PhaseTorus
+public import HarmonicBalls.LPStage.PlanarGreen
+public import HarmonicBalls.LPStage.PlaneDomainConvexCompact
+public import HarmonicBalls.LPStage.PlaneTopology
+public import HarmonicBalls.LPStage.WeylInternalClosed
+public import HarmonicBalls.LPStage.WeylMassMeasurable
+public import HarmonicBalls.LPStage.WeylOffOrigin
+public import HarmonicBalls.LPStage.WeylSupMeasurable
+public import HarmonicBalls.LPStage.LQGMetricMeasurable
+public import HarmonicBalls.LPStage.LQGMetricMeasurable2
+public import HarmonicBalls.LPStage.LQGMetricUniv
+public import HarmonicBalls.LPStage.LQGMeasureInputs
+public import HarmonicBalls.LPStage.WeylCompositionOuter
+public import HarmonicBalls.LPStage.WeylCompositionOuter2
+public import HarmonicBalls.LPStage.LQGMeasureFullSupport
+public import HarmonicBalls.LPStage.LQGMeasureFullSupport2
+public import HarmonicBalls.LPStage.LQGMeasureFullSupport3
+public import HarmonicBalls.LPStage.LQGMeasureNonatomic
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicAll
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassAffine
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassLocality
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassMixture
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassPoly
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassRescaled
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassScaled
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassTail
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassWeight
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassWholePlane
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicOrigin
+public import HarmonicBalls.LPStage.LQGMeasureSquarePositive
+public import HarmonicBalls.LPStage.WeylShiftedMass
+
+@[expose] public section
+

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.CrossingTransfer
-import HarmonicBalls.Proofs.Sec10.InteriorCrossingsExact
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingTransfer
+public import HarmonicBalls.Proofs.Sec10.InteriorCrossingsExact
+
+@[expose] public section
 
 /-!
 # Crossing bounds at complementary boundary points

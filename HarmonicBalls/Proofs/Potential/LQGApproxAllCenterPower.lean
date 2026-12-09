@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGApproxAllCenterConditional
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGApproxAllCenterConditional
+
+@[expose] public section
 
 /-!
 # Power bounds for singular approximations

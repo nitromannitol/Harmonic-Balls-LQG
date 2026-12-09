@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11m.Corrected11_12
-import HarmonicBalls.FirstPass.S11m.LocalRule
+module
+
+public import HarmonicBalls.FirstPass.S11m.Corrected11_12
+public import HarmonicBalls.FirstPass.S11m.LocalRule
+
+@[expose] public section
 
 /-!
 # Decoded identification of the local certificate

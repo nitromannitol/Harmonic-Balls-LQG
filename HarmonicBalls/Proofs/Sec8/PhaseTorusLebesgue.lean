@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PhaseTorus
-import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseTorus
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
+
+@[expose] public section
 
 /-! # Lebesgue-almost-every lattice phase
 

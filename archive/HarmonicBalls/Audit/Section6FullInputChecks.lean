@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.FullThreeInputAssembly
-import Lean.Elab.Command
-import Lean.Util.CollectAxioms
+module
+
+public import HarmonicBalls.Proofs.Sec6.FullThreeInputAssembly
+public import Lean.Elab.Command
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
 
 /-! # Audit: the full thirteen-result Section 6 conjunction from three staged inputs
 

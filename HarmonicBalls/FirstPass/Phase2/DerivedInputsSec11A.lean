@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Closure.PaperExponentOf13
-import HarmonicBalls.FirstPass.Closure.Sec11
-import HarmonicBalls.FirstPass.S11i.Final11_13Close
-import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+module
+
+public import HarmonicBalls.FirstPass.Closure.PaperExponentOf13
+public import HarmonicBalls.FirstPass.Closure.Sec11
+public import HarmonicBalls.FirstPass.S11i.Final11_13Close
+public import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+
+@[expose] public section
 
 /-! # Counted results 11.x and A.x without the derived frozen inputs
 

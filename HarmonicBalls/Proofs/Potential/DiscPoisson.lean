@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Complex.Harmonic.Poisson
-import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
-import Mathlib.Analysis.Complex.Harmonic.MeanValue
+module
+
+public import Mathlib.Analysis.Complex.Harmonic.Poisson
+public import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
+public import Mathlib.Analysis.Complex.Harmonic.MeanValue
+
+@[expose] public section
 
 /-!
 # The minimum principle on discs and the Poisson integral of a disc

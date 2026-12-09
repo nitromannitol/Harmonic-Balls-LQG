@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
-import HarmonicBalls.Steps.Sec11.ConeGeometry
-import HarmonicBalls.Proofs.GFF.FixedShiftCircleLQGRepresentation
+module
+
+public import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
+public import HarmonicBalls.Steps.Sec11.ConeGeometry
+public import HarmonicBalls.Proofs.GFF.FixedShiftCircleLQGRepresentation
+
+@[expose] public section
 
 /-! # Dilation covariance of cone mass events -/
 

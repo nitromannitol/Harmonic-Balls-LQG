@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GoodPrevalenceGreenAssembly
-import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusGenerator
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalenceGreenAssembly
+public import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusGenerator
+
+@[expose] public section
 
 /-! # Good-annulus prevalence with the planar generator
 

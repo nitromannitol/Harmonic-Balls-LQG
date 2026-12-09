@@ -1,9 +1,13 @@
-import HarmonicBalls.Assembly.ExistenceUniqueness
-import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
-import HarmonicBalls.Proofs.Sec5.UniquenessFromVolumeGrowth
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec9.VolumeGrowthAssembly
+module
+
+public import HarmonicBalls.Assembly.ExistenceUniqueness
+public import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec5.UniquenessFromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec9.VolumeGrowthAssembly
+
+@[expose] public section
 
 /-! # Existence and uniqueness from cluster estimates
 
@@ -37,6 +41,5 @@ theorem existenceUniquenessHarmonicBallsStmt_of_harnack_and_compactBoundary
     (uniquenessHarmonicBalls_of_boundary_and_volumeGrowth hI2
       (harmonicBallBoundarySubset_of_volumeGrowth hI2)
       (regularOpenEqOfAEEq_of_volumeGrowth hI2))
-
 
 end HarmonicBalls

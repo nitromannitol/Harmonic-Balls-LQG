@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.ExhaustionMassConvergence
-import HarmonicBalls.Proofs.Sec2.LQGLimitLocality
+module
+
+public import HarmonicBalls.Proofs.Sec8.ExhaustionMassConvergence
+public import HarmonicBalls.Proofs.Sec2.LQGLimitLocality
+
+@[expose] public section
 
 /-! # Vague convergence and masses of continuity sets -/
 

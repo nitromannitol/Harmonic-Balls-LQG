@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchGermIndicator
-import HarmonicBalls.Steps.Sec11.PinchPositiveDensityAE
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchGermIndicator
+public import HarmonicBalls.Steps.Sec11.PinchPositiveDensityAE
+
+@[expose] public section
 
 /-! # Fixed-point pinch-scale density -/
 

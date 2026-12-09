@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.GreenMono
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenMono
+
+@[expose] public section
 
 /-! # Green-potential bounds over a compact family of annuli -/
 
@@ -43,7 +47,6 @@ theorem annulusGreenPotentialSup_bounds_on_dyadic_phases (μ : Measure ℂ)
   constructor
   · apply annulusGreenPotentialSup_mono <;> linarith [hs.1, hs.2]
   · apply annulusGreenPotentialSup_mono <;> linarith [hs.1, hs.2]
-
 
 /-- Two fixed annular masses and Green suprema bound the size ratio uniformly
 across all phases in `[1/2,1]`. -/

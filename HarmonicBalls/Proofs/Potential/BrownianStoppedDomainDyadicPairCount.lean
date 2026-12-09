@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianStoppedDyadicPairCount
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianStoppedDyadicPairCount
+
+@[expose] public section
 
 /-! # Shifted dyadic pair counts up to bounded-domain exit
 

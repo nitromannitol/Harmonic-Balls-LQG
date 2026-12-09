@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.WeylScalingOrder
-import HarmonicBalls.Steps.Sec11.ApproximatePaths
-import HarmonicBalls.Steps.Sec11.PinchLocalEdgeCover
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+public import HarmonicBalls.Steps.Sec11.ApproximatePaths
+public import HarmonicBalls.Steps.Sec11.PinchLocalEdgeCover
+
+@[expose] public section
 
 /-! # Local comparison for Weyl scaling
 

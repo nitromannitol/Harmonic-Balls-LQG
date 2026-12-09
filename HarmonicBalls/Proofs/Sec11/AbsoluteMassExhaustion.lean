@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.VagueMassConvergence
+module
+
+public import HarmonicBalls.Proofs.Sec8.VagueMassConvergence
+
+@[expose] public section
 
 /-! # Absolute LQG mass along a continuity exhaustion -/
 

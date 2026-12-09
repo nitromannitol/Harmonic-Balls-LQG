@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.JointRootAnnulusRegularity
-import HarmonicBalls.Proofs.Sec6.RelativeCollarTransferProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.JointRootAnnulusRegularity
+public import HarmonicBalls.Proofs.Sec6.RelativeCollarTransferProbability
+
+@[expose] public section
 
 /-! # Relative collar mass under rooted laws
 

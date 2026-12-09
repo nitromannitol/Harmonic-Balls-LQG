@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveContinuumConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveContinuumConvergence
+
+@[expose] public section
 
 /-! # Continuum uniform L¹ convergence of nonpositive half-disc clocks
 
@@ -335,7 +339,6 @@ theorem tendsto_lintegral_prod_closedBall_nonpositive_inserted_density
   rw [lintegral_map hw hev]
   simpa only [Function.comp_apply, ev] using
     (lintegral_prod _ (hw.comp hev).aemeasurable)
-
 
 /-- The closed half-disc clocks at all positive smoothing radii have jointly
 measurable field, path and time versions with continuous, nonnegative and

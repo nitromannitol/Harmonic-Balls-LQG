@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.TruncatedOdometer
+module
+
+public import HarmonicBalls.Proofs.Sec6.TruncatedOdometer
+
+@[expose] public section
 
 /-! # The interior Laplacian of a truncated odometer
 

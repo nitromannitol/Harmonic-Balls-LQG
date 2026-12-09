@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11ap
-import HarmonicBalls.FirstPass.S11c.GreenTranslate11_7
-import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
+module
+
+public import HarmonicBalls.FirstPass.S11ap
+public import HarmonicBalls.FirstPass.S11c.GreenTranslate11_7
+public import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
+
+@[expose] public section
 
 /-!
 # Translation covariance and measure-side locality of the certificate event

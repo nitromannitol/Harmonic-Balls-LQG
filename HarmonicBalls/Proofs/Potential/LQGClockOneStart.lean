@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.LQGClockIncrementMoments
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedExistence
-import HarmonicBalls.Proofs.Potential.BrownianTimeRieszEnergy
-import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockIncrementMoments
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedExistence
+public import HarmonicBalls.Proofs.Potential.BrownianTimeRieszEnergy
+public import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+
+@[expose] public section
 
 /-! # Positivity of the clock increments from one start
 

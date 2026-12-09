@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.CertMeasurable
-import HarmonicBalls.Steps.Sec11.MetricConstantScaling
-import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
+module
+
+public import HarmonicBalls.FirstPass.S11i.CertMeasurable
+public import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+public import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
+
+@[expose] public section
 
 /-!
 # Dilation covariance of the certificate event

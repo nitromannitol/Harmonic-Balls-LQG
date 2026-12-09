@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.GFF.DistMetricPairingWeyl
-import HarmonicBalls.FirstPass.LPBridge.M5a
-import LatticeProb.LQG.ContinuousMetrics.ContMetricWeyl
-import LatticeProb.LQG.Metric.Statement.LQGMetric
+module
+
+public import HarmonicBalls.Proofs.GFF.DistMetricPairingWeyl
+public import HarmonicBalls.FirstPass.LPBridge.M5a
+public import LatticeProb.LQG.ContinuousMetrics.ContMetricWeyl
+public import LatticeProb.LQG.Metric.Statement.LQGMetric
+
+@[expose] public section
 
 /-! # Axiom III for the metric induced on pairing functionals
 

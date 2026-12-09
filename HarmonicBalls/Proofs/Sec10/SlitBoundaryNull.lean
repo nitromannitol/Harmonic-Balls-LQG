@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.SlitBarrierObstruction
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import HarmonicBalls.Proofs.Sec10.SlitBarrierObstruction
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+
+@[expose] public section
 
 /-! # Null frontier of a slit annulus
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricNear
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricNear
+
+@[expose] public section
 
 /-! # Local identity of internal metrics on overlapping open sets
 

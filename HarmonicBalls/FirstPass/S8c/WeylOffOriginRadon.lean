@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S8d.RadonUnique
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S8d.RadonUnique
+
+@[expose] public section
 
 /-!
 # Weyl change off the origin: Radon identification (Steps 5-6)

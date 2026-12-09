@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GreenUniformBound
-import HarmonicBalls.Proofs.Sec6.BrownianHittingTransfer
-import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenUniformBound
+public import HarmonicBalls.Proofs.Sec6.BrownianHittingTransfer
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
+
+@[expose] public section
 
 /-! # Stopped Green potentials in bounded domains
 

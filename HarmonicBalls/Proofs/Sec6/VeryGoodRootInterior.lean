@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.VeryGoodThresholdMonotonicity
+module
+
+public import HarmonicBalls.Proofs.Sec6.VeryGoodThresholdMonotonicity
+
+@[expose] public section
 
 /-! # Criterion three on the interior of a nearby root annulus
 

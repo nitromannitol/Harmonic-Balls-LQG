@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.WeightedSingularUniformCount
-import HarmonicBalls.Proofs.Sec6.WeightedRootAbsoluteContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeightedSingularUniformCount
+public import HarmonicBalls.Proofs.Sec6.WeightedRootAbsoluteContinuity
+
+@[expose] public section
 
 /-! # Singular good-annulus counts for a finite window
 

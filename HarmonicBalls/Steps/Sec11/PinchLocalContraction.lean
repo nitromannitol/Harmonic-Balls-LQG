@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchThirdThresholds
-import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchThirdThresholds
+public import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+
+@[expose] public section
 
 /-! # Local contraction of internal diameters
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.VolumeGrowthUniqueness
-import HarmonicBalls.Proofs.Sec9.UnitDiscWeakUniqueness
+module
+
+public import HarmonicBalls.Proofs.Sec9.VolumeGrowthUniqueness
+public import HarmonicBalls.Proofs.Sec9.UnitDiscWeakUniqueness
+
+@[expose] public section
 
 /-! # Almost-everywhere uniqueness of subharmonic balls
 

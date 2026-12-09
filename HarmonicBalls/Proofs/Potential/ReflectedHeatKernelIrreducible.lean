@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelL2Semigroup
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelL2Semigroup
+
+@[expose] public section
 
 /-!
 # Irreducibility of the transition semigroup of the time change from symmetry

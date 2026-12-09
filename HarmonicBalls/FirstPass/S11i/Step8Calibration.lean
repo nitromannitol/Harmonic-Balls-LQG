@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11m.CertificateAssembly
-import HarmonicBalls.FirstPass.S11m.LocalRule
-import HarmonicBalls.FirstPass.S11i.Certificate
-import HarmonicBalls.FirstPass.S11h.LocalEvents
+module
+
+public import HarmonicBalls.FirstPass.S11m.CertificateAssembly
+public import HarmonicBalls.FirstPass.S11m.LocalRule
+public import HarmonicBalls.FirstPass.S11i.Certificate
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+
+@[expose] public section
 
 /-!
 # Step 8 event calibration: the certificate seed
@@ -193,6 +197,5 @@ theorem pinchLocalCertificate_seed_of_inputs
     intro α _ Ω _ P hC hcirc μ D _ _ hD
     obtain ⟨𝔇, h𝔇, -⟩ := hD
     exact (hex ⟨𝔇, h𝔇⟩).elim
-
 
 end HarmonicBalls.S11i.Step8Calibration

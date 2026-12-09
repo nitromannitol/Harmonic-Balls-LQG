@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
-import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+module
+
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+public import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+
+@[expose] public section
 
 /-! # Cluster scale invariance -/
 

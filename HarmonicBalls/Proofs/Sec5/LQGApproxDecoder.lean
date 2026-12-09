@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CircleAverageMeasurability
-import HarmonicBalls.Proofs.Sec5.GaussianProcessLaw
+module
+
+public import HarmonicBalls.Proofs.Sec5.CircleAverageMeasurability
+public import HarmonicBalls.Proofs.Sec5.GaussianProcessLaw
+
+@[expose] public section
 
 /-! # Measurable reconstruction of LQG approximations -/
 

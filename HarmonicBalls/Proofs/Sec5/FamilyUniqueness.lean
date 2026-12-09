@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section5
+module
+
+public import HarmonicBalls.Draft.Section5
+
+@[expose] public section
 
 /-!
 # Uniqueness of the regularized cluster family

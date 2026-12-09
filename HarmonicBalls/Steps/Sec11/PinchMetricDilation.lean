@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
-import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
-import HarmonicBalls.Steps.Sec11.InternalPinchScales
-import HarmonicBalls.Steps.Sec11.PinchConstantScaling
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
+public import HarmonicBalls.Steps.Sec11.AnnulusGreenDilation
+public import HarmonicBalls.Steps.Sec11.InternalPinchScales
+public import HarmonicBalls.Steps.Sec11.PinchConstantScaling
+
+@[expose] public section
 
 /-! # Geometric dilation of the pinch metric bounds -/
 

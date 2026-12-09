@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGOrdinaryCircleBridge
-import HarmonicBalls.Proofs.Potential.LQGApproxAllCenterPower
-import LatticeProb.LQG.CircleAverageApproximants.CompactBallApproximantPower
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGOrdinaryCircleBridge
+public import HarmonicBalls.Proofs.Potential.LQGApproxAllCenterPower
+public import LatticeProb.LQG.CircleAverageApproximants.CompactBallApproximantPower
+
+@[expose] public section
 
 /-! # Compact-center power bounds for circle-average approximations
 

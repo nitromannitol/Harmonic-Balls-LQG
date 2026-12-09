@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.ExactRadiusSelection
+module
+
+public import HarmonicBalls.Proofs.Sec10.ExactRadiusSelection
+
+@[expose] public section
 
 /-!
 # Interior crossing bounds with the exact radius interval

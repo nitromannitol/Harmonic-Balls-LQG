@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.Step8TransferK0FixedMetric
-import HarmonicBalls.FirstPass.Phase2.Step8PerModelWholePlane
-import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8TransferK0FixedMetric
+public import HarmonicBalls.FirstPass.Phase2.Step8PerModelWholePlane
+public import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
+
+@[expose] public section
 
 /-!
 # Step 8 of Lemma 11.13: every dyadic scale and the whole plane, for one fixed LQG metric

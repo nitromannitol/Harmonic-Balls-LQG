@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PhasePeriodicity
-import HarmonicBalls.Proofs.Sec8.JointVeryGoodMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhasePeriodicity
+public import HarmonicBalls.Proofs.Sec8.JointVeryGoodMeasurable
+
+@[expose] public section
 
 /-! # Joint measurability of the common phase
 

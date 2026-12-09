@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11n
-import HarmonicBalls.FirstPass.Frozen.S11n
+module
+
+public import HarmonicBalls.FirstPass.S11n
+public import HarmonicBalls.FirstPass.Frozen.S11n
+
+@[expose] public section
 
 /-!
 # Step 15 pull-back with the frozen existence of canonical decoders

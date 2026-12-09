@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusThreshold
-import HarmonicBalls.Proofs.Sec6.LQGFineSupportZeroOne
-import HarmonicBalls.Proofs.Sec8.LQGRandomGoodAnnulus
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusThreshold
+public import HarmonicBalls.Proofs.Sec6.LQGFineSupportZeroOne
+public import HarmonicBalls.Proofs.Sec8.LQGRandomGoodAnnulus
+
+@[expose] public section
 
 /-! # Good-annulus thresholds from measurable versions
 
@@ -50,7 +54,6 @@ theorem exists_goodAnnulus_threshold_of_nullMeasurable_events
   obtain ⟨n, hn⟩ := eventually_atTop.1 (hlim.eventually (eventually_lt_nhds hδ))
   refine ⟨(1 / 2 : ℝ) ^ (n + 1), ⟨by positivity, ?_⟩, (hn n le_rfl).le⟩
   exact pow_lt_one₀ (by norm_num) (by norm_num) (by omega)
-
 
 universe u
 

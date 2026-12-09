@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularLimitRegularity
-import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularLimitRegularity
+public import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
+
+@[expose] public section
 
 /-! # A jointly measurable annular clock limit
 

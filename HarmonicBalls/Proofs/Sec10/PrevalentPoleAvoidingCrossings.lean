@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.UniformCrossingComparison
-import HarmonicBalls.Proofs.Sec6.HarnackType
+module
+
+public import HarmonicBalls.Proofs.Sec10.UniformCrossingComparison
+public import HarmonicBalls.Proofs.Sec6.HarnackType
+
+@[expose] public section
 
 /-! # Prevalence of displaced crossing bounds -/
 

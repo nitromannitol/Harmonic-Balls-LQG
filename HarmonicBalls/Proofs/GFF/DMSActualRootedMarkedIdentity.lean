@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.DMSWholePlaneMarkedChainProved
-import HarmonicBalls.FirstPass.S11i.Faithful
+module
+
+public import HarmonicBalls.Proofs.GFF.DMSWholePlaneMarkedChainProved
+public import HarmonicBalls.FirstPass.S11i.Faithful
+
+@[expose] public section
 
 /-!
 # Marked local field identity

@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11h.CountableSup
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Frozen.S11g
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.FirstPass.S11h.CountableSup
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Frozen.S11g
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-! # Measurability of the third pinch event
 
@@ -93,6 +97,5 @@ theorem aemeasurable_ofReal_setDist {Ω : Type*} [MeasurableSpace Ω] (P : Measu
   exact aemeasurable_iInf_countable P (S₁ ×ˢ S₂) (fun ω p => ENNReal.ofReal (D ω p.1 p.2))
     (fun p => hmeas p.1 p.2)
     (hcont.mono fun ω hω => (ENNReal.continuous_ofReal.comp hω).continuousOn)
-
 
 end HarmonicBalls

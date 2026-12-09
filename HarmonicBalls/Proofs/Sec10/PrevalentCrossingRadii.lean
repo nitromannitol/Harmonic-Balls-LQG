@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PrevalentPoleAvoidingCrossings
-import HarmonicBalls.Proofs.Sec10.DoubleEndpointSelection
+module
+
+public import HarmonicBalls.Proofs.Sec10.PrevalentPoleAvoidingCrossings
+public import HarmonicBalls.Proofs.Sec10.DoubleEndpointSelection
+
+@[expose] public section
 
 /-! # Near-pole crossing bounds at prevalent radii -/
 
@@ -97,6 +101,5 @@ theorem ae_eventually_pole_avoiding_crossings_at_good_radius
     linarith
   have hcount := hgood ω ρ ⟨hρpos, hρlt⟩ x₀ hE z hz t ht hdomain w hnear6
   exact hcount.trans (by exact_mod_cast Nat.ceil_mono (one_div_le_one_div_of_le ha haα))
-
 
 end HarmonicBalls

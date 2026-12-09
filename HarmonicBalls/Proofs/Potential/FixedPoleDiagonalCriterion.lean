@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.TransposedChangedSourceObstruction
-import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
+module
+
+public import HarmonicBalls.Proofs.Potential.TransposedChangedSourceObstruction
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorGreen
+
+@[expose] public section
 
 /-! # Fixed-pole diagonal criterion
 
@@ -63,6 +67,5 @@ theorem exists_continuousAt_fixedPole_correction_iff
     · subst x
       simp [greenPotential, greenFunction_self, H, hzero]
     · exact hoff x hx hxz
-
 
 end HarmonicBalls

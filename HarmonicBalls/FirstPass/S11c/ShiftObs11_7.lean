@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.S11c.BadSetMeasurable11_7
-import HarmonicBalls.Proofs.Potential.Fundamental
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.S11c.BadSetMeasurable11_7
+public import HarmonicBalls.Proofs.Potential.Fundamental
+
+@[expose] public section
 
 /-!
 # Lemma 11.7, the Campbell reference observation is the insertion-zero rooted observation shifted by `b`

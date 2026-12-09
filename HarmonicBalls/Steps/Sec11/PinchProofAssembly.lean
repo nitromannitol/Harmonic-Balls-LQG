@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchProofGeometry
-import HarmonicBalls.Steps.Sec11.PinchAuxiliaryAssembly
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchProofGeometry
+public import HarmonicBalls.Steps.Sec11.PinchAuxiliaryAssembly
+
+@[expose] public section
 
 /-! # Assembly of the local pinch event from the proof configuration
 

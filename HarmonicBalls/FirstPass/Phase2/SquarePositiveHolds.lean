@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs29
-import HarmonicBalls.FirstPass.Phase2.BallMassBoundsHolds
-import HarmonicBalls.FirstPass.Phase2.CoordChangeZeroHolds
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs29
+public import HarmonicBalls.FirstPass.Phase2.BallMassBoundsHolds
+public import HarmonicBalls.FirstPass.Phase2.CoordChangeZeroHolds
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+
+@[expose] public section
 
 /-!
 # Positivity, full support and volume growth of the LQG measure, without hypotheses

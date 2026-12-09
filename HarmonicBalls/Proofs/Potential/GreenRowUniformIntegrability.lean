@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenPoleL1Continuity
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenPoleL1Continuity
+
+@[expose] public section
 
 /-!
 # Uniform absolute continuity of the zero-extended Green rows

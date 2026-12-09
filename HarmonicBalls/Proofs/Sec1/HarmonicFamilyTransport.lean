@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section1
+module
+
+public import HarmonicBalls.Draft.Section1
+
+@[expose] public section
 
 /-! # Transport of harmonic ball families at positive times -/
 

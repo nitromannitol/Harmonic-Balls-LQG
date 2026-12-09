@@ -1,4 +1,8 @@
-import HarmonicBalls.Proposed.PfefferMetricScaling
+module
+
+public import HarmonicBalls.Proposed.PfefferMetricScaling
+
+@[expose] public section
 
 /-! # Logarithmic ratios for power laws -/
 

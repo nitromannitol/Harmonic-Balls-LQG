@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInnerSupremum
-import HarmonicBalls.Proofs.Potential.LQGClockInnerOccupationTransfer
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInnerSupremum
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerOccupationTransfer
+
+@[expose] public section
 
 /-! # Integrable bounds for inner clock increments
 

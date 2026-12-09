@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
-import HarmonicBalls.LPStage.CircleAverageApprox2
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+public import HarmonicBalls.LPStage.CircleAverageApprox2
+
+@[expose] public section
 
 /-! # Affine invariance of the whole-plane GFF: LP form
 

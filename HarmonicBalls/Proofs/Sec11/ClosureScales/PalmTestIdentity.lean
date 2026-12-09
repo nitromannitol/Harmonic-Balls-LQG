@@ -1,14 +1,18 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.GaussianExpTilt
-import HarmonicBalls.Proofs.Sec11.ClosureScales.GaussianFamilyLaw
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleGaussianMoment
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
-import HarmonicBalls.Proofs.Sec11.ClosureScales.GammaCovarianceShift
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFirstMoment
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedComparison
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedL1
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFatou
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.GaussianExpTilt
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.GaussianFamilyLaw
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleGaussianMoment
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.GammaCovarianceShift
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFirstMoment
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedComparison
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedL1
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFatou
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+
+@[expose] public section
 
 /-! # Route (A), Palm identity: the product-test case of Step M
 

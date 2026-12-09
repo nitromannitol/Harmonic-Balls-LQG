@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularityOriginNonatomic
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularityOriginNonatomic
+
+@[expose] public section
 
 /-! # Volume growth without a non-atomicity input
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8d.DensityComparison
-import HarmonicBalls.Defs.Annuli
+module
+
+public import HarmonicBalls.FirstPass.S8d.DensityComparison
+public import HarmonicBalls.Defs.Annuli
+
+@[expose] public section
 
 /-! # helper: comparison of the very-good criteria under a density
 
@@ -91,6 +95,5 @@ theorem s8d_annulusBallMassSize_comparable (lam μ : Measure ℂ) (x₀ : ℂ) (
     rw [← mul_div_assoc]
     exact ENNReal.div_le_div_right
       (hbd (ball z r) measurableSet_ball (ball_subset_annulus_of_mem x₀ z ρ r hz hr.2)).2 _
-
 
 end HarmonicBalls

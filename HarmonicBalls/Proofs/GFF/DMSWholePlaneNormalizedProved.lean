@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.DMSWholePlaneConsumers
+module
+
+public import HarmonicBalls.Proofs.GFF.DMSWholePlaneConsumers
+
+@[expose] public section
 
 /-!
 # Duplantier-Miller-Sheffield, Lemma A.10, whole-plane clause: the normalized form

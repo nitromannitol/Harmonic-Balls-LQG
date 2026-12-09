@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11r.RootedFinite
-import HarmonicBalls.FirstPass.S11r.RootedLocality
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedFinite
+public import HarmonicBalls.FirstPass.S11r.RootedLocality
+
+@[expose] public section
 
 /-!
 # triangle inequality of the internal metric of a symmetric function on a set

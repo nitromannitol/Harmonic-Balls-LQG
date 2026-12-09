@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import LatticeProb.Prob.WeylMassMeasurable
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import LatticeProb.Prob.WeylMassMeasurable
+
+@[expose] public section
 
 /-!
 # The Weyl-shifted LQG mass is AE-measurable (derived, no hypothesis)

@@ -1,9 +1,12 @@
-import HarmonicBalls.FirstPass.S11i.Step8Calibration
-import HarmonicBalls.FirstPass.S11i.Corrected11_13
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8Calibration
+public import HarmonicBalls.FirstPass.S11i.Corrected11_13
+
+@[expose] public section
 
 /-!
 # Step 8 calibration at the canonical exponent: the Lemma 11.12 event with its almost-sure equivalence
-
 
 `pinchLocalCertificate_canonical_of_inputs` exports one Borel set `E` of pairings on `B₇(0)` that is simultaneously:
 
@@ -92,6 +95,5 @@ theorem pinchLocalCertificate_canonical_of_inputs
   intro Ω _ P hC hcirc μ D hgff hμ hD
   obtain ⟨_, hiff⟩ := hE γ hαQ Ω P hC hcirc μ D hgff hμ hD
   exact hiff
-
 
 end HarmonicBalls.S11i.Step8CalibrationCanonical

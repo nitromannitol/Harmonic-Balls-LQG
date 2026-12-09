@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.ReflectedBrownianMarkov
-import HarmonicBalls.Proofs.Potential.BrownianOriginOccupationDensity
-import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedBrownianMarkov
+public import HarmonicBalls.Proofs.Potential.BrownianOriginOccupationDensity
+public import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+
+@[expose] public section
 
 /-!
 # Green potentials of reflected Brownian motion in the unit square

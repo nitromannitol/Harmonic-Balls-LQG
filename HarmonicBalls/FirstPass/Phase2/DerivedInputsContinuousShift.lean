@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs38
-import HarmonicBalls.FirstPass.Phase2.WeylContinuousShiftDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs38
+public import HarmonicBalls.FirstPass.Phase2.WeylContinuousShiftDerived
+
+@[expose] public section
 
 /-!
 # Derived-input forms: Fact 2.2 I for continuous shifts supplied from the field axioms

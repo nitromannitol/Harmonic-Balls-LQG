@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusPointAvoidanceAssembly
-import HarmonicBalls.Proofs.Sec6.RecenteredGoodAnnulusLocality
-import HarmonicBalls.Steps.Sec11.AnnulusDilation
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusPointAvoidanceAssembly
+public import HarmonicBalls.Proofs.Sec6.RecenteredGoodAnnulusLocality
+public import HarmonicBalls.Steps.Sec11.AnnulusDilation
+
+@[expose] public section
 
 /-! # Scaling point avoidance on annuli
 

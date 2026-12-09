@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.SingularCutoffWeylComparison
-import HarmonicBalls.Steps.Sec11.InternalMetricExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec11.SingularCutoffWeylComparison
+public import HarmonicBalls.Steps.Sec11.InternalMetricExhaustion
+
+@[expose] public section
 
 /-! # Exhaustion of singular Weyl metrics
 
@@ -106,8 +110,5 @@ theorem IsWholePlaneGFF.ae_internal_singularMetric_weylShift_punctured_eq_iInf
     (fun n => punctured_open_exhaustion_mono (U n)) haway
   filter_upwards [hres] with ω hω n x y
   simpa only [V, punctured_open_exhaustion] using hω n x y
-
-
-
 
 end HarmonicBalls

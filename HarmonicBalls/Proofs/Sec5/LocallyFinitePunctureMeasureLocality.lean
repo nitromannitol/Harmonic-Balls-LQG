@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureAdmissibility
-import HarmonicBalls.Proofs.Sec5.FinitePunctureMeasureLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureAdmissibility
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureMeasureLocality
+
+@[expose] public section
 
 /-! # Locality after locally finite point deletion -/
 

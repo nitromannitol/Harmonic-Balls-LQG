@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11asMeasure
+module
+
+public import HarmonicBalls.FirstPass.S11asMeasure
+
+@[expose] public section
 
 /-!
 # Almost-sure Block 2 for the mass clause

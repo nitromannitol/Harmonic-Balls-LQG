@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.PhaseTorusLebesgue
-import HarmonicBalls.Proofs.Sec8.PhaseErgodicFactor
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodProbability
-import HarmonicBalls.Proofs.Sec8.JointGoodScaleMean
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseTorusLebesgue
+public import HarmonicBalls.Proofs.Sec8.PhaseErgodicFactor
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodProbability
+public import HarmonicBalls.Proofs.Sec8.JointGoodScaleMean
+
+@[expose] public section
 
 /-! # Phase-torus block frequencies
 

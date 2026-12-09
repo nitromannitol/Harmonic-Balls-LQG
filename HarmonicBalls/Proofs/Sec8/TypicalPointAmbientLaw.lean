@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedAmbientMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedAmbientMeasureLaw
+
+@[expose] public section
 
 /-! # Typical-point frequency with a γ-log singular reference
 

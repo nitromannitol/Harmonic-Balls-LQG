@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedExistence
-import HarmonicBalls.Proofs.Potential.LQGClockExpectedExitFinite
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedExistence
+public import HarmonicBalls.Proofs.Potential.LQGClockExpectedExitFinite
+
+@[expose] public section
 
 /-! # Time-change properties of LQG clocks
 
@@ -225,7 +229,6 @@ theorem exists_ae_isLQGClock_fieldCircleAverage_zero_continuous_monotone
   refine ⟨F, ?_⟩
   filter_upwards [hF, ae_continuous_fieldCircleAverage hh α] with ω hω hc
   exact ⟨hω, ae_zero_continuous_monotone_of_isLQGClock (fun k => hc _ (dyadicScale_pos k)) hω⟩
-
 
 /-- For almost every field, the expected exit time of Liouville Brownian motion from every smooth
 bounded domain is finite from every start in it, for every family of LQG clocks of the inserted

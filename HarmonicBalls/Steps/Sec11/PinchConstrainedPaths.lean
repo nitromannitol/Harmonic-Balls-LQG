@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.InternalPinchScales
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalPinchScales
+
+@[expose] public section
 
 /-! # Constrained paths for the strengthened pinch event
 

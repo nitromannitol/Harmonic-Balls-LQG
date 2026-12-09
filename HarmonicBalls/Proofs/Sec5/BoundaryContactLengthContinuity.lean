@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.InteriorHausdorffContinuity
-import HarmonicBalls.Proofs.Sec5.BoundaryJumpCount
-import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
+module
+
+public import HarmonicBalls.Proofs.Sec5.InteriorHausdorffContinuity
+public import HarmonicBalls.Proofs.Sec5.BoundaryJumpCount
+public import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
+
+@[expose] public section
 
 /-! # Right continuity and boundary-contact length
 
@@ -136,6 +140,5 @@ theorem ae_cluster_right_continuity_iff_boundary_contact_length
   · intro hnull
     by_contra hfail
     exact (ne_of_gt (hpositive z hz t ht hfail)) hnull
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.MetricField
-import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+module
+
+public import HarmonicBalls.Steps.Sec11.MetricField
+public import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+
+@[expose] public section
 
 /-! # Zero-weight identity for singular-field metrics
 

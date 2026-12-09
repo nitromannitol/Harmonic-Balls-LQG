@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureDecoder
-import HarmonicBalls.Proofs.Sec11.JointNormalizedSmoothShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureDecoder
+public import HarmonicBalls.Proofs.Sec11.JointNormalizedSmoothShift
+
+@[expose] public section
 
 /-! # Joint normalized measure and local metric under smooth shifts
 
@@ -154,7 +158,5 @@ theorem IsWholePlaneGFF.exists_dyadic_joint_measure_metric_decoder_of_diameter_m
   obtain ⟨R, hR, F, hFm, hFbase, hFshift⟩ :=
     h.exists_joint_shifted_measure_metric_decoder hμ hfull hε c G hG hGeq p hp
   exact ⟨c, R, hR.1, hR.2, hc, F, hFm, hFbase, hFshift⟩
-
-
 
 end HarmonicBalls

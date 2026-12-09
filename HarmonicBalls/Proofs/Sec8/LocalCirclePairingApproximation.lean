@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
-import HarmonicBalls.Proofs.Sec8.CommonApproximationLaw
-import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec8.CenteredCircleLocal
+public import HarmonicBalls.Proofs.Sec8.CommonApproximationLaw
+public import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
+
+@[expose] public section
 
 /-! # Local test approximations of centered circles
 

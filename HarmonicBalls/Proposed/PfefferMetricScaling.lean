@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.Defs.Notation
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.Notation
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-! # Weak LQG metrics and scale normalization
 

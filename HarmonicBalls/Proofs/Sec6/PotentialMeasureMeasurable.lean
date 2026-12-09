@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PotentialRatioScaling
-import Mathlib.MeasureTheory.Measure.GiryMonad
+module
+
+public import HarmonicBalls.Proofs.Sec6.PotentialRatioScaling
+public import Mathlib.MeasureTheory.Measure.GiryMonad
+
+@[expose] public section
 
 /-!
 # Measurability of Green potentials as functions of the measure

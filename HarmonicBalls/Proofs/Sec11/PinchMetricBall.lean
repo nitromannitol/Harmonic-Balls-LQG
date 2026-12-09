@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchInner
-import HarmonicBalls.Proofs.Sec11.PinchOuter
-import HarmonicBalls.Steps.Sec11.MetricField
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchInner
+public import HarmonicBalls.Proofs.Sec11.PinchOuter
+public import HarmonicBalls.Steps.Sec11.MetricField
+
+@[expose] public section
 
 /-!
 # Lemma 11.14 from the staged metric-field proposition

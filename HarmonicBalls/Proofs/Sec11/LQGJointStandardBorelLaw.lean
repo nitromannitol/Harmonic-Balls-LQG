@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.LQGJointFieldMeasureLaw
-import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
+module
+
+public import HarmonicBalls.Proofs.Sec11.LQGJointFieldMeasureLaw
+public import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
+
+@[expose] public section
 
 /-! # Joint law of LQG measure and standard Borel field observations -/
 
@@ -66,6 +70,5 @@ theorem IsWholePlaneGFF.identDistrib_lqgMeasure_metric_of_common_observable
     hD'.mono fun ω hω => congrArg (Prod.mk (μ' ω)) hω
   exact ((IdentDistrib.of_ae_eq hd.aemeasurable_fst heq).symm.trans hd).trans
     (IdentDistrib.of_ae_eq hd.aemeasurable_snd heq')
-
 
 end HarmonicBalls

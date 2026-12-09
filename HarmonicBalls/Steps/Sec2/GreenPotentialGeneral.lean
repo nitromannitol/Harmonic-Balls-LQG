@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Defs.Obstacle
+module
+
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Defs.Obstacle
+
+@[expose] public section
 
 /-!
 # General-domain Green potential estimate

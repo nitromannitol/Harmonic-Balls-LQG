@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingScaledHarnack
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusLQG
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingScaledHarnack
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingAnnulusLQG
+
+@[expose] public section
 
 /-! # LQG component Harnack bounds at all scales -/
 

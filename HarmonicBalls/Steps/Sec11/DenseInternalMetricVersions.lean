@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ContinuousMetricVersions
+module
+
+public import HarmonicBalls.Steps.Sec11.ContinuousMetricVersions
+
+@[expose] public section
 
 /-! # Extension of internal metric observables from a dense set -/
 
@@ -47,6 +51,5 @@ theorem exists_internalMetric_version_of_dense
       atTop = _ at hl
     simp only [fun n => heq _ (hq ⟨x, hx⟩ n) _ (hq ⟨y, hy⟩ n)] at hl
     simpa only [H, hx, hy, ↓reduceDIte] using hl.symm
-
 
 end HarmonicBalls

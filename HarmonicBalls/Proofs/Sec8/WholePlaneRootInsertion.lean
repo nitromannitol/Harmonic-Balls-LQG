@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedShiftMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedShiftMeasurability
+
+@[expose] public section
 
 /-! # Measurability of the whole-plane rooted insertion
 

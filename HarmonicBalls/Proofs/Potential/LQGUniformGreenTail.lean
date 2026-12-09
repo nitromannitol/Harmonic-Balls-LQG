@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGGMCGreenIntegralLimit
-import HarmonicBalls.Proofs.Potential.LQGSingularContinuumBallPower
-import HarmonicBalls.Proofs.Potential.LQGActualLimitBallPower
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGGMCGreenIntegralLimit
+public import HarmonicBalls.Proofs.Potential.LQGSingularContinuumBallPower
+public import HarmonicBalls.Proofs.Potential.LQGActualLimitBallPower
+
+@[expose] public section
 
 /-!
 # Uniform local Green integrals for singular LQG
@@ -72,7 +76,6 @@ theorem green_integral_ball_le_of_local_mass_growth {O : Set ℂ} {R C β r₀ r
     (∫ y, greenFunction O x y ∂((ν.restrict (ball x d)).restrict (ball x r))) ≤ _ at h
   rw [heq] at h
   exact h
-
 
 /-- The actual singular measure and all continuum approximations have a common
 small-ball Green bound on every bounded disk. -/

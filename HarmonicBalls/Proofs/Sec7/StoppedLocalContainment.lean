@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec7.StoppedLocalRegularization
-import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+module
+
+public import HarmonicBalls.Proofs.Sec7.StoppedLocalRegularization
+public import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+
+@[expose] public section
 
 /-! # Local containment at a random time
 

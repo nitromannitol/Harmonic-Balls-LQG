@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.OpenHorizonPositivity
-import HarmonicBalls.Proofs.Sec5.ClusterMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec5.OpenHorizonPositivity
+public import HarmonicBalls.Proofs.Sec5.ClusterMeasurability
+
+@[expose] public section
 
 /-! # Field-local regularized family at first contact -/
 

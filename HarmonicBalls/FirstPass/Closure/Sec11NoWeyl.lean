@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Closure.Sec11
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+module
+
+public import HarmonicBalls.FirstPass.Closure.Sec11
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+
+@[expose] public section
 
 /-! # Section 11 closures without the Weyl hypothesis
 

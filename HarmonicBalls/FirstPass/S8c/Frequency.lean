@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8c.PhaseTail
-import HarmonicBalls.FirstPass.Frozen.S8c
+module
+
+public import HarmonicBalls.FirstPass.S8c.PhaseTail
+public import HarmonicBalls.FirstPass.Frozen.S8c
+
+@[expose] public section
 
 /-! # Block frequencies from Cesàro averages (deterministic step of G-8-2 section 3)
 
@@ -71,6 +75,5 @@ theorem ae_eventually_frequency_of_birkhoff (hB : BirkhoffPointwiseErgodic.{u}) 
       (1 - ζ) * (N : ℝ) ≤ ∑ n ∈ Finset.Icc (N + 1) (2 * N), f (T^[n] y) := by
   filter_upwards [hB Y ν T f hT herg hf hbd] with y hy
   exact eventually_block_sum_ge_of_average_tendsto (fun n => f (T^[n] y)) _ ζ hmean hy
-
 
 end HarmonicBalls

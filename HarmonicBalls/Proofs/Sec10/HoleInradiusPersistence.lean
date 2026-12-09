@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HoleCompactPersistence
-import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleCompactPersistence
+public import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
+
+@[expose] public section
 
 /-! # Persistence of hole inradii
 

@@ -1,13 +1,17 @@
-import HarmonicBalls.FirstPass.S11c
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs40
-import HarmonicBalls.FirstPass.Phase2.BallMassBoundsHolds
-import HarmonicBalls.FirstPass.Phase2.CampbellRestrictionHolds
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
-import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftHolds
-import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
-import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+module
+
+public import HarmonicBalls.FirstPass.S11c
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs40
+public import HarmonicBalls.FirstPass.Phase2.BallMassBoundsHolds
+public import HarmonicBalls.FirstPass.Phase2.CampbellRestrictionHolds
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftHolds
+public import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
+public import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+
+@[expose] public section
 
 /-!
 # Lemma 11.7 without hypotheses

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.SingularRootedFrequencyAssembly
-import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
+module
+
+public import HarmonicBalls.Proofs.Sec8.SingularRootedFrequencyAssembly
+public import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
+
+@[expose] public section
 
 /-! # Rooted frequency from an existing regular measure
 

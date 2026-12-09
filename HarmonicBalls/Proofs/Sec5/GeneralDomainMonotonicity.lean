@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
-import HarmonicBalls.Draft.Section5
+module
+
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+public import HarmonicBalls.Draft.Section5
+
+@[expose] public section
 
 /-!
 # Domain monotonicity under a Green-function boundary hypothesis

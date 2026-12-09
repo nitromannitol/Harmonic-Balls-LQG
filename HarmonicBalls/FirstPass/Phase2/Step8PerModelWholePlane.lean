@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.Step8PerModelFrequency
-import HarmonicBalls.FirstPass.S11i.Step8ZoomFrequency
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8PerModelFrequency
+public import HarmonicBalls.FirstPass.S11i.Step8ZoomFrequency
+
+@[expose] public section
 
 /-!
 # The per-model certificate frequency from the whole-plane frequency at dyadic radii

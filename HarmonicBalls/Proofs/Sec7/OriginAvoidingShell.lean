@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec7.LatticeApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec7.LatticeApproximation
+
+@[expose] public section
 
 /-!
 # A shell separated from the singularity

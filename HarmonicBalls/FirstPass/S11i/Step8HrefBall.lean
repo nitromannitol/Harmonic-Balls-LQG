@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11i.Step8Modified
-import HarmonicBalls.FirstPass.S11i.Step8Href
-import HarmonicBalls.FirstPass.S11i.Step8Normalized
-import HarmonicBalls.FirstPass.S11i.Step8MarkedMem
-import HarmonicBalls.FirstPass.S11i.Step8Frequency
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8Modified
+public import HarmonicBalls.FirstPass.S11i.Step8Href
+public import HarmonicBalls.FirstPass.S11i.Step8Normalized
+public import HarmonicBalls.FirstPass.S11i.Step8MarkedMem
+public import HarmonicBalls.FirstPass.S11i.Step8Frequency
+
+@[expose] public section
 
 /-!
 # `href` on a ball for the normalized pair (Step 8)

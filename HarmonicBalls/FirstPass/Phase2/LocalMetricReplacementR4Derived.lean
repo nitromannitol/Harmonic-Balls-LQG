@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementGlue
-import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementRootedReduction
-import HarmonicBalls.FirstPass.Phase2.DecoderRootedTransferProportional
-import HarmonicBalls.FirstPass.LPBridge.MarkedRootingIdentity
-import HarmonicBalls.FirstPass.Phase2.RootedInsertionContinuityDerived
-import HarmonicBalls.FirstPass.Phase2.LengthUnivDerived
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementGlue
+public import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementRootedReduction
+public import HarmonicBalls.FirstPass.Phase2.DecoderRootedTransferProportional
+public import HarmonicBalls.FirstPass.LPBridge.MarkedRootingIdentity
+public import HarmonicBalls.FirstPass.Phase2.RootedInsertionContinuityDerived
+public import HarmonicBalls.FirstPass.Phase2.LengthUnivDerived
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+
+@[expose] public section
 
 /-!
 # The local metric replacement statement, derived

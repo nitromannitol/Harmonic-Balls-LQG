@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.JointSmoothShiftCircle
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointSmoothShiftCircle
+
+@[expose] public section
 
 /-! # Pinned unit-circle observables under field shifts
 
@@ -35,6 +39,5 @@ theorem IsWholePlaneGFF.exists_joint_pinned_unit_circle_shift_decoder
     rw [fieldCircleAverage_eq α (hcirc ω) one_pos 0, hpin]
     simp
   simpa [href, hgpin] using hcorrect g hg z hz
-
 
 end HarmonicBalls

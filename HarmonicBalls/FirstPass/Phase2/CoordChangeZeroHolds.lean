@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCRatioLimitMeasure
+module
+
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCRatioLimitMeasure
+
+@[expose] public section
 
 /-!
 # Row 2 at `α₀ = 0`: the coordinate change rule of the γ-LQG measure of a whole-plane GFF

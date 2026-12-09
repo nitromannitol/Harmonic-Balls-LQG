@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.Assembly13
+module
+
+public import HarmonicBalls.FirstPass.S11i.Assembly13
+
+@[expose] public section
 
 /-!
 # Lemma 11.13 (corrected): `firstPass_11_13_corrected`

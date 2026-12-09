@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchMetricMeasureObservable
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchMetricMeasureObservable
+
+@[expose] public section
 
 /-! # Canonical metric-measure observables -/
 
@@ -65,6 +69,5 @@ theorem canonicalMetricMeasureObservable_map_eq
   · exact hω.1.trans hω'.1.symm
   · apply Subtype.ext
     exact hω.2.trans hω'.2.symm
-
 
 end HarmonicBalls

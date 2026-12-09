@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedGreenSpectral
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedGreenSpectral
+
+@[expose] public section
 
 /-!
 # The eigenfunction kernel of the centered Green operator

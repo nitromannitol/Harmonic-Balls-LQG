@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
-import HarmonicBalls.Proofs.Sec10.PositiveMassCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
+public import HarmonicBalls.Proofs.Sec10.PositiveMassCrossings
+
+@[expose] public section
 
 /-!
 # Uniform pole neighborhoods on compact subdiscs

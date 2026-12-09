@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.AnnularCircleDensity
-import HarmonicBalls.Proofs.Sec6.AnnulusFrontierAffine
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusCenteredExhaustion
-import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnularCircleDensity
+public import HarmonicBalls.Proofs.Sec6.AnnulusFrontierAffine
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusCenteredExhaustion
+public import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+
+@[expose] public section
 
 /-! # Centered circle averages on an annular exhaustion
 

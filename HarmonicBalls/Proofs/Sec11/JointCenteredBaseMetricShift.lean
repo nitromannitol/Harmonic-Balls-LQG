@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CenteredShiftDecoder
-import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec11.CenteredShiftDecoder
+public import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureDecoder
+
+@[expose] public section
 
 /-! # Joint measure and centered base metric under smooth shifts
 
@@ -88,6 +92,5 @@ theorem IsWholePlaneGFF.exists_joint_measure_centered_baseMetric_shift_decoder
     exact hm
   · funext n
     exact hg' n
-
 
 end HarmonicBalls

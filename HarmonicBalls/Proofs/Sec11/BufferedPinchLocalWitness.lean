@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PositiveMomentPinchLocality
-import HarmonicBalls.Proofs.Sec11.BufferedPinchCanonicalLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.PositiveMomentPinchLocality
+public import HarmonicBalls.Proofs.Sec11.BufferedPinchCanonicalLaw
+
+@[expose] public section
 
 /-! # Local witness from a buffered pinch event
 
@@ -57,6 +61,5 @@ theorem IsPinchPointProofConfiguration.local_witness_of_buffered_event
     hC hcirc D μ haxioms hgff hγ hγ₂ (gamma_lt_lqgQ hγ hγ₂) hD X hX hdecode hshiftLaw hA
   exact exists_local_internal_pinch_liouvilleCharge_of_positive_moments P hC hcirc μ D
     h.toIsPinchPointConfiguration M p hgff hμ hfull haxioms hγ hγ₂ hξ hp hD hpos
-
 
 end HarmonicBalls

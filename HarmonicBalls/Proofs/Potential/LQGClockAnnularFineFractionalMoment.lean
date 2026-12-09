@@ -1,18 +1,22 @@
-import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
-import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularCoarseCellMoment
-import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupation
-import HarmonicBalls.Proofs.Sec6.BrownianScaling
-import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
-import LatticeProb.LQG.MassMoments.LQGMassMoment
-import LatticeProb.LQG.MassMoments.LQGMassSquares
-import LatticeProb.LQG.MassMoments.LQGSubSquareGaussian
-import LatticeProb.LQG.MassMoments.LQGSubSquareLimit
-import LatticeProb.Prob.GaussianComparisonInequalities.GaussKahaneRpow
-import LatticeProb.Prob.GaussianComparisonInequalities.GaussKahane2Const
-import Mathlib.MeasureTheory.Function.UniformIntegrable
-import Mathlib.MeasureTheory.Function.SimpleFuncDense
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularCoarseCellMoment
+public import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupation
+public import HarmonicBalls.Proofs.Sec6.BrownianScaling
+public import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+public import LatticeProb.LQG.MassMoments.LQGMassMoment
+public import LatticeProb.LQG.MassMoments.LQGMassSquares
+public import LatticeProb.LQG.MassMoments.LQGSubSquareGaussian
+public import LatticeProb.LQG.MassMoments.LQGSubSquareLimit
+public import LatticeProb.Prob.GaussianComparisonInequalities.GaussKahaneRpow
+public import LatticeProb.Prob.GaussianComparisonInequalities.GaussKahane2Const
+public import Mathlib.MeasureTheory.Function.UniformIntegrable
+public import Mathlib.MeasureTheory.Function.SimpleFuncDense
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+@[expose] public section
 
 /-! # Fine-scale moments of inserted circle averages
 
@@ -353,7 +357,6 @@ theorem ae_annular_inserted_clock_cell_le_uninserted
       lintegral_mono fun t => hω (b t)
     _ = _ := lintegral_const_mul' _ _ ENNReal.ofReal_ne_top
 
-
 /-- The fractional moment of an inserted annular time cell is controlled by
 that of the corresponding uninserted cell, uniformly in the smoothing scale. -/
 theorem lintegral_prod_brownian_annular_inserted_cell_rpow_le_uninserted
@@ -422,8 +425,6 @@ theorem covariance_circle_le_log_max
     rw [max_eq_right (le_of_not_ge hdist)]
     exact h
 
-
-
 /-- Positive moments of finite weighted circle-average samples on two pieces
 are bounded by those of the independent-piece comparison field. -/
 theorem integral_rpow_subSquareField_le
@@ -455,7 +456,6 @@ theorem integral_rpow_subSquareField_le
     (fun i => hh.integral_subSquareField γ (mul_pos hR hδ) piece pt i)
     (fun i => hh.integral_subSquareComparison γ hR hδ piece pt i)
     (fun i j => hh.covariance_subSquareField_le γ hk hδ hδ2 piece pt hpt i j)
-
 
 /-- The two-piece comparison with the normalization constants written in
 terms of the coarse and fine smoothing scales. -/
@@ -493,7 +493,6 @@ theorem integral_rpow_subSquareField_le_explicit
   have hvarY (i : ι) := hh.variance_subSquareComparison γ hR hδ piece pt i (hz _) (hn i)
   simpa only [hvarX, hvarY] using
     integral_rpow_subSquareField_le hh γ hk hδ hδ2 piece pt hpt hp hq
-
 
 /-- The finite two-piece moment comparison also permits vanishing weights. -/
 theorem integral_rpow_subSquareField_le_explicit_nonneg
@@ -731,7 +730,6 @@ theorem integral_rpow_sum_subSquareField_le {Ω : Type*} [MeasurableSpace Ω] {P
     linarith
   exact (integral_rpow_subSquareField_le_explicit_nonneg hh γ hk hδ hδ2 piece pt hpt ha hr).trans
     (integral_rpow_sum_subSquareComparison_le hh γ hR hδ piece pt hc hn a ha hr)
-
 
 /-- A positive power of a finite nonnegative sum of lognormal variables is integrable. -/
 theorem integrable_rpow_sum_exp_gaussian {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
@@ -1298,7 +1296,6 @@ theorem integral_rpow_subSquareField_le_of_occupation
   exact integral_rpow_subSquareField_le_of_finite_measures hh γ hk hδ hδ2 _
     (fun s => ae_mem_subSquareOccupation b u v _ s) hq
 
-
 /-- Fixed-scale comparison for the time spent in the two comparison squares. -/
 theorem integral_rpow_subSquareField_le_of_time_integrals
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
@@ -1744,7 +1741,6 @@ theorem rpow_sum_le_sum_diagonal_add_cross {ι : Type*} [DecidableEq ι] (s : Fi
   congr 1
   ring
 
-
 /-- A fractional pair interaction is bounded by the two diagonal powers. -/
 theorem rpow_mul_le_add_rpow (a b : ℝ≥0∞) {q : ℝ} (hq : 0 ≤ q) :
     (a * b) ^ (q / 2) ≤ a ^ q + b ^ q := by
@@ -1844,7 +1840,6 @@ theorem sum_rpow_mul_squareGridAdjacent_le (s : Finset (ℤ × ℤ))
   convert sum_rpow_mul_le_degree_mul_sum_rpow s a squareGridAdjacent
     (fun {_ _} h => squareGridAdjacent_symm h) 9
     (fun i _ => squareGridAdjacent_card_le s i) hq using 1; norm_num
-
 
 private theorem square_coordinate_separation {r : ℝ} (hr : 0 < r) {a b : ℤ}
     (hab : a + 2 ≤ b ∨ b + 2 ≤ a) {u v : ℝ}
@@ -2143,7 +2138,6 @@ theorem covariance_circle_annularSquare_rescaled
     simp only [Metric.mem_closedBall, dist_zero_right] at h
     linarith
 
-
 /-- Circle-average covariance for two points in a square of the cover. -/
 theorem covariance_circle_annularSquare
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
@@ -2224,7 +2218,6 @@ theorem integral_rpow_annularSquare_atoms_le {Ω ι : Type*} [MeasurableSpace Ω
     exact le_rfl
   exact LatticeProb.Kahane.kahane_rpow_le_add_const (Or.inr hq) ha hX hY hXm hYm C hcov
 
-
 /-- The square comparison permits zero weights and empty atomic families. -/
 theorem integral_rpow_annularSquare_atoms_le_nonneg {Ω ι : Type*} [MeasurableSpace Ω] [Fintype ι]
     {P : Measure Ω} {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
@@ -2266,7 +2259,6 @@ theorem integral_rpow_annularSquare_atoms_le_nonneg {Ω ι : Type*} [MeasurableS
   · have hz : ∀ j, a j = 0 := fun j => le_antisymm
       (le_of_not_gt (fun hj => hpos ⟨j, hj⟩)) (ha j)
     simp [hz, Real.zero_rpow (by linarith : q ≠ 0)]
-
 
 /-- A weighted finite family of normalized Gaussian exponentials has a moment
 bounded by the corresponding one-point moment. -/
@@ -2393,7 +2385,6 @@ theorem integral_rpow_sum_circle_atoms_le
     ring
   exact integral_rpow_sum_exp_gaussian_le X hX hm _ hv a ha hp
 
-
 /-- At a fixed smoothing scale, powers of bounded-mass atomic circle-average
 masses form a uniformly integrable family. -/
 theorem uniformIntegrable_rpow_sum_circle_atoms
@@ -2452,7 +2443,6 @@ theorem uniformIntegrable_rpow_sum_circle_atoms
   exact eLpNorm_two_le_of_integral_sq_le (fun ω => X j ω ^ q)
     (hI j q (by linarith)).aestronglyMeasurable (fun ω => Real.rpow_nonneg (hX0 j ω) q)
     (hsq j) K (hbound j)
-
 
 /-- A rescaled reference-square circle lies in the unit disc. -/
 theorem norm_annularSquare_rescaled_add_le_one {r δ : ℝ}
@@ -2552,8 +2542,6 @@ theorem integral_rpow_annularSquare_le_of_ae_atomic_tendsto
   simp only [hvx, hvy] at hc
   exact hc
 
-
-
 /-- Fixed-scale moment comparison for a finite measure on a grid square. -/
 theorem integral_rpow_annularSquare_le_of_finite_measure
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
@@ -2619,8 +2607,6 @@ theorem integral_rpow_annularSquare_le_of_finite_measure
     have htest : Continuous (fun z : ℂ => Real.exp
         (γ * hcirc ω δ z - γ ^ 2 * (-Real.log δ) / 2)) := by fun_prop
     exact hquad _ htest
-
-
 
 /-- The reference-square image of an annular grid-square occupation measure. -/
 noncomputable def annularSquareOccupation (b : ContinuousPath ℂ) (u v δ r : ℝ)
@@ -2737,7 +2723,6 @@ theorem integral_rpow_annularSquare_le_of_time_integrals
   exact ⟨h.1.congr hFq, h.2.1.congr hGq, by
     rw [← integral_congr_ae hFq, ← integral_congr_ae hGq]
     exact h.2.2⟩
-
 
 /-- The log-variance normalization equals the circle-average GMC density. -/
 theorem gmcDensity_eq_exp_normalized {Ω : Type*} (hcirc : Ω → ℝ → ℂ → ℝ)
@@ -2892,7 +2877,6 @@ theorem lintegral_rescaled_path_occupation (x z : ℂ) (c : ℝ≥0) (hc : 0 < c
   simp only [scaledCenteredPlanarPath, ContinuousMap.coe_mk]
   simp only [div_eq_mul_inv, Complex.real_smul, Complex.ofReal_inv]
   ring
-
 
 /-- Brownian scaling transfers restricted occupation moments to the standard law. -/
 theorem lintegral_planarBrownianMotion_rescaled_occupation_rpow (x z : ℂ) (c : ℝ≥0) (hc : 0 < c)
@@ -3222,7 +3206,6 @@ theorem aemeasurable_field_annularSquare_moment {Ω : Type*} [MeasurableSpace Ω
   filter_upwards [hHae] with ω hω
   exact heq ω hω b
 
-
 /-- The averaged annular moment is bounded by scaled square moments and a separated term. -/
 theorem lintegral_brownian_field_annular_mass_le_rescaled_add_cell
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
@@ -3276,7 +3259,6 @@ theorem lintegral_brownian_field_annular_mass_le_rescaled_add_cell
       gcongr with i hi
       exact lintegral_brownian_field_annularSquare_le_rescaled hh hr hr10 hδ hδ2 hi γ x u v a hq
 
-
 /-- A subcritical order admits a grid with a small diagonal coefficient. -/
 theorem exists_annular_square_coefficient_lt_half {γ q : ℝ}
     (hq : 1 < q) (hγq : q * γ ^ 2 < 4) :
@@ -3326,7 +3308,6 @@ theorem exists_annular_square_coefficient_lt_half {γ q : ℝ}
     dsimp [ζ]
     ring
   nlinarith [hcoef, hid]
-
 
 /-- The diagonal coefficient is small in the extended nonnegative reals. -/
 theorem exists_annular_square_ennreal_coefficient_lt_half {γ q : ℝ}
@@ -4144,7 +4125,6 @@ theorem planarBrownianMotion_scaled_ball_occupation_moment_le_initial_log_kernel
       gcongr
       simpa only [hunit] using hm
 
-
 /-- A shifted reference-square occupation is bounded by a scaled ball occupation. -/
 theorem planarBrownianMotion_shifted_square_occupation_moment_le (x z : ℂ) (c : ℝ≥0)
     (hc : 0 < c) (u v : ℝ) (hu : 0 ≤ u) (hv : v ≤ c) (n : ℕ) {r : ℝ}
@@ -4189,7 +4169,6 @@ theorem planarBrownianMotion_shifted_square_occupation_moment_le (x z : ℂ) (c 
             · simp [ht]
           _ ≤ _ := lintegral_mono_set htime
     _ ≤ _ := planarBrownianMotion_scaled_ball_occupation_moment_le_initial_log_kernel x (-z) c hc n hr ha
-
 
 /-- The shifted occupation mass equals the time spent in the reference square. -/
 theorem shiftedReferenceOccupation_mass_eq (b : ContinuousPath ℂ) (z : ℂ) (u v : ℝ) :
@@ -4490,7 +4469,6 @@ theorem lintegral_field_brownian_time_shifted_occupation_rpow_le_log_kernel
       exact planarBrownianMotion_time_shifted_square_occupation_rpow_le x z s c hc h hcell n hr hcover ha
         (by linarith) hqk
 
-
 /-- Hitting the inner disc before leaving the outer disc forces inner annulus exit. -/
 theorem hit_closedBall_before_outer_exit_subset_inner_exit (a : ℂ) {r R : ℝ} :
     {ω : ContinuousPath ℂ | ∃ t : ℝ≥0, ‖ω t - a‖ ≤ r ∧
@@ -4546,7 +4524,6 @@ theorem planarBrownian_hit_closedBall_before_exit_le (a : ℂ) {r b R : ℝ}
       have := Real.log_le_log (hr.trans hrb) hbx
       linarith
 
-
 /-- The uniform disc-return bound has a strictly positive escape gap. -/
 theorem log_disc_return_ratio_lt_one {r b R : ℝ} (hr : 0 < r) (hrb : r < b)
     (hbR : b < R) :
@@ -4560,7 +4537,6 @@ theorem log_disc_return_ratio_lt_one {r b R : ℝ} (hr : 0 < r) (hrb : r < b)
     have hlog := Real.log_lt_log hr hrb
     linarith
   exact ENNReal.ofReal_lt_one.mpr hl
-
 
 /-- The concentric open square with three times the side of a grid square. -/
 def tripleGridSquare (r : ℝ) (i : ℤ × ℤ) : Set ℂ :=

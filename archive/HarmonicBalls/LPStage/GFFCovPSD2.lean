@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFFCovSymm
-import HarmonicBalls.LPStage.GFFCovPSD1
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFFCovSymm
+public import HarmonicBalls.LPStage.GFFCovPSD1
+
+@[expose] public section
 
 /-!
 # Positive semidefiniteness of the whole-plane covariance, 2: the pairing and circle representations

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedMassApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedMassApproximation
+
+@[expose] public section
 
 /-! # Common reference and rooted mass approximations
 

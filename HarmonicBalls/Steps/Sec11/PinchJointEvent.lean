@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricPullback
-import HarmonicBalls.Steps.Sec11.PinchJointMeasure
-import HarmonicBalls.Steps.Sec11.PinchMetricDilation
-import HarmonicBalls.Steps.Sec11.PinchMeasurable
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricPullback
+public import HarmonicBalls.Steps.Sec11.PinchJointMeasure
+public import HarmonicBalls.Steps.Sec11.PinchMetricDilation
+public import HarmonicBalls.Steps.Sec11.PinchMeasurable
+
+@[expose] public section
 
 /-! # Joint measurability of pinch events -/
 
@@ -82,6 +86,5 @@ theorem measurableSet_kernel_pinchPointEventWithInternalBounds
   convert hm using 1
   ext p
   exact (pinchPointEventWithInternalBounds_translate (κ p.1) (D p.1) U T Q' Q M r p.2).symm
-
 
 end HarmonicBalls

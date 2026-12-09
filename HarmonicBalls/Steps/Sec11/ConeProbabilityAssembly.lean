@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ConeSingularUniversal
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeSingularUniversal
+
+@[expose] public section
 
 /-! # Assembly of the cone-event probability estimate -/
 

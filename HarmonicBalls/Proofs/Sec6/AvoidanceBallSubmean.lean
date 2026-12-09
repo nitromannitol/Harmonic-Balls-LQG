@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AvoidanceDiscRestart
-import Mathlib.Analysis.SpecialFunctions.PolarCoord
+module
+
+public import HarmonicBalls.Proofs.Sec6.AvoidanceDiscRestart
+public import Mathlib.Analysis.SpecialFunctions.PolarCoord
+
+@[expose] public section
 
 /-! # Polar integration and compact avoidance -/
 

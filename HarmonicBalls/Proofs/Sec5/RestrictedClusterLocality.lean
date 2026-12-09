@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.CompactClusterMeasureLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.CompactClusterMeasureLocality
+
+@[expose] public section
 
 /-! # Locality under restriction of the measure
 

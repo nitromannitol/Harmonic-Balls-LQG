@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11c.JointVersion
-import HarmonicBalls.Proofs.Sec6.JointSingularMeasureMeasurability
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.S11w.BallFinite
+module
+
+public import HarmonicBalls.FirstPass.S11c.JointVersion
+public import HarmonicBalls.Proofs.Sec6.JointSingularMeasureMeasurability
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.S11w.BallFinite
+
+@[expose] public section
 
 /-!
 # Measurability of the mu-weighted Campbell mark integral

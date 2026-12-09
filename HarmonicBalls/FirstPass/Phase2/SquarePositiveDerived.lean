@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # Square positivity of the LQG measure from the existence inputs

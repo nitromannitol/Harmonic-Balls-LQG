@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.DiscFiniteSourceLaplacian
-import HarmonicBalls.Proofs.Sec6.GreenTranslation
+module
+
+public import HarmonicBalls.Proofs.Potential.DiscFiniteSourceLaplacian
+public import HarmonicBalls.Proofs.Sec6.GreenTranslation
+
+@[expose] public section
 
 /-! # Finite-source Green potentials on translated discs
 
@@ -73,6 +77,5 @@ theorem hasLaplacian_translatedDisc_greenPotential {ν : Measure ℂ} [IsFiniteM
   rw [integral_zero_measure, zero_sub] at ht ⊢
   rw [← hleft, ← hright]
   simpa only [ψ, potential_translate_ball, laplacian_comp_add_right] using ht.2.2
-
 
 end HarmonicBalls

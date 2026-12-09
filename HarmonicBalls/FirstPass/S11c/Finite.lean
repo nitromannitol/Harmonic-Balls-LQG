@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.WeylFieldZero
-import HarmonicBalls.Steps.Sec11.WeylScalingOrder
-import HarmonicBalls.Proofs.GFF.MetricXiSign
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylFieldZero
+public import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+public import HarmonicBalls.Proofs.GFF.MetricXiSign
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Finiteness of the Weyl-scaled LQG metric for weights bounded above

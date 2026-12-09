@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.LQGBaseMetricObservable
-import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec11.LQGBaseMetricObservable
+public import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
+
+@[expose] public section
 
 /-! # A singular LQG metric as a field observable
 
@@ -132,6 +136,5 @@ theorem IsWholePlaneGFF.identDistrib_lqgMeasure_singularMetric_observable
   have heq : ∀ᵐ ω ∂P, (μ ω, F (fun o => o.1.eval (hC ω) (hcirc ω))) = (μ ω, D ω) :=
     hEq.mono fun ω hω => congrArg (Prod.mk (μ ω)) hω
   exact (IdentDistrib.of_ae_eq hd.aemeasurable_fst heq).symm.trans hd
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.ConcentricIncrementCovariance
+module
+
+public import HarmonicBalls.Proofs.Sec9.ConcentricIncrementCovariance
+
+@[expose] public section
 
 /-! # Radial circle-average increments
 
@@ -123,6 +127,5 @@ theorem IsWholePlaneGFF.geometric_circle_increment_hasLaw
   refine ⟨hg.aemeasurable, ?_⟩
   rw [hg.map_eq_gaussianReal, h.integral_circle_increment (pow_pos hq (n + 1))
     (pow_pos hq n), h.variance_geometric_circle_increment hq hq1 n]
-
 
 end HarmonicBalls

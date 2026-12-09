@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchContinuousObservation
-import HarmonicBalls.Proofs.Sec11.PinchNormalizedRestriction
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchContinuousObservation
+public import HarmonicBalls.Proofs.Sec11.PinchNormalizedRestriction
+
+@[expose] public section
 
 /-! # Transfer through normalized continuous metric-measure observations -/
 

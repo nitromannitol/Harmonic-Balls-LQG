@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section3
+module
+
+public import HarmonicBalls.Draft.Section3
+
+@[expose] public section
 
 /-!
 # Simultaneous compatibility at all radii

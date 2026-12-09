@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideBaseMetric
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideBaseMetric
+
+@[expose] public section
 
 /-! # Outside locality of the center-to-sphere separation
 

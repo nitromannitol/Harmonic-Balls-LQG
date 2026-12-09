@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.AffineMeasureLaw
-import HarmonicBalls.Proofs.Sec6.LQGFineSupportReduction
-import HarmonicBalls.Proofs.Sec8.GoodEventMeasurable
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.AffineMeasureLaw
+public import HarmonicBalls.Proofs.Sec6.LQGFineSupportReduction
+public import HarmonicBalls.Proofs.Sec8.GoodEventMeasurable
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+
+@[expose] public section
 
 /-! # Affine laws for good annuli
 

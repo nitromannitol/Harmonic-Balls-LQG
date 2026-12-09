@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.UniformSingularPhaseCertificate
-import HarmonicBalls.Proofs.Sec8.RecenteredPhaseLocalEvents
-import HarmonicBalls.Proofs.Sec8.RecenteredVersionIndependence
+module
+
+public import HarmonicBalls.Proofs.Sec8.UniformSingularPhaseCertificate
+public import HarmonicBalls.Proofs.Sec8.RecenteredPhaseLocalEvents
+public import HarmonicBalls.Proofs.Sec8.RecenteredVersionIndependence
+
+@[expose] public section
 
 /-! # Uniform phase-frequency certificates at sampled roots
 

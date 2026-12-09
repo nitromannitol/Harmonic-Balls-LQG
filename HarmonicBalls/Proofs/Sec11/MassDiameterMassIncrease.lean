@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterCoreWeight
-import HarmonicBalls.Proofs.Sec11.LocalConstantWeylShift
-import HarmonicBalls.Steps.Sec11.ConeBumpInclusion
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterCoreWeight
+public import HarmonicBalls.Proofs.Sec11.LocalConstantWeylShift
+public import HarmonicBalls.Steps.Sec11.ConeBumpInclusion
+
+@[expose] public section
 
 /-! # Mass-increasing smooth shift for the mass-diameter argument -/
 

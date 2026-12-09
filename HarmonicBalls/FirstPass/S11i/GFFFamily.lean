@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.GaussianMix
-import HarmonicBalls.Defs.GFF
+module
+
+public import HarmonicBalls.FirstPass.S11i.GaussianMix
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-!
 # Step 8 helper: finite families of GFF pairings are jointly Gaussian

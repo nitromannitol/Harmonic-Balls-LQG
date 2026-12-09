@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.DiscPotentialHolderTranslation
-import HarmonicBalls.Proofs.Sec6.DiscRatioVolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialHolderTranslation
+public import HarmonicBalls.Proofs.Sec6.DiscRatioVolumeGrowth
+
+@[expose] public section
 
 /-! # Disc hitting estimates under volume growth -/
 

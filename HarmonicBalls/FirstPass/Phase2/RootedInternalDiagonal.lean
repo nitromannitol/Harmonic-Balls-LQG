@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.InternalMetricExitLocalization
-import HarmonicBalls.FirstPass.S11r.RootedRootContinuity
-import HarmonicBalls.FirstPass.S11r.VIdentity
+module
+
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricExitLocalization
+public import HarmonicBalls.FirstPass.S11r.RootedRootContinuity
+public import HarmonicBalls.FirstPass.S11r.VIdentity
+
+@[expose] public section
 
 /-!
 # The internal metric of the rooted Weyl scaling tends to `0` at the diagonal

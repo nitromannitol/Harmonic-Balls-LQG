@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11i.CertHcert
-import HarmonicBalls.FirstPass.S11i.CertGeometry
-import HarmonicBalls.FirstPass.S11i.CertWindow
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11i.CertHcert
+public import HarmonicBalls.FirstPass.S11i.CertGeometry
+public import HarmonicBalls.FirstPass.S11i.CertWindow
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Lemma 11.13, Steps 13-14: buffered certificate geometry into the pinch-window count

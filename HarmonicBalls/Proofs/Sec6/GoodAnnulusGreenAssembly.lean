@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusPointAvoidanceAssembly
-import HarmonicBalls.Proofs.Sec6.GeneralDomainStopped
-import HarmonicBalls.Proofs.Sec6.FineSupportLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusPointAvoidanceAssembly
+public import HarmonicBalls.Proofs.Sec6.GeneralDomainStopped
+public import HarmonicBalls.Proofs.Sec6.FineSupportLaw
+
+@[expose] public section
 
 /-! # Good-annulus probability from the stopped Green-potential estimate
 

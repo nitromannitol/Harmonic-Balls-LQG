@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusRegularLaw
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusReduction
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusRegularLaw
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusReduction
+
+@[expose] public section
 
 /-! # Good-annulus probability from point avoidance
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CriterionThreeLatticeApprox
-import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+module
+
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeLatticeApprox
+public import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+
+@[expose] public section
 
 /-! # Boundary obstruction for changing annulus centres
 

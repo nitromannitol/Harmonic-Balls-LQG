@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.SingularCollarGoodAnnulusCounts
-import HarmonicBalls.Proofs.Sec6.RootedRelativeCollar
-import HarmonicBalls.Proofs.Sec6.RelativeCollarScaling
-import HarmonicBalls.Proofs.Sec6.TranslatedCircleNull
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularCollarGoodAnnulusCounts
+public import HarmonicBalls.Proofs.Sec6.RootedRelativeCollar
+public import HarmonicBalls.Proofs.Sec6.RelativeCollarScaling
+public import HarmonicBalls.Proofs.Sec6.TranslatedCircleNull
+
+@[expose] public section
 
 /-! # Relative collars for a singular reference field
 

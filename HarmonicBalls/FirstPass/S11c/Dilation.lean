@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQG
-import Mathlib.MeasureTheory.Measure.Haar.OfBasis
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import HarmonicBalls.Defs.LQG
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+
+@[expose] public section
 
 /-!
 # Proposition 11.7, dilation of the LQG approximations

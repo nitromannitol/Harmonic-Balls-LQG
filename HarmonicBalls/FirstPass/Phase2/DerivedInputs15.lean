@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs14
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
-import HarmonicBalls.FirstPass.S11n.MeasureDecoder
-import HarmonicBalls.FirstPass.S11i.Step8PhysReduction
-import HarmonicBalls.Proofs.Sec2.SingularAtomAtZero
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs14
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs11
+public import HarmonicBalls.FirstPass.S11n.MeasureDecoder
+public import HarmonicBalls.FirstPass.S11i.Step8PhysReduction
+public import HarmonicBalls.Proofs.Sec2.SingularAtomAtZero
+
+@[expose] public section
 
 /-! Binder-hygiene wrappers.
 `HarmonicBalls.lqgMeasureNonatomicAll_of_inputs` discharges the universal non-atomicity binder `hNonat`
@@ -66,7 +70,6 @@ theorem lqgMeasureNonatomicAll_of_inputs
     Ω P γ α₀ hC hcirc
 
 end HarmonicBalls
-
 
 namespace HarmonicBalls.Closure
 open MeasureTheory Filter Topology Set Metric

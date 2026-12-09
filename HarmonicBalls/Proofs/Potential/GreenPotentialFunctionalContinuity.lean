@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.GreenPotentialLInfinityFunctional
-import HarmonicBalls.Proofs.Potential.GreenRowL1Continuous
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenPotentialLInfinityFunctional
+public import HarmonicBalls.Proofs.Potential.GreenRowL1Continuous
+
+@[expose] public section
 
 /-!
 # Operator-norm continuity of the Green functional of a pole on `L∞`

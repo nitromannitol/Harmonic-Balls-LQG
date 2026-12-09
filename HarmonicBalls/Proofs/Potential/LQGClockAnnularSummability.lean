@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularSupremum
-import Mathlib.Analysis.PSeries
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularSupremum
+public import Mathlib.Analysis.PSeries
+
+@[expose] public section
 
 /-! # Summability of annular clock increments
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpLength
+module
+
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpLength
+
+@[expose] public section
 
 /-! # Zero Weyl scaling after a singular-field bump
 

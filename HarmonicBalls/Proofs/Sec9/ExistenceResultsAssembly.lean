@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.NumberedResultsAssembly
-import HarmonicBalls.Proofs.Sec6.SingularityOriginNonatomic
+module
+
+public import HarmonicBalls.Proofs.Sec9.NumberedResultsAssembly
+public import HarmonicBalls.Proofs.Sec6.SingularityOriginNonatomic
+
+@[expose] public section
 
 /-! # Section 9 and 10 results from LQG existence
 

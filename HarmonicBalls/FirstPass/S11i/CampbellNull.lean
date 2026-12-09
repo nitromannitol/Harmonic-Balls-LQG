@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Campbell-to-null step of Lemma 11.13 (write-up sec. 5.3, identities (23)-(25))

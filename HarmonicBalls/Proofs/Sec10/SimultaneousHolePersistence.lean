@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.RationalTimeHoles
-import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
+module
+
+public import HarmonicBalls.Proofs.Sec10.RationalTimeHoles
+public import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
+
+@[expose] public section
 
 /-! # Simultaneous persistence of holes
 

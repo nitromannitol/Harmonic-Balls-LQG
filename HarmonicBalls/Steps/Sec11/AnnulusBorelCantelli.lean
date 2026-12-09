@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ExponentialAnnulusCorridors
-import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+module
+
+public import HarmonicBalls.Steps.Sec11.ExponentialAnnulusCorridors
+public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+
+@[expose] public section
 
 /-! # Annular diameter bounds from Borel–Cantelli
 
@@ -119,6 +123,5 @@ theorem ae_internalMetric_sdiff_zero_eq_of_summable_annulus_exceedance
   intro x y hx hy
   exact hDω.internalMetric_sdiff_zero_eq_of_exponential_annuli hEω hEωnonneg hξ hα
     hgap V hball hzeroω hscaleω hC hbase hx hy
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec4.Basic
-import HarmonicBalls.Steps.Sec4.GreenPotentialBallHolderStep
+module
+
+public import HarmonicBalls.Steps.Sec4.Basic
+public import HarmonicBalls.Steps.Sec4.GreenPotentialBallHolderStep
+
+@[expose] public section
 
 /-!
 # Lemma 4.2 (odometer:cont, line 721): reduction to Sections 2-3, a Green representation step

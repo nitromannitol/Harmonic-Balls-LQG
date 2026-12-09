@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11h.CertScalars11_17
-import HarmonicBalls.FirstPass.S11j.CertificateE1
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.S11h.OuterDiamFinite
+module
+
+public import HarmonicBalls.FirstPass.S11h.CertScalars11_17
+public import HarmonicBalls.FirstPass.S11j.CertificateE1
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.S11h.OuterDiamFinite
+
+@[expose] public section
 
 /-!
 # Lemma 11.17: the set-distance and internal-diameter coordinates

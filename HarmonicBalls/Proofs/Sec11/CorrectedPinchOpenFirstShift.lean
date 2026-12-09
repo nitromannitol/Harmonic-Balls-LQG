@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchUniformFirstShift
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThresholds
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchUniformFirstShift
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThresholds
+
+@[expose] public section
 
 /-! A deterministic smooth shift enforcing the first pinch event. -/
 
@@ -68,6 +72,5 @@ theorem IsPinchPointProofConfiguration.exists_uniform_open_first_event_shift
       gcongr
     exact lt_of_le_of_lt hub (lt_of_lt_of_le hnumQ
       (hscaleQ.trans (h.obstacle_boundary_weyl_lower_bound hD hE hQ hreverse)))
-
 
 end HarmonicBalls

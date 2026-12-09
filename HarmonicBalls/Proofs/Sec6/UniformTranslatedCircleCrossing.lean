@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.CircleCrossingProbability
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusSpatialMap
-import HarmonicBalls.Proofs.Sec6.NearbyAnnulusCompactWitness
+module
+
+public import HarmonicBalls.Proofs.Sec6.CircleCrossingProbability
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusSpatialMap
+public import HarmonicBalls.Proofs.Sec6.NearbyAnnulusCompactWitness
+
+@[expose] public section
 
 /-! # Translation-uniform Brownian circle crossing -/
 

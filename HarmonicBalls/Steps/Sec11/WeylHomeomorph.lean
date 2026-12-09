@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-! # Weyl scaling and changes of coordinates
 
@@ -65,6 +69,5 @@ theorem weylScaling_comp_homeomorph (D : ℂ → ℂ → ℝ) (ξ : ℝ)
     have hpu : (e ∘ p) 0 = e u := by simp [hu]
     have hpv : (e ∘ p) T = e v := by simp [hv]
     exact iInf_le_of_le hpu (iInf_le_of_le hpv (by simp only [Function.comp_apply, le_refl]))
-
 
 end HarmonicBalls

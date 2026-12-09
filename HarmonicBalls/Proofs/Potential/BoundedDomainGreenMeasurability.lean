@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainGreenQuadrature
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainGreenQuadrature
+
+@[expose] public section
 
 /-!
 # Joint measurability of the Green kernel
@@ -78,6 +82,5 @@ theorem measurable_greenFunction_uncurry {O : Set ℂ} (hO : IsOpen O) :
 theorem measurable_greenFunction_uncurry_swap {O : Set ℂ} (hO : IsOpen O) :
     Measurable (fun p : ℂ × ℂ => greenFunction O p.2 p.1) :=
   (measurable_greenFunction_uncurry hO).comp measurable_swap
-
 
 end HarmonicBalls

@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveDerived
-import HarmonicBalls.Proofs.Sec11.PinchOutsideFirstCertificate
-import HarmonicBalls.Proofs.Sec11.PinchOutsideBaseMetric
-import HarmonicBalls.Proofs.Sec11.PinchOutsideAnnulusMass
-import HarmonicBalls.Proofs.Sec11.ExpectedLQGLocalBound
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveDerived
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideFirstCertificate
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideBaseMetric
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideAnnulusMass
+public import HarmonicBalls.Proofs.Sec11.ExpectedLQGLocalBound
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-!
 # Outside representatives of the fixed pinch configuration (Section 11)
@@ -139,6 +143,5 @@ theorem fixed_outside_green_rep {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω
       (ae_lqgMeasure_frontier_annulus_zero_three_six_eq_zero hgff hγ hγ₂ hμ)
       (ae_lqgMeasure_annulus_ne_top hgff hμ) hpos M
   exact ⟨b, hb.mono (comap_localModConstPairings_outside_le_fixedPinnedSigma hC) le_rfl, hbe⟩
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PuncturedDomainExit
-import HarmonicBalls.Proofs.Sec6.AnnulusMassOdometer
+module
+
+public import HarmonicBalls.Proofs.Sec10.PuncturedDomainExit
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassOdometer
+
+@[expose] public section
 
 /-! # Brownian comparison on an annulus containing the pole -/
 

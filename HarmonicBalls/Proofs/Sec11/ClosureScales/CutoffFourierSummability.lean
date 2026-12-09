@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.Laplacian
-import HarmonicBalls.Proofs.Sec11.ClosureScales.GaussianCircleTestIntegral
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAPairingSecondMoment
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.Laplacian
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.GaussianCircleTestIntegral
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAPairingSecondMoment
+
+@[expose] public section
 
 /-!
 # Uniform Fourier second moments and weighted summability of cut-off GFF pairings

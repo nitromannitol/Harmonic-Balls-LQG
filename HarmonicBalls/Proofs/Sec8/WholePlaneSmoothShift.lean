@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.LocalSmoothShiftLaw
-import HarmonicBalls.Proofs.Sec8.MeanZeroTestEquivalence
-import HarmonicBalls.Proofs.Sec8.RootedReferenceLawDomination
-import LatticeProb.LQG.Metric.Field.CameronMartin
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalSmoothShiftLaw
+public import HarmonicBalls.Proofs.Sec8.MeanZeroTestEquivalence
+public import HarmonicBalls.Proofs.Sec8.RootedReferenceLawDomination
+public import LatticeProb.LQG.Metric.Field.CameronMartin
+
+@[expose] public section
 
 /-! # Smooth shifts of whole-plane GFF pairing laws
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.Closure.FixedMassDiameter
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedMassDiameter
+
+@[expose] public section
 
 /-!
 # Fixed-geometry instance with the pinned set outside a neighbourhood of `W` (Section 11)
@@ -65,6 +69,5 @@ theorem fixed_outside_hinside_of_square_dyadic_tail {Ω : Type} [MeasurableSpace
     fixedU fixedV fixedOutside isOpen_ball.measurableSet fixed_square_subset_U fixed_buffer_square
     hfront fixedDelta_pos fixed_sphere_subset_outside 𝔇 h𝔇 fixed_closure_V_compact fixed_V_connected
     fixed_closure_outside_disjoint fixed_square_subset_interior_closure hfull hdata
-
 
 end HarmonicBalls

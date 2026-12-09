@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Closure.Faithful12
-import HarmonicBalls.FirstPass.Closure.Bridge12Canonical
-import HarmonicBalls.FirstPass.Canonical.Stmts
-import HarmonicBalls.FirstPass.Canonical.Novelty
-import HarmonicBalls.FirstPass.Canonical.NotMetricBall
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+module
+
+public import HarmonicBalls.FirstPass.Closure.Faithful12
+public import HarmonicBalls.FirstPass.Closure.Bridge12Canonical
+public import HarmonicBalls.FirstPass.Canonical.Stmts
+public import HarmonicBalls.FirstPass.Canonical.Novelty
+public import HarmonicBalls.FirstPass.Canonical.NotMetricBall
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+
+@[expose] public section
 
 /-!
 # Theorem 1.2 at the canonical Weyl exponent, without `hWeyl`

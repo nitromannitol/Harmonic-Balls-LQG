@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec6.Prevalence
-import HarmonicBalls.Proofs.Sec6.Localization
-import HarmonicBalls.Proofs.Sec2.PolyHighProb
-import HarmonicBalls.Proofs.Sec2.SingularWeight
+module
+
+public import HarmonicBalls.Steps.Sec6.Prevalence
+public import HarmonicBalls.Proofs.Sec6.Localization
+public import HarmonicBalls.Proofs.Sec2.PolyHighProb
+public import HarmonicBalls.Proofs.Sec2.SingularWeight
+
+@[expose] public section
 
 /-!
 # Lemmas 6.3 and 6.6 in the printed `α₀`-uniform order

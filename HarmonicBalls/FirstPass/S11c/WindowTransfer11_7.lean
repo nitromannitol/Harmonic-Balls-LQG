@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11c.ScaleCone11_7
-import HarmonicBalls.FirstPass.S11c.ConeTranslate11_7
-import HarmonicBalls.FirstPass.S11c.IdentifyBad11_7
+module
+
+public import HarmonicBalls.FirstPass.S11c.ScaleCone11_7
+public import HarmonicBalls.FirstPass.S11c.ConeTranslate11_7
+public import HarmonicBalls.FirstPass.S11c.IdentifyBad11_7
+
+@[expose] public section
 
 /-!
 # Lemma 11.7, window transfer (deterministic)

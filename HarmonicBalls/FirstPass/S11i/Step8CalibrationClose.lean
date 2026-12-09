@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11i.Step8CalibrationCanonical
-import HarmonicBalls.FirstPass.S11i.InsertionZeroUnitE
-import HarmonicBalls.FirstPass.S11r.RootedHrefGlobal
-import HarmonicBalls.FirstPass.S11i.Final11_13
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8CalibrationCanonical
+public import HarmonicBalls.FirstPass.S11i.InsertionZeroUnitE
+public import HarmonicBalls.FirstPass.S11r.RootedHrefGlobal
+public import HarmonicBalls.FirstPass.S11i.Final11_13
+
+@[expose] public section
 
 /-!
 # Step 8 event calibration, closed
@@ -101,6 +105,5 @@ theorem step8EventCalibration
   refine ⟨E, E, hPG, fun q hq => hq, ?_⟩
   exact insertionZeroUnit_of_href hγ0 hγ2 hgeo (hK γ) hR hRootFr hPos hNon
     (fun Ω _ P hC hcirc μ => hA10 Ω P γ hC hcirc μ) hHref
-
 
 end HarmonicBalls.S11i.Step8CalibrationClose

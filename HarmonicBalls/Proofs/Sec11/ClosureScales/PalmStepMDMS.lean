@@ -1,10 +1,14 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmStepM
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmMarkedEquality
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmSectionMeasurable
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGKernelMeasurable
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGKernelBorel
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmDMSConstant
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmStepM
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmMarkedEquality
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmSectionMeasurable
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGKernelMeasurable
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGKernelBorel
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmDMSConstant
+
+@[expose] public section
 
 /-! # Route (A), Step M: the marked whole-plane identity from the DMS input (P4)
 

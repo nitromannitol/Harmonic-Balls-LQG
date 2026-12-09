@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.AnnulusDilation
-import HarmonicBalls.Proofs.Sec6.GreenDilation
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+module
+
+public import HarmonicBalls.Steps.Sec11.AnnulusDilation
+public import HarmonicBalls.Proofs.Sec6.GreenDilation
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+
+@[expose] public section
 
 /-!
 # Dilation of annular Green potentials

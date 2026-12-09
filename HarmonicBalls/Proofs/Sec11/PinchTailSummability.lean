@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchTailExponent
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchTailExponent
+
+@[expose] public section
 
 /-! # Summability of square-diameter tail bounds
 

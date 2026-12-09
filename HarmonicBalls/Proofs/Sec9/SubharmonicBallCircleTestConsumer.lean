@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.CircleTestObstacleInequality
+module
+
+public import HarmonicBalls.Proofs.Sec9.CircleTestObstacleInequality
+
+@[expose] public section
 
 /-!
 # Circle tests for subharmonic balls

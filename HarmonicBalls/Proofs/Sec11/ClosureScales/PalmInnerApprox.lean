@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGKernelBorel
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGKernelBorel
+
+@[expose] public section
 
 /-! # Route (A), Step M: inner approximations of open subsets of the unit disk by `C_c(B₁)` functions
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.TransposedChangedSourceObstruction
-import HarmonicBalls.Proofs.Potential.UnrestrictedSourceTransposedGreenLaplacian
-import HarmonicBalls.Proofs.Sec6.GreenTranslation
+module
+
+public import HarmonicBalls.Proofs.Potential.TransposedChangedSourceObstruction
+public import HarmonicBalls.Proofs.Potential.UnrestrictedSourceTransposedGreenLaplacian
+public import HarmonicBalls.Proofs.Sec6.GreenTranslation
+
+@[expose] public section
 
 /-! # Translated obstruction for unrestricted transposed sources
 
@@ -109,6 +113,5 @@ theorem no_transposed_changed_source_for_translated_observation
     rw [hk η₁, hk η₂, ← hp (x - z)]
     simpa only [sub_add_cancel] using hx
   simpa only [hobs] using heq₀
-
 
 end HarmonicBalls

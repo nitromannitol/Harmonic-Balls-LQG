@@ -1,14 +1,18 @@
-import HarmonicBalls.FirstPass.S11r.RootedRootFinite
-import HarmonicBalls.FirstPass.S11r.Frozen
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.Frozen.S11i
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
-import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
-import HarmonicBalls.FirstPass.Frozen.S8d
-import HarmonicBalls.FirstPass.S11u
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestFubiniLimit
-import HarmonicBalls.Proofs.Sec8.CircleDensityContinuousLimit
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedRootFinite
+public import HarmonicBalls.FirstPass.S11r.Frozen
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.Frozen.S11i
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+public import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+public import HarmonicBalls.FirstPass.Frozen.S8d
+public import HarmonicBalls.FirstPass.S11u
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestFubiniLimit
+public import HarmonicBalls.Proofs.Sec8.CircleDensityContinuousLimit
+
+@[expose] public section
 
 /-!
 # Producers of `hLen` and `hμ` for the rooted certificate
@@ -1244,7 +1248,6 @@ theorem exists_pairing_good {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} 
     obtain ⟨y, hyA, rfl⟩ := hx
     obtain ⟨ν, hν⟩ := hACsub hyA
     exact ⟨y, rfl, ν, hν⟩
-
 
 /-- The explicit annular widths `c * approxEta c j` tend to zero. -/
 theorem approxWidth_small {c : ℝ} (hc : 0 < c) :

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.FinitePunctureCompetitors
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscStrongCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureCompetitors
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscStrongCompatibility
+
+@[expose] public section
 
 /-! # Strong compatibility for finitely punctured discs -/
 
@@ -129,6 +133,5 @@ theorem regularizedFamily_strongCompatibility_finset_punctured_disc
     rw [hc]
     exact regularizedFamily_closure_eq_discCluster_of_compact_containment
       hR hz.1 ht hΛ hopen hv hdisc
-
 
 end HarmonicBalls

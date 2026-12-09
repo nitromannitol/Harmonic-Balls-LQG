@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.PrevalenceGridCard
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusSubrangeProbability
-import HarmonicBalls.Proofs.Sec6.VeryGoodAnnulusSubrangeProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.PrevalenceGridCard
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusSubrangeProbability
+public import HarmonicBalls.Proofs.Sec6.VeryGoodAnnulusSubrangeProbability
+
+@[expose] public section
 
 /-! # From fixed-center tails to grid prevalence
 

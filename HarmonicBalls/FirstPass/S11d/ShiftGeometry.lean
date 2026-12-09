@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11d.SmoothCutoff
-import HarmonicBalls.FirstPass.S11d.ShiftBound
-import HarmonicBalls.Defs.Geometry
+module
+
+public import HarmonicBalls.FirstPass.S11d.SmoothCutoff
+public import HarmonicBalls.FirstPass.S11d.ShiftBound
+public import HarmonicBalls.Defs.Geometry
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, the geometric set-up of the shift

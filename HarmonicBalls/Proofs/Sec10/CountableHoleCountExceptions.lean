@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.AlmostEveryTimeHoleCount
-import HarmonicBalls.Proofs.Sec10.GenericTimeHolePersistence
+module
+
+public import HarmonicBalls.Proofs.Sec10.AlmostEveryTimeHoleCount
+public import HarmonicBalls.Proofs.Sec10.GenericTimeHolePersistence
+
+@[expose] public section
 
 /-! # Countable exceptions for hole-count persistence -/
 
@@ -126,6 +130,5 @@ theorem ae_countable_hole_count_bound_exceptions_of_rational_times
   obtain ⟨q, htq, hq⟩ := exists_rat_btwn (lt_add_of_pos_right t hδ)
   have hle := (hp q ⟨htq.le, hq.le⟩).trans (hrat q (ht.trans htq))
   exact (not_le_of_gt (by exact_mod_cast Nat.lt_succ_self N)) hle
-
 
 end HarmonicBalls

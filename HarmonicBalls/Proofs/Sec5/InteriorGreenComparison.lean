@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainCompatibility
+
+@[expose] public section
 
 /-! # General-domain comparison from interior Green regularity
 
@@ -111,7 +115,6 @@ theorem cluster_subset_clusterOn_of_local_green_difference
     linarith
   · rw [hwout x hxU] at hle
     exact False.elim (not_lt_of_ge hle hxpos)
-
 
 /-- In particular, interior harmonicity on the entire domain suffices for
 this direction of comparison, with no boundary Green regularity. -/

@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11n.PatchMeasure
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+module
+
+public import HarmonicBalls.FirstPass.S11n.PatchMeasure
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+
+@[expose] public section
 
 /-!
 # Measure part (B1-μ) of the canonical identification: a universal canonical decoder for the LQG measure

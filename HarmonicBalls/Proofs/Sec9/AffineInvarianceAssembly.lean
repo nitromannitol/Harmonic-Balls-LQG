@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.AffinePairingCovariance
-import HarmonicBalls.Proofs.Sec9.DyadicGlobalUniqueness
+module
+
+public import HarmonicBalls.Proofs.Sec9.AffinePairingCovariance
+public import HarmonicBalls.Proofs.Sec9.DyadicGlobalUniqueness
+
+@[expose] public section
 
 /-! # Whole-plane GFF affine invariance and weak uniqueness
 

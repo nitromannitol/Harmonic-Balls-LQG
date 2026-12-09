@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11i.Step8PhysReduction
-import HarmonicBalls.Steps.Sec11.WeylHomeomorph
-import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
-import HarmonicBalls.Steps.Sec11.CurveConstantFiber
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8PhysReduction
+public import HarmonicBalls.Steps.Sec11.WeylHomeomorph
+public import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
+public import HarmonicBalls.Steps.Sec11.CurveConstantFiber
+
+@[expose] public section
 
 /-!
 # Zoom of the insertion-`α` LQG metric with coefficient `Q - α`

@@ -1,13 +1,17 @@
-import HarmonicBalls.Proofs.Potential.LQGSmoothGreenIntegralConvergence
-import HarmonicBalls.Proofs.Potential.LQGSmoothGreenWeightedConvergence
-import HarmonicBalls.Proofs.Potential.LQGClockExitWeightedSummability
-import HarmonicBalls.Proofs.Potential.LQGClockExitWeightedLowerBound
-import HarmonicBalls.Proofs.Potential.LQGClockExitDomainComparison
-import HarmonicBalls.Proofs.Potential.LQGGreenPotentialHolderInput
-import HarmonicBalls.Proofs.Potential.LQGClockExpectationLimit
-import HarmonicBalls.Proofs.Potential.LQGActualLimitBallPower
-import HarmonicBalls.Proofs.Sec6.FineSupportDisc
-import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGSmoothGreenIntegralConvergence
+public import HarmonicBalls.Proofs.Potential.LQGSmoothGreenWeightedConvergence
+public import HarmonicBalls.Proofs.Potential.LQGClockExitWeightedSummability
+public import HarmonicBalls.Proofs.Potential.LQGClockExitWeightedLowerBound
+public import HarmonicBalls.Proofs.Potential.LQGClockExitDomainComparison
+public import HarmonicBalls.Proofs.Potential.LQGGreenPotentialHolderInput
+public import HarmonicBalls.Proofs.Potential.LQGClockExpectationLimit
+public import HarmonicBalls.Proofs.Potential.LQGActualLimitBallPower
+public import HarmonicBalls.Proofs.Sec6.FineSupportDisc
+public import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+
+@[expose] public section
 
 /-!
 # Expected exit times of Liouville Brownian motion: the Green identity and Hölder continuity

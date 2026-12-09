@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterCoreGluing
-import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
-import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterCoreGluing
+public import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
+public import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
+
+@[expose] public section
 
 /-! # Weyl contraction for the mass-diameter construction -/
 

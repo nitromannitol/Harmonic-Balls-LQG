@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerAnnealedTail
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerAnnealedTail
+
+@[expose] public section
 
 /-! # Uniform dyadic inner expectation bounds
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GreenTranslation
-import HarmonicBalls.Proofs.Sec5.LaplacianScaling
-import HarmonicBalls.Proofs.SecA.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenTranslation
+public import HarmonicBalls.Proofs.Sec5.LaplacianScaling
+public import HarmonicBalls.Proofs.SecA.Basic
+
+@[expose] public section
 
 /-! # Translation of distributional Laplacians
 

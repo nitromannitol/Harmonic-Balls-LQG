@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Obstacle
-import Mathlib.Analysis.InnerProductSpace.Continuous
+module
+
+public import HarmonicBalls.Defs.Obstacle
+public import Mathlib.Analysis.InnerProductSpace.Continuous
+
+@[expose] public section
 
 /-! # The translated-ball misprint in Proposition 5.2
 

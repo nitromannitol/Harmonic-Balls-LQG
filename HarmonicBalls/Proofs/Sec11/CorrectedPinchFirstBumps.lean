@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchSmoothWeylBump
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchSmoothWeylBump
+
+@[expose] public section
 
 /-! Smooth cutoffs for the two positive Weyl shifts in the first pinch event. -/
 
@@ -54,6 +58,5 @@ theorem IsPinchPointProofConfiguration.exists_first_weyl_bumps
     exists_smooth_compact_cutoff (isCompact_closedBall 0 (δ / 2)) isOpen_ball hroot
   exact ⟨φQ, φ0, hQs, hQc, hQr, hQone, hQzero,
     h0s, h0c, h0r, h0one, h0zero⟩
-
 
 end HarmonicBalls

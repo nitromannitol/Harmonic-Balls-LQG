@@ -1,5 +1,9 @@
-import HarmonicBalls.Audit.Section5ExhaustionCompatibility
-import HarmonicBalls.Proofs.Potential.GreenRegularDomainExhaustion
+module
+
+public import HarmonicBalls.Audit.Section5ExhaustionCompatibility
+public import HarmonicBalls.Proofs.Potential.GreenRegularDomainExhaustion
+
+@[expose] public section
 
 /-! # Strong compatibility from volume growth
 

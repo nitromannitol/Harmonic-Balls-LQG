@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
-import HarmonicBalls.Proofs.Sec6.DyadicVeryGoodPrevalence
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
+public import HarmonicBalls.Proofs.Sec6.DyadicVeryGoodPrevalence
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+
+@[expose] public section
 
 /-! # Section 6 with proved affine invariance
 

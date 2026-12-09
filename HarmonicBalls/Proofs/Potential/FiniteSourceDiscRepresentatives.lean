@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.FiniteSourceDiscCorrection
-import HarmonicBalls.Proofs.Potential.LQGGreenPotentialExceptionalSet
+module
+
+public import HarmonicBalls.Proofs.Potential.FiniteSourceDiscCorrection
+public import HarmonicBalls.Proofs.Potential.LQGGreenPotentialExceptionalSet
+
+@[expose] public section
 
 /-!
 # Finite-source disc representatives
@@ -111,7 +115,5 @@ theorem ae_lqg_finiteSource_disc_representative
   let : IsFiniteMeasure ν₁ := hf₁
   let : IsFiniteMeasure ν₂ := hf₂
   exact ae_finiteSource_disc_representative hup hR hK₁ hK₂ hKB₁ hKB₂ hν₁ hν₂ hq
-
-
 
 end HarmonicBalls

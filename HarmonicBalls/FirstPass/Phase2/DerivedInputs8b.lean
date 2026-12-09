@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs8
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs8
+
+@[expose] public section
 
 /-! Binder-hygiene wrappers, second part. Statements as in DerivedInputs8.lean. -/
 

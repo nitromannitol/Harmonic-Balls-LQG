@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.LQGJointFieldOpenMassLaw
-import Mathlib.Probability.Process.FiniteDimensionalLaws
+module
+
+public import HarmonicBalls.Proofs.Sec11.LQGJointFieldOpenMassLaw
+public import Mathlib.Probability.Process.FiniteDimensionalLaws
+
+@[expose] public section
 
 /-! # Joint law of the LQG measure and field observables -/
 
@@ -107,6 +111,5 @@ theorem IsWholePlaneGFF.identDistrib_lqgMeasure_with_observable
     measure_congr hpreX, measure_congr hpreY,
     ← Measure.map_apply_of_aemeasurable hcode.aemeasurable_fst hT,
     ← Measure.map_apply_of_aemeasurable hcode.aemeasurable_snd hT, hcode.map_eq]
-
 
 end HarmonicBalls

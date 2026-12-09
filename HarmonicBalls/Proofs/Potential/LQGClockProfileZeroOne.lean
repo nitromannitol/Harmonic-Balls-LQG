@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Potential.CameronMartinZeroOne
-import HarmonicBalls.Proofs.Potential.LQGClockEveryStart
-import LatticeProb.Gauss.CircleAverageCovariance
-import LatticeProb.Gauss.CircleAverageApprox2
-import LatticeProb.Gauss.UncorrelatedIndependence
+module
+
+public import HarmonicBalls.Proofs.Potential.CameronMartinZeroOne
+public import HarmonicBalls.Proofs.Potential.LQGClockEveryStart
+public import LatticeProb.Gauss.CircleAverageCovariance
+public import LatticeProb.Gauss.CircleAverageApprox2
+public import LatticeProb.Gauss.UncorrelatedIndependence
+
+@[expose] public section
 
 /-! # A zero-one law for the positivity of a clock increment along a fixed path
 

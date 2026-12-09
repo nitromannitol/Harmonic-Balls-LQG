@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.GreenRegularExhaustion
-import HarmonicBalls.Proofs.Sec5.ExhaustionHorizon
-import HarmonicBalls.Proofs.Sec5.MinimumLaplacianGluing
-import HarmonicBalls.Proofs.Sec5.CountableDiscCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.GreenRegularExhaustion
+public import HarmonicBalls.Proofs.Sec5.ExhaustionHorizon
+public import HarmonicBalls.Proofs.Sec5.MinimumLaplacianGluing
+public import HarmonicBalls.Proofs.Sec5.CountableDiscCompatibility
+
+@[expose] public section
 
 /-! # Exhaustion comparison for regularized clusters
 
@@ -711,7 +715,6 @@ theorem eventually_clusterOn_eq_countable_deleted_disc_of_compact_containment
   filter_upwards [hstable] with n hn
   exact hn.trans heq.symm
 
-
 /-- For a punctured disc, compact containment of the limiting cluster makes
 regular exhaustion clusters eventually equal that cluster as sets. The proof
 does not require the punctured-domain infimum to be admissible. -/
@@ -793,7 +796,5 @@ theorem regularizedFamily_closure_eq_clusterOn_of_regular_exhaustion
   rw [← iUnion_clusterOn_eq_of_regular_exhaustion hμ hvol hU hUb V hopen hmono
     hcover hsub hz ht hboundary]
   exact (closure_iUnion_eq_of_eventually_closure_eq _ hclusters hev).symm
-
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGCircleBoxGrid
-import HarmonicBalls.Proofs.Potential.LQGCircleBoxModulus
-import HarmonicBalls.Proofs.Potential.LQGCircleRadialGridTail
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGCircleBoxGrid
+public import HarmonicBalls.Proofs.Potential.LQGCircleBoxModulus
+public import HarmonicBalls.Proofs.Potential.LQGCircleRadialGridTail
+
+@[expose] public section
 
 /-! # Compact-center circle-average oscillation
 

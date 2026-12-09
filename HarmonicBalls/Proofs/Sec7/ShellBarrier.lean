@@ -1,7 +1,11 @@
-import HarmonicBalls.Defs.Obstacle
-import HarmonicBalls.Proofs.Sec7.ClusterIncrementMass
-import Mathlib.Analysis.Normed.Group.Pointwise
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import HarmonicBalls.Defs.Obstacle
+public import HarmonicBalls.Proofs.Sec7.ClusterIncrementMass
+public import Mathlib.Analysis.Normed.Group.Pointwise
+public import Mathlib.Topology.Order.IntermediateValue
+
+@[expose] public section
 
 /-!
 # A connected cluster cannot cross an empty shell

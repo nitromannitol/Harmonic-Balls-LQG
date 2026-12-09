@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.Section6FromVolumeGrowth
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.Section6FromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+
+@[expose] public section
 
 /-! # Section 6 from zero-strength existence
 

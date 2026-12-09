@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.OriginExplicitInputAssembly
-import HarmonicBalls.Proofs.Sec2.Assembly
+module
+
+public import HarmonicBalls.Proofs.Sec8.OriginExplicitInputAssembly
+public import HarmonicBalls.Proofs.Sec2.Assembly
+
+@[expose] public section
 
 /-! # Lemma 8.3 from Proposition 2.5 and explicit LQG inputs
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.LocalNormalizedMassApproximation
-import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
-import HarmonicBalls.Proofs.Sec8.OpenBallDensity
-import HarmonicBalls.Proofs.Sec6.BufferedExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalNormalizedMassApproximation
+public import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
+public import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+public import HarmonicBalls.Proofs.Sec6.BufferedExhaustion
+
+@[expose] public section
 
 /-! # Buffered mass approximations on a continuity ball
 

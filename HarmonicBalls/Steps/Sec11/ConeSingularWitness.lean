@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ConeSingularComparison
-import HarmonicBalls.Proofs.GFF.ConeMassLocalRepresentation
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeSingularComparison
+public import HarmonicBalls.Proofs.GFF.ConeMassLocalRepresentation
+
+@[expose] public section
 
 /-! # Measurable cone-event witnesses under singular Weyl scaling -/
 

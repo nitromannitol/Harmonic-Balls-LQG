@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.AccumulationPunctureAdmissibility
-import HarmonicBalls.Proofs.Sec5.AllCentrePunctureInadmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.AccumulationPunctureAdmissibility
+public import HarmonicBalls.Proofs.Sec5.AllCentrePunctureInadmissibility
+
+@[expose] public section
 
 /-! # Accumulating deletions at all centres
 
@@ -64,6 +68,5 @@ theorem ae_accumulating_puncture_inadmissible_all_centres
   have heq := (leastSupersolutionOn_accumulating_punctured_disc_mem_iff hvol.1 zero_lt_one
     (hvol.2 1 zero_lt_one) K hKclosed hLclosed hL hK hKR ⟨hz, hzK⟩ ht).mp hadm a ha
   exact (ne_of_lt (hneg z hz a (hKR ha) haz t ht)) heq
-
 
 end HarmonicBalls

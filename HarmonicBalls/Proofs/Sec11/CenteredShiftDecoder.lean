@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.CountableCoordinateObservables
-import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
-import HarmonicBalls.Proofs.Sec11.CanonicalPairingShift
+module
+
+public import HarmonicBalls.Steps.Sec11.CountableCoordinateObservables
+public import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+public import HarmonicBalls.Proofs.Sec11.CanonicalPairingShift
+
+@[expose] public section
 
 /-! # A common decoder for centered distribution observables
 
@@ -142,6 +146,5 @@ theorem IsWholePlaneGFF.exists_centered_baseMetric_shift_decoder
   rw [hpair, h𝔇.addFunPairing_addFunPairing (hC ω) hg continuous_const, hs] at heq
   rw [← hw.2.2.2.1 (p n).1 (p n).2, ENNReal.toReal_ofReal hmetric]
   exact heq
-
 
 end HarmonicBalls

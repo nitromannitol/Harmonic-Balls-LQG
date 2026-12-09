@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.TranslatedDistributionMeasurable
-import HarmonicBalls.Proofs.Sec8.RootedNormalizationShift
+module
+
+public import HarmonicBalls.Proofs.Sec8.TranslatedDistributionMeasurable
+public import HarmonicBalls.Proofs.Sec8.RootedNormalizationShift
+
+@[expose] public section
 
 /-! # Insertions in translated distribution versions
 

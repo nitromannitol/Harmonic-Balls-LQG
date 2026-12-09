@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchStationaryMean
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchStationaryMean
+
+@[expose] public section
 
 /-!
 # Positive probability and pinch-scale density

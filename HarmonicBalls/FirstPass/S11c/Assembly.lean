@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterClassSelection
-import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterClassSelection
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, probabilistic core of the class choice

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylLocalCurveLength
+
+@[expose] public section
 
 /-! # Length-parametrized curves on a constant fiber
 
@@ -161,9 +165,5 @@ theorem IsEuclideanLengthMetric.ae_ne_of_lengthParametrized
   apply measure_mono_null _ hKnull
   intro t ht
   exact ⟨ht.2, not_ne_iff.mp ht.1⟩
-
-
-
-
 
 end HarmonicBalls

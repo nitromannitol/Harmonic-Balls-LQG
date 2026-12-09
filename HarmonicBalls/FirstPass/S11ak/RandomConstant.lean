@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11aa
-import HarmonicBalls.FirstPass.S11q.Metric
+module
+
+public import HarmonicBalls.FirstPass.S11aa
+public import HarmonicBalls.FirstPass.S11q.Metric
+
+@[expose] public section
 
 /-! # Universe lift of the random-constant affine Weyl identity
 

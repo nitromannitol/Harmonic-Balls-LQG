@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.RootedTriangle
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedTriangle
+
+@[expose] public section
 
 /-!
 # internal-side hypotheses of the rooted gluing for the Weyl-scaled physical metric

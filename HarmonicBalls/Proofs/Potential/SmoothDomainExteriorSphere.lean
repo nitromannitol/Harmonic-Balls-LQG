@@ -1,10 +1,14 @@
-import HarmonicBalls.Draft.Section2
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Topology.MetricSpace.Thickening
-import Mathlib.Topology.Order.OrderClosed
-import Mathlib.Topology.Closure
+module
+
+public import HarmonicBalls.Draft.Section2
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Topology.MetricSpace.Thickening
+public import Mathlib.Topology.Order.OrderClosed
+public import Mathlib.Topology.Closure
+
+@[expose] public section
 
 /-!
 # Uniform exterior sphere condition for smooth bounded open sets

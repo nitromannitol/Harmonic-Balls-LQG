@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S8d.ShiftLimit
-import HarmonicBalls.FirstPass.S8d.VeryGoodScale
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S8d.ShiftLimit
+public import HarmonicBalls.FirstPass.S8d.VeryGoodScale
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-! # helper: the very-good event of the regular field at a translated centre
 
@@ -88,6 +92,5 @@ theorem regular_phase_probability {Ω : Type u} [MeasurableSpace Ω] (P : Measur
     rw [isVeryGoodAnnulus_smul_iff _ (hc0 ω) (hcT ω)]
   rw [← hset]
   exact hmain
-
 
 end HarmonicBalls

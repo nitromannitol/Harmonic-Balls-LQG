@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S8c.Measurability
-import HarmonicBalls.FirstPass.S8c.JointTransfer
-import HarmonicBalls.FirstPass.Frozen.S8c
-import HarmonicBalls.Draft.Section2
+module
+
+public import HarmonicBalls.FirstPass.S8c.Measurability
+public import HarmonicBalls.FirstPass.S8c.JointTransfer
+public import HarmonicBalls.FirstPass.Frozen.S8c
+public import HarmonicBalls.Draft.Section2
+
+@[expose] public section
 
 /-! # Joint local reduction of Lemma 8.2
 
@@ -56,6 +60,5 @@ theorem localRoot_ae_mem_of_localDomination (hL1 : LocalRootedFieldMeasureDomina
     (localRootKernel P lam (hGFF.aemeasurable_lqgMeasure hlam)) μ hμA hloc j (localDomain j)
   have hV := aemeasurable_localReferenceObservation P ν hνA j (localDomain j)
   exact ae_mem_of_map_absolutelyContinuous _ _ P _ _ hO hV hLD hG hL3
-
 
 end HarmonicBalls

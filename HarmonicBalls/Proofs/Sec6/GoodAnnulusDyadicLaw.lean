@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusDyadicThreshold
-import HarmonicBalls.Proofs.Sec6.RecenteredGoodAnnulusLocality
-import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusDyadicThreshold
+public import HarmonicBalls.Proofs.Sec6.RecenteredGoodAnnulusLocality
+public import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+
+@[expose] public section
 
 /-! # Good-annulus probabilities at dyadic scales
 

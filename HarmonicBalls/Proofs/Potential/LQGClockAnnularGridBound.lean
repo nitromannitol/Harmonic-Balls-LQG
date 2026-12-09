@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformIntegrability
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformIntegrability
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformIncrement
+
+@[expose] public section
 
 /-! # Annular clock increments under the product law
 
@@ -118,7 +122,6 @@ theorem brownian_stopped_annular_inserted_increment_annealed_le_uniform_horizon
   simp only [integral_const, smul_eq_mul, Measure.real, measure_univ, ENNReal.toReal_one, one_mul]
   ring_nf
   exact le_rfl
-
 
 /-- The product-law increment estimate is uniform over measurable horizons. -/
 theorem lintegral_prod_annular_increment_le_uniform_horizon
@@ -399,7 +402,6 @@ theorem monotoneOn_stoppedAnnularClock (f : ℂ → ℝ) (hf : Continuous f)
   intro u hu v hv huv
   exact sub_nonneg.mp (stoppedAnnularClock_sub_nonneg_and_ofReal_eq_lintegral
     f hf hf0 δ b hu.1 huv hv.2).1
-
 
 /-- On one full-measure field event, each actual dyadic annular clock is
 nondecreasing and its increments are the corresponding density-cell integrals. -/

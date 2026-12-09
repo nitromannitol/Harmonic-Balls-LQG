@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.LipschitzCone
+module
+
+public import HarmonicBalls.Steps.Sec11.LipschitzCone
+
+@[expose] public section
 
 /-! # Boundary cones for Lipschitz graphs -/
 

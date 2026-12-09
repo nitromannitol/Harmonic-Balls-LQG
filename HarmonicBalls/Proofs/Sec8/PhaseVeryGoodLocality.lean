@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
-import HarmonicBalls.Proofs.Sec8.LocalizedNormalizedMeasurePath
-import HarmonicBalls.Proofs.Sec8.PhaseTorus
-import HarmonicBalls.Proofs.Sec8.LocalizedPathBufferedLocality
-import HarmonicBalls.Proofs.Sec8.GermPathFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec8.VeryGoodLocality
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
+public import HarmonicBalls.Proofs.Sec8.LocalizedNormalizedMeasurePath
+public import HarmonicBalls.Proofs.Sec8.PhaseTorus
+public import HarmonicBalls.Proofs.Sec8.LocalizedPathBufferedLocality
+public import HarmonicBalls.Proofs.Sec8.GermPathFrequency
+
+@[expose] public section
 
 /-! # Locality of phase-shifted very-good annuli
 

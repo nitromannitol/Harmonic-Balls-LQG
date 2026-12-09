@@ -1,16 +1,20 @@
-import HarmonicBalls.FirstPass.LPBridge.WeylCompositionOuter
-import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
-import HarmonicBalls.Proofs.GFF.PfefferSourceMetricCoordinates
-import HarmonicBalls.Proofs.GFF.PfefferAroundJointMeasurable
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
-import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedChainDerived
-import HarmonicBalls.FirstPass.Phase2.WeylContinuousShiftDerived
-import HarmonicBalls.Steps.Sec11.WeylLocality
-import HarmonicBalls.Steps.Sec11.InternalMetricExhaustion
-import HarmonicBalls.FirstPass.S11d.SmoothCutoff
-import HarmonicBalls.Proofs.GFF.PfefferRandomNormalizationMeasurable
+module
+
+public import HarmonicBalls.FirstPass.LPBridge.WeylCompositionOuter
+public import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+public import HarmonicBalls.Proofs.GFF.PfefferSourceMetricCoordinates
+public import HarmonicBalls.Proofs.GFF.PfefferAroundJointMeasurable
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+public import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedChainDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylContinuousShiftDerived
+public import HarmonicBalls.Steps.Sec11.WeylLocality
+public import HarmonicBalls.Steps.Sec11.InternalMetricExhaustion
+public import HarmonicBalls.FirstPass.S11d.SmoothCutoff
+public import HarmonicBalls.Proofs.GFF.PfefferRandomNormalizationMeasurable
+
+@[expose] public section
 
 /-! # Joint measurability of actual LQG metric observables
 
@@ -806,7 +810,6 @@ theorem IsWholePlaneGFF.exists_measurable_singular_weyl_inf_coordinates
       rw [hω p.1 p.2]
     rw [he]
 
-
 private theorem weylScaling_eq_one_mul (D : ℂ → ℂ → ℝ) (ξ : ℝ) (g : ℂ → ℝ) (x y : ℂ) :
     weylScaling D ξ g x y = weylScaling D 1 (fun z => ξ * g z) x y := by
   simp only [weylScaling, one_mul]
@@ -902,8 +905,6 @@ theorem IsWholePlaneGFF.exists_measurable_shifted_inserted_inf_coordinates
       funext p
       rw [hi p.1 p.2]
     rw [hefun]
-
-
 
 /-- The around distance obtained by logarithmic insertion after a
 continuous random field shift is jointly almost everywhere measurable. -/

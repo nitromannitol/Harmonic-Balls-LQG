@@ -1,6 +1,10 @@
-import Mathlib.Probability.IdentDistrib
-import HarmonicBalls.Draft.Section1
-import HarmonicBalls.Draft.Section4
+module
+
+public import Mathlib.Probability.IdentDistrib
+public import HarmonicBalls.Draft.Section1
+public import HarmonicBalls.Draft.Section4
+
+@[expose] public section
 
 /-! # Construction of the growing family
 

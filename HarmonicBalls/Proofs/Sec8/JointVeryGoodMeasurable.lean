@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.MeasurePushforwardJoint
-import HarmonicBalls.Proofs.Sec6.SizeRatioTranslationLaw
-import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
+module
+
+public import HarmonicBalls.Proofs.Sec6.MeasurePushforwardJoint
+public import HarmonicBalls.Proofs.Sec6.SizeRatioTranslationLaw
+public import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
+
+@[expose] public section
 
 /-! # Joint measurability of very-good annuli
 

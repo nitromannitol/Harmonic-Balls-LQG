@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11ad.E12
-import HarmonicBalls.FirstPass.S11ad.Shift3
+module
+
+public import HarmonicBalls.FirstPass.S11ad.E12
+public import HarmonicBalls.FirstPass.S11ad.Shift3
+
+@[expose] public section
 
 /-!
 # Positivity of the bounded certificate of Lemma 11.12 (route of note §6.2–6.4)

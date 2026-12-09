@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec3.PositiveDistribution
-import HarmonicBalls.Steps.SecA.ObstacleConservationOfMass
+module
+
+public import HarmonicBalls.Proofs.Sec3.PositiveDistribution
+public import HarmonicBalls.Steps.SecA.ObstacleConservationOfMass
+
+@[expose] public section
 
 /-!
 # Lemma A.5: Step 3 (eq:weak-integration-by-parts, lines 3804-3827)

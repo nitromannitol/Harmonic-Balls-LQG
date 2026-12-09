@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11i.HzoomUnitBallDecoders
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
-import HarmonicBalls.FirstPass.S11d.Dyadic
-import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
+module
+
+public import HarmonicBalls.FirstPass.S11i.HzoomUnitBallDecoders
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+public import HarmonicBalls.FirstPass.S11d.Dyadic
+public import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
+
+@[expose] public section
 
 /-!
 # The fitting identity `hfit` of the doubled-disc inputs

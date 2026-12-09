@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockStoppedDomainGluing
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularStoppedUniformLimit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockStoppedDomainGluing
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularStoppedUniformLimit
+
+@[expose] public section
 
 /-! # Exterior clocks on finite horizons
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
-import HarmonicBalls.Proofs.Sec4.GreenRepresentation
-import HarmonicBalls.Steps.Sec4.GreenPotentialBallHolder
+module
+
+public import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
+public import HarmonicBalls.Proofs.Sec4.GreenRepresentation
+public import HarmonicBalls.Steps.Sec4.GreenPotentialBallHolder
+
+@[expose] public section
 
 /-!
 # Lemma 4.2 (odometer:cont, corrected form [C8])
@@ -22,7 +26,6 @@ theorem leastSupersolutionHolder_proved (hI2 : LQGVolumeGrowthAllScalesStmt.{u})
     (clusterConservationOfMass_proved hI2) greenRepresentationBallStep_holds greenPotentialBallHolderStep
 
 section FromLiterature
-
 
 variable
   (hDG : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (γ : ℝ) (hC : Ω → (ℂ → ℝ) → ℝ)

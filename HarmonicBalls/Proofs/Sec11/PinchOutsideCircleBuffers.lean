@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchGreenAnnularLocality
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchGreenAnnularLocality
+
+@[expose] public section
 
 /-! # Outside buffers for the pinning and Green-annulus circles -/
 

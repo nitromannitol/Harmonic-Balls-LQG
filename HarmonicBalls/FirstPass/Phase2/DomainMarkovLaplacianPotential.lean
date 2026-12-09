@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovOuterPotential
-import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftDerived
-import HarmonicBalls.Proofs.Sec8.ExteriorLaplacianIndependence
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovOuterPotential
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftDerived
+public import HarmonicBalls.Proofs.Sec8.ExteriorLaplacianIndependence
+
+@[expose] public section
 
 /-!
 # Covariance potential of a Laplacian

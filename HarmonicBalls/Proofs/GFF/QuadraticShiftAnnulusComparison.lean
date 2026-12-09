@@ -1,7 +1,11 @@
-import HarmonicBalls.Proposed.PfefferMetricScaling
-import HarmonicBalls.FirstPass.S11m.E1Bounds
-import HarmonicBalls.Steps.Sec11.LocalPathLength
-import HarmonicBalls.FirstPass.S11r.RootedFinite
+module
+
+public import HarmonicBalls.Proposed.PfefferMetricScaling
+public import HarmonicBalls.FirstPass.S11m.E1Bounds
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+public import HarmonicBalls.FirstPass.S11r.RootedFinite
+
+@[expose] public section
 
 /-! # Annular comparison for a quadratic Weyl shift
 

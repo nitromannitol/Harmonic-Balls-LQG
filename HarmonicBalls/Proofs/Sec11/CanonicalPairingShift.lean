@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.SingularSmoothShiftPairing
-import Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving
+module
+
+public import HarmonicBalls.Proofs.Sec11.SingularSmoothShiftPairing
+public import Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving
+
+@[expose] public section
 
 /-! # Smooth shifts on the canonical local pairing space
 
@@ -147,6 +151,5 @@ theorem IsWholePlaneGFF.localModConstPairingShift_observable_laws
   have hb := h.2.map hF
   rw [Measure.map_map hF hS] at hf hb
   exact ⟨hf, hb⟩
-
 
 end HarmonicBalls

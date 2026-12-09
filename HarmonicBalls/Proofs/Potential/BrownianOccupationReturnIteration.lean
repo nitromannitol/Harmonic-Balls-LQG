@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
-import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
-import HarmonicBalls.Proofs.Sec6.CompactHittingStopping
-import MarkovProcess.Trajectory.StoppingLtTop
-import MarkovProcess.Path.ExitTimeShift
+module
+
+public import HarmonicBalls.Proofs.Brownian.PlanarBrownianMotion
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+public import HarmonicBalls.Proofs.Sec6.CompactHittingStopping
+public import MarkovProcess.Trajectory.StoppingLtTop
+public import MarkovProcess.Path.ExitTimeShift
+
+@[expose] public section
 
 /-! # Return iteration for Brownian occupation moments
 

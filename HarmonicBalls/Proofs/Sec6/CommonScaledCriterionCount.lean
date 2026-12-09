@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularMassCommonThreshold
-import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeCount
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularMassCommonThreshold
+public import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeCount
+
+@[expose] public section
 
 /-! # Physical-radius counts shared by two centres
 

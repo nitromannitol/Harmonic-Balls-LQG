@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
-import HarmonicBalls.LPStage.LengthMetric
-import HarmonicBalls.LPStage.LQGMetric
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+public import HarmonicBalls.LPStage.LengthMetric
+public import HarmonicBalls.LPStage.LQGMetric
+
+@[expose] public section
 
 /-!
 # Universe transport of the LQG metric axioms

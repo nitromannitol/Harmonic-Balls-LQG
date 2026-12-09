@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.DyadicClosedGridCover
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicClosedGridCover
+
+@[expose] public section
 
 /-! # Buffered dyadic square geometry -/
 

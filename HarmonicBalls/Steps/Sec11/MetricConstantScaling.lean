@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LQGMetric
-import Mathlib.Basic.Real.Pointwise
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import Mathlib.Basic.Real.Pointwise
+
+@[expose] public section
 
 /-! # Constant rescaling of path and internal distances -/
 

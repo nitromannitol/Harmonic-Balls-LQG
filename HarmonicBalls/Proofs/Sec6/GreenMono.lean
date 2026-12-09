@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec6.HarnackIteration
+module
+
+public import HarmonicBalls.Steps.Sec6.HarnackIteration
+
+@[expose] public section
 
 /-!
 # Domain monotonicity of the Green function and of `SG` (step `GreenPotentialSupMonoStep`)

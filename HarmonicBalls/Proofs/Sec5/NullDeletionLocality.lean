@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.CountableDeletionLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.CountableDeletionLocality
+
+@[expose] public section
 
 /-! # Locality after deletion of a common null set
 

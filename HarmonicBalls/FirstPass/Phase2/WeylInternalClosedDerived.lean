@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.Steps.Sec11.CurveLengthReparam
-import HarmonicBalls.Steps.Sec11.WeylPathSegments
-import HarmonicBalls.Steps.Sec11.WeylPathReverse
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.Steps.Sec11.CurveLengthReparam
+public import HarmonicBalls.Steps.Sec11.WeylPathSegments
+public import HarmonicBalls.Steps.Sec11.WeylPathReverse
+
+@[expose] public section
 
 /-! # The closed-set Weyl comparison of internal metrics is derived
 

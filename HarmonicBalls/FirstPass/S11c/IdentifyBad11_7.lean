@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11c.BadSetMeasurable11_7
-import HarmonicBalls.FirstPass.S11c.LocalScale11_7
+module
+
+public import HarmonicBalls.FirstPass.S11c.BadSetMeasurable11_7
+public import HarmonicBalls.FirstPass.S11c.LocalScale11_7
+
+@[expose] public section
 
 /-!
 # Lemma 11.7: identification of the local bad set

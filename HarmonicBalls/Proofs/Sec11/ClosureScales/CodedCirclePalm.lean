@@ -1,11 +1,15 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleDecoderGFFIdentification
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleShiftContinuity
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileApprox
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGGoodProfiles
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasure
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasurable
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasureAE
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleDecoderGFFIdentification
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleShiftContinuity
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileApprox
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGGoodProfiles
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasure
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasurable
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasureAE
+
+@[expose] public section
 
 /-! # Coded LQG measure of an actual continuous circle profile
 

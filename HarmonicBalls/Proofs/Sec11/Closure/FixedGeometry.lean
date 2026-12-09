@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Geometry
-import HarmonicBalls.Proofs.Sec6.HarnackIteration
+module
+
+public import HarmonicBalls.Defs.Geometry
+public import HarmonicBalls.Proofs.Sec6.HarnackIteration
+
+@[expose] public section
 
 /-!
 # Fixed pinch-point configuration (Section 11)
@@ -272,6 +276,5 @@ theorem isPinchPointConfiguration_fixed :
 theorem exists_isPinchPointConfiguration :
     ∃ U T Q' Q : Set ℂ, IsPinchPointConfiguration U T Q' Q :=
   ⟨fixedU, fixedT, fixedQ', fixedQ, isPinchPointConfiguration_fixed⟩
-
 
 end HarmonicBalls

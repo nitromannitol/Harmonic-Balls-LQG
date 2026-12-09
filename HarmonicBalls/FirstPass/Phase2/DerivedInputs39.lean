@@ -1,28 +1,32 @@
-import HarmonicBalls.FirstPass.Closure
-import HarmonicBalls.FirstPass.Closure.Sec11
-import HarmonicBalls.FirstPass.Closure.Sec6
-import HarmonicBalls.FirstPass.Closure.Sec78910
-import HarmonicBalls.FirstPass.Closure.SecA45
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs35
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs36
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovConditionalPositiveHolds
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
-import HarmonicBalls.FirstPass.Phase2.RootedDominationCanonical
-import HarmonicBalls.FirstPass.S11b
-import HarmonicBalls.Proofs.Sec3.Basic
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
-import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
-import HarmonicBalls.Proofs.Sec4.LeastSupersolutionHolder
-import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
-import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
-import HarmonicBalls.Steps.Sec3.ClusterConservationOfMass
-import HarmonicBalls.Steps.Sec3.ClusterOpenLaplacian
+module
+
+public import HarmonicBalls.FirstPass.Closure
+public import HarmonicBalls.FirstPass.Closure.Sec11
+public import HarmonicBalls.FirstPass.Closure.Sec6
+public import HarmonicBalls.FirstPass.Closure.Sec78910
+public import HarmonicBalls.FirstPass.Closure.SecA45
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs35
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs36
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovConditionalPositiveHolds
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationCanonical
+public import HarmonicBalls.FirstPass.S11b
+public import HarmonicBalls.Proofs.Sec3.Basic
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
+public import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
+public import HarmonicBalls.Proofs.Sec4.LeastSupersolutionHolder
+public import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+public import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+public import HarmonicBalls.Steps.Sec3.ClusterConservationOfMass
+public import HarmonicBalls.Steps.Sec3.ClusterOpenLaplacian
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 39: unused hypotheses removed

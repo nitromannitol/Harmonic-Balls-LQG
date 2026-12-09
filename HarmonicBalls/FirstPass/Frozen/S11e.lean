@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Defs.GFF
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-!
 # Frozen inputs for Lemma 11.15 and 11.17

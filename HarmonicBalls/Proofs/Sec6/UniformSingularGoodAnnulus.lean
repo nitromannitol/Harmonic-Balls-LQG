@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.CompactUniformCountableProbability
-import HarmonicBalls.Proofs.Sec6.SingularWeight
-import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
+module
+
+public import HarmonicBalls.Proofs.Sec6.CompactUniformCountableProbability
+public import HarmonicBalls.Proofs.Sec6.SingularWeight
+public import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
+
+@[expose] public section
 
 /-! # Good annuli for bounded singularity strengths
 

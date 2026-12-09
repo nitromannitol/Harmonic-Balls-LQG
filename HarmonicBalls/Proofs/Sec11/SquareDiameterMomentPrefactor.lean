@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.SquareDiameterMomentTail
+module
+
+public import HarmonicBalls.Proofs.Sec11.SquareDiameterMomentTail
+
+@[expose] public section
 
 /-! # Diameter moment bounds with fixed prefactors
 

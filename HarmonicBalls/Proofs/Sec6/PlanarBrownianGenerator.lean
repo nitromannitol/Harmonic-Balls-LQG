@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.PlanarGaussianDecomposition
-import HarmonicBalls.Proofs.Sec6.OdometerGeneratorAssembly
-import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+module
+
+public import HarmonicBalls.Proofs.Sec6.PlanarGaussianDecomposition
+public import HarmonicBalls.Proofs.Sec6.OdometerGeneratorAssembly
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatFeller
+
+@[expose] public section
 
 /-! # Generator of planar Brownian motion on smooth compactly supported functions -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.GoodWitnessRemoval
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodWitnessRemoval
+
+@[expose] public section
 
 /-! # Support points of positive-mass witnesses
 

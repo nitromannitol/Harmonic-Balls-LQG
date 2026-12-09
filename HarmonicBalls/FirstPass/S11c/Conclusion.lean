@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # Proposition 11.10: the measurable event of the conclusion from the Cameron-Martin transfer

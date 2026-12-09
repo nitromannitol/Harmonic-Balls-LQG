@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+
+@[expose] public section
 
 /-! # Compact suprema of circle averages
 
@@ -110,6 +114,5 @@ theorem IsWholePlaneGFF.exists_measurable_exp_mul_fieldCircleAverage_supremum
   · apply csSup_le (hne.image _)
     rintro _ ⟨x, hx, rfl⟩
     exact Real.exp_le_exp.mpr (le_csSup hfb (mem_image_of_mem _ hx))
-
 
 end HarmonicBalls

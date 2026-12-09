@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGSingularGreenPotentialHolder
-import HarmonicBalls.Proofs.Potential.WholePlaneObservationTruncation
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGSingularGreenPotentialHolder
+public import HarmonicBalls.Proofs.Potential.WholePlaneObservationTruncation
+
+@[expose] public section
 
 /-! # Signed whole-plane potentials for the actual LQG measure
 

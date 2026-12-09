@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainMonotonicity
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainMonotonicity
+
+@[expose] public section
 
 /-!
 # Domain compatibility under Green-function boundary regularity
@@ -131,7 +135,6 @@ theorem clusterOn_eq_cluster_of_green_difference
   Subset.antisymm
     (clusterOn_subset_cluster_of_green_difference hμ hU hr hV hsub hz ht hc hh hG)
     (cluster_subset_clusterOn_of_green_difference hU hsub hz hv hc hh hG hcl)
-
 
 /-- The same equality follows if the disc cluster is compactly contained in
 the smaller domain. -/

@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Defs.Notation
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.Notation
+
+@[expose] public section
 
 /-! # Planar geometry and topology of Sections 10-11
 

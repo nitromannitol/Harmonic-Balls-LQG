@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.JointSingularShiftShells
-import HarmonicBalls.Steps.Sec11.DenseInternalMetricVersions
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointSingularShiftShells
+public import HarmonicBalls.Steps.Sec11.DenseInternalMetricVersions
+
+@[expose] public section
 
 /-! # Joint singular observables at all endpoints
 
@@ -154,6 +158,5 @@ theorem IsWholePlaneGFF.exists_joint_singular_weyl_shift_decoder_at_all_endpoint
     simp only [Nat.unpair_pair]
     exact (hm g hg.1.continuous hg.2.1 hu).liminf_normalized_internalMetric
       (hU n) (hp n).1 (hp n).2 (hat n) (hbt n) _ ENNReal.ofReal_ne_top
-
 
 end HarmonicBalls

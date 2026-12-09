@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusModConstLocality
-import HarmonicBalls.Proofs.Sec8.VagueMassConvergence
-import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusModConstLocality
+public import HarmonicBalls.Proofs.Sec8.VagueMassConvergence
+public import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
+
+@[expose] public section
 
 /-! # Good-annulus locality from centered approximations -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.WholePlaneSourceFreeHarmonicity
-import HarmonicBalls.Audit.GreenSubharmonicTestClass
+module
+
+public import HarmonicBalls.Proofs.Potential.WholePlaneSourceFreeHarmonicity
+public import HarmonicBalls.Audit.GreenSubharmonicTestClass
+
+@[expose] public section
 
 /-! # Source-free restrictions of whole-plane tests
 

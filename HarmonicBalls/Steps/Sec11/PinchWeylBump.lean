@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchProofGeometry
-import HarmonicBalls.Steps.Sec11.WeylLocalEdges
-import Mathlib.Topology.UrysohnsLemma
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchProofGeometry
+public import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+public import Mathlib.Topology.UrysohnsLemma
+
+@[expose] public section
 
 /-! # A compactly supported Weyl bump for the third pinch event
 

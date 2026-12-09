@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.SecA.Basic
+module
+
+public import HarmonicBalls.Steps.SecA.Basic
+
+@[expose] public section
 
 /-!
 # Lemma A.3 (lemma:appendix-monotonicity, line 3731): carving of the proof

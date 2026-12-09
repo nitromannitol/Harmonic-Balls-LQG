@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S8c.LocalObservation
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
-import Mathlib.Analysis.Calculus.BumpFunction.Basic
-import Mathlib.MeasureTheory.Integral.CircleAverage
+module
+
+public import HarmonicBalls.FirstPass.S8c.LocalObservation
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+public import Mathlib.MeasureTheory.Integral.CircleAverage
+
+@[expose] public section
 
 /-! # Deterministic steps of the derivation of `LocalRootedFieldMeasureDomination` (Lemma 8.2)
 

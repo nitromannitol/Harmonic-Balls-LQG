@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.ProperMetricExtension
-import HarmonicBalls.Steps.Sec11.MetricField
-import HarmonicBalls.Proposed.MetricProperness
+module
+
+public import HarmonicBalls.Steps.Sec11.ProperMetricExtension
+public import HarmonicBalls.Steps.Sec11.MetricField
+public import HarmonicBalls.Proposed.MetricProperness
+
+@[expose] public section
 
 /-!
 # Geodesics for proper LQG metrics

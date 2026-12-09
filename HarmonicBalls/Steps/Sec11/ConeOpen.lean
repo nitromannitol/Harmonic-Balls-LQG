@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ConeNonzero
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeNonzero
+
+@[expose] public section
 
 /-! # Open subcones of cones -/
 

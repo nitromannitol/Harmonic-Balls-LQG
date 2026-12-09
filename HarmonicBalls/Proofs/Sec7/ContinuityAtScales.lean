@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec7.TimeScaleBounds
-import Mathlib.Analysis.Normed.Group.Pointwise
+module
+
+public import HarmonicBalls.Proofs.Sec7.TimeScaleBounds
+public import Mathlib.Analysis.Normed.Group.Pointwise
+
+@[expose] public section
 
 /-!
 # Interpolation of the cluster continuity estimate

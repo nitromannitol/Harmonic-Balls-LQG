@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.ClusterJumpCount
-import Mathlib.MeasureTheory.Measure.Hausdorff
-import Mathlib.MeasureTheory.Integral.CircleIntegral
-import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+module
+
+public import HarmonicBalls.Proofs.Sec5.ClusterJumpCount
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+public import Mathlib.MeasureTheory.Integral.CircleIntegral
+public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+
+@[expose] public section
 
 /-! # One-dimensional measure of boundary jumps -/
 

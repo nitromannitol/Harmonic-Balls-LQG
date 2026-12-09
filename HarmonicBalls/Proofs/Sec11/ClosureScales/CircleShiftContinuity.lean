@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleDecoderAdditionCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleDecoderAdditionCompatibility
+
+@[expose] public section
 
 /-!
 # Joint continuity of the circle-code insertion on the actual carrier

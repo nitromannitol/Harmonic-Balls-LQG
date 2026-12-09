@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.CriterionThreeFromPrevalence
-import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
-import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
+module
+
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeFromPrevalence
+public import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
+public import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
+
+@[expose] public section
 
 /-! # Universality of the unit-scale third criterion -/
 

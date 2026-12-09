@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedOccupationIncrement
-import HarmonicBalls.Proofs.Potential.LQGClockUniformAnnularTail
-import HarmonicBalls.Proofs.Potential.LQGClockUniformInnerExpectation
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedOccupationIncrement
+public import HarmonicBalls.Proofs.Potential.LQGClockUniformAnnularTail
+public import HarmonicBalls.Proofs.Potential.LQGClockUniformInnerExpectation
+
+@[expose] public section
 
 /-! # Expected inserted cutoff increments
 

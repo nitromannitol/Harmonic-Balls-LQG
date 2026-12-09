@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularShrinkingOriginCommonRadii
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularShrinkingOriginCommonRadii
+
+@[expose] public section
 
 /-! # Separated approximation by the prevalence grid
 

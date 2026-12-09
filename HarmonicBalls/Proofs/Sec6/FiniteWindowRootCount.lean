@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.FiniteWindowRootCollar
-import HarmonicBalls.Proofs.Sec6.SingularRootCountTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec6.FiniteWindowRootCollar
+public import HarmonicBalls.Proofs.Sec6.SingularRootCountTransfer
+
+@[expose] public section
 
 /-! # Nearby good-annulus counts on a finite window
 

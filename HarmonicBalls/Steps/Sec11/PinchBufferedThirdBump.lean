@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchBarrierWeylShift
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchBarrierWeylShift
+
+@[expose] public section
 
 /-! # A single smooth bump for both pinch margins
 
@@ -65,6 +69,5 @@ theorem IsPinchPointProofConfiguration.exists_smooth_weight_for_internal_pinch
     (fun z => (hfbound z).1) (fun z => (hfbound z).2) hfzero hzeroD hforward
     hzeroE hreverse hfirst hsecond hthird hclear
   simpa only [hfactor] using hmargin
-
 
 end HarmonicBalls

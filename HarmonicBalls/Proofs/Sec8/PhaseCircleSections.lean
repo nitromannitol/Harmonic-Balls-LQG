@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.PhaseTorus
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseTorus
+
+@[expose] public section
 
 /-! # Circle sections of a joint invariant event
 

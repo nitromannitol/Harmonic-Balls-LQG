@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusMassContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassContinuity
+
+@[expose] public section
 
 /-! # Annular mass envelopes for nearby centres
 

@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11ab
-import HarmonicBalls.FirstPass.S11ae.Count
-import HarmonicBalls.FirstPass.S11j.C42Six
-import HarmonicBalls.FirstPass.S11j.FieldLevel11_15
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.Steps.Sec11.MetricField
+module
+
+public import HarmonicBalls.FirstPass.S11ab
+public import HarmonicBalls.FirstPass.S11ae.Count
+public import HarmonicBalls.FirstPass.S11j.C42Six
+public import HarmonicBalls.FirstPass.S11j.FieldLevel11_15
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.Steps.Sec11.MetricField
+
+@[expose] public section
 
 /-!
 # Metric event certificates for the local events

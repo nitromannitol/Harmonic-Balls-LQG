@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.JordanIntegerRadii
-import HarmonicBalls.Proofs.Sec9.BoundaryScaleField
+module
+
+public import HarmonicBalls.Proofs.Sec10.JordanIntegerRadii
+public import HarmonicBalls.Proofs.Sec9.BoundaryScaleField
+
+@[expose] public section
 
 /-!
 # Rescaling complementary Jordan boundaries

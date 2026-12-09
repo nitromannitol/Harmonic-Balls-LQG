@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.CountableCoordinateObservables
-import HarmonicBalls.Proofs.Sec11.SingularMetricConstantShift
+module
+
+public import HarmonicBalls.Steps.Sec11.CountableCoordinateObservables
+public import HarmonicBalls.Proofs.Sec11.SingularMetricConstantShift
+
+@[expose] public section
 
 /-! # Normalized base metric on countably many endpoint pairs
 
@@ -57,6 +61,5 @@ theorem IsWholePlaneGFF.exists_modConst_countable_internal_baseMetric
     exact hs u v
   rw [← heq, hg (p n).1 (hp n).1 (p n).2 (hp n).2]
   exact (congrFun hh n).symm
-
 
 end HarmonicBalls

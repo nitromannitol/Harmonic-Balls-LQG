@@ -1,25 +1,27 @@
-import HarmonicBalls.FirstPass.S11i.Step8PhysReduction
-import HarmonicBalls.FirstPass.S11r.LogSingularCutoff
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
-import HarmonicBalls.FirstPass.S11asWeyl
-import HarmonicBalls.FirstPass.S11r.RootedLocality
-import HarmonicBalls.FirstPass.S11i.Step8Exhaustion
-import HarmonicBalls.FirstPass.S11i.Step8Fitting
-import HarmonicBalls.FirstPass.S11i.Step8LengthMetric
-import HarmonicBalls.FirstPass.S11ap
-import HarmonicBalls.FirstPass.S11af
-import HarmonicBalls.FirstPass.Frozen.S11aj
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.S11r.Frozen
-import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.S11h.Faithful
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8PhysReduction
+public import HarmonicBalls.FirstPass.S11r.LogSingularCutoff
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+public import HarmonicBalls.FirstPass.S11asWeyl
+public import HarmonicBalls.FirstPass.S11r.RootedLocality
+public import HarmonicBalls.FirstPass.S11i.Step8Exhaustion
+public import HarmonicBalls.FirstPass.S11i.Step8Fitting
+public import HarmonicBalls.FirstPass.S11i.Step8LengthMetric
+public import HarmonicBalls.FirstPass.S11ap
+public import HarmonicBalls.FirstPass.S11af
+public import HarmonicBalls.FirstPass.Frozen.S11aj
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.S11r.Frozen
+public import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.S11h.Faithful
+
+@[expose] public section
 
 /-!
 # Insertion transfer: all-model zero-insertion physical frequency implies the insertion-`α` one
-
-
 
 `PhysicalAt` and `AllModelsAt` are the interfaces of that note; they are declared here locally, with the same bodies
 as in `S11i/Step8PhysExists.lean`.

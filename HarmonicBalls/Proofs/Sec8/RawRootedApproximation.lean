@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
-import HarmonicBalls.Proofs.Sec8.MeanZeroTestEquivalence
-import HarmonicBalls.Proofs.Sec8.RootedMassApproximation
-import HarmonicBalls.Proofs.Sec8.UnitBallObservedFrequency
-import HarmonicBalls.Proofs.Sec8.RootedContinuitySets
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
+public import HarmonicBalls.Proofs.Sec8.MeanZeroTestEquivalence
+public import HarmonicBalls.Proofs.Sec8.RootedMassApproximation
+public import HarmonicBalls.Proofs.Sec8.UnitBallObservedFrequency
+public import HarmonicBalls.Proofs.Sec8.RootedContinuitySets
+
+@[expose] public section
 
 /-! # Rooted approximations from mean-zero field pairings
 

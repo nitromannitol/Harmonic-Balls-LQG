@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ModConstPairingRealizations
+module
+
+public import HarmonicBalls.Proofs.Sec11.ModConstPairingRealizations
+
+@[expose] public section
 
 /-! # The origin germ across field realizations
 
@@ -307,6 +311,5 @@ theorem ae_internal_pinchBlockDensity_of_shifted_gff_realization
     exact hA ε hε
   exact ae_internal_pinchBlockDensity_of_trivial_reference P Q α hr hP hQmap hz hAC
     μ D U T Q' V M X hXm hbound hX hXgerm hstat δ hδ
-
 
 end HarmonicBalls

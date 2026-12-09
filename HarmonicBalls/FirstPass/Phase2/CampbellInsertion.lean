@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellMarkedExt
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellMarkedExt
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+
+@[expose] public section
 
 /-!
 # The LQG measure with a logarithmic insertion, away from the insertion point

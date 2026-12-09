@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.BrownianGermBlocks
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusUniversalLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianGermBlocks
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusUniversalLaw
+
+@[expose] public section
 
 /-! # Fine support and the Brownian zero-one law
 

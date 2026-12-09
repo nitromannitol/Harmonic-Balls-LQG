@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.AbsoluteMassExhaustion
-import HarmonicBalls.Proofs.Sec11.PinchOutsideCircleAverage
-import HarmonicBalls.Proofs.Sec6.AnnularCenteredExhaustion
-import HarmonicBalls.Proofs.Sec11.PinchGreenAnnularLocality
+module
+
+public import HarmonicBalls.Proofs.Sec11.AbsoluteMassExhaustion
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideCircleAverage
+public import HarmonicBalls.Proofs.Sec6.AnnularCenteredExhaustion
+public import HarmonicBalls.Proofs.Sec11.PinchGreenAnnularLocality
+
+@[expose] public section
 
 /-! # Absolute mass of the outside Green annulus
 

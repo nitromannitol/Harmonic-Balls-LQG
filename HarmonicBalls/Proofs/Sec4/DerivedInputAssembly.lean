@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Sec3.DerivedInputAssembly
-import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
-import HarmonicBalls.Proofs.Sec4.LeastSupersolutionHolder
-import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
-import Lean.Elab.Command
-import Lean.Util.CollectAxioms
+module
+
+public import HarmonicBalls.Proofs.Sec3.DerivedInputAssembly
+public import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
+public import HarmonicBalls.Proofs.Sec4.LeastSupersolutionHolder
+public import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
+public import Lean.Elab.Command
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
 
 /-!
 # Section 4 from the four remaining literature inputs

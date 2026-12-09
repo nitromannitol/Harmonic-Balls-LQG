@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs41
-import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedChainDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs41
+public import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedChainDerived
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 42: unused hypotheses removed

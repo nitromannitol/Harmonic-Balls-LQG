@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.GreenOccupationSigned
-import HarmonicBalls.Proofs.Potential.BrownianExitTimeExcess
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenOccupationSigned
+public import HarmonicBalls.Proofs.Potential.BrownianExitTimeExcess
+
+@[expose] public section
 
 /-! # Convergence of signed Brownian occupation integrals
 

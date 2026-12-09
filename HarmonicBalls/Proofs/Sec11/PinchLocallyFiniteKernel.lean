@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchJointMeasure
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchJointMeasure
+
+@[expose] public section
 
 /-! # Kernel representation of a locally finite random measure
 
@@ -121,6 +125,5 @@ theorem exists_jointlyMeasurable_pinch_mass_potential_event
   filter_upwards [hGae, hFae] with ω hg hf
   intro z
   simp only [hg z, hf z]
-
 
 end HarmonicBalls

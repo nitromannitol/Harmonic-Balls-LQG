@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.LocalConnectivityFromCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.LocalConnectivityFromCrossings
+
+@[expose] public section
 
 /-!
 # Local connectivity when the origin avoids the cluster boundary

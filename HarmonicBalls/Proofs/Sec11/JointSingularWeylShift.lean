@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.JointSingularCutoffShift
-import HarmonicBalls.Proofs.Sec11.SingularCutoffWeylComparison
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointSingularCutoffShift
+public import HarmonicBalls.Proofs.Sec11.SingularCutoffWeylComparison
+
+@[expose] public section
 
 /-! # Joint singular-measure and singular-metric Weyl shifts
 
@@ -84,6 +88,5 @@ theorem IsWholePlaneGFF.exists_joint_singular_weyl_shift_decoder
   congr 1
   funext n
   rw [heq n (p n).1 (p n).2]
-
 
 end HarmonicBalls

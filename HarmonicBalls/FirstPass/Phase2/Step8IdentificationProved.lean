@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
-import HarmonicBalls.FirstPass.Phase2.ForallXiCalibrationDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
+public import HarmonicBalls.FirstPass.Phase2.ForallXiCalibrationDerived
+
+@[expose] public section
 
 /-!
 # Step 8 identification on arbitrary sample spaces

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Canonical.Stmts
-import HarmonicBalls.Assembly.Novelty
-import HarmonicBalls.FirstPass.S1S10
+module
+
+public import HarmonicBalls.FirstPass.Canonical.Stmts
+public import HarmonicBalls.Assembly.Novelty
+public import HarmonicBalls.FirstPass.S1S10
+
+@[expose] public section
 
 /-!
 # Canonical-exponent copies of the novelty assembly and of Theorem 1.2

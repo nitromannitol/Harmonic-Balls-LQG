@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.CommonCanonicalRootedApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.CommonCanonicalRootedApproximation
+
+@[expose] public section
 
 /-! # Common approximations for the inserted reference field
 

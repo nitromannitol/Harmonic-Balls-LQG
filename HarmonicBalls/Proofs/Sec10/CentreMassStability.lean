@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
-import HarmonicBalls.Proofs.Sec5.DenseVolumeGrowth
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
-import Mathlib.MeasureTheory.Integral.Indicator
+module
+
+public import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
+public import HarmonicBalls.Proofs.Sec5.DenseVolumeGrowth
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+public import Mathlib.MeasureTheory.Integral.Indicator
+
+@[expose] public section
 
 /-! # Stability in measure under motion of the pole
 

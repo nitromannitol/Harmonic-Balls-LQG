@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11n.MeasureDecoder
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
-import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+module
+
+public import HarmonicBalls.FirstPass.S11n.MeasureDecoder
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
+public import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+
+@[expose] public section
 
 /-!
 # The canonical measure decoder as a kernel

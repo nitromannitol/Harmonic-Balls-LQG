@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+
+@[expose] public section
 
 /-! # Route (A), Step M: the constant term of the DMS shifted pairing vanishes on the closed unit disk
 

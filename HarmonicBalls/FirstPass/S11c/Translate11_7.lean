@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+
+@[expose] public section
 
 /-!
 # Lemma 11.7, translation of the rooted field (deterministic)

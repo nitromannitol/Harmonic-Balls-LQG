@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11j.Positivity
+module
+
+public import HarmonicBalls.FirstPass.S11j.Positivity
+
+@[expose] public section
 
 /-!
 # Section 11: inner-measure form of a null-measurable event
@@ -33,6 +37,5 @@ theorem exists_measurable_subset_pos_of_nullMeasurableSet {Ω : Type*} [Measurab
         _ ≤ P (t \ N) + P N := measure_union_le _ _
         _ = P (t \ N) := by rw [hN0, add_zero]
     exact lt_of_lt_of_le hpt hle
-
 
 end HarmonicBalls

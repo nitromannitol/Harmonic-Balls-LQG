@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11c.ProbAssembly
+module
+
+public import HarmonicBalls.FirstPass.S11c.ProbAssembly
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the numerical bounds of the probability step

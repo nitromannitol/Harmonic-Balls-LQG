@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.DyadicSquareBuffer
-import HarmonicBalls.Proofs.Sec11.DyadicSquareMassSelection
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicSquareBuffer
+public import HarmonicBalls.Proofs.Sec11.DyadicSquareMassSelection
+
+@[expose] public section
 
 /-! # Enlarged dyadic squares inside an open neighborhood -/
 

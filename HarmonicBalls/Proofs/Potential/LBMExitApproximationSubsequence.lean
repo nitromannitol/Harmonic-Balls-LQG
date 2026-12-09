@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LBMExitApproximation
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+module
+
+public import HarmonicBalls.Proofs.Potential.LBMExitApproximation
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+
+@[expose] public section
 
 /-! # Almost-sure approximation of time-changed exit times
 

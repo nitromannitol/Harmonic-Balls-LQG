@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.ReflectedSquareScaling
-import HarmonicBalls.Proofs.Sec8.ExitTimeScaling
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedSquareScaling
+public import HarmonicBalls.Proofs.Sec8.ExitTimeScaling
+
+@[expose] public section
 
 /-!
 # Reflected Brownian motion in the unit square depends on its start through the fold

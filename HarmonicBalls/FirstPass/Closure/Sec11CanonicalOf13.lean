@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Closure.Sec11Canonical
+module
+
+public import HarmonicBalls.FirstPass.Closure.Sec11Canonical
+
+@[expose] public section
 
 /-!
 # Proposition 11.11 (canonical) from the numbered Lemma 11.13

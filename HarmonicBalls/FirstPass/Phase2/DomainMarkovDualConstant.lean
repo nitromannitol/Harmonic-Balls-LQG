@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovCaccioppoli
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovCaccioppoli
+
+@[expose] public section
 
 /-!
 # Bounds for the constant of the dual element

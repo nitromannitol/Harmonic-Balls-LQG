@@ -1,4 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PuncturedCutoff
+module
+
+public import HarmonicBalls.Proofs.Sec8.PuncturedCutoff
+
+@[expose] public section
+
 /-! # Weighted energy of punctured cutoffs
 
 The imported Section 8 reduction uses Leonardo Bonanno's LatticeProb formalization. -/

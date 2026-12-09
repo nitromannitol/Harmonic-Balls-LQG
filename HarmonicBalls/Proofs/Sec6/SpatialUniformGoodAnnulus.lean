@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.UniformGoodAnnulusFineSupport
+module
+
+public import HarmonicBalls.Proofs.Sec6.UniformGoodAnnulusFineSupport
+
+@[expose] public section
 
 /-! # Uniform good-annulus thresholds over nearby centres
 

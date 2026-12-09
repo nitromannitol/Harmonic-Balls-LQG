@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchRecenteredRootLaw
-import HarmonicBalls.Proofs.Sec11.ClosureScales.InternalOriginDensity
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchRecenteredRootLaw
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.InternalOriginDensity
+
+@[expose] public section
 
 /-!
 # Typical-point block density from an origin law (Lemma 11.13, draft lines 565-649)

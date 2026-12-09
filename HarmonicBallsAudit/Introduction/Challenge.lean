@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section1
+module
+
+public import HarmonicBalls.Draft.Section1
+
+@[expose] public section
 
 /-!
 # Theorems 1.1 and 1.2 and Proposition 1.3: comparator challenge

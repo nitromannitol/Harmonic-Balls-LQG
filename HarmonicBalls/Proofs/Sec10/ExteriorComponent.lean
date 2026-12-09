@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.CrossingImpliesNoHoles
-import HarmonicBalls.Proofs.Sec10.FrontierNoIsolatedPoints
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingImpliesNoHoles
+public import HarmonicBalls.Proofs.Sec10.FrontierNoIsolatedPoints
+
+@[expose] public section
 
 /-! # The exterior component and bounded holes
 

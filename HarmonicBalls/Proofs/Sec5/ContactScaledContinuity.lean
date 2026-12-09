@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec5.ContactDiscComparison
-import HarmonicBalls.Proofs.Sec5.ClusterLeftContinuity
-import HarmonicBalls.Steps.Sec5.CompactContinuity
-import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
-import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec5.ContactDiscComparison
+public import HarmonicBalls.Proofs.Sec5.ClusterLeftContinuity
+public import HarmonicBalls.Steps.Sec5.CompactContinuity
+public import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+public import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+
+@[expose] public section
 
 /-! # Right continuity at first contact via a larger disc
 

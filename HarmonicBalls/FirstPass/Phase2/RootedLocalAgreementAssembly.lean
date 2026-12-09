@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementNear
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementCover
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementNear
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementCover
+
+@[expose] public section
 
 /-!
 # Local agreement near every point away from the root, from the local-agreement event

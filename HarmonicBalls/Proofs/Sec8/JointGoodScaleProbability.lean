@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.UniformAnnulusThreshold
-import HarmonicBalls.Draft.Section6
+module
+
+public import HarmonicBalls.Proofs.Sec8.UniformAnnulusThreshold
+public import HarmonicBalls.Draft.Section6
+
+@[expose] public section
 
 /-! # One-scale probability of the joint good event -/
 

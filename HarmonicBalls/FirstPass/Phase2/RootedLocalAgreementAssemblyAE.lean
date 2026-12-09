@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementAssembly
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementRooted
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementConstants
-import HarmonicBalls.FirstPass.Phase2.InternalMetricExitLocalization
-import HarmonicBalls.FirstPass.Phase2.FixedMetricDecoderUniv
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementAssembly
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementRooted
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementConstants
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricExitLocalization
+public import HarmonicBalls.FirstPass.Phase2.FixedMetricDecoderUniv
+
+@[expose] public section
 
 /-!
 # Local agreement near every point away from the root, almost surely

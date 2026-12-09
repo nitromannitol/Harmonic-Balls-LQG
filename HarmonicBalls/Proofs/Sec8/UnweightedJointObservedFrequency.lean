@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.UnnormalizedJointObservedFrequency
-import HarmonicBalls.Proofs.Sec8.RootedCircleWeightDomination
+module
+
+public import HarmonicBalls.Proofs.Sec8.UnnormalizedJointObservedFrequency
+public import HarmonicBalls.Proofs.Sec8.RootedCircleWeightDomination
+
+@[expose] public section
 
 /-! # Rooted frequency from an unweighted joint comparison
 

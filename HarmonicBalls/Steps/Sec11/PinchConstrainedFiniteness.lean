@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PathClearancePartition
-import HarmonicBalls.Steps.Sec11.BoundaryClearanceChains
-import HarmonicBalls.Steps.Sec11.PinchConstrainedPaths
+module
+
+public import HarmonicBalls.Steps.Sec11.PathClearancePartition
+public import HarmonicBalls.Steps.Sec11.BoundaryClearanceChains
+public import HarmonicBalls.Steps.Sec11.PinchConstrainedPaths
+
+@[expose] public section
 
 /-! # Finiteness of constrained internal distances
 

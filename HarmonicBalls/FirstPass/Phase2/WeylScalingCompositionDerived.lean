@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
-import HarmonicBalls.FirstPass.Phase2.AxiomsUnivDerived
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
-import Mathlib.MeasureTheory.Function.JacobianOneDim
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
+public import HarmonicBalls.FirstPass.Phase2.AxiomsUnivDerived
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+public import Mathlib.MeasureTheory.Function.JacobianOneDim
+
+@[expose] public section
 
 /-! # Composition of Weyl scalings with a continuous inner weight (`WeylScalingCompositionFrozen`)
 

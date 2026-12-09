@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.HarmonicMinorantPuncture
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+module
+
+public import HarmonicBalls.Proofs.Sec5.HarmonicMinorantPuncture
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+
+@[expose] public section
 
 /-! # Maximum principle on a punctured disc
 

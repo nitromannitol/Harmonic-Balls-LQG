@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Measure.MeasureSpaceDef
-import Mathlib.Basic.ENNReal.BigOperators
+module
+
+public import Mathlib.MeasureTheory.Measure.MeasureSpaceDef
+public import Mathlib.Basic.ENNReal.BigOperators
+
+@[expose] public section
 
 /-! # Selection of a positive-mass tile class -/
 

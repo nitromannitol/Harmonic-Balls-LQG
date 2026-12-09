@@ -1,8 +1,12 @@
-import HarmonicBalls.Defs.LQGGraphDistance
-import HarmonicBalls.Proposed.LQGDimension
-import LatticeProb.LQG.MetricAndGraphDistance.LiouvilleGraph
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
+module
+
+public import HarmonicBalls.Defs.LQGGraphDistance
+public import HarmonicBalls.Proposed.LQGDimension
+public import LatticeProb.LQG.MetricAndGraphDistance.LiouvilleGraph
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+
+@[expose] public section
 
 /-!
 # Bridge to the staged Liouville graph-distance objects (module M6)

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
-import HarmonicBalls.Defs.LBM
-import HarmonicBalls.FirstPass.Cited.Section2HeatKernel
+module
+
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
+public import HarmonicBalls.Defs.LBM
+public import HarmonicBalls.FirstPass.Cited.Section2HeatKernel
+
+@[expose] public section
 
 /-!
 # Volume bounds on clipped balls of a square, the input (13.1) of Kigami's Theorem 13.1

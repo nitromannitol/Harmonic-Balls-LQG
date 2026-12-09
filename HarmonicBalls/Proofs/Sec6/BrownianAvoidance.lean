@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.CompactFullMass
-import MarkovProcess.Path.Exhaustion
-import MarkovProcess.Killed.Kernel
+module
+
+public import HarmonicBalls.Proofs.Sec6.CompactFullMass
+public import MarkovProcess.Path.Exhaustion
+public import MarkovProcess.Killed.Kernel
+
+@[expose] public section
 
 /-! # Avoidance of compact sets before exit
 

@@ -1,8 +1,12 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.Obstacle
-import HarmonicBalls.Defs.Brownian
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.Obstacle
+public import HarmonicBalls.Defs.Brownian
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-! # Harnack estimates on annuli
 

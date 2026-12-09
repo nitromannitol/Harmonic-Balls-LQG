@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RawRootedApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.RawRootedApproximation
+
+@[expose] public section
 
 /-! # Bounded-root frequency certificates
 
@@ -213,7 +217,6 @@ theorem IsWholePlaneGFF.exists_ball_frequency_certificate
   obtain ⟨E, hE, hEae⟩ := hh.exists_ball_observed_frequency_certificate hν s hmass
     ε hε.1 S hcount hgen hpi hsets f hf hlim N₀ a b C₁m C₁p C₂m C₂p C₃ m ζ ha
   exact ⟨ε, hε, E, hE, hEae⟩
-
 
 /-- A single measurable field/root event represents the frequency at almost
 every point of the regular LQG measure over the entire plane. Positive mass

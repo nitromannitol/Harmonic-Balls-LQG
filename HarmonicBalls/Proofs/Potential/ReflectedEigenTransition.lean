@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.ReflectedEigenKernel
-import HarmonicBalls.Proofs.Potential.ReflectedCenteredResolvent
-import HarmonicBalls.Proofs.Potential.LaplaceTransformUniquenessAe
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedEigenKernel
+public import HarmonicBalls.Proofs.Potential.ReflectedCenteredResolvent
+public import HarmonicBalls.Proofs.Potential.LaplaceTransformUniquenessAe
+
+@[expose] public section
 
 /-!
 # The transition operators of the time change on the eigenfunctions

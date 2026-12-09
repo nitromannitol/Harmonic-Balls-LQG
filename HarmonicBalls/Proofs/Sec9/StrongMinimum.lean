@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.PotentialMinimum
+module
+
+public import HarmonicBalls.Proofs.Sec9.PotentialMinimum
+
+@[expose] public section
 
 /-! # Local strong minimum principle -/
 

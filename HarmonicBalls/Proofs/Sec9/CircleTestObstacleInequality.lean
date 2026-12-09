@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.DiscCirclePotentialRegularity
-import HarmonicBalls.Proofs.Sec9.GreenCircleCutoffIntegral
-import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
+module
+
+public import HarmonicBalls.Proofs.Sec9.DiscCirclePotentialRegularity
+public import HarmonicBalls.Proofs.Sec9.GreenCircleCutoffIntegral
+public import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
+
+@[expose] public section
 
 /-!
 # Disc circle tests and Green potentials

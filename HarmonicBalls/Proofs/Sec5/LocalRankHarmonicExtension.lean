@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainGreenExtension
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainGreenExtension
+
+@[expose] public section
 
 /-! # Harmonic removability for locally finite accumulation rank -/
 

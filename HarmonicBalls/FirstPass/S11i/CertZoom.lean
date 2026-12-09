@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.CertDilate
-import HarmonicBalls.FirstPass.S11i.CertHcert
+module
+
+public import HarmonicBalls.FirstPass.S11i.CertDilate
+public import HarmonicBalls.FirstPass.S11i.CertHcert
+
+@[expose] public section
 
 /-!
 # Window certificates of the dyadic zoom family are physical certificate events

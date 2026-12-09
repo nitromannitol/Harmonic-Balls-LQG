@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.CountableFrontierComparison
-import Mathlib.Geometry.Euclidean.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec9.CountableFrontierComparison
+public import Mathlib.Geometry.Euclidean.Basic
+
+@[expose] public section
 
 /-! # Circles of positive mass
 

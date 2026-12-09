@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11i.InsertionZeroUnitE
-import HarmonicBalls.FirstPass.S11i.Step8Href
-import HarmonicBalls.FirstPass.S11i.RootedLocality
-import HarmonicBalls.FirstPass.S11ai.RootedInstance
-import HarmonicBalls.FirstPass.S11ai.RootedTransfer
-import HarmonicBalls.FirstPass.Phase2.Step8OriginFrequency
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+module
+
+public import HarmonicBalls.FirstPass.S11i.InsertionZeroUnitE
+public import HarmonicBalls.FirstPass.S11i.Step8Href
+public import HarmonicBalls.FirstPass.S11i.RootedLocality
+public import HarmonicBalls.FirstPass.S11ai.RootedInstance
+public import HarmonicBalls.FirstPass.S11ai.RootedTransfer
+public import HarmonicBalls.FirstPass.Phase2.Step8OriginFrequency
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+
+@[expose] public section
 
 /-!
 # Lemma 11.13, Step 8: the reference-null field `href` from the model certificate at the root

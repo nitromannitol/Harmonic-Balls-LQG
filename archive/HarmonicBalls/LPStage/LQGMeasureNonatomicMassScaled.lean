@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassTail
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassPoly
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassTail
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassPoly
+
+@[expose] public section
 
 /-!
 # The multiscale ball-mass bound for `h^ℂ` around the origin

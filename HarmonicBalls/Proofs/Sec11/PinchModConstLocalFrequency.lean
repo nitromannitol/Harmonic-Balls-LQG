@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchModConstGerm
-import HarmonicBalls.Proofs.Sec11.PinchInitialScale
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchModConstGerm
+public import HarmonicBalls.Proofs.Sec11.PinchInitialScale
+
+@[expose] public section
 
 /-! # Local representatives and modulo-constant pinch frequency
 
@@ -117,6 +121,5 @@ theorem ae_internal_pinchBlockDensity_of_modConst_local_representatives
     simpa only [pow_zero] using hδ
   exact ae_internal_pinchBlockDensity_of_modConst_germ P R hR α₀ hr hAC μ D U T Q V M X
     hXm hbound hX hXgerm htail δ hδ'
-
 
 end HarmonicBalls

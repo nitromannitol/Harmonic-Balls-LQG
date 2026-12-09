@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.AvoidanceDiscRestart
+module
+
+public import HarmonicBalls.Proofs.Sec6.AvoidanceDiscRestart
+
+@[expose] public section
 
 /-! # Avoidance comparison at an interior stopping surface -/
 

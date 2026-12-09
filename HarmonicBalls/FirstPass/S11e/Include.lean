@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchProofAssembly
-import HarmonicBalls.Steps.Sec11.PinchInternalDiam
-import HarmonicBalls.Steps.Sec11.PinchRadialCrossing
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchProofAssembly
+public import HarmonicBalls.Steps.Sec11.PinchInternalDiam
+public import HarmonicBalls.Steps.Sec11.PinchRadialCrossing
+
+@[expose] public section
 
 /-!
 # Deterministic inclusion: the three auxiliary pinch events give the pinch-point event
@@ -63,6 +67,5 @@ theorem pinchPointEvent_of_auxiliary_events
   · simpa only [pinchPointEvent, mul_one, hres] using hclause1
   · simpa only [pinchPointEvent, mul_one, hres] using hclause2
   · simpa only [pinchPointEvent, mul_one, hres] using hsecond.2
-
 
 end HarmonicBalls

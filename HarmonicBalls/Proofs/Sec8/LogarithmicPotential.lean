@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LaplacianCovarianceEnergy
-import HarmonicBalls.Proofs.Sec6.LaplacianConvolution
+module
+
+public import HarmonicBalls.Proofs.Sec8.LaplacianCovarianceEnergy
+public import HarmonicBalls.Proofs.Sec6.LaplacianConvolution
+
+@[expose] public section
 
 /-! # Planar logarithmic potential of a test function
 

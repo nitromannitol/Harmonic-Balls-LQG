@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.LocalKernelDecoder
-import HarmonicBalls.Proofs.Sec11.JointSmoothShiftCircle
-import HarmonicBalls.Proofs.Sec11.SmoothShiftModConstObservable
+module
+
+public import HarmonicBalls.Proofs.Sec11.LocalKernelDecoder
+public import HarmonicBalls.Proofs.Sec11.JointSmoothShiftCircle
+public import HarmonicBalls.Proofs.Sec11.SmoothShiftModConstObservable
+
+@[expose] public section
 
 /-! # Normalized LQG measure after a smooth field shift
 
@@ -200,7 +204,5 @@ theorem IsWholePlaneGFF.exists_normalized_measure_smooth_shift_laws
       (fun z => ENNReal.ofReal (Real.exp (γ * g z)))) (ball 0 R)) := Measure.map_congr hshift
   rw [hb, hs] at hforward hback
   exact ⟨hforward, hback⟩
-
-
 
 end HarmonicBalls

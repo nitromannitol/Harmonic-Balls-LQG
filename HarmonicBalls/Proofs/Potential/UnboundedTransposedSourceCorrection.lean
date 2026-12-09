@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainObservationCorrection
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainObservationCorrection
+
+@[expose] public section
 
 /-!
 # Conditional correction for unbounded-domain Green potentials

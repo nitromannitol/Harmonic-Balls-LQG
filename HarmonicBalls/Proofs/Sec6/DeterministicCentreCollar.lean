@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularReferenceCollar
-import HarmonicBalls.Proofs.Sec6.RootedCollarRescaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularReferenceCollar
+public import HarmonicBalls.Proofs.Sec6.RootedCollarRescaling
+
+@[expose] public section
 
 /-! # Collars at deterministic centres
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.SourceFreeTransposedMassBound
-import HarmonicBalls.Proofs.Potential.TransposedChangedSourceObstruction
+module
+
+public import HarmonicBalls.Proofs.Potential.SourceFreeTransposedMassBound
+public import HarmonicBalls.Proofs.Potential.TransposedChangedSourceObstruction
+
+@[expose] public section
 
 /-! # Local uniform source truncation
 
@@ -59,6 +63,5 @@ theorem transposed_green_source_truncation_local_uniform
         (hi.mono_measure Measure.restrict_le_self)
   rw [heq, sub_add_cancel_left, abs_neg]
   exact hn x hx
-
 
 end HarmonicBalls

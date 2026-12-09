@@ -1,13 +1,17 @@
-import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
-import HarmonicBalls.Proofs.Sec3.Basic
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
-import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
-import HarmonicBalls.Proofs.Sec4.LeastSupersolutionHolder
-import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
-import Lean.Elab.Command
-import Lean.Util.CollectAxioms
+module
+
+public import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
+public import HarmonicBalls.Proofs.Sec3.Basic
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+public import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
+public import HarmonicBalls.Proofs.Sec4.LeastSupersolutionHolder
+public import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
+public import Lean.Elab.Command
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
 
 /-!
 # Lemmas 3.1-3.5, Proposition 4.1 and Lemmas 4.2-4.3 from the three staged measure inputs
@@ -122,7 +126,6 @@ example : LeastSupersolutionHolderStmt.{u} := leastSupersolutionHolder_of_three_
 example : ClusterSubharmonicBallStmt.{u} := clusterSubharmonicBall_of_three_staged_inputs hDG hCC hE
 
 end ThreeStagedInputs
-
 
 -- Guard: standard axioms only; binder shape of each export (hDG, hCC, hE, frozen conclusion); the hE binder is the
 -- all-insertion form and equals the premise of the staged I2 export; closure of the exports reaches no theorem that

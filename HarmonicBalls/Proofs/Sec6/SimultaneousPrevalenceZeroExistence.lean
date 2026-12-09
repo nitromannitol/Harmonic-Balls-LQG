@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.UniformSingularPrevalence
-import HarmonicBalls.Proofs.Sec6.EightAdicSingularPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.UniformSingularPrevalence
+public import HarmonicBalls.Proofs.Sec6.EightAdicSingularPrevalence
+
+@[expose] public section
 
 /-! # Simultaneous singular prevalence from zero-strength existence
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.DyadicCrossingAssembly
-import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
-import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec10.DyadicCrossingAssembly
+public import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+public import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
+
+@[expose] public section
 
 /-! # Annular crossings from volume growth and LQG existence
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockFullInnerExpectation
-import HarmonicBalls.Proofs.Potential.LQGClockCutoffGluing
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockFullInnerExpectation
+public import HarmonicBalls.Proofs.Potential.LQGClockCutoffGluing
+
+@[expose] public section
 
 /-! # Expected removal of a half-disc clock cutoff
 

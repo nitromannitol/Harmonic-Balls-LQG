@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11q.Metric
+module
+
+public import HarmonicBalls.FirstPass.S11q.Metric
+
+@[expose] public section
 
 /-!
 # Metric half of the rescaling hypothesis `hscale` (Lemma 11.13, write-up sec. 6, paper eq. (34)-(37))

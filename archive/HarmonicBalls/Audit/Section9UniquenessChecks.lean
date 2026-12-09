@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec9.ObstacleComparison
-import HarmonicBalls.Proofs.Sec9.WeakUniqueness
-import HarmonicBalls.Proofs.Sec9.DyadicGlobalUniqueness
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec9.ObstacleComparison
+public import HarmonicBalls.Proofs.Sec9.WeakUniqueness
+public import HarmonicBalls.Proofs.Sec9.DyadicGlobalUniqueness
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+
+@[expose] public section
 
 /-!
 # Section 9 uniqueness: current-export checks

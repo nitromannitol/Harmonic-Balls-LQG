@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchJointEventAE
-import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchJointEventAE
+public import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+
+@[expose] public section
 
 /-! # Rooted transfer of strengthened pinch block densities
 
@@ -89,6 +93,5 @@ theorem ae_ae_pinch_block_density_of_dominated_rooted_law
   filter_upwards [hPdom.ae_le hmetricS, h] with ω hmetric hω
   filter_upwards [hω] with z hz
   exact eventually_pinchPointEvent_block_ncard_of_internalBounds hmetric hz
-
 
 end HarmonicBalls

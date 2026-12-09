@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, deterministic core of the triangle step

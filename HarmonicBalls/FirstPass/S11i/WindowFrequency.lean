@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.MixingCanonical
-import HarmonicBalls.FirstPass.Frozen.S8c
+module
+
+public import HarmonicBalls.FirstPass.S11i.MixingCanonical
+public import HarmonicBalls.FirstPass.Frozen.S8c
+
+@[expose] public section
 
 /-!
 # Window frequencies of the canonical dilation

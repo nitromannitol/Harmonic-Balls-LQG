@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S8c.LocalObservation
+module
+
+public import HarmonicBalls.FirstPass.S8c.LocalObservation
+
+@[expose] public section
 
 /-! # Frozen external input for Lemma 8.2
 

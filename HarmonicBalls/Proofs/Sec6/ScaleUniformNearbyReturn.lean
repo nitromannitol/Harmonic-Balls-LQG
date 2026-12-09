@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.ScaledAnnularReturn
-import HarmonicBalls.Proofs.Sec6.AnnulusMassSandwich
-import HarmonicBalls.Proofs.Sec6.CollarAvoidanceComparison
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledAnnularReturn
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassSandwich
+public import HarmonicBalls.Proofs.Sec6.CollarAvoidanceComparison
+
+@[expose] public section
 
 /-! # Uniform nearby-centre Brownian return and avoidance
 

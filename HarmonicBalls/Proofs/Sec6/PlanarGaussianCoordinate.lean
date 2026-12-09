@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.PlanarGaussianProduct
+module
+
+public import HarmonicBalls.Proofs.Sec6.PlanarGaussianProduct
+
+@[expose] public section
 
 /-! # Uniform convergence of the averaged coordinate quotient -/
 

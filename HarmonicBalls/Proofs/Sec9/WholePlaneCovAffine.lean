@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.GFF
+module
+
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-!
 # Affine covariance of whole-plane GFF increments

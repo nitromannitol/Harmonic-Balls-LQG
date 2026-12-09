@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.RecurrenceFubini
+module
+
+public import HarmonicBalls.Proofs.Sec6.RecurrenceFubini
+
+@[expose] public section
 
 /-! # Smooth annuli and their interior circles -/
 

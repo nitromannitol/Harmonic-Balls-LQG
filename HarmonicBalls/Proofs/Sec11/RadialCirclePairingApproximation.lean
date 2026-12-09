@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.CircleDensityPairingConvergence
-import HarmonicBalls.Proofs.Sec11.AbsoluteCircleDecoderReduction
-import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+module
+
+public import HarmonicBalls.Proofs.Sec11.CircleDensityPairingConvergence
+public import HarmonicBalls.Proofs.Sec11.AbsoluteCircleDecoderReduction
+public import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+
+@[expose] public section
 
 /-! # Radial circle-average differences from zero-integral tests
 
@@ -85,7 +89,6 @@ theorem IsWholePlaneGFF.exists_radial_zeroMean_test_approximation
     simp_rw [mul_sub, mul_comm (g _)]
     exact (integral_sub (hi _ (ha (k n))) (hi _ (hb (k n)))).symm
 
-
 /-- The pinned radial circle average is a measurable function of the
 whole-plane field modulo constants, consistently under all continuous shifts
 preserving its unit-circle normalization. -/
@@ -120,7 +123,6 @@ theorem IsWholePlaneGFF.exists_global_radial_circle_shift_decoder
     · simp only [fieldCircleAverage, c, hpin, sub_zero]
       ring
   exact ht.limUnder_eq
-
 
 /-- The global modulo-constant field jointly decodes absolute circle averages
 at countably many radii and all centers buffered in a fixed ball, on one event

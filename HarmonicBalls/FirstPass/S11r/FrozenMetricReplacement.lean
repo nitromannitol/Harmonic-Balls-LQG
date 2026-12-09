@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # First-pass frozen input: the marked rooting identity

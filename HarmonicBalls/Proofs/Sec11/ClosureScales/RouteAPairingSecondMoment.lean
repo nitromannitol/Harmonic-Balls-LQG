@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAKernelBox
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAKernelBox
+
+@[expose] public section
 
 /-! # Route (A), C2': the second moment of the pairings of the whole-plane GFF
 

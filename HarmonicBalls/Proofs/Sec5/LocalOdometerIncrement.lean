@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.OdometerTimeContinuity
-import HarmonicBalls.Proofs.Sec6.TruncatedOdometerDomination
-import Mathlib.MeasureTheory.Measure.Support
+module
+
+public import HarmonicBalls.Proofs.Sec5.OdometerTimeContinuity
+public import HarmonicBalls.Proofs.Sec6.TruncatedOdometerDomination
+public import Mathlib.MeasureTheory.Measure.Support
+
+@[expose] public section
 
 /-! # Local mass growth away from an existing cluster
 

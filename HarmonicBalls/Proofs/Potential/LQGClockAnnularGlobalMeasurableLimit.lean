@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformL1Limit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularUniformL1Limit
+
+@[expose] public section
 
 /-! # Measurable locally uniform limits
 

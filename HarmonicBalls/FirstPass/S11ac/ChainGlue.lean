@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11ac.PathSubdivision
-import HarmonicBalls.FirstPass.S11ac.Lebesgue
-import HarmonicBalls.FirstPass.S11ac.LocalIdentity
-import HarmonicBalls.Steps.Sec11.InternalMetricPaths
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+module
+
+public import HarmonicBalls.FirstPass.S11ac.PathSubdivision
+public import HarmonicBalls.FirstPass.S11ac.Lebesgue
+public import HarmonicBalls.FirstPass.S11ac.LocalIdentity
+public import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+
+@[expose] public section
 
 /-! # Chain representation of the internal metric of an open set by pieces
 

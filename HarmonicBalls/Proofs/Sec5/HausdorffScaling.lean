@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.HarmonicBall
+module
+
+public import HarmonicBalls.Defs.HarmonicBall
+
+@[expose] public section
 
 /-! # Hausdorff continuity under spatial and time changes -/
 

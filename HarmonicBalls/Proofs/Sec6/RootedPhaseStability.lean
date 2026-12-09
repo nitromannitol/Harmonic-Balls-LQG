@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.RootedNearbyAnnulusCounts
-import HarmonicBalls.Proofs.Sec6.UniformFixedCentreCover
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedNearbyAnnulusCounts
+public import HarmonicBalls.Proofs.Sec6.UniformFixedCentreCover
+
+@[expose] public section
 
 /-! # Rooted phase estimates conditional on displacement stability
 

@@ -1,10 +1,14 @@
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.S1S10
-import HarmonicBalls.FirstPass.S2S3S4S9SA
-import HarmonicBalls.FirstPass.S5S7S8
-import HarmonicBalls.FirstPass.S6
-import HarmonicBalls.FirstPass.S11
-import HarmonicBalls.FirstPass.Frozen.S1S10
+module
+
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.S1S10
+public import HarmonicBalls.FirstPass.S2S3S4S9SA
+public import HarmonicBalls.FirstPass.S5S7S8
+public import HarmonicBalls.FirstPass.S6
+public import HarmonicBalls.FirstPass.S11
+public import HarmonicBalls.FirstPass.Frozen.S1S10
+
+@[expose] public section
 
 /-!
 # main theorems
@@ -122,6 +126,5 @@ theorem firstPassMain_1_3
   have h55 := firstPass_5_5 hDG hCCi hE hTyp
   have h56 := firstPass_5_6 hDG hCC0 hE
   exact firstPass_1_3 hI2 h55 h56 hmeasure
-
 
 end HarmonicBalls

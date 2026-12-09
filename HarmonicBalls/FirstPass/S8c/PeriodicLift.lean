@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S8c.Frequency
+module
+
+public import HarmonicBalls.FirstPass.S8c.Frequency
+
+@[expose] public section
 
 /-! # Lifting a periodic almost-sure property from the fundamental box to the plane
 
@@ -54,6 +58,5 @@ theorem ae_of_ae_phaseFundamentalBox (p : ℂ → Prop)
     (measure_iUnion_null fun q => by
       rw [measure_preimage_add_right]
       exact h)
-
 
 end HarmonicBalls

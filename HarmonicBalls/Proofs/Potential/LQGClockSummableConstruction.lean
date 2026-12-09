@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LBM
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+module
+
+public import HarmonicBalls.Defs.LBM
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+
+@[expose] public section
 
 /-! # Clock construction from summable increments
 

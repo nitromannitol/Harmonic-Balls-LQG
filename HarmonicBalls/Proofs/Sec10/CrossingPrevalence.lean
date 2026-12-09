@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.CrossingLocalization
-import HarmonicBalls.Proofs.Sec2.PolyHighProb
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingLocalization
+public import HarmonicBalls.Proofs.Sec2.PolyHighProb
+
+@[expose] public section
 
 /-!
 # Dyadic prevalence of good balls

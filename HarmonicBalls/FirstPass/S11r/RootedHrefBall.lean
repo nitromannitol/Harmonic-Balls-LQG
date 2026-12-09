@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11r.RootedBallMetric
-import HarmonicBalls.FirstPass.S11i.Step8HrefBall
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedBallMetric
+public import HarmonicBalls.FirstPass.S11i.Step8HrefBall
+
+@[expose] public section
 
 /-!
 # The `href` field of `Step8UnitBallInputs2`, for the ball decoders

@@ -1,12 +1,16 @@
-import HarmonicBalls.FirstPass.Cited.Section2Facts
-import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
-import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
-import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
-import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
-import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumWeylScaling
-import HarmonicBalls.Proofs.GFF.LQGMetricUniquenessDerived
+module
+
+public import HarmonicBalls.FirstPass.Cited.Section2Facts
+public import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+public import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+public import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+public import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
+public import HarmonicBalls.Proofs.GFF.LQGMeasureContinuumWeylScaling
+public import HarmonicBalls.Proofs.GFF.LQGMetricUniquenessDerived
+
+@[expose] public section
 
 /-! # The proved forms of Facts 2.1 and 2.2 -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CenteredCircleOriginAssembly
-import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
+module
+
+public import HarmonicBalls.Proofs.Sec8.CenteredCircleOriginAssembly
+public import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
+
+@[expose] public section
 
 /-! # Origin good scales from point avoidance
 

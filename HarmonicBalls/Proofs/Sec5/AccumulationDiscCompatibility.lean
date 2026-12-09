@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.AccumulationSubharmonicMaximum
-import HarmonicBalls.Proofs.Sec5.AccumulationCompetitors
+module
+
+public import HarmonicBalls.Proofs.Sec5.AccumulationSubharmonicMaximum
+public import HarmonicBalls.Proofs.Sec5.AccumulationCompetitors
+
+@[expose] public section
 
 /-! # Disc clusters after deleting accumulating point sets -/
 
@@ -124,6 +128,5 @@ theorem regularizedFamily_strongCompatibility_accumulating_punctured_disc
     rw [hc]
     exact regularizedFamily_closure_eq_discCluster_of_compact_containment
       hR hz.1 ht hΛ hopen hv hdisc
-
 
 end HarmonicBalls

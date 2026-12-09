@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleCrossings
-import HarmonicBalls.Proofs.Sec3.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleCrossings
+public import HarmonicBalls.Proofs.Sec3.Basic
+
+@[expose] public section
 
 /-!
 # Crossing bounds above a positive mass

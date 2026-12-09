@@ -1,4 +1,8 @@
-import LatticeProb.LQG.QuantumZipper.Proofs.Probability.CameronMartin
+module
+
+public import LatticeProb.LQG.QuantumZipper.Proofs.Probability.CameronMartin
+
+@[expose] public section
 
 /-! # A zero-one law for events invariant under Cameron-Martin shifts
 

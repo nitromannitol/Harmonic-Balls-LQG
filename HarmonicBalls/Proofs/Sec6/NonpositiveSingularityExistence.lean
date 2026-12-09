@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.NegativeSingularityZeroExistence
-import HarmonicBalls.Proofs.Sec6.SingularityParameterContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec6.NegativeSingularityZeroExistence
+public import HarmonicBalls.Proofs.Sec6.SingularityParameterContinuity
+
+@[expose] public section
 
 /-! # Existence at nonpositive logarithmic singularities
 

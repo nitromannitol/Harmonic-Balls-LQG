@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellMarkedExt
-import HarmonicBalls.FirstPass.Phase2.RootedDominationCanonical
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellMarkedExt
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationCanonical
+
+@[expose] public section
 
 /-!
 # Consequences of the marked Campbell identity

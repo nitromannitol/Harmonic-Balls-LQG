@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureVersion
-import HarmonicBalls.Proofs.Sec8.ExitTimeScaling
+module
+
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureVersion
+public import HarmonicBalls.Proofs.Sec8.ExitTimeScaling
+
+@[expose] public section
 
 /-! # Regularity of normalized pullback measures -/
 

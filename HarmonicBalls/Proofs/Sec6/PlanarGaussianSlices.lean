@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PlanarGaussianEstimate
-import HarmonicBalls.Proofs.Sec6.LaplacianConvolution
+module
+
+public import HarmonicBalls.Proofs.Sec6.PlanarGaussianEstimate
+public import HarmonicBalls.Proofs.Sec6.LaplacianConvolution
+
+@[expose] public section
 
 /-! # Gaussian estimates for planar coordinate slices -/
 

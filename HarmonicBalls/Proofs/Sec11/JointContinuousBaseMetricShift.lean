@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.JointCenteredBaseMetricShift
-import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
-import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointCenteredBaseMetricShift
+public import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+public import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+
+@[expose] public section
 
 /-! # Continuous joint base-metric observations under shifts
 
@@ -114,6 +118,5 @@ theorem IsWholePlaneGFF.exists_joint_measure_continuous_baseMetric_shift_decoder
   · have h := hb.map hK
     rw [Measure.map_map hK (hG.comp hX), Measure.map_map hK (hG.comp hY)] at h
     exact h
-
 
 end HarmonicBalls

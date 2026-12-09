@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! # Diagonal cutoffs for integrable-density Green potentials
 

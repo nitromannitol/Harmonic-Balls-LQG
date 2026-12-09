@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.Closure.MassDiameterInside
-import HarmonicBalls.Proofs.Sec11.Closure.CorrectedFixedGeometry
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.MassDiameterInside
+public import HarmonicBalls.Proofs.Sec11.Closure.CorrectedFixedGeometry
+
+@[expose] public section
 
 /-!
 # Fixed-geometry instance of the conditional mass-diameter positivity (Section 11)
@@ -142,6 +146,5 @@ theorem fixed_hinside_of_square_dyadic_tail {Ω : Type} [MeasurableSpace Ω] {P 
     fixedU fixedV fixedPinned isOpen_ball.measurableSet fixed_square_subset_U fixed_buffer_square
     hfront fixedDelta_pos fixed_sphere_subset_pinned 𝔇 h𝔇 fixed_closure_V_compact fixed_V_connected
     fixed_V_pinned_disjoint fixed_square_subset_interior_closure hfull hdata
-
 
 end HarmonicBalls

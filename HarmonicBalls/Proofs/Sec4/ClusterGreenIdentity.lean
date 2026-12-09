@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec4.GreenBalayage
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
-import HarmonicBalls.Proofs.Sec4.ClusterSubharmonicBall
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+module
+
+public import HarmonicBalls.Proofs.Sec4.GreenBalayage
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+public import HarmonicBalls.Proofs.Sec4.ClusterSubharmonicBall
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+
+@[expose] public section
 
 /-!
 # Lemma 4.3 (lemma:harmonic-ball, line 755): Step 2 and the assembly

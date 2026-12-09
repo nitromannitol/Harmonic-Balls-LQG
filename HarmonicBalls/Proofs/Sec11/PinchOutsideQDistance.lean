@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideFullMetric
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstRepresentative
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideFullMetric
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstRepresentative
+
+@[expose] public section
 
 /-! # Outside locality of the Q-boundary separation
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.Localization
+module
+
+public import HarmonicBalls.Proofs.Sec6.Localization
+
+@[expose] public section
 
 /-!
 # Counting geometric annulus scales

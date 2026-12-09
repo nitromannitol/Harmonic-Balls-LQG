@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
-import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
+public import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
+
+@[expose] public section
 
 /-! # Localizing the rooted sampling weight
 
@@ -143,6 +147,5 @@ theorem IsWholePlaneGFF.ae_ae_of_rooted_logarithmicWeight
   exact ae_ae_of_rooted_positive_weight P μ (h.aemeasurable_lqgMeasure hμ) hloc
     (logarithmicRootWeight a) (measurable_logarithmicRootWeight a)
     (logarithmicRootWeight_ne_zero a) (logarithmicRootWeight_ne_top a) ν hac hp
-
 
 end HarmonicBalls

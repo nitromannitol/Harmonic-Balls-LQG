@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.HarmonicMeasureUniqueness
-import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
-import HarmonicBalls.Proofs.Sec5.RegularizedGeometry
+module
+
+public import HarmonicBalls.Proofs.Sec9.HarmonicMeasureUniqueness
+public import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+public import HarmonicBalls.Proofs.Sec5.RegularizedGeometry
+
+@[expose] public section
 
 /-! # Set inclusions from weak uniqueness
 

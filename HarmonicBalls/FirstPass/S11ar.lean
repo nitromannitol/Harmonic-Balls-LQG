@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11ah.LQGDecoder
-import HarmonicBalls.FirstPass.S11ah.CutoffLength
-import HarmonicBalls.FirstPass.S11ao.LqgDecoder
+module
+
+public import HarmonicBalls.FirstPass.S11ah.LQGDecoder
+public import HarmonicBalls.FirstPass.S11ah.CutoffLength
+public import HarmonicBalls.FirstPass.S11ao.LqgDecoder
+
+@[expose] public section
 
 /-!
 # The decoder modification assembled from the LQG metric

@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmMarkedMeasures
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmMarkedMeasures
+
+@[expose] public section
 
 /-! # Route (A), Step M: cylinder sets of the pairing σ-algebra and the π-λ uniqueness
 

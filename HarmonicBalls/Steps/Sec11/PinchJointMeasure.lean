@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
-import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
-import Mathlib.Probability.Kernel.MeasurableLIntegral
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchGreenMeasurable
+public import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+public import Mathlib.Probability.Kernel.MeasurableLIntegral
+
+@[expose] public section
 
 /-! # Joint measurability of translated random measures
 
@@ -111,6 +115,5 @@ theorem measurable_kernel_rescaledSet_mass
   change κ p.1 (rescaledSet U r p.2) =
     ((κ p.1).map (fun y : ℂ => y - p.2)) (rescaledSet U r 0)
   rw [Measure.map_apply (show Measurable (fun y : ℂ => y - p.2) from by fun_prop) hU0, hpre]
-
 
 end HarmonicBalls

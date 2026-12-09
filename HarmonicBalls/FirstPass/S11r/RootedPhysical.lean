@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11r.RootedRepair
-import HarmonicBalls.FirstPass.S11m.ClearanceEq
-import HarmonicBalls.Steps.Sec11.WeylPathSegments
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedRepair
+public import HarmonicBalls.FirstPass.S11m.ClearanceEq
+public import HarmonicBalls.Steps.Sec11.WeylPathSegments
+
+@[expose] public section
 
 /-!
 # physical side of the rooted gluing: symmetry and length property

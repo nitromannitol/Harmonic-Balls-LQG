@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-!
 # Section 11: positivity of set distances for a Euclidean length metric
@@ -97,6 +101,5 @@ theorem setDist_sphere_pos_of_isEuclideanLengthMetric (hD : IsEuclideanLengthMet
   · exact ⟨(s : ℂ), by rw [mem_sphere_zero_iff_norm, Complex.norm_real, Real.norm_of_nonneg (hr.trans hrs).le]⟩
   · refine Set.disjoint_left.2 fun x hx hy => ?_
     exact (ne_of_lt hrs) ((mem_sphere_zero_iff_norm.1 hx).symm.trans (mem_sphere_zero_iff_norm.1 hy))
-
 
 end HarmonicBalls

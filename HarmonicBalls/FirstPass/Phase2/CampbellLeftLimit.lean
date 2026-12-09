@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellRegularized
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import HarmonicBalls.Proofs.Sec2.AffineField
-import HarmonicBalls.Proofs.Sec5.CircleAverageMeasurability
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCL1Convergence
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellRegularized
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import HarmonicBalls.Proofs.Sec2.AffineField
+public import HarmonicBalls.Proofs.Sec5.CircleAverageMeasurability
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCL1Convergence
+
+@[expose] public section
 
 /-!
 # The rooted side of the Campbell identity in the limit (Duplantier-Miller-Sheffield Lemma A.10)

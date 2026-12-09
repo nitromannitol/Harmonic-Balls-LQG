@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.LQGUniversalIntegralLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.LQGUniversalIntegralLaw
+
+@[expose] public section
 
 /-! # Joint laws of LQG integrals and field observables -/
 
@@ -97,6 +101,5 @@ theorem IsWholePlaneGFF.identDistrib_lqg_integrals_with_observable
     apply Subtype.ext
     exact (hd n).map_eq
   exact ⟨hu, hv, tendstoInDistribution_unique X hxu hxv⟩
-
 
 end HarmonicBalls

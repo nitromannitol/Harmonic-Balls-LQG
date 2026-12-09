@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11r.RootedJoint
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedJoint
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+
+@[expose] public section
 
 /-!
 # Transfer of the rooted identity between decoders

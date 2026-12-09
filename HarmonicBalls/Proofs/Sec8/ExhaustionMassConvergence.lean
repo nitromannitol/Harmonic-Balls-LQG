@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.CenteredLQGApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.CenteredLQGApproximation
+
+@[expose] public section
 
 /-! # Normalized masses along an interior exhaustion -/
 

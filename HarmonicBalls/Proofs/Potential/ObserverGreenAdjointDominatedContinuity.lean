@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.ObserverGreenLInfinityAdjoint
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.ObserverGreenLInfinityAdjoint
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! # Dominated continuity of the observer Green adjoint
 

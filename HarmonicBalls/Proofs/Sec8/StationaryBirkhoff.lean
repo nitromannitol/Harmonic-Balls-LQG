@@ -1,4 +1,8 @@
-import HarmonicBalls.Proposed.Birkhoff
+module
+
+public import HarmonicBalls.Proposed.Birkhoff
+
+@[expose] public section
 
 /-!
 # Birkhoff averages of a stationary sequence

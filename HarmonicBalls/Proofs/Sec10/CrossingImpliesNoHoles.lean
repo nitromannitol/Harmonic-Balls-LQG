@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ComplementaryHoleCrossing
-import HarmonicBalls.Proofs.Sec10.ComplementComponents
+module
+
+public import HarmonicBalls.Proofs.Sec10.ComplementaryHoleCrossing
+public import HarmonicBalls.Proofs.Sec10.ComplementComponents
+
+@[expose] public section
 
 /-!
 # Crossing containment forces a connected complement

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11m.RootCut
-import HarmonicBalls.FirstPass.S11m.ChainMetric
+module
+
+public import HarmonicBalls.FirstPass.S11m.RootCut
+public import HarmonicBalls.FirstPass.S11m.ChainMetric
+
+@[expose] public section
 
 /-! # Internal metric near the insertion
 

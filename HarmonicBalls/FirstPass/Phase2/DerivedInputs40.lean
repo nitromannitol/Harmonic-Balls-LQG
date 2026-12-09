@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Phase2.CoordChangeZeroHolds
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs39
-import HarmonicBalls.FirstPass.Phase2.DerivedInputsContinuousShift
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
-import HarmonicBalls.FirstPass.Phase2.SupMeasurableDerived
-import HarmonicBalls.FirstPass.S5S7S8
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CoordChangeZeroHolds
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs39
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputsContinuousShift
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+public import HarmonicBalls.FirstPass.Phase2.SupMeasurableDerived
+public import HarmonicBalls.FirstPass.S5S7S8
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 40: unused hypotheses removed

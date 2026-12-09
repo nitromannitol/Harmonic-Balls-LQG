@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideRadialCircle
-import HarmonicBalls.Proofs.Sec6.AnnularCircleDensity
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideRadialCircle
+public import HarmonicBalls.Proofs.Sec6.AnnularCircleDensity
+
+@[expose] public section
 
 /-! # Local circle averages from the outside field
 

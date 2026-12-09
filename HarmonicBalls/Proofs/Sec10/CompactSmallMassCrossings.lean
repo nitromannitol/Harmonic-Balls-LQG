@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.SmallMassCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.SmallMassCrossings
+
+@[expose] public section
 
 /-!
 # Small-mass crossings on compact subdiscs
@@ -70,6 +74,5 @@ theorem ae_compact_half_disc_crossings_for_small_mass
         exact hx.1
       rw [hempty]
       simp
-
 
 end HarmonicBalls

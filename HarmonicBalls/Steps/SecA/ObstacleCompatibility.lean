@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.SecA.Basic
+module
+
+public import HarmonicBalls.Steps.SecA.Basic
+
+@[expose] public section
 
 /-!
 # Lemma A.6 (lemma:appendix-cluster-compatibility, line 3851): carving of the proof

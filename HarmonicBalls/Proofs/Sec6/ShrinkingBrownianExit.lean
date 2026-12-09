@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
+
+@[expose] public section
 
 /-! # Exit from shrinking balls
 

@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11h.O2Bump
-import HarmonicBalls.FirstPass.S11j.Corridor
-import HarmonicBalls.Steps.Sec11.PinchFirstWeylPreservation
-import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
-import HarmonicBalls.Steps.Sec11.WeylLocalEdges
-import HarmonicBalls.Steps.Sec11.WeylBoundaryGap
-import HarmonicBalls.Steps.Sec11.WeylInverse
+module
+
+public import HarmonicBalls.FirstPass.S11h.O2Bump
+public import HarmonicBalls.FirstPass.S11j.Corridor
+public import HarmonicBalls.Steps.Sec11.PinchFirstWeylPreservation
+public import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
+public import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+public import HarmonicBalls.Steps.Sec11.WeylBoundaryGap
+public import HarmonicBalls.Steps.Sec11.WeylInverse
+
+@[expose] public section
 
 /-!
 # Lemma 11.17, Step 17.5: the three pinch events persist under the bump lowering

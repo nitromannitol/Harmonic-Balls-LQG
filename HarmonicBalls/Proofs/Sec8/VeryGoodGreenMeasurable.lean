@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.VeryGoodCountMeasurable
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+module
+
+public import HarmonicBalls.Proofs.Sec8.VeryGoodCountMeasurable
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+
+@[expose] public section
 
 /-! # Measurability of the Green-potential size
 

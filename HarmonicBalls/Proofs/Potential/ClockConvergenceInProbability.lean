@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianOriginOccupationDensity
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianOriginOccupationDensity
+
+@[expose] public section
 
 /-! # Convergence in probability of clocks with a small inner part
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.LocalMeasureExtension
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalMeasureExtension
+
+@[expose] public section
 
 /-! # Almost-everywhere local normalized measure representatives -/
 

@@ -1,8 +1,12 @@
-import HarmonicBalls.Defs.Notation
-import Mathlib.Analysis.Complex.Trigonometric
-import Mathlib.Analysis.SpecialFunctions.Complex.Arg
-import Mathlib.Analysis.Normed.Module.Connected
-import Mathlib.Topology.Connected.Basic
+module
+
+public import HarmonicBalls.Defs.Notation
+public import Mathlib.Analysis.Complex.Trigonometric
+public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+public import Mathlib.Analysis.Normed.Module.Connected
+public import Mathlib.Topology.Connected.Basic
+
+@[expose] public section
 
 /-!
 # Bridge 1.2: the annulus `𝔸_{6/5,5}(0)` minus a closed disk is connected

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchFullSupportGreen
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchDyadicThresholds
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchFullSupportGreen
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchDyadicThresholds
+
+@[expose] public section
 
 /-! # Dyadic pinch positivity from staged LQG inputs
 

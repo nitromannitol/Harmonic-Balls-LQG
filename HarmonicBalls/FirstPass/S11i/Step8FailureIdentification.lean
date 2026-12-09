@@ -1,9 +1,13 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11i.Step8TransferDilation
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
-import HarmonicBalls.FirstPass.S11i.Step8CanonicalFailure
-import HarmonicBalls.FirstPass.S11n
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11i.Step8TransferDilation
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+public import HarmonicBalls.FirstPass.S11i.Step8CanonicalFailure
+public import HarmonicBalls.FirstPass.S11n
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-!
 # Identification of the physical failure event with the canonical one (Step 8)

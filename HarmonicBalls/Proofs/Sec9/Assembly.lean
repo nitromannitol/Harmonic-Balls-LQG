@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
-import HarmonicBalls.Proofs.Sec2.Assembly
+module
+
+public import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+public import HarmonicBalls.Proofs.Sec2.Assembly
+
+@[expose] public section
 
 /-!
 # Lemma 9.4 from the staged literature inputs

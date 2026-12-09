@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankRemoval
-import HarmonicBalls.Proofs.Sec5.FiniteRankGreen
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankRemoval
+public import HarmonicBalls.Proofs.Sec5.FiniteRankGreen
+
+@[expose] public section
 
 /-! # Green functions after locally finite-rank point deletion -/
 

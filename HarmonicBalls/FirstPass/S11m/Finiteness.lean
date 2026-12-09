@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11m.RootLimit
-import HarmonicBalls.Steps.Sec11.PinchConstrainedFiniteness
+module
+
+public import HarmonicBalls.FirstPass.S11m.RootLimit
+public import HarmonicBalls.Steps.Sec11.PinchConstrainedFiniteness
+
+@[expose] public section
 
 /-!
 # Finiteness of the internal metric on a connected open set

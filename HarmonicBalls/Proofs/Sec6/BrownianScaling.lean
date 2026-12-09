@@ -1,9 +1,13 @@
-import HarmonicBalls.Defs.Brownian
-import HarmonicBalls.Proofs.Sec6.ExitTimeSpatialMap
-import MarkovProcess.Examples.BrownianMotion
-import MarkovProcess.Path.MeasureIdentification
-import MarkovProcess.FiniteTime.MeasureFiniteRestrictionIdentification
-import Mathlib.Probability.BrownianMotion.Basic
+module
+
+public import HarmonicBalls.Defs.Brownian
+public import HarmonicBalls.Proofs.Sec6.ExitTimeSpatialMap
+public import MarkovProcess.Examples.BrownianMotion
+public import MarkovProcess.Path.MeasureIdentification
+public import MarkovProcess.FiniteTime.MeasureFiniteRestrictionIdentification
+public import Mathlib.Probability.BrownianMotion.Basic
+
+@[expose] public section
 
 /-! # Brownian scaling
 

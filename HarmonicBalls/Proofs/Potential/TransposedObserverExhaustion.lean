@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! # Observer exhaustion for transposed Green potentials
 
@@ -60,6 +64,5 @@ theorem transposed_green_observer_exhaustion_l1
       (∫ y, greenFunction V y x ∂ν)‖ ∂μ) atTop (𝓝 0) := by
   obtain ⟨hk, hf⟩ := finiteSource_transposedGreen_observation_integrability hup hV hVb hν
   exact ⟨hk, hf, integrable_indicator_exhaustion_l1 hf A hA hmono hcover⟩
-
 
 end HarmonicBalls

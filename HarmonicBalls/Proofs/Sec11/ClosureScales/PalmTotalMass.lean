@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
+module
+
+public import Mathlib
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+
+@[expose] public section
 
 /-! # Palm identity: the total mass of the marked whole-plane measure
 

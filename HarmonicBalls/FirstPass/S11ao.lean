@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11ao.EuclideanBall
+module
+
+public import HarmonicBalls.FirstPass.S11ao.EuclideanBall
+
+@[expose] public section
 
 /-!
 # P-a.s. modification of the local metric decoders

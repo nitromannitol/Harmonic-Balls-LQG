@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.CutPointSeparation
+module
+
+public import HarmonicBalls.Proofs.Sec10.CutPointSeparation
+
+@[expose] public section
 
 /-!
 # Connected pieces at a cut point

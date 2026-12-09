@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11i.Step8TransferDilation
-import HarmonicBalls.FirstPass.S11v.Affine
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8TransferDilation
+public import HarmonicBalls.FirstPass.S11v.Affine
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-!
 # Every `hzoom(k)` from the unit-ball frequency, with the normalized zoomed model

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.DyadicInternalDiameter
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicInternalDiameter
+
+@[expose] public section
 
 /-! # A mass-carrying dyadic class with small internal distances -/
 

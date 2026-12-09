@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Sec8.RandomGoodAnnulus
-import HarmonicBalls.Proofs.Sec8.GoodAnnulusLocality
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
-import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
-import HarmonicBalls.Proofs.Sec8.AEPiSystemRatioRepresentatives
-import HarmonicBalls.Draft.Section6
+module
+
+public import HarmonicBalls.Proofs.Sec8.RandomGoodAnnulus
+public import HarmonicBalls.Proofs.Sec8.GoodAnnulusLocality
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+public import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
+public import HarmonicBalls.Proofs.Sec8.AEPiSystemRatioRepresentatives
+public import HarmonicBalls.Draft.Section6
+
+@[expose] public section
 
 /-! # Good-annulus locality from a normalized local measure -/
 

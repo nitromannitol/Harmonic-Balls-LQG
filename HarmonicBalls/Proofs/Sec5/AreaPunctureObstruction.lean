@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.SmoothLaplacianBound
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscCompetitors
+module
+
+public import HarmonicBalls.Proofs.Sec5.SmoothLaplacianBound
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscCompetitors
+
+@[expose] public section
 
 /-! # A puncture obstruction for a multiple of area measure -/
 
@@ -64,6 +68,5 @@ theorem exists_area_punctured_disc_infimum_not_admissible
   have haz : a ≠ z := Ne.symm (by simpa using hz.2)
   obtain ⟨C, hC, w, hw, hn⟩ := exists_area_supersolution_neg_at hz.1 ha haz ht
   exact ⟨C, hC, leastSupersolutionOn_punctured_disc_not_mem_of_negative ha hz ht.le hw hn⟩
-
 
 end HarmonicBalls

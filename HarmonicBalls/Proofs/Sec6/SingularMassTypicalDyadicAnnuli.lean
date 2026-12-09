@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootPolynomialOrigin
-import HarmonicBalls.Proofs.Sec6.UnitDiscRootedDyadicPrevalence
-import HarmonicBalls.Proofs.Sec6.PrevalenceGridUnion
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootPolynomialOrigin
+public import HarmonicBalls.Proofs.Sec6.UnitDiscRootedDyadicPrevalence
+public import HarmonicBalls.Proofs.Sec6.PrevalenceGridUnion
+
+@[expose] public section
 
 /-! # Singular-mass-typical dyadic annulus counts
 

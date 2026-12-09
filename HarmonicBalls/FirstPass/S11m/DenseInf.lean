@@ -1,6 +1,10 @@
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
-import Mathlib.Topology.ContinuousOn
-import Mathlib.Topology.Bases
+module
+
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+public import Mathlib.Topology.ContinuousOn
+public import Mathlib.Topology.Bases
+
+@[expose] public section
 
 /-!
 # Countable dense replacements of infima and suprema

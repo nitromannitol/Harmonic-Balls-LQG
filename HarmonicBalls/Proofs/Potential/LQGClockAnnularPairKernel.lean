@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularSecondMoment
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularSecondMoment
+
+@[expose] public section
 
 /-! # Extended-valued two-point bound for annular clock densities
 

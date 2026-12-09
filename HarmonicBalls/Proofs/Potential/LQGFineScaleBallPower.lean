@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGCompactCircleBound
-import HarmonicBalls.Proofs.Potential.LQGActualApproximantPower
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGCompactCircleBound
+public import HarmonicBalls.Proofs.Potential.LQGActualApproximantPower
+
+@[expose] public section
 
 /-! # Fine-scale mass bounds on spatial grids
 
@@ -91,7 +95,6 @@ theorem IsWholePlaneGFF.ae_fine_scale_grid_ball_power
       rw [← ENNReal.ofReal_mul (show 0 ≤ K by dsimp [K]; positivity)]
       congr 1
       ring
-
 
 /-- A half-mesh cover retains quadratic grid growth at the original scale. -/
 theorem exists_bounded_half_mesh_grids (R : ℝ) (hR : 0 < R) :

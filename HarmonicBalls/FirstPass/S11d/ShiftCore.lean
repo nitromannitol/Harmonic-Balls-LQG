@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11d.Core
-import HarmonicBalls.FirstPass.S11d.ShiftBound
+module
+
+public import HarmonicBalls.FirstPass.S11d.Core
+public import HarmonicBalls.FirstPass.S11d.ShiftBound
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, the core and the square bound for the shifted metric

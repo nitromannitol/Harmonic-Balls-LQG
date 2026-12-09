@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+
+@[expose] public section
 
 /-! # Rooted comparison through field observables
 
@@ -46,6 +50,5 @@ theorem ae_ae_of_observed_unnormalized_rooted_law
         (hshift n) (Q n) hp (hac n) (hfixed n)
     have hsource := (hrooted n).ae_le href
     exact ae_of_ae_map (hobserve.comp measurable_fst |>.prodMk measurable_snd).aemeasurable hsource
-
 
 end HarmonicBalls

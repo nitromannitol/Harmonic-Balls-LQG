@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.DyadicInternalDiameter
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicInternalDiameter
+
+@[expose] public section
 
 /-! # Intermediate squares in the dyadic mass construction -/
 

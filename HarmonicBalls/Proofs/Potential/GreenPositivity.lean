@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Green
+module
+
+public import HarmonicBalls.Defs.Green
+
+@[expose] public section
 
 /-!
 # A lower bound for the Green function near its pole

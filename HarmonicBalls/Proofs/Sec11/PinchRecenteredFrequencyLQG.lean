@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchFrequencyLQG
-import HarmonicBalls.Proofs.Sec11.PinchRecenteredRootLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchFrequencyLQG
+public import HarmonicBalls.Proofs.Sec11.PinchRecenteredRootLaw
+
+@[expose] public section
 
 /-! # Pinch frequencies under recentered comparison laws
 
@@ -59,6 +63,5 @@ theorem IsWholePlaneGFF.ae_internal_pinch_frequency_of_recentered_normalizedLQG
     hfull 𝔇 h𝔇 hD haxioms hconfig M hmetric δ hδ
   exact ae_internal_pinch_block_density_of_recentered_comparison R P U T Q V M δ
     (fun k => (2 : ℝ)⁻¹ ^ k) z recenter hrec hac heq hf
-
 
 end HarmonicBalls

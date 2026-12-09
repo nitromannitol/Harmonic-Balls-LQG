@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.CountableClearanceChainDerived
-import HarmonicBalls.FirstPass.Phase2.WeylContinuousShiftDerived
-import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CountableClearanceChainDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylContinuousShiftDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
+
+@[expose] public section
 
 /-!
 # A measurable decoder for the internal metric of the singular LQG metric

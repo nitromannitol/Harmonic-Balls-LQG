@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11u.Kernel
-import HarmonicBalls.Proofs.Sec8.CircleDensityPolarIntegrability
+module
+
+public import HarmonicBalls.FirstPass.S11u.Kernel
+public import HarmonicBalls.Proofs.Sec8.CircleDensityPolarIntegrability
+
+@[expose] public section
 
 /-!
 # Mixed covariances of a unit annular density and a circle average

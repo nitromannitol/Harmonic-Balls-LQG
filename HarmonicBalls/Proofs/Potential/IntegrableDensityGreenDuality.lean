@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
+module
+
+public import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
+
+@[expose] public section
 
 /-! # Integrable-density transposed Green duality
 
@@ -65,6 +69,5 @@ theorem integrable_density_transposedGreen_fubini_duality
   · simpa only [heq₂] using hFG.integral_prod_left
   · simpa only [heq₁, heq₂] using
       (integral_integral_swap (f := fun y x => f y * greenFunction V y x * g x) hFG).symm
-
 
 end HarmonicBalls

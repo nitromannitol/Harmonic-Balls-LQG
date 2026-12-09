@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.S11c.Exterior
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.S11c.Exterior
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, identification of the dyadic data with the grid

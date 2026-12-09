@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedCircleMeasurableVersion
-import HarmonicBalls.Proofs.Sec8.RootedCircleDecoderTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedCircleMeasurableVersion
+public import HarmonicBalls.Proofs.Sec8.RootedCircleDecoderTransfer
+
+@[expose] public section
 
 /-! # Normalized approximations under a rooted comparison
 

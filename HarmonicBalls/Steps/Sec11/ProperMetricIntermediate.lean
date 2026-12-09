@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ProperMetricMidpoints
+module
+
+public import HarmonicBalls.Steps.Sec11.ProperMetricMidpoints
+
+@[expose] public section
 
 /-!
 # Intermediate points in proper length metrics

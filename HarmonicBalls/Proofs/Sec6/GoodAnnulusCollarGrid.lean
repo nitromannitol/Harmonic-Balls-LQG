@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.RelativeCollarFieldLocality
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusUniformProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.RelativeCollarFieldLocality
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusUniformProbability
+
+@[expose] public section
 
 /-! # Joint good-annulus and relative-collar counts
 
@@ -96,7 +100,6 @@ theorem exists_goodAnnulus_relativeCollar_count_polynomial_tail
     have heq' : (1-p)/2 + (1-p)/2 = 1-p := by ring
     rw [heq'] at hsum
     exact hbound.trans hsum
-
 
 /-- The joint count holds at every centre of the prescribed prevalence grid
 with polynomially high probability, uniformly over the physical scale. -/

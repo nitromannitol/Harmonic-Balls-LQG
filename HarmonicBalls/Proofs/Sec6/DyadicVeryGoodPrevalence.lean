@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodTranslationLocality
-import HarmonicBalls.Proofs.Sec6.DyadicPhaseCriterionProbability
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
-import HarmonicBalls.Proofs.Sec6.GoodPrevalenceAffine
+module
+
+public import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodTranslationLocality
+public import HarmonicBalls.Proofs.Sec6.DyadicPhaseCriterionProbability
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthNonatomic
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalenceAffine
+
+@[expose] public section
 
 /-! # Very-good annulus prevalence without coordinate change
 

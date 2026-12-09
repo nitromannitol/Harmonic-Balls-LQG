@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
+
+@[expose] public section
 
 /-! # Reference approximations on rooted continuity sets
 

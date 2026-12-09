@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusMassCover
-import HarmonicBalls.Proofs.Sec6.DiscGreenMass
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassCover
+public import HarmonicBalls.Proofs.Sec6.DiscGreenMass
+
+@[expose] public section
 
 /-! # Annulus mass and disc Green potentials
 

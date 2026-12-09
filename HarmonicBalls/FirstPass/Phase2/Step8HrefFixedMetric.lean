@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.Step8RootedModelCert
-import HarmonicBalls.FirstPass.Phase2.Step8OriginFrequencyFixedMetric
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8RootedModelCert
+public import HarmonicBalls.FirstPass.Phase2.Step8OriginFrequencyFixedMetric
+
+@[expose] public section
 
 /-!
 # Step 8 of Lemma 11.13: the reference-null field `hHref` for one fixed LQG metric

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.AtomicWitnessConcentration
-import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
+module
+
+public import HarmonicBalls.Proofs.Sec8.AtomicWitnessConcentration
+public import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
+
+@[expose] public section
 
 /-! # Exceptional starting atoms
 

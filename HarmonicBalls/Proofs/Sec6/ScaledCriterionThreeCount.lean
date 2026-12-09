@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.CriterionThreeFromPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeFromPrevalence
+
+@[expose] public section
 
 /-! # Scaling the radius count in the third criterion -/
 

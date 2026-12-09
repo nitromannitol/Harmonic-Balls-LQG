@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositive
-import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositive
+public import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
+
+@[expose] public section
 
 /-!
 # Raw positivity of the fixed corrected configuration with the volume-growth input derived (Section 11)
@@ -52,6 +56,5 @@ theorem fixed_raw_positive_of_staged_volume_growth
     0 < P {ω | pinchPointEventWithInternalBounds (μ ω) (𝔇 (hC ω)) fixedU fixedT fixedQ' fixedQ M 1 0} :=
   fixed_raw_positive_outside (lqgVolumeGrowthAllScalesStmt_of_staged_inputs.{0} hDG hCC hE)
     hγ hγ₂ hξ P 𝔇 h𝔇 hgff hμ M hfront hdata hmeasIns hm A hA hArep ha hb
-
 
 end HarmonicBalls

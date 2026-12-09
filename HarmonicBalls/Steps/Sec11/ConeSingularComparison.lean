@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ConeSingularGeometry
-import HarmonicBalls.Steps.Sec11.ConeComparison
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeSingularGeometry
+public import HarmonicBalls.Steps.Sec11.ConeComparison
+
+@[expose] public section
 
 /-! # Cone-event transfer for the singular Weyl weight -/
 

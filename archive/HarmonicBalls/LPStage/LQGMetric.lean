@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFF
-import HarmonicBalls.LPStage.LQGMeasure
-import HarmonicBalls.LPStage.LengthMetric
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFF
+public import HarmonicBalls.LPStage.LQGMeasure
+public import HarmonicBalls.LPStage.LengthMetric
+
+@[expose] public section
 
 /-! # The γ-Liouville quantum gravity metric: random half
 

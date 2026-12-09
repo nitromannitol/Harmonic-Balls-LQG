@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.RootedCollarSmallProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedCollarSmallProbability
+
+@[expose] public section
 
 /-! # A common collar width on a finite set of scales
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-! # Regular-open uniqueness from volume growth -/
 

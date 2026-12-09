@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
-import HarmonicBalls.Draft.Section2
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
+public import HarmonicBalls.Draft.Section2
+
+@[expose] public section
 
 /-!
 # LQG Green-potential exceptional sets
@@ -75,6 +79,5 @@ theorem ae_lqg_greenPotential_exceptional_set
     obtain ⟨s, hs⟩ := hS.subset_ball (0 : ℂ)
     exact Filter.Eventually.filter_mono (ae_mono (Measure.restrict_mono hs le_rfl))
       (ae_greenPotential_sub_of_local_upper_growth hup hO hOb hK₁ hK₂ hν₁ hν₂ s)
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.OuterCutoff
+module
+
+public import HarmonicBalls.Proofs.Sec8.OuterCutoff
+
+@[expose] public section
 
 /-! # Weighted energy of the outer cutoff
 

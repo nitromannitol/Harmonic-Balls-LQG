@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExitIncrementUniformIntegrability
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExitIncrementUniformIntegrability
+
+@[expose] public section
 
 /-! # Uniform integrability of exit-time clocks from summable expected increments
 

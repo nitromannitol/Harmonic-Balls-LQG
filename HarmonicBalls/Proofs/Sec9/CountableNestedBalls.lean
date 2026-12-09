@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.MassOrderedBalls
+module
+
+public import HarmonicBalls.Proofs.Sec9.MassOrderedBalls
+
+@[expose] public section
 
 /-! # Countable nested representatives
 

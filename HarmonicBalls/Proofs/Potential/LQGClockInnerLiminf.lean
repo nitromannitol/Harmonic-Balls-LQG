@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerProduct
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerProduct
+
+@[expose] public section
 
 /-! # Lower limits of inner clock occupations
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainObstacleMass
-import HarmonicBalls.Proofs.Sec6.LaplacianConvolution
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainObstacleMass
+public import HarmonicBalls.Proofs.Sec6.LaplacianConvolution
+
+@[expose] public section
 
 /-! # Quadrature for compactly contained general-domain clusters
 
@@ -79,7 +83,6 @@ theorem general_clusterOn_harmonic_quadrature_of_hasLaplacian
   rw [hoΔ, integral_zero, integral_smul_measure, integral_dirac, ENNReal.toReal_ofReal ht.le,
     smul_eq_mul, hφK (subset_closure hzΛ), integral_congr_ae hae] at heq
   linarith
-
 
 /-- Harmonic quadrature for the actual cluster and frontier obstacle mass. -/
 theorem general_clusterOn_harmonic_quadrature
@@ -174,7 +177,6 @@ theorem general_clusterOn_smooth_laplacian_quadrature_of_hasLaplacian
   rw [integral_smul_measure, integral_dirac, ENNReal.toReal_ofReal ht.le,
     smul_eq_mul, hφK (subset_closure hzΛ), integral_congr_ae hae] at heq
   linarith
-
 
 /-- Smooth Laplacian-positive tests satisfy quadrature inequality for the obstacle mass. -/
 theorem general_clusterOn_smooth_laplacian_quadrature

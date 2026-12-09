@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S8d.SingularPhase
-import HarmonicBalls.FirstPass.S8d.TranslatedDensity
-import HarmonicBalls.Proofs.Sec8.PhaseTorus
+module
+
+public import HarmonicBalls.FirstPass.S8d.SingularPhase
+public import HarmonicBalls.FirstPass.S8d.TranslatedDensity
+public import HarmonicBalls.Proofs.Sec8.PhaseTorus
+
+@[expose] public section
 
 /-! # helper: the phase failure bound for every phase
 
@@ -141,6 +145,5 @@ theorem s8d_phase_failure_all_q {Ω : Type u} [MeasurableSpace Ω] (P : Measure 
       rw [← ENNReal.ofReal_add (by linarith) (by linarith)]
       congr 1
       ring
-
 
 end HarmonicBalls

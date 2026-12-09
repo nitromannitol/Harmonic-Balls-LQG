@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
-import HarmonicBalls.Proofs.Sec8.AnnulusRatioScaling
+module
+
+public import HarmonicBalls.Proofs.Sec8.LQGUniversalMeasureLaw
+public import HarmonicBalls.Proofs.Sec8.AnnulusRatioScaling
+
+@[expose] public section
 
 /-! # Model-independent annulus comparison threshold -/
 

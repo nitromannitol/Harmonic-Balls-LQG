@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.DominatedShiftCompatibility
-import HarmonicBalls.Proofs.Sec5.RestrictedFamilyRepresentation
-import HarmonicBalls.Proofs.Sec5.ClusterMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec5.DominatedShiftCompatibility
+public import HarmonicBalls.Proofs.Sec5.RestrictedFamilyRepresentation
+public import HarmonicBalls.Proofs.Sec5.ClusterMeasurability
+
+@[expose] public section
 
 /-! # Field-local representatives for compactly contained cluster families
 

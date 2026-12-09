@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.ScaleUniformRelativeCollar
-import HarmonicBalls.Proofs.Sec6.UniformSingularGoodAnnulus
-import HarmonicBalls.Proofs.Sec6.SingularRootAnnulusRegularity
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaleUniformRelativeCollar
+public import HarmonicBalls.Proofs.Sec6.UniformSingularGoodAnnulus
+public import HarmonicBalls.Proofs.Sec6.SingularRootAnnulusRegularity
+
+@[expose] public section
 
 /-! # Good-annulus counts for singularly weighted measures
 

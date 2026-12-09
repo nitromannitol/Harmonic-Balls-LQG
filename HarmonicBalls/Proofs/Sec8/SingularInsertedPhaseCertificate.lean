@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec8.SingularPhaseProbability
-import HarmonicBalls.Proofs.Sec8.InsertedPhaseFrequencyEvent
-import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
-import HarmonicBalls.Proofs.Sec8.SingularRootedFrequencyExistingMeasure
-import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec8.SingularPhaseProbability
+public import HarmonicBalls.Proofs.Sec8.InsertedPhaseFrequencyEvent
+public import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+public import HarmonicBalls.Proofs.Sec8.SingularRootedFrequencyExistingMeasure
+public import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+
+@[expose] public section
 
 /-! # Singular reference phase-frequency certificates
 

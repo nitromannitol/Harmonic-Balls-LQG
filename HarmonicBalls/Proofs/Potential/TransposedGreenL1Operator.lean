@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
+module
+
+public import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
+
+@[expose] public section
 
 /-! # Transposed Green operator on L¹
 
@@ -53,7 +57,6 @@ theorem integrable_density_transposedGreen_bound {R : ℝ} (hR : 0 < R) :
           simp only [norm_mul, Real.norm_eq_abs, abs_of_nonneg (greenFunction_nonneg hVb y x)]
     _ = ∫ x in V, ∫ y, greenFunction V y x ∂μ := by simp only [heq]
     _ ≤ C * ∫ y, |f y| ∂ν := by simpa only [hmass_eq] using hm.2.2.2.2
-
 
 /-- The Green potential defines a bounded linear operator on every L¹ source class. -/
 theorem existsUnique_transposedGreen_L1_operator {R : ℝ} (hR : 0 < R) :
@@ -124,6 +127,5 @@ theorem existsUnique_transposedGreen_L1_operator {R : ℝ} (hR : 0 < R) :
   intro f
   apply Lp.ext
   exact (hS.1 f).trans (hF f).symm
-
 
 end HarmonicBalls

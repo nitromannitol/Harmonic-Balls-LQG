@@ -1,10 +1,14 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.BorelCircleLimitDecoder
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedCircleGaussianL2
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedContinuousCircleLimit
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedLogCircleLimit
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.BorelCircleLimitDecoder
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedCircleGaussianL2
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedContinuousCircleLimit
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedLogCircleLimit
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+
+@[expose] public section
 
 /-!
 # Compatibility of the circle-limit decoder with deterministic additions

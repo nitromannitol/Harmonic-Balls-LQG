@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchFixedPoint
-import HarmonicBalls.Proofs.Sec8.BirkhoffPort
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchFixedPoint
+public import HarmonicBalls.Proofs.Sec8.BirkhoffPort
+
+@[expose] public section
 
 /-! # Fixed-point pinch-scale density via Birkhoff's theorem
 

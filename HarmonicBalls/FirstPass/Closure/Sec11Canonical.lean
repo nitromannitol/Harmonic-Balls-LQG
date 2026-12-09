@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Closure.Sec11
-import HarmonicBalls.FirstPass.Closure.Bridge12Canonical
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
-import HarmonicBalls.FirstPass.Canonical.Stmts
-import HarmonicBalls.FirstPass.Canonical.NotMetricBall
+module
+
+public import HarmonicBalls.FirstPass.Closure.Sec11
+public import HarmonicBalls.FirstPass.Closure.Bridge12Canonical
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+public import HarmonicBalls.FirstPass.Canonical.Stmts
+public import HarmonicBalls.FirstPass.Canonical.NotMetricBall
+
+@[expose] public section
 
 /-!
 # Closure of Proposition 11.11, canonical copy chain

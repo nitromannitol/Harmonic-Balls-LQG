@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.LQGMetricAxiomsUniv
-import HarmonicBalls.FirstPass.Phase2.Step8PerModelWholePlane
-import HarmonicBalls.FirstPass.Phase2.Lemma1110LeafForms
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsUniv
+module
+
+public import HarmonicBalls.FirstPass.Phase2.LQGMetricAxiomsUniv
+public import HarmonicBalls.FirstPass.Phase2.Step8PerModelWholePlane
+public import HarmonicBalls.FirstPass.Phase2.Lemma1110LeafForms
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsUniv
+
+@[expose] public section
 
 /-!
 # Step 8 of Lemma 11.13 on probability spaces of every universe

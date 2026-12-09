@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Proposed.LQG
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Length-metric property of the physical metric `Dα` (Step 8)

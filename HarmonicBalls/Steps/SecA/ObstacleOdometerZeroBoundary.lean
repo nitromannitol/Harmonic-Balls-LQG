@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.SecA.Basic
+module
+
+public import HarmonicBalls.Steps.SecA.Basic
+
+@[expose] public section
 
 /-!
 # Lemma A.4 (lemma:appendix-zero-boundary, line 3772): carving of the proof

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CommonApproximationLaw
-import HarmonicBalls.Proofs.Sec8.AEMassRatioRepresentatives
+module
+
+public import HarmonicBalls.Proofs.Sec8.CommonApproximationLaw
+public import HarmonicBalls.Proofs.Sec8.AEMassRatioRepresentatives
+
+@[expose] public section
 
 /-! # Finite-measure laws from common mass approximations
 
@@ -81,7 +85,6 @@ theorem finiteMeasure_law_absolutelyContinuous_of_common_approximations
     exact hz
   have hq := hdom' hz'
   rwa [Measure.map_apply (hencode.comp hV) hB, hpreV, heV] at hq
-
 
 /-- Common approximations to normalized masses on a countable generating
 π-system transfer the law of the normalized restrictions themselves. -/

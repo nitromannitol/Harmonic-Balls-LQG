@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenOccupationBoundary
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenOccupationBoundary
+
+@[expose] public section
 
 /-! # Finite-horizon Brownian occupation
 
@@ -71,7 +75,6 @@ theorem tendsto_finite_horizon_occupation {D : Set ℂ} (hD : IsSmoothBoundedOpe
     rw [← lintegral_occupationMeasure hDo x hf, occupationMeasure_eq_greenMeasure_all hD x]
     exact lintegral_withDensity_eq_lintegral_mul₀' hmeas hf.aemeasurable
   simpa only [g, hidentity] using houter
-
 
 /-- The expected killed occupation is increasing in the real time horizon and
 converges to twice the Green potential as that horizon tends to infinity. -/

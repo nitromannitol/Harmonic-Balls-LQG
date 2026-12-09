@@ -1,6 +1,10 @@
-import Mathlib.Topology.TietzeExtension
-import HarmonicBalls.Draft.Section5
-import HarmonicBalls.Steps.SecA.Basic
+module
+
+public import Mathlib.Topology.TietzeExtension
+public import HarmonicBalls.Draft.Section5
+public import HarmonicBalls.Steps.SecA.Basic
+
+@[expose] public section
 
 /-! # Closed-carrier representatives of general-domain competitors
 
@@ -56,6 +60,5 @@ theorem leastSupersolutionOn_eq_sInf_continuous {μ : Measure ℂ} {U : Set ℂ}
       sInf ((fun w : ℂ → ℝ => w x) '' {w ∈ supersolutionsOn μ U z t | Continuous w}) := by
   rw [supersolutionsOn_continuous_image_eq hU hx]
   rfl
-
 
 end HarmonicBalls

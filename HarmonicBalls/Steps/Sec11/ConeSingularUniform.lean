@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.ConeSingularWitness
-import HarmonicBalls.Steps.Sec11.ConeOrdinaryUniform
-import HarmonicBalls.Proofs.Sec6.CanonicalSingularMeasures
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeSingularWitness
+public import HarmonicBalls.Steps.Sec11.ConeOrdinaryUniform
+public import HarmonicBalls.Proofs.Sec6.CanonicalSingularMeasures
+
+@[expose] public section
 
 /-! # Uniform singular cone-event witnesses -/
 

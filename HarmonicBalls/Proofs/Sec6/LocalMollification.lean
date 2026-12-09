@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.HarmonicCompactExtension
-import HarmonicBalls.Proofs.Sec3.PositiveDistribution
+module
+
+public import HarmonicBalls.Proofs.Sec6.HarmonicCompactExtension
+public import HarmonicBalls.Proofs.Sec3.PositiveDistribution
+
+@[expose] public section
 
 /-! # Local mollification of continuous functions
 

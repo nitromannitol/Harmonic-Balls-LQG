@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalPositiveIntersection
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalPositiveIntersection
+
+@[expose] public section
 
 /-! # Conditional positivity under outside-preserving shifts -/
 

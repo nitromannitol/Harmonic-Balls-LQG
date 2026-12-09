@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.MixingCanonical
-import HarmonicBalls.FirstPass.S11i.CylinderFactor
-import HarmonicBalls.FirstPass.S11i.GFFFamily
+module
+
+public import HarmonicBalls.FirstPass.S11i.MixingCanonical
+public import HarmonicBalls.FirstPass.S11i.CylinderFactor
+public import HarmonicBalls.FirstPass.S11i.GFFFamily
+
+@[expose] public section
 
 /-!
 # The canonical law of a whole-plane GFF does not depend on the model

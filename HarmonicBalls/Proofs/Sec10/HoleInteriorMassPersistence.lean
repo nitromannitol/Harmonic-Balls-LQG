@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.InteriorTimeContinuity
-import HarmonicBalls.Proofs.Sec10.HoleExtinctionMass
+module
+
+public import HarmonicBalls.Proofs.Sec5.InteriorTimeContinuity
+public import HarmonicBalls.Proofs.Sec10.HoleExtinctionMass
+
+@[expose] public section
 
 /-! # Local mass persistence near complementary components
 

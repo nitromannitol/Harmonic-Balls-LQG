@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.S11n
+module
+
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.S11n
+
+@[expose] public section
 
 /-!
 # Partial derivation for the canonical decoders

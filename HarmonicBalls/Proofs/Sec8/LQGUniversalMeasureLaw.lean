@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LQGUniversalIntegralLaw
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.LQGUniversalIntegralLaw
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-! # Universality of the LQG measure law -/
 

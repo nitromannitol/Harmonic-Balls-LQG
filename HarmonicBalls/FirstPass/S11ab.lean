@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.FirstPass.S11j.CertificateTransfer
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.FirstPass.S11j.CertificateTransfer
+
+@[expose] public section
 
 /-!
 # Cameron-Martin transfer of a field event

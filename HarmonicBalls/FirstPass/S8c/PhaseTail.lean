@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8c.GoodSet
-import HarmonicBalls.Proofs.Sec8.PhaseFrequencyLocality
+module
+
+public import HarmonicBalls.FirstPass.S8c.GoodSet
+public import HarmonicBalls.Proofs.Sec8.PhaseFrequencyLocality
+
+@[expose] public section
 
 /-! # The phase-sensitive tail of Lemma 8.2: named open step and reference-side locality
 
@@ -116,6 +120,5 @@ theorem phaseCount_eventually_iff_normalized (ν : Measure ℂ) [IsLocallyFinite
         exact ⟨hn, (hK n hKn w).2 h⟩
     rw [hS]
   exact Filter.eventually_congr hev
-
 
 end HarmonicBalls

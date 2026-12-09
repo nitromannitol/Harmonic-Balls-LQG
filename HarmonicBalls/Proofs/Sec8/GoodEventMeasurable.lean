@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.BallMassCountable
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusSpatialMap
+module
+
+public import HarmonicBalls.Proofs.Sec8.BallMassCountable
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusSpatialMap
+
+@[expose] public section
 
 /-! # Reduction of good-annulus event measurability
 

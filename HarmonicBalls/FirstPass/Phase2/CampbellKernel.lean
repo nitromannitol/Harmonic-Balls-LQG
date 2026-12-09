@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.DMSJointPosOfFinite
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DMSJointPosOfFinite
+
+@[expose] public section
 
 /-!
 # Kernels of the marked Campbell identity (Duplantier-Miller-Sheffield Lemma A.10)

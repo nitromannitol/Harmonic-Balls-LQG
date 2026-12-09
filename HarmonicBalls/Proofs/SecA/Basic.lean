@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.SecA.Basic
-import HarmonicBalls.Proofs.Potential.Fundamental
-import HarmonicBalls.Proofs.Potential.GreenPositivity
-import Mathlib.Analysis.SpecialFunctions.Integrals.PosLogEqCircleAverage
+module
+
+public import HarmonicBalls.Steps.SecA.Basic
+public import HarmonicBalls.Proofs.Potential.Fundamental
+public import HarmonicBalls.Proofs.Potential.GreenPositivity
+public import Mathlib.Analysis.SpecialFunctions.Integrals.PosLogEqCircleAverage
+
+@[expose] public section
 
 /-!
 # Appendix A, shared steps: superharmonic functions and the distributional Laplacian

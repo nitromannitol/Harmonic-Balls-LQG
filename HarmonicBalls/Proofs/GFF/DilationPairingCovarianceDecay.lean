@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.AffinePairingCovariance
-import HarmonicBalls.Proofs.Sec8.LogarithmicPotential
+module
+
+public import HarmonicBalls.Proofs.Sec9.AffinePairingCovariance
+public import HarmonicBalls.Proofs.Sec8.LogarithmicPotential
+
+@[expose] public section
 
 /-! # Decay of mixed pairing covariances under dilation
 

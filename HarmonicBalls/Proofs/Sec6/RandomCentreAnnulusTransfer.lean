@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.NearbyGoodAnnulusProbability
-import HarmonicBalls.Proofs.Sec6.RootedGoodAnnulusContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec6.NearbyGoodAnnulusProbability
+public import HarmonicBalls.Proofs.Sec6.RootedGoodAnnulusContinuity
+
+@[expose] public section
 
 /-! # Good-annulus transfer at random centres
 

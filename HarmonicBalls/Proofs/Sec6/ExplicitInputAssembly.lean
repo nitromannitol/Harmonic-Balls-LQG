@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.VeryGoodWholePlaneProbability
-import HarmonicBalls.Proofs.Sec6.GoodPrevalenceBall
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+module
+
+public import HarmonicBalls.Proofs.Sec6.VeryGoodWholePlaneProbability
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalenceBall
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+
+@[expose] public section
 
 /-! # Section 6 assembly from explicit LQG inputs
 

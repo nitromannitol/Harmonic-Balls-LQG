@@ -1,11 +1,14 @@
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.S11c.TranslateField11_7
-import HarmonicBalls.FirstPass.S11i.RootedFrequencyShift
-import HarmonicBalls.FirstPass.S11s.Event
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.S11c.TranslateField11_7
+public import HarmonicBalls.FirstPass.S11i.RootedFrequencyShift
+public import HarmonicBalls.FirstPass.S11s.Event
+
+@[expose] public section
 
 /-!
 # Cameron-Martin transfer of measurable events to the translated and shifted field
-
 
 * `ae_addFunPairing_of_ae`: the generic transfer. If a measurable set `B` of distributions contains `hCz ω` almost surely,
   then `addFunPairing (hCz ω) g ∈ B` almost surely. The only input is the frozen Cameron-Martin quasi-invariance

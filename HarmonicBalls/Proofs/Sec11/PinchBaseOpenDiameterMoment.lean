@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchBaseInternalMoment
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchBaseInternalMoment
+
+@[expose] public section
 
 /-! # Base pinch positivity from open-square diameter moments
 

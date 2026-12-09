@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.ScaledSingularPhaseProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledSingularPhaseProbability
+
+@[expose] public section
 
 /-! # Field-dependent choices among finitely many lattice phases
 

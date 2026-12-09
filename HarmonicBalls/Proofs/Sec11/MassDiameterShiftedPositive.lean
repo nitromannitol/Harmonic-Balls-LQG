@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterCoreThreshold
-import HarmonicBalls.Proofs.Sec11.MassDiameterCoreWeight
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterCoreThreshold
+public import HarmonicBalls.Proofs.Sec11.MassDiameterCoreWeight
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+
+@[expose] public section
 
 /-! # Positive mass and small diameter after a core shift -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.CompactFamilyMeasureLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.CompactFamilyMeasureLocality
+
+@[expose] public section
 
 /-! # Locality after deleting countably many points -/
 
@@ -84,6 +88,5 @@ theorem IsLQGLimit.regularizedFamily_eq_of_countable_deletion
     (hcl : closure (Λ t) ⊆ U) : Λ t = Λ' t :=
   regularizedFamily_eq_of_restrict_sdiff_countable hμ hν hVμ hVν hU hK
     (hμlim.restrict_eq hνlim (hU.sdiff hKc) hloc) ht hΛ hΛ' hcl
-
 
 end HarmonicBalls

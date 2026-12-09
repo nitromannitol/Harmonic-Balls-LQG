@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusGreenAssembly
-import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusGreenAssembly
+public import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+
+@[expose] public section
 
 /-! # Good-annulus probability with the planar generator discharged -/
 

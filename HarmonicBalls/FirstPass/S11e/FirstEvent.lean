@@ -1,7 +1,11 @@
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstLawTransfer
-import HarmonicBalls.Proofs.Sec11.Closure.CorrectedFixedGeometry
-import HarmonicBalls.Proofs.GFF.MetricXiSign
+module
+
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstLawTransfer
+public import HarmonicBalls.Proofs.Sec11.Closure.CorrectedFixedGeometry
+public import HarmonicBalls.Proofs.GFF.MetricXiSign
+
+@[expose] public section
 
 /-!
 # Lemma 11.15 helpers
@@ -42,6 +46,5 @@ theorem exists_pinchProofConfiguration :
 theorem weylExponent_pos_of_gamma_pos {γ ξ : ℝ} {𝔇 : ((ℂ → ℝ) → ℝ) → ℂ → ℂ → ℝ}
     (h𝔇 : IsLQGMetric γ ξ 𝔇) (hγ : 0 < γ) : 0 < ξ :=
   IsLQGMetric.weylExponent_pos h𝔇 hγ
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ExitTimeExhaustion
-import HarmonicBalls.Proofs.Sec6.CollarAvoidanceComparison
+module
+
+public import HarmonicBalls.Proofs.Sec6.ExitTimeExhaustion
+public import HarmonicBalls.Proofs.Sec6.CollarAvoidanceComparison
+
+@[expose] public section
 
 /-! # Returns to a closed core along an exhaustion -/
 
@@ -52,7 +56,6 @@ theorem eventually_no_core_return_of_open_exhaustion
   dsimp [t]
   rw [dite_eq_left h]
   exact (Classical.choose_spec h).2.2
-
 
 /-- Brownian motion started in the bounded union eventually has no return to
 an interior closed core after exiting any domain containing the corresponding

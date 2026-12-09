@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusPhaseProbability
-import HarmonicBalls.Proofs.Sec6.CompactPhaseProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusPhaseProbability
+public import HarmonicBalls.Proofs.Sec6.CompactPhaseProbability
+
+@[expose] public section
 
 /-! # Uniform good-annulus probability
 

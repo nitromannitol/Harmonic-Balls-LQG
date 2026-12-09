@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec2.GraphDimensionMeasureScaling
+module
+
+public import HarmonicBalls.Proofs.Sec2.GraphDimensionMeasureScaling
+
+@[expose] public section
 
 /-!
 # Graph dimension of comparable measures
@@ -87,6 +91,5 @@ theorem isLiouvilleGraphDimension_iff_of_comparable
   · intro h
     exact isLiouvilleGraphDimension_of_measure_sandwich (h.smul hc) (h.smul hC)
       hlower hupper
-
 
 end HarmonicBalls

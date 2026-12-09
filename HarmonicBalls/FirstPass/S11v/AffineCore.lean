@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.GFF
+module
+
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-!
 # Change of variables for the complex affine maps `F z = a z + b`

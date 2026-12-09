@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedLocalSecondPositive
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs45
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedLocalSecondPositive
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs45
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+
+@[expose] public section
 
 /-!
 # Positive probability of the first two original pinch events

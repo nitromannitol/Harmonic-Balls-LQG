@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ConeStatement
-import HarmonicBalls.Steps.Sec11.LipschitzBoundary
-import HarmonicBalls.Steps.Sec11.TimeFrontierProperty
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConeStatement
+public import HarmonicBalls.Steps.Sec11.LipschitzBoundary
+public import HarmonicBalls.Steps.Sec11.TimeFrontierProperty
+
+@[expose] public section
 
 /-! # Harmonic balls are not Lipschitz domains at almost every time -/
 

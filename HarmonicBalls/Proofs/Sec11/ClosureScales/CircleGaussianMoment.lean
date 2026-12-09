@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+
+@[expose] public section
 
 /-! # Route (A), Palm identity: the Gaussian moment of a circle average
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusMassContinuity
-import HarmonicBalls.Proofs.Sec9.CircleCoverUniqueness
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassContinuity
+public import HarmonicBalls.Proofs.Sec9.CircleCoverUniqueness
+
+@[expose] public section
 
 /-! # Annulus-mass continuity for LQG measures
 

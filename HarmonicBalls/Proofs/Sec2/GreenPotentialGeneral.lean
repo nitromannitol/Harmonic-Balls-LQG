@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec2.GreenPotentialGeneral
+module
+
+public import HarmonicBalls.Steps.Sec2.GreenPotentialGeneral
+
+@[expose] public section
 
 /-! # Proposition 2.5: deterministic reduction
 
@@ -31,6 +35,5 @@ theorem greenPotentialHolderStmt_of_volumeGrowth
   obtain ⟨r₀, hr₀, hr⟩ := hvol R hR (b / 2) (B + 1) (by dsimp [b]; linarith)
     (by dsimp [b]; linarith) (by dsimp [B]; linarith)
   exact ⟨B + 1, b / 2, by linarith, by dsimp [b]; linarith, r₀, hr₀, hr⟩
-
 
 end HarmonicBalls

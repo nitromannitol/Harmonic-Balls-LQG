@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianSingularWeightedMeasure
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSingularWeightedMeasure
+
+@[expose] public section
 
 /-! # Singular occupation exponents for clock increments
 

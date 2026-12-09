@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.RelativeDenseGoodAnnulusCounts
-import HarmonicBalls.Proofs.Sec6.CountableNearbyAnnulusIteration
+module
+
+public import HarmonicBalls.Proofs.Sec6.RelativeDenseGoodAnnulusCounts
+public import HarmonicBalls.Proofs.Sec6.CountableNearbyAnnulusIteration
+
+@[expose] public section
 
 /-! # Scaled dense families of nearby annulus centres
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingHarnackAnchor
-import HarmonicBalls.Proofs.Sec6.AnnulusHarnack
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingHarnackAnchor
+public import HarmonicBalls.Proofs.Sec6.AnnulusHarnack
+
+@[expose] public section
 
 /-! # Harnack bounds for pole-avoiding components -/
 

@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-! # Route (A), Palm identity: joint measurability of a circle average at a fixed radius
 

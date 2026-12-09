@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ConeLocalFinite
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
-import HarmonicBalls.Proofs.Potential.GreenPositivity
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConeLocalFinite
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+public import HarmonicBalls.Proofs.Potential.GreenPositivity
+
+@[expose] public section
 
 /-! # Positivity of annular Green potentials -/
 

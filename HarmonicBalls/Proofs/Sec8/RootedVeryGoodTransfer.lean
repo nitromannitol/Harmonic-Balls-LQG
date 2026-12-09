@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.JointVeryGoodAE
-import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+module
+
+public import HarmonicBalls.Proofs.Sec8.JointVeryGoodAE
+public import HarmonicBalls.Proofs.Sec11.PinchUnnormalizedKernel
+
+@[expose] public section
 
 /-! # Rooted transfer of very-good scale frequencies
 

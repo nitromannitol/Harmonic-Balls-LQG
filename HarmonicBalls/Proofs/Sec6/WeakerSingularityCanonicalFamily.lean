@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
-import HarmonicBalls.Proofs.Sec6.SingularMassContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeakerSingularityExistence
+public import HarmonicBalls.Proofs.Sec6.SingularMassContinuity
+
+@[expose] public section
 
 /-! # Existence at weaker logarithmic singularities
 

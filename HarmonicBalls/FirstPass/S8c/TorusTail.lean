@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S8c.Frequency
-import HarmonicBalls.FirstPass.S8c.PhaseMean
-import HarmonicBalls.FirstPass.Frozen.S8c
-import HarmonicBalls.Proofs.Sec8.PhaseTorus
+module
+
+public import HarmonicBalls.FirstPass.S8c.Frequency
+public import HarmonicBalls.FirstPass.S8c.PhaseMean
+public import HarmonicBalls.FirstPass.Frozen.S8c
+public import HarmonicBalls.Proofs.Sec8.PhaseTorus
+
+@[expose] public section
 
 /-! # The torus-indexed phase tail from the Birkhoff theorem (step (vi) of LocalPhaseTailStep)
 
@@ -64,6 +68,5 @@ theorem ae_frequency_of_torus_dilation (hB : BirkhoffPointwiseErgodic.{u}) {Ω :
     · simp [Set.indicator_of_notMem hy, Set.indicator_of_notMem (show p ∉ T^[n] ⁻¹' G from hy)]
   simp only [hsum]
   exact hp
-
 
 end HarmonicBalls

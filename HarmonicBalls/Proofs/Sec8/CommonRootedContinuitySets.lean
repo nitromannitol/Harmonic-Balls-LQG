@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedContinuitySets
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedContinuitySets
+
+@[expose] public section
 
 /-! # Common continuity sets for two random measures
 

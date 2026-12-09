@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Counterexamples.Prop10_6
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+module
+
+public import HarmonicBalls.Proofs.Counterexamples.Prop10_6
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+
+@[expose] public section
 
 /-!
 # Components of the complement of a connected closed set

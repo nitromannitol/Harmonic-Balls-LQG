@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11k.FirstLExterior
-import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
+module
+
+public import HarmonicBalls.FirstPass.S11k.FirstLExterior
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
+
+@[expose] public section
 
 /-!
 # Trade wrapper of the counted result 11.16 with the closed-domain identity derived

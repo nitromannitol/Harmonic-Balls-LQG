@@ -1,11 +1,15 @@
-import HarmonicBalls.FirstPass.S11c.ScaleEvent
-import HarmonicBalls.FirstPass.S11c.OriginFrequency
-import HarmonicBalls.FirstPass.S11c.ProfileBridge
-import HarmonicBalls.FirstPass.S11c.Stationary
-import HarmonicBalls.Proofs.GFF.ContinuousCircleDilationMixing
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
-import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
-import HarmonicBalls.Steps.Sec11.PinchNormalizedMeasure
+module
+
+public import HarmonicBalls.FirstPass.S11c.ScaleEvent
+public import HarmonicBalls.FirstPass.S11c.OriginFrequency
+public import HarmonicBalls.FirstPass.S11c.ProfileBridge
+public import HarmonicBalls.FirstPass.S11c.Stationary
+public import HarmonicBalls.Proofs.GFF.ContinuousCircleDilationMixing
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+public import HarmonicBalls.Proofs.GFF.CommonContinuousCircleLQGVersion
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedMeasure
+
+@[expose] public section
 
 /-!
 # Lemma 11.7: the origin-level window frequency
@@ -253,6 +257,5 @@ theorem origin_window_visits {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} 
   filter_upwards [hwω] with N hN
   rw [hfilt N] at hN
   exact hN
-
 
 end HarmonicBalls.S11c

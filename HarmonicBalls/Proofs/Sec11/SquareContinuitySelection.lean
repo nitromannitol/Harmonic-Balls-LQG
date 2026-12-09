@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.SquareFrontierLines
-import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
+module
+
+public import HarmonicBalls.Proofs.Sec11.SquareFrontierLines
+public import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
+
+@[expose] public section
 
 /-! # Selecting square continuity sets -/
 

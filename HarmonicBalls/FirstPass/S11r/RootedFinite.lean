@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11r.RootedPhysical
-import HarmonicBalls.FirstPass.S11m.Finiteness
-import HarmonicBalls.Steps.Sec11.WeylLocalEdges
-import HarmonicBalls.Steps.Sec11.CurveLengthReparam
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.Steps.Sec11.WeylPathReverse
-import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedPhysical
+public import HarmonicBalls.FirstPass.S11m.Finiteness
+public import HarmonicBalls.Steps.Sec11.WeylLocalEdges
+public import HarmonicBalls.Steps.Sec11.CurveLengthReparam
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.Steps.Sec11.WeylPathReverse
+public import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+
+@[expose] public section
 
 /-!
 # finiteness of the Weyl-scaled physical metric on a disk (R2 Step B-C-G)

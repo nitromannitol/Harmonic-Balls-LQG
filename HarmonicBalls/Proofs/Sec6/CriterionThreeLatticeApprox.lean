@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CriterionThreeFromPrevalence
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusSpatialMap
+module
+
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeFromPrevalence
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusSpatialMap
+
+@[expose] public section
 
 /-! # Approximating a center by the lattice -/
 

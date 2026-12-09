@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenOccupationBoundary
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenOccupationBoundary
+
+@[expose] public section
 
 /-! # Brownian mean exit time and the Green kernel
 

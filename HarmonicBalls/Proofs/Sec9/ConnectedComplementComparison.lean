@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec5.NoEntryTopology
+module
+
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec5.NoEntryTopology
+
+@[expose] public section
 
 /-! # Harmonic-ball comparison and connected complements
 

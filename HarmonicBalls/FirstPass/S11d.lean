@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11d.ShiftAssembly
-import HarmonicBalls.FirstPass.S11d.CMTransfer
-import HarmonicBalls.FirstPass.S11d.Core
-import HarmonicBalls.FirstPass.S11d.ShiftSets
-import HarmonicBalls.FirstPass.Frozen.S11d
+module
+
+public import HarmonicBalls.FirstPass.S11d.ShiftAssembly
+public import HarmonicBalls.FirstPass.S11d.CMTransfer
+public import HarmonicBalls.FirstPass.S11d.Core
+public import HarmonicBalls.FirstPass.S11d.ShiftSets
+public import HarmonicBalls.FirstPass.Frozen.S11d
+
+@[expose] public section
 
 /-!
 # Proposition 11.9 (`prop:mass-diam-gen`)

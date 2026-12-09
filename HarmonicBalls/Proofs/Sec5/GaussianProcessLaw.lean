@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.CircleAverageMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec5.CircleAverageMeasurability
+
+@[expose] public section
 
 /-! # Finite-dimensional laws of the circle-average process -/
 

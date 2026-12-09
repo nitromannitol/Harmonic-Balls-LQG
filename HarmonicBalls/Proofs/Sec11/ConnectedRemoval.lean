@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.RectangleBoundary
+module
+
+public import HarmonicBalls.Proofs.Sec11.RectangleBoundary
+
+@[expose] public section
 
 /-! # Connectedness under removal of square interiors -/
 

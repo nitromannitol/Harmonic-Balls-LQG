@@ -1,11 +1,15 @@
-import Mathlib
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFirstMoment
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFatou
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedComparison
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CodeLimitTools
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFirstMoment
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFatou
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedComparison
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CodeLimitTools
+
+@[expose] public section
 
 /-! # Route (A), Palm identity: the L¹ convergence of the marked LQG masses
 

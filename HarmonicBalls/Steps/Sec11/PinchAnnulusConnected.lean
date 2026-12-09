@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
-import Mathlib.Analysis.Normed.Module.Connected
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
+public import Mathlib.Analysis.Normed.Module.Connected
+
+@[expose] public section
 
 /-! # Connected neighborhoods of concentric annuli -/
 

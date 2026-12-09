@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalDyadicFullSupport
-import HarmonicBalls.Proofs.Sec11.PinchSecondConditionalAssemblyNull
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalDyadicFullSupport
+public import HarmonicBalls.Proofs.Sec11.PinchSecondConditionalAssemblyNull
+
+@[expose] public section
 
 /-! # Conditional mass and diameter under core containment -/
 

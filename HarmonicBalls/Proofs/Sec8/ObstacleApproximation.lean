@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PositiveMassSupport
-import HarmonicBalls.Proofs.Sec6.BrownianUnitIncrements
+module
+
+public import HarmonicBalls.Proofs.Sec8.PositiveMassSupport
+public import HarmonicBalls.Proofs.Sec6.BrownianUnitIncrements
+
+@[expose] public section
 
 /-! # Continuous-path exit under an open exhaustion
 

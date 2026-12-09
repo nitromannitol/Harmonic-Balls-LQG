@@ -1,17 +1,21 @@
-import HarmonicBalls.Steps.SecA.AppendixA
-import HarmonicBalls.Proofs.SecA.Basic
-import HarmonicBalls.Proofs.SecA.ObstacleLeastSuperharmonicMajorant
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
-import HarmonicBalls.Proofs.SecA.ObstacleMonotone
-import HarmonicBalls.Proofs.Sec3.Basic
-import HarmonicBalls.Proofs.Sec3.ConservationOfMass
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep3
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
-import HarmonicBalls.Steps.Sec3.ClusterCompatibility
-import HarmonicBalls.Steps.Sec2.GreenFunctionBall
-import Lean.Util.CollectAxioms
+module
+
+public import HarmonicBalls.Steps.SecA.AppendixA
+public import HarmonicBalls.Proofs.SecA.Basic
+public import HarmonicBalls.Proofs.SecA.ObstacleLeastSuperharmonicMajorant
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+public import HarmonicBalls.Proofs.SecA.ObstacleMonotone
+public import HarmonicBalls.Proofs.Sec3.Basic
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMass
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep3
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+public import HarmonicBalls.Steps.Sec3.ClusterCompatibility
+public import HarmonicBalls.Steps.Sec2.GreenFunctionBall
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
 
 /-!
 # Appendix A input consumption checks (Lemmas A.1-A.6)

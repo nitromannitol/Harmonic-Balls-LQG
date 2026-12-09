@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ArcLengthInterval
-import HarmonicBalls.Steps.Sec11.WeylPathSegments
+module
+
+public import HarmonicBalls.Steps.Sec11.ArcLengthInterval
+public import HarmonicBalls.Steps.Sec11.WeylPathSegments
+
+@[expose] public section
 
 /-! # Arc-length parametrization for a Euclidean length metric -/
 
@@ -143,6 +147,5 @@ theorem IsEuclideanLengthMetric.weylScaling_zero
       exact (hle.trans hP).trans_eq (by simpa using hp.2.2 0 T le_rfl hp.1 le_rfl)
     simpa only [Pi.zero_apply, mul_zero, Real.exp_zero, ENNReal.ofReal_one,
       lintegral_const, one_mul, Measure.restrict_apply_univ, Real.volume_Icc, sub_zero] using hbound
-
 
 end HarmonicBalls

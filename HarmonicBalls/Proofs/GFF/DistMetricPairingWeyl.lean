@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.DistMetricPairingAddFun
-import LatticeProb.LQG.Metric.Statement.Field
+module
+
+public import HarmonicBalls.Proofs.GFF.DistMetricPairingAddFun
+public import LatticeProb.LQG.Metric.Statement.Field
+
+@[expose] public section
 
 /-! # Continuous shifts of the reconstructed distribution, simultaneously
 

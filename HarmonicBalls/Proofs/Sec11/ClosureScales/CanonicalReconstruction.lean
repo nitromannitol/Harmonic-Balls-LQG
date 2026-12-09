@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalRealization
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalRealization
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
+
+@[expose] public section
 
 /-! # Route (A), canonical field model: the Borel reconstruction pairing
 

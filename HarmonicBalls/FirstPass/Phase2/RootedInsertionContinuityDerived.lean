@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.RootedContinuityAtInsertionDerived
-import HarmonicBalls.FirstPass.Phase2.AxiomsUnivDerived
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
-import HarmonicBalls.FirstPass.S11r.RootedTranslate
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedContinuityAtInsertionDerived
+public import HarmonicBalls.FirstPass.Phase2.AxiomsUnivDerived
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+public import HarmonicBalls.FirstPass.S11r.RootedTranslate
+
+@[expose] public section
 
 /-!
 # Continuity of the physical metric of the rooted field at its insertion

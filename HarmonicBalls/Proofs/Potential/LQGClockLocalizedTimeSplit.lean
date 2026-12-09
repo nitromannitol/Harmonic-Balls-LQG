@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerOccupationTransfer
-import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformTime
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerOccupationTransfer
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformTime
+
+@[expose] public section
 
 /-! # Localized increments and inner time occupations
 

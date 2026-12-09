@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstThresholds
-import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
-import HarmonicBalls.Steps.Sec11.MetricArcLength
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstThresholds
+public import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+
+@[expose] public section
 
 /-! # Open corridor thresholds for the first Weyl shift -/
 
@@ -138,6 +142,5 @@ theorem IsEuclideanLengthMetric.six_corridor_weyl_upper_bound
         internalMetric D F 0 z) := by
       gcongr
       exact le_iSup_of_le y (le_iSup_of_le hy le_rfl)
-
 
 end HarmonicBalls

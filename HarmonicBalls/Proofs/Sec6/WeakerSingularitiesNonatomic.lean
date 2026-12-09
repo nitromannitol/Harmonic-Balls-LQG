@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.WeakerSingularityCanonicalFamily
-import HarmonicBalls.Proofs.Sec6.SingularWeightChangeAwayFromOrigin
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeakerSingularityCanonicalFamily
+public import HarmonicBalls.Proofs.Sec6.SingularWeightChangeAwayFromOrigin
+
+@[expose] public section
 
 /-! # Non-atomicity below an existing logarithmic singularity
 

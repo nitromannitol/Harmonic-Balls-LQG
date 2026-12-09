@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchActualThresholdSelection
-import HarmonicBalls.Proofs.Sec11.PinchActualE3Locality
-import HarmonicBalls.Proofs.Sec11.PinchActualJointShiftConsumer
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchActualThresholdSelection
+public import HarmonicBalls.Proofs.Sec11.PinchActualE3Locality
+public import HarmonicBalls.Proofs.Sec11.PinchActualJointShiftConsumer
+
+@[expose] public section
 
 /-! # Positive probability of the third local pinch event -/
 

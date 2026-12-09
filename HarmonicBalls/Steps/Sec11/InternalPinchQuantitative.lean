@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchPositiveDensity
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchPositiveDensity
+
+@[expose] public section
 
 /-! # Internal pinch-scale density from almost-sure event representatives -/
 
@@ -63,6 +67,5 @@ theorem ae_eventually_internal_pinch_block_density_of_ae_rep_of_lt_prob
       ((2 : ℝ)⁻¹ ^ n) z) hlim' hδq
   filter_upwards [hf] with N hN
   simpa only [Set.mem_Icc, and_assoc] using hN
-
 
 end HarmonicBalls

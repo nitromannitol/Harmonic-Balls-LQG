@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainGreenProductIntegrability
+
+@[expose] public section
 
 /-!
 # Uniform mass bound for transposed Green potentials
@@ -80,6 +84,5 @@ theorem tendsto_transposedGreen_integral_norm_of_mass_tendsto_zero
     rw [Real.norm_eq_abs, abs_of_nonneg (integral_nonneg fun y => greenFunction_nonneg hVb y x)]
   rw [heq]
   exact hn.2.2.2.2
-
 
 end HarmonicBalls

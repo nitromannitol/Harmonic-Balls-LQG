@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11ac.CountableChain
-import HarmonicBalls.FirstPass.S11ac.Cost
-import HarmonicBalls.FirstPass.S11ac.Finite
+module
+
+public import HarmonicBalls.FirstPass.S11ac.CountableChain
+public import HarmonicBalls.FirstPass.S11ac.Cost
+public import HarmonicBalls.FirstPass.S11ac.Finite
+
+@[expose] public section
 
 /-! # The punctured-ball metric decoder, generic core
 

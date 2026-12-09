@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.LocalPathLength
-import HarmonicBalls.Steps.Sec11.PathCrossings
-import HarmonicBalls.Steps.Sec11.InternalPinchScales
+module
+
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+public import HarmonicBalls.Steps.Sec11.PathCrossings
+public import HarmonicBalls.Steps.Sec11.InternalPinchScales
+
+@[expose] public section
 
 /-!
 # Locality of the boundary distances in a pinch event

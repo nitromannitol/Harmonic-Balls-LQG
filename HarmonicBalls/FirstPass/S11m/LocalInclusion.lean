@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.S11e.Include
-import HarmonicBalls.FirstPass.S11j.Geometry
+module
+
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.S11e.Include
+public import HarmonicBalls.FirstPass.S11j.Geometry
+
+@[expose] public section
 
 /-!
 # Deterministic implication of the local certificate into the pinch-point event

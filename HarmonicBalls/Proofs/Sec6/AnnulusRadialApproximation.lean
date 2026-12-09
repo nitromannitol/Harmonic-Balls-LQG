@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusBoundaryRegularity
-import HarmonicBalls.Steps.Sec11.AnnulusComparison
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusBoundaryRegularity
+public import HarmonicBalls.Steps.Sec11.AnnulusComparison
+
+@[expose] public section
 
 /-! # Radial approximations of an annulus -/
 

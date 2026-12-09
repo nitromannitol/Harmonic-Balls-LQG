@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.S11j.Geometry
-import HarmonicBalls.FirstPass.S11e.Include
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.S11j.Geometry
+public import HarmonicBalls.FirstPass.S11e.Include
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Assembly of the corrected Lemma 11.12

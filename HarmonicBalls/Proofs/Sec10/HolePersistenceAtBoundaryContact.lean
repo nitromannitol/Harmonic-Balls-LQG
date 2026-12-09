@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HoleInteriorMassPersistence
-import HarmonicBalls.Proofs.Sec10.HolePersistence
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleInteriorMassPersistence
+public import HarmonicBalls.Proofs.Sec10.HolePersistence
+
+@[expose] public section
 
 /-! # Hole persistence at boundary contact
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingGoodAnnulusDecay
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingGoodAnnulusDecay
+
+@[expose] public section
 
 /-! # Exit events for a puncture separated from the starting component -/
 

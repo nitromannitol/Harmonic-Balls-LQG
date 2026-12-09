@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.WeightedObservationStability
-import HarmonicBalls.Proofs.Potential.TransposedObserverExhaustion
+module
+
+public import HarmonicBalls.Proofs.Potential.WeightedObservationStability
+public import HarmonicBalls.Proofs.Potential.TransposedObserverExhaustion
+
+@[expose] public section
 
 /-! # Joint source and observer truncation
 
@@ -73,6 +77,5 @@ theorem weighted_transposedGreen_joint_truncation
   · simp only [indicator_of_mem hx, sub_self, norm_zero, add_zero, le_refl]
   · simp only [indicator_of_notMem hx]
     exact le_add_of_nonneg_left (norm_nonneg _)
-
 
 end HarmonicBalls

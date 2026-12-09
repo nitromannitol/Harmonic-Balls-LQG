@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.PinchLocalEdgeCover
-import HarmonicBalls.Steps.Sec11.PinchShortEdgeContraction
-import HarmonicBalls.Steps.Sec11.WeylLocalLower
-import HarmonicBalls.Steps.Sec11.WeylLocality
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchLocalEdgeCover
+public import HarmonicBalls.Steps.Sec11.PinchShortEdgeContraction
+public import HarmonicBalls.Steps.Sec11.WeylLocalLower
+public import HarmonicBalls.Steps.Sec11.WeylLocality
+
+@[expose] public section
 
 /-! # Local comparisons and internal Weyl metrics -/
 
@@ -153,8 +157,5 @@ theorem IsEuclideanLengthMetric.internalMetric_weylScaling_twice_eq_of_eqOn
       internalMetric (fun a b => (weylScaling F ξ k a b).toReal) U x y := by
   apply hE.weylScaling_internalMetric_eq_of_local_eq hF hξ k hk hl hu hEk hFk hU
   exact fun z hz => hD.weylScaling_locally_eq_of_eqOn hE hF ξ f g hEscale hFscale hU hfg z hz
-
-
-
 
 end HarmonicBalls

@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11ai.RootedInstance
-import HarmonicBalls.FirstPass.S11ai.RootedCovariance
-import HarmonicBalls.FirstPass.S11ai.ShiftCutoff
-import HarmonicBalls.FirstPass.S11ap
-import HarmonicBalls.FirstPass.S11aq
+module
+
+public import HarmonicBalls.FirstPass.S11ai.RootedInstance
+public import HarmonicBalls.FirstPass.S11ai.RootedCovariance
+public import HarmonicBalls.FirstPass.S11ai.ShiftCutoff
+public import HarmonicBalls.FirstPass.S11ap
+public import HarmonicBalls.FirstPass.S11aq
+
+@[expose] public section
 
 /-!
 # Local rooted covariance: the physical rooted pair from the frozen decoders

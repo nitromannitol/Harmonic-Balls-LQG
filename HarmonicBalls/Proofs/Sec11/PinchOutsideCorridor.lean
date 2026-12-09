@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideOpenMetric
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstRepresentative
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideOpenMetric
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstRepresentative
+
+@[expose] public section
 
 /-! # Outside locality of the pinch corridor crossing
 

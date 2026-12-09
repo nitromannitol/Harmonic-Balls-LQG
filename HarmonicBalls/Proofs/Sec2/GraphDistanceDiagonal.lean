@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec2.GraphDistanceFinite
-import HarmonicBalls.Proofs.Sec2.GraphDimensionScaleInterpolation
+module
+
+public import HarmonicBalls.Proofs.Sec2.GraphDistanceFinite
+public import HarmonicBalls.Proofs.Sec2.GraphDimensionScaleInterpolation
+
+@[expose] public section
 
 /-!
 # Diagonal Liouville graph distance
@@ -46,6 +50,5 @@ theorem not_isLiouvilleGraphDimension_self (μ : Measure ℂ) [IsLocallyFiniteMe
     exact tendsto_const_nhds
   have heq : (1 : ℝ) / d = 0 := tendsto_nhds_unique hd.2.2 hzero
   exact (ne_of_gt (one_div_pos.mpr hd.1)) heq
-
 
 end HarmonicBalls

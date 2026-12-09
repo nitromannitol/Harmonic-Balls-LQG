@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section5
-import HarmonicBalls.Proofs.Sec5.RegularizedFamilyHarmonicBridge
+module
+
+public import HarmonicBalls.Draft.Section5
+public import HarmonicBalls.Proofs.Sec5.RegularizedFamilyHarmonicBridge
+
+@[expose] public section
 
 /-! # Conditional assembly of Theorem 1.1
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section9
-import HarmonicBalls.Draft.Section2
+module
+
+public import HarmonicBalls.Draft.Section9
+public import HarmonicBalls.Draft.Section2
+
+@[expose] public section
 
 /-!
 # Proposition 5.6: uniqueness from a no-entry step

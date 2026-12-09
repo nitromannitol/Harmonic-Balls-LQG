@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.UniformFinitePunctureContainment
-import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureAdmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.UniformFinitePunctureContainment
+public import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureAdmissibility
+
+@[expose] public section
 
 /-! # Uniform small-time containment after locally finite deletion
 

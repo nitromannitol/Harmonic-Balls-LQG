@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.LocalFrontierLength
-import HarmonicBalls.Proofs.Sec10.CutPointCharacterization
+module
+
+public import HarmonicBalls.Proofs.Sec10.LocalFrontierLength
+public import HarmonicBalls.Proofs.Sec10.CutPointCharacterization
+
+@[expose] public section
 
 /-! # Dimension of essential pieces of a complementary frontier
 

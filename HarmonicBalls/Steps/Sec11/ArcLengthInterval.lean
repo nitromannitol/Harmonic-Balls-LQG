@@ -1,4 +1,8 @@
-import Mathlib.Analysis.ConstantSpeed
+module
+
+public import Mathlib.Analysis.ConstantSpeed
+
+@[expose] public section
 
 /-! # Natural parametrization on a closed interval
 

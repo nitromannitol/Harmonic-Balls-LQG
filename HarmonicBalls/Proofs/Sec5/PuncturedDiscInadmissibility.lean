@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscCompetitors
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscSmallTime
+module
+
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscCompetitors
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscSmallTime
+
+@[expose] public section
 
 /-! # Inadmissibility at a puncture
 

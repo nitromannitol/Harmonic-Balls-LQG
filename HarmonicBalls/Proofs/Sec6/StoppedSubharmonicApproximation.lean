@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.StoppedGeneratorApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec6.StoppedGeneratorApproximation
+
+@[expose] public section
 
 /-! # Stopped subharmonic approximations
 

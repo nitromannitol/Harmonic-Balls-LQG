@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.ContactScaledContinuity
-import HarmonicBalls.Proofs.Sec7.ClusterIncrementMass
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec5.ContactScaledContinuity
+public import HarmonicBalls.Proofs.Sec7.ClusterIncrementMass
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-! # Continuity at times with no mass loss
 
@@ -133,7 +137,6 @@ theorem ae_cluster_right_continuity_of_mass_eq
     hA ht hsc' (hunit ((2 : ℝ)⁻¹ • z) hz' (t / A) (div_pos ht hA)) hcontained
   exact cluster_right_continuity_of_larger_disc_closure_eq (by norm_num : (1 : ℝ) < 2)
     hz ht.le hclusters hright
-
 
 /-- Hausdorff continuity holds at every positive time at which the cluster
 has the prescribed mass. -/

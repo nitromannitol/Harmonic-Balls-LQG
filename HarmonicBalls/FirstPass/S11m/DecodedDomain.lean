@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11m.DecodedRoot
-import HarmonicBalls.FirstPass.S11m.DecodedClearance
-import HarmonicBalls.FirstPass.S11m.DecodedRule
-import HarmonicBalls.FirstPass.S11m.Finiteness
-import HarmonicBalls.FirstPass.S11m.RootMin
+module
+
+public import HarmonicBalls.FirstPass.S11m.DecodedRoot
+public import HarmonicBalls.FirstPass.S11m.DecodedClearance
+public import HarmonicBalls.FirstPass.S11m.DecodedRule
+public import HarmonicBalls.FirstPass.S11m.Finiteness
+public import HarmonicBalls.FirstPass.S11m.RootMin
+
+@[expose] public section
 
 /-!
 # Decoded internal data on fixed domains

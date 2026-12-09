@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.MeasurePushforwardJoint
-import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
-import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+module
+
+public import HarmonicBalls.Proofs.Sec6.MeasurePushforwardJoint
+public import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+
+@[expose] public section
 
 /-! # Joint measurability of good annuli
 
@@ -35,7 +39,6 @@ theorem measurableSet_isGoodAnnulus_joint
     rw [← hmap, isGoodAnnulus_unit_normalize (μ x) (hrpos x) (z x) a b]
   rw [heq]
   exact hu.preimage hν
-
 
 /-- The joint event is null measurable when the measure family is only
 almost-everywhere measurable and locally finite. This applies under any rooted

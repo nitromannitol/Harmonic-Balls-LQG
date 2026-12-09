@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerFiniteFamilies
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerFiniteFamilies
+
+@[expose] public section
 
 /-! # Expected coarse-scale inner occupations
 

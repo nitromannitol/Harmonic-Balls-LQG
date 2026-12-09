@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchLocalData
-import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
-import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchLocalData
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+public import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
+
+@[expose] public section
 
 /-! # The pinch event under normalized local measure data -/
 

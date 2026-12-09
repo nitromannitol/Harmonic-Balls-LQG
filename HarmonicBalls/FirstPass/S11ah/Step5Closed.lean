@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11ah.CutoffLength
-import HarmonicBalls.FirstPass.S11ah.Modified
-import HarmonicBalls.FirstPass.S11ap
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.FirstPass.S11ah.CutoffLength
+public import HarmonicBalls.FirstPass.S11ah.Modified
+public import HarmonicBalls.FirstPass.S11ap
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # Step 5 for the local decoders, with no named input

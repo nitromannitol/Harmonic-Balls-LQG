@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.RootedNearbyAnnulusCounts
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedNearbyAnnulusCounts
+
+@[expose] public section
 
 /-! # Transfer of mass-typical comparisons to rooted probability
 

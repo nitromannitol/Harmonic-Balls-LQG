@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchPositiveDensity
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchPositiveDensity
+
+@[expose] public section
 
 /-! # Pinch-scale density from almost-sure event representatives -/
 

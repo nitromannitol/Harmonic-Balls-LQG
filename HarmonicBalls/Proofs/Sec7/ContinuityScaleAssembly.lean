@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec7.ContinuityAtScales
-import HarmonicBalls.Proofs.Sec7.ContinuityReduction
+module
+
+public import HarmonicBalls.Proofs.Sec7.ContinuityAtScales
+public import HarmonicBalls.Proofs.Sec7.ContinuityReduction
+
+@[expose] public section
 
 /-!
 # Continuity from eventually good dyadic scales

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs20
-import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs20
+public import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+
+@[expose] public section
 
 /-!
 # Derived inputs

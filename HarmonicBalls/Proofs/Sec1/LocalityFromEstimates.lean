@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Sec1.LocalityCompatibilityAssembly
-import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
-import HarmonicBalls.Proofs.Sec5.UniquenessFromVolumeGrowth
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec9.VolumeGrowthAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec1.LocalityCompatibilityAssembly
+public import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec5.UniquenessFromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec9.VolumeGrowthAssembly
+
+@[expose] public section
 
 /-! # Locality from cluster estimates
 
@@ -38,6 +42,5 @@ theorem harmonicBallLocalSet_of_harnack_and_compactBoundary
     (uniquenessHarmonicBalls_of_boundary_and_volumeGrowth hI2
       (harmonicBallBoundarySubset_of_volumeGrowth hI2)
       (regularOpenEqOfAEEq_of_volumeGrowth hI2)) hmeasure
-
 
 end HarmonicBalls

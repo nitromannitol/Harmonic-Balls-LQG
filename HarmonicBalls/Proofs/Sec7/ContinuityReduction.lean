@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec7.OriginAvoidingShell
-import HarmonicBalls.Proofs.Sec7.AnnulusMass
+module
+
+public import HarmonicBalls.Proofs.Sec7.OriginAvoidingShell
+public import HarmonicBalls.Proofs.Sec7.AnnulusMass
+
+@[expose] public section
 
 /-!
 # Confinement of a cluster increment

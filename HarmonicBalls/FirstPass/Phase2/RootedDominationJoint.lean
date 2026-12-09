@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.Phase2.RootedDominationDerived
-import HarmonicBalls.FirstPass.Frozen.S8c
-import HarmonicBalls.FirstPass.Frozen.S11aj
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.Closure.LocalRootKernelAc
-import HarmonicBalls.FirstPass.Frozen.S8d
-import HarmonicBalls.FirstPass.S8c.Measurability
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationDerived
+public import HarmonicBalls.FirstPass.Frozen.S8c
+public import HarmonicBalls.FirstPass.Frozen.S11aj
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.Closure.LocalRootKernelAc
+public import HarmonicBalls.FirstPass.Frozen.S8d
+public import HarmonicBalls.FirstPass.S8c.Measurability
+
+@[expose] public section
 
 /-! # Joint marked DMS identity: conditional derivation of `LocalRootedFieldMeasureDomination` (Lemma 8.2)
 

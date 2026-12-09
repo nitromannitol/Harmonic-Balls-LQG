@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGApproxNearInsertionPower
-import HarmonicBalls.Proofs.Potential.LQGApproxAwayInsertion
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGApproxNearInsertionPower
+public import HarmonicBalls.Proofs.Potential.LQGApproxAwayInsertion
+
+@[expose] public section
 
 /-!
 # Conditional compact-center bounds for singular approximations

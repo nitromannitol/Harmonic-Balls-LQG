@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocalCountableDeletion
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalCountableDeletion
+
+@[expose] public section
 
 /-! # Admissibility after relatively countable deletions
 

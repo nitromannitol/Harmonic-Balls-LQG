@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs23
-import HarmonicBalls.FirstPass.Phase2.RootedDominationCanonical
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs19
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs23
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationCanonical
+
+@[expose] public section
 
 /-! # Consequences of the marked whole-plane identity
 

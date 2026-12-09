@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchLocalEvent
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchLocalEvent
+
+@[expose] public section
 
 /-! # Germ-measurable pinch indicators -/
 

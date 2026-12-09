@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-! # Literature input: Duplantier-Miller-Sheffield, Lemma A.10, whole-plane clause (proposed)
 

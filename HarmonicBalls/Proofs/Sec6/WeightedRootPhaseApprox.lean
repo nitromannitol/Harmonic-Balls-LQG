@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.WeightedRootNearbyDyadicCounts
-import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeightedRootNearbyDyadicCounts
+public import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
+
+@[expose] public section
 
 /-! # Fine shifted lattices near weighted LQG roots
 

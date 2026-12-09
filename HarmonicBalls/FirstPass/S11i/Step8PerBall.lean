@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11i.Step8Exhaustion
-import HarmonicBalls.FirstPass.S11i.Step8Href
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11i.Step8Exhaustion
+public import HarmonicBalls.FirstPass.S11i.Step8Href
+
+@[expose] public section
 
 /-!
 # Step 8: the per-ball unit-scale limit from the covariance input

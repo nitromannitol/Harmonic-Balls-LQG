@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.IrreducibleCompactSeparation
-import HarmonicBalls.Proofs.Sec10.DenseAnnularCrossing
+module
+
+public import HarmonicBalls.Proofs.Sec10.IrreducibleCompactSeparation
+public import HarmonicBalls.Proofs.Sec10.DenseAnnularCrossing
+
+@[expose] public section
 
 /-!
 # The two-sided complement of an irreducible continuum

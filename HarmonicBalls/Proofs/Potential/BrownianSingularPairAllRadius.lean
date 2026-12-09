@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianSingularPairEnvelope
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSingularPairEnvelope
+
+@[expose] public section
 
 /-! # Singular Brownian pair occupation at arbitrary radii
 

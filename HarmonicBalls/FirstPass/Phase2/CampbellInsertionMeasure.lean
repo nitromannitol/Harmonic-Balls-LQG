@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellInsertion
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellInsertion
+
+@[expose] public section
 
 /-!
 # The LQG measure with a logarithmic insertion, as a measure away from the insertion point

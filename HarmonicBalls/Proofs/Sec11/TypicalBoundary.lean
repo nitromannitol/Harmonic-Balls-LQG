@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchScales
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchScales
+
+@[expose] public section
 
 /-! # Pinch scales at a typical boundary point -/
 

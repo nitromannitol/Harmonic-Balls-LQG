@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.Certificate
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.S11ah.LocalCert
+module
+
+public import HarmonicBalls.FirstPass.S11i.Certificate
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.S11ah.LocalCert
+
+@[expose] public section
 
 /-!
 # Shared decoded-to-physical identification of certificates

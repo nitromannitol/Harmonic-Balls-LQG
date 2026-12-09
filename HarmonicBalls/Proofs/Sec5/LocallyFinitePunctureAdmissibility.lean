@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureCompetitors
-import HarmonicBalls.Proofs.Sec5.FinitePunctureAdmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureCompetitors
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureAdmissibility
+
+@[expose] public section
 
 /-! # Admissibility after locally finite point deletion -/
 
@@ -217,6 +221,5 @@ theorem not_mem_supersolutionsOn_locally_finite_punctured_of_compact_containment
   have hboundary : a ∈ closure (clusterOn μ (ball (0 : ℂ) R \ K) z t) :=
     heq.symm ▸ subset_closure hac
   exact (hcl hboundary).2 ha
-
 
 end HarmonicBalls

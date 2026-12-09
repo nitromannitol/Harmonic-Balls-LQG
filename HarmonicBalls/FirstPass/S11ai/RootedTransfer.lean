@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S11ai.RootedInstance
-import HarmonicBalls.FirstPass.Frozen.S11aj
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.S11c.TranslateField11_7
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
-import HarmonicBalls.FirstPass.S11i.MixingCanonical
+module
+
+public import HarmonicBalls.FirstPass.S11ai.RootedInstance
+public import HarmonicBalls.FirstPass.Frozen.S11aj
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.S11c.TranslateField11_7
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+public import HarmonicBalls.FirstPass.S11i.MixingCanonical
+
+@[expose] public section
 
 /-!
 # Transfer of the unit-scale coding clause to the rooted field: `hG` of `RootedInstance.lean`

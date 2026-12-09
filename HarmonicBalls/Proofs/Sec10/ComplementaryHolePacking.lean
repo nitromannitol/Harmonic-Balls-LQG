@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ExteriorComponent
-import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+module
+
+public import HarmonicBalls.Proofs.Sec10.ExteriorComponent
+public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+
+@[expose] public section
 
 /-! # Packing bounded complementary components
 

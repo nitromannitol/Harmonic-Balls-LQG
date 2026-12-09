@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.ReflectedRevuzIdentification
-import HarmonicBalls.Proofs.Potential.LQGActualApproximantPower
-import HarmonicBalls.Proofs.Sec11.SingularCompactNull
-import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedRevuzIdentification
+public import HarmonicBalls.Proofs.Potential.LQGActualApproximantPower
+public import HarmonicBalls.Proofs.Sec11.SingularCompactNull
+public import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+
+@[expose] public section
 
 /-!
 # The Revuz measure of the LQG clock of reflected Brownian motion in a square

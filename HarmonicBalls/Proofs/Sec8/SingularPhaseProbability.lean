@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.SingularPhaseCriterionComparison
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodProbability
-import HarmonicBalls.Proofs.Sec8.JointGoodScaleProbability
-import HarmonicBalls.Proofs.Sec6.SingularSizeWindowProbability
+module
+
+public import HarmonicBalls.Proofs.Sec8.SingularPhaseCriterionComparison
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodProbability
+public import HarmonicBalls.Proofs.Sec8.JointGoodScaleProbability
+public import HarmonicBalls.Proofs.Sec6.SingularSizeWindowProbability
+
+@[expose] public section
 
 /-! # Uniform phase bounds for a logarithmically singular field -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ConeCoordinates
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeCoordinates
+
+@[expose] public section
 
 /-! # Cones adapted to Lipschitz graphs -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedFixedHorizon
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedFixedHorizon
+
+@[expose] public section
 
 /-! # Fixed-horizon cutoff convergence
 

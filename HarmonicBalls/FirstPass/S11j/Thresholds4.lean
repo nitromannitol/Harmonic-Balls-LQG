@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11j.Geometry
-import HarmonicBalls.FirstPass.S11h.SetDistPos
-import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
+module
+
+public import HarmonicBalls.FirstPass.S11j.Geometry
+public import HarmonicBalls.FirstPass.S11h.SetDistPos
+public import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
+
+@[expose] public section
 
 /-!
 # Section 11: deterministic positivity of two thresholds for the faithful first event
@@ -28,6 +32,5 @@ theorem setDist_zero_sphere_pos_of_isEuclideanLengthMetric {D : ℂ → ℂ → 
     (singleton_nonempty _) (NormedSpace.sphere_nonempty.2 hr.le) ?_
   rw [disjoint_singleton_left, mem_sphere, dist_self]
   exact fun h0 => hr.ne' h0.symm
-
 
 end HarmonicBalls

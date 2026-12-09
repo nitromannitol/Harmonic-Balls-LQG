@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.Main
-import HarmonicBalls.FirstPass.S2S3S4S9SA
-import HarmonicBalls.FirstPass.Closure.Sec6
-import HarmonicBalls.FirstPass.Closure.SecA45
-import HarmonicBalls.FirstPass.Closure.Sec78910
-import HarmonicBalls.FirstPass.Closure.Sec11
-import HarmonicBalls.FirstPass.Closure.Bridge12
+module
+
+public import HarmonicBalls.FirstPass.Main
+public import HarmonicBalls.FirstPass.S2S3S4S9SA
+public import HarmonicBalls.FirstPass.Closure.Sec6
+public import HarmonicBalls.FirstPass.Closure.SecA45
+public import HarmonicBalls.FirstPass.Closure.Sec78910
+public import HarmonicBalls.FirstPass.Closure.Sec11
+public import HarmonicBalls.FirstPass.Closure.Bridge12
+
+@[expose] public section
 
 /-!
 # Closure aggregator for the counted numbered results of "Harmonic balls in Liouville quantum gravity"

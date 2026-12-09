@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.RightContinuousEnvelope
-import Mathlib.Analysis.Complex.Convex
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import HarmonicBalls.Proofs.Sec5.RightContinuousEnvelope
+public import Mathlib.Analysis.Complex.Convex
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+
+@[expose] public section
 
 /-! # A closed-set model for boundary jumps
 
@@ -84,6 +88,5 @@ theorem exists_connected_zero_area_boundary_jump :
     · right
       simp
     · simp [modelBefore]
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8c.LocalObservation
-import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
+module
+
+public import HarmonicBalls.FirstPass.S8c.LocalObservation
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
+
+@[expose] public section
 
 /-! # Measurability of the local observation maps (step M)
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Metric.SummablePathConcatenation
-import Mathlib.Order.Interval.Set.Union
-import Mathlib.MeasureTheory.Group.MeasurableEquiv
-import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+module
+
+public import HarmonicBalls.Proofs.Metric.SummablePathConcatenation
+public import Mathlib.Order.Interval.Set.Union
+public import Mathlib.MeasureTheory.Group.MeasurableEquiv
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+
+@[expose] public section
 
 /-! # Original arclength and weighted length of summable concatenations -/
 
@@ -212,6 +216,5 @@ theorem IsEuclideanLengthMetric.lintegral_summablePath_of_norm_le
       ∑' n, ∫⁻ t in Icc 0 (L n), F (p n t) :=
   hD.lintegral_summablePath hp hjoin hsum
     (tendsto_piece_endpoints_of_norm_le (fun n => (hp n).1) hr hball) F
-
 
 end HarmonicBalls

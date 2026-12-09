@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.SubharmonicSupersolution
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec9.SubharmonicSupersolution
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-!
 # Boundary mass and weak uniqueness

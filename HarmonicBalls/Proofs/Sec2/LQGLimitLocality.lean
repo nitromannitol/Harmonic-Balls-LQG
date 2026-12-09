@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQG
+module
+
+public import HarmonicBalls.Defs.LQG
+
+@[expose] public section
 
 /-!
 # Deterministic properties of the vague limit defining the LQG measure

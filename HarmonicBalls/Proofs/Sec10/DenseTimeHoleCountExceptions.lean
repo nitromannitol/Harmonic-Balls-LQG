@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.CountableHoleCountExceptions
+module
+
+public import HarmonicBalls.Proofs.Sec10.CountableHoleCountExceptions
+
+@[expose] public section
 
 /-! # Hole-count bounds outside countably many times -/
 
@@ -72,6 +76,5 @@ theorem ae_countable_hole_count_bound_exceptions_of_ae_deterministic_time
   apply hexcept z (hZ hz) N
   intro t htT ht
   exact hω ⟨t, htT⟩ ht z hz
-
 
 end HarmonicBalls

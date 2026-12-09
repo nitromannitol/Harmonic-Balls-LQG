@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.AnnulusMassStagedClosure
-import HarmonicBalls.Proofs.Sec11.NotLipschitz
-import HarmonicBalls.Proofs.Sec11.NotMetricBallGrowth
-import HarmonicBalls.Proofs.Sec2.Assembly
+module
+
+public import HarmonicBalls.Proofs.Sec11.AnnulusMassStagedClosure
+public import HarmonicBalls.Proofs.Sec11.NotLipschitz
+public import HarmonicBalls.Proofs.Sec11.NotMetricBallGrowth
+public import HarmonicBalls.Proofs.Sec2.Assembly
+
+@[expose] public section
 
 /-!
 # Section 11 results from the staged inputs and their named open inputs

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricNear
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricNear
+
+@[expose] public section
 
 /-! # Reversal of paths -/
 

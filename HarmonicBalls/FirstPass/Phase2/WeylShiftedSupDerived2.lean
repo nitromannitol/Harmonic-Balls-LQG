@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived
-import HarmonicBalls.FirstPass.Phase2.WeylScaledEuclideanDerived
-import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import LatticeProb.Prob.WeylSupMeasurable
+module
+
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylScaledEuclideanDerived
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricClosedDerived
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import LatticeProb.Prob.WeylSupMeasurable
+
+@[expose] public section
 
 /-!
 # The supremum of the Weyl-shifted internal metric over a closed dyadic square is a.e. measurable

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.SecA.Basic
-import HarmonicBalls.Steps.Sec11.AnnulusComparison
+module
+
+public import HarmonicBalls.Steps.SecA.Basic
+public import HarmonicBalls.Steps.Sec11.AnnulusComparison
+
+@[expose] public section
 
 /-!
 # Circle averages at a maximum

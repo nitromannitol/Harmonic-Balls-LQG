@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11ai.RootedInstance
+module
+
+public import HarmonicBalls.FirstPass.S11ai.RootedInstance
+
+@[expose] public section
 
 /-!
 # Block 3 of the measure half of the rooted local rescaling: the physical Cameron–Martin shift

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.RootedCollarRescaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedCollarRescaling
+
+@[expose] public section
 
 /-! # The strength of rooted measure-law domination
 

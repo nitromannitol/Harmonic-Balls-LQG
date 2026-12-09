@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11asWeyl
-import HarmonicBalls.FirstPass.S11asAssembly
-import HarmonicBalls.FirstPass.S11aq
-import HarmonicBalls.FirstPass.S11al
-import HarmonicBalls.FirstPass.S11i.CertDilate
+module
+
+public import HarmonicBalls.FirstPass.S11asWeyl
+public import HarmonicBalls.FirstPass.S11asAssembly
+public import HarmonicBalls.FirstPass.S11aq
+public import HarmonicBalls.FirstPass.S11al
+public import HarmonicBalls.FirstPass.S11i.CertDilate
+
+@[expose] public section
 
 /-!
 # Locality of the rooted decoded pair up to positive constants

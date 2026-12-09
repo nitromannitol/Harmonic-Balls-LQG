@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.BrownianSingularPairAnnealed
-import HarmonicBalls.Proofs.Potential.BrownianPairOccupationBound
-import Mathlib.MeasureTheory.Integral.MeanInequalities
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSingularPairAnnealed
+public import HarmonicBalls.Proofs.Potential.BrownianPairOccupationBound
+public import Mathlib.MeasureTheory.Integral.MeanInequalities
+
+@[expose] public section
 
 /-! # Singular Brownian pair occupation
 

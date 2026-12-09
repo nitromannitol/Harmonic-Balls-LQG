@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+module
+
+public import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+
+@[expose] public section
 
 /-! # Capped Green barriers for a point
 

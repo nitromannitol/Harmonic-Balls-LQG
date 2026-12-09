@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.PuncturedSubharmonicMaximum
-import HarmonicBalls.Proofs.Sec5.PuncturePotentialShift
-import HarmonicBalls.Proofs.Sec4.Sweep
-import HarmonicBalls.Proofs.SecA.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec5.PuncturedSubharmonicMaximum
+public import HarmonicBalls.Proofs.Sec5.PuncturePotentialShift
+public import HarmonicBalls.Proofs.Sec4.Sweep
+public import HarmonicBalls.Proofs.SecA.Basic
+
+@[expose] public section
 
 /-! # Removal of a point for continuous superharmonic functions -/
 
@@ -105,6 +109,5 @@ theorem clusterOn_punctured_disc_eq_sdiff {μ : Measure ℂ} (hμ : IsLocallyFin
     clusterOn μ (ball (0 : ℂ) R \ {a}) z t = cluster μ R z t \ {a} := by
   exact clusterOn_punctured_disc_eq_sdiff_of_zero_point_removal hμ hR hV ha hz ht
     (fun _ hv hvΔ => laplacianLE_zero_of_punctured isOpen_ball ha hv hvΔ)
-
 
 end HarmonicBalls

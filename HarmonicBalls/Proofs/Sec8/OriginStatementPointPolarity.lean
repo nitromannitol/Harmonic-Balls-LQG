@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.OriginStatementReduction
-import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+module
+
+public import HarmonicBalls.Proofs.Sec8.OriginStatementReduction
+public import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+
+@[expose] public section
 
 /-! # Origin good scales and Brownian point polarity
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenOccupationFiniteHorizon
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenOccupationFiniteHorizon
+
+@[expose] public section
 
 /-! # Killed Brownian occupation tails
 

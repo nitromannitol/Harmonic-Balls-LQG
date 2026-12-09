@@ -1,13 +1,17 @@
-import HarmonicBalls.FirstPass.S11ax
-import HarmonicBalls.FirstPass.S11m.CertificateAssembly
-import HarmonicBalls.FirstPass.S11i.Step8Calibration
-import HarmonicBalls.FirstPass.S11i.RootedLocality
-import HarmonicBalls.FirstPass.S11ai.RootedCertSpecialized
-import HarmonicBalls.FirstPass.S11i.Step8Href
-import HarmonicBalls.FirstPass.S11i.Step8PerBall
-import HarmonicBalls.FirstPass.S11i.Step8Decoded
-import HarmonicBalls.FirstPass.S11i.Step8LengthMetric
-import HarmonicBalls.FirstPass.S11i.Step8Fitting
+module
+
+public import HarmonicBalls.FirstPass.S11ax
+public import HarmonicBalls.FirstPass.S11m.CertificateAssembly
+public import HarmonicBalls.FirstPass.S11i.Step8Calibration
+public import HarmonicBalls.FirstPass.S11i.RootedLocality
+public import HarmonicBalls.FirstPass.S11ai.RootedCertSpecialized
+public import HarmonicBalls.FirstPass.S11i.Step8Href
+public import HarmonicBalls.FirstPass.S11i.Step8PerBall
+public import HarmonicBalls.FirstPass.S11i.Step8Decoded
+public import HarmonicBalls.FirstPass.S11i.Step8LengthMetric
+public import HarmonicBalls.FirstPass.S11i.Step8Fitting
+
+@[expose] public section
 
 /-!
 # The coding identity `hFdef` on the canonical support `G`

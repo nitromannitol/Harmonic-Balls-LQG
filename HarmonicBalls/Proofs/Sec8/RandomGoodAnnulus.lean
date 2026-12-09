@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CountableCompactObstacles
-import HarmonicBalls.Proofs.Sec8.PointPolarityApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.CountableCompactObstacles
+public import HarmonicBalls.Proofs.Sec8.PointPolarityApproximation
+
+@[expose] public section
 
 /-! # Measurable good-annulus representatives for random measures
 

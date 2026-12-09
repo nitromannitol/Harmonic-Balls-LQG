@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Literature input (proposed): Dirichlet problem with continuous data, Gilbarg-Trudinger Theorem 2.14

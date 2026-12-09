@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.JointContinuousBaseMetricShiftBetween
-import HarmonicBalls.Proofs.Sec11.PinchNormalizedObservableTransfer
-import HarmonicBalls.Proofs.Sec11.PinchWeightedReferenceBall
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThirdShift
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointContinuousBaseMetricShiftBetween
+public import HarmonicBalls.Proofs.Sec11.PinchNormalizedObservableTransfer
+public import HarmonicBalls.Proofs.Sec11.PinchWeightedReferenceBall
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThirdShift
+
+@[expose] public section
 
 /-! # Transfer of the strengthened pinch event under smooth shifts
 

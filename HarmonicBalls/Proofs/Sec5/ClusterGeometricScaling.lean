@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.LocalFlowScaling
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalFlowScaling
+
+@[expose] public section
 
 /-! # Scaling geometric properties of clusters -/
 

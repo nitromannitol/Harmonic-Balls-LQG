@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.BadScales
-import HarmonicBalls.Proofs.Sec11.PinchAnnulus
+module
+
+public import HarmonicBalls.Steps.Sec11.BadScales
+public import HarmonicBalls.Proofs.Sec11.PinchAnnulus
+
+@[expose] public section
 
 /-! # Pinch scales and the annulus comparison -/
 

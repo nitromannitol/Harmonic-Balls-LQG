@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.ReflectedTimeChangeSemigroup
-import HarmonicBalls.Proofs.Potential.ReflectedRevuzIdentification
-import HarmonicBalls.Proofs.Potential.ReflectedNeumannKernel
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedTimeChangeSemigroup
+public import HarmonicBalls.Proofs.Potential.ReflectedRevuzIdentification
+public import HarmonicBalls.Proofs.Potential.ReflectedNeumannKernel
+
+@[expose] public section
 
 /-!
 # Occupation integrals of a clock in the time of the time-changed process

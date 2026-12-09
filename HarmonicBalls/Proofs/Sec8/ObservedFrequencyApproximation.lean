@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.ObservedFrequencyEvent
-import HarmonicBalls.Proofs.Sec8.CommonApproximationLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.ObservedFrequencyEvent
+public import HarmonicBalls.Proofs.Sec8.CommonApproximationLaw
+
+@[expose] public section
 
 /-! # Frequency events from observed mass approximations
 

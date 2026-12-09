@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedIncrementExpectation
-import HarmonicBalls.Proofs.Potential.LQGClockShiftedIncrementEnvelope
-import HarmonicBalls.Proofs.Potential.LQGClockClosedOpenOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedIncrementExpectation
+public import HarmonicBalls.Proofs.Potential.LQGClockShiftedIncrementEnvelope
+public import HarmonicBalls.Proofs.Potential.LQGClockClosedOpenOccupation
+
+@[expose] public section
 
 /-! # Expected fine-scale inner occupations
 

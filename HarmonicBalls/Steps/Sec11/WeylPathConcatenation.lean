@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.WeylPathReverse
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylPathReverse
+
+@[expose] public section
 
 /-! # Concatenation of length-parametrized curves
 

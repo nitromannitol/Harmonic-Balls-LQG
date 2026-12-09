@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
-import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
+public import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+
+@[expose] public section
 
 /-! # Measurability of the length of a fixed path -/
 

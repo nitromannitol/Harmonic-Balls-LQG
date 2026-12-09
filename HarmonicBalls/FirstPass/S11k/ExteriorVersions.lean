@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.CountableCoordinateObservables
+module
+
+public import HarmonicBalls.Steps.Sec11.CountableCoordinateObservables
+
+@[expose] public section
 
 /-!
 # Exterior versions of field observables
@@ -56,6 +60,5 @@ theorem exists_measurable_limsup_version {P : Measure Ω} {m : MeasurableSpace �
   show Tendsto (fun n => X n ω) atTop (𝓝 (limsup (fun n => X n ω) atTop))
   rw [h]
   exact hL
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.CommonScaledCriterionCount
+module
+
+public import HarmonicBalls.Proofs.Sec6.CommonScaledCriterionCount
+
+@[expose] public section
 
 /-! # Comparing common-radius counts across windows
 

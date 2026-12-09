@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
-import HarmonicBalls.Proofs.Sec8.CommonNormalizedMassApproximation
-import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingBallMass
+public import HarmonicBalls.Proofs.Sec8.CommonNormalizedMassApproximation
+public import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
+
+@[expose] public section
 
 /-! # Rooted normalized mass approximations
 

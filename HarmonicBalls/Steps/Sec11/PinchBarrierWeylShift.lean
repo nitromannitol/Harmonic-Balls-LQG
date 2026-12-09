@@ -1,8 +1,12 @@
-import HarmonicBalls.Steps.Sec11.PinchConstrainedBarrier
-import HarmonicBalls.Steps.Sec11.PinchFirstWeylPreservation
-import HarmonicBalls.Steps.Sec11.WeylBumpTopology
-import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
-import HarmonicBalls.Steps.Sec11.PinchSmoothWeylBump
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchConstrainedBarrier
+public import HarmonicBalls.Steps.Sec11.PinchFirstWeylPreservation
+public import HarmonicBalls.Steps.Sec11.WeylBumpTopology
+public import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
+public import HarmonicBalls.Steps.Sec11.PinchSmoothWeylBump
+
+@[expose] public section
 
 /-! # Boundary barriers under a Weyl shift
 
@@ -155,6 +159,5 @@ theorem IsPinchPointProofConfiguration.exists_smooth_third_weyl_weight_with_lowe
     have hxlarge : 1 < dist x (0 : ℂ) := lt_of_not_ge hxann.2
     have hxsmall : dist x (0 : ℂ) ≤ 3 * δ := hx
     linarith [h.δ₀_mem.2]
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingHarnackChain
-import HarmonicBalls.Proofs.Sec6.HarnackIteration
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingHarnackChain
+public import HarmonicBalls.Proofs.Sec6.HarnackIteration
+
+@[expose] public section
 
 /-! # A middle-annulus anchor for pole-avoiding components -/
 

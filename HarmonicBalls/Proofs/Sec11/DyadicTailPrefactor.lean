@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.DyadicClosedSquareTail
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicClosedSquareTail
+
+@[expose] public section
 
 /-! # Fixed prefactors in dyadic power bounds
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.DyadicClosedSquareTail
-import HarmonicBalls.Proofs.Sec11.MassDiameterDyadicAsymptotic
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicClosedSquareTail
+public import HarmonicBalls.Proofs.Sec11.MassDiameterDyadicAsymptotic
+
+@[expose] public section
 
 /-! # Convergence of dyadic internal diameters
 

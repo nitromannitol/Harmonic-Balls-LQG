@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Proofs.Sec2.AffineField
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Proofs.Sec2.AffineField
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
+
+@[expose] public section
 
 /-! # Route (A), Step M: measurability of the random LQG measure
 

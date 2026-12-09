@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.HarnackChain
+module
+
+public import HarmonicBalls.Proofs.Sec6.HarnackChain
+
+@[expose] public section
 
 /-! # Scaling planar Harnack chains
 

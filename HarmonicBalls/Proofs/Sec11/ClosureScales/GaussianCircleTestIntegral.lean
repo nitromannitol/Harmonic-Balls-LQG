@@ -1,12 +1,16 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestFubiniLimit
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedCircleGaussianL2
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedLogCircleLimit
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAKernel
-import HarmonicBalls.Proofs.Potential.Fundamental
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleTestFubiniLimit
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedCircleGaussianL2
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedLogCircleLimit
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAKernel
+public import HarmonicBalls.Proofs.Potential.Fundamental
+
+@[expose] public section
 
 /-!
 # Fixed-test Gaussian circle identity (first `L²` / Fubini reconstruction ingredient)

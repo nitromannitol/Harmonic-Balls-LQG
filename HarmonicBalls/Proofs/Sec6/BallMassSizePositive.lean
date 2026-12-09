@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Annuli
-import HarmonicBalls.Defs.Obstacle
+module
+
+public import HarmonicBalls.Defs.Annuli
+public import HarmonicBalls.Defs.Obstacle
+
+@[expose] public section
 
 /-! # Positivity of the annular ball-mass size -/
 

@@ -1,13 +1,17 @@
-import HarmonicBalls.Proofs.GFF.InsertedLocalJointCoordinates
-import HarmonicBalls.Proofs.Sec11.CorrectedLocalThirdPositive
-import HarmonicBalls.FirstPass.S11ay
-import HarmonicBalls.FirstPass.S11az
-import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
-import HarmonicBalls.FirstPass.S11p.FiniteWeighted
-import LatticeProb.LQG.Metric.Papers.DG.S3MuL8
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
-import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
+module
+
+public import HarmonicBalls.Proofs.GFF.InsertedLocalJointCoordinates
+public import HarmonicBalls.Proofs.Sec11.CorrectedLocalThirdPositive
+public import HarmonicBalls.FirstPass.S11ay
+public import HarmonicBalls.FirstPass.S11az
+public import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
+public import HarmonicBalls.FirstPass.S11p.FiniteWeighted
+public import LatticeProb.LQG.Metric.Papers.DG.S3MuL8
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsDerived
+public import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
+
+@[expose] public section
 
 /-! # Actual local pinch event observations -/
 
@@ -179,7 +183,6 @@ theorem IsWholePlaneGFF.ae_shifted_pinchCoordinateEvent_iff_localRule
   exact (pinchCoordinateEvent_iff hgeo hR I domain pair hd _ hpos htop _ hshift
     hshift.nonneg_apply (b ω) (hb ω) M).trans (and_iff_left ⟨hgreen, hutop⟩)
 
-
 /-- The joint coordinate law and the actual local event use the same coordinates. -/
 theorem IsWholePlaneGFF.exists_joint_shift_law_and_pinch_event
     {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {γ ξ α : ℝ}
@@ -249,9 +252,6 @@ theorem IsWholePlaneGFF.exists_joint_shift_law_and_pinch_event
   · intro g hg b hb M
     exact h.ae_shifted_pinchCoordinateEvent_iff_localRule hμ hγ hγ2 hα hDfield haxioms hξ
       hgeo hR.1 I domain pair hd g hg b hb M
-
-
-
 
 /-- Joint local-field and local triple events have equivalent null events
 under every fixed smooth compact perturbation. -/
@@ -330,7 +330,6 @@ theorem IsWholePlaneGFF.pinchLocalRule_joint_smooth_shift_null_iff
   · intro hzero
     rw [← hxmap]
     exact hbs (hymap.trans hzero)
-
 
 /-- The three literal local events have positive probability after a fixed
 smooth compact shift if and only if they have positive probability before it. -/

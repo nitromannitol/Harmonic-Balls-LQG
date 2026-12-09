@@ -1,11 +1,15 @@
-import HarmonicBalls.FirstPass.S8d.ProfileTail
-import HarmonicBalls.FirstPass.S8d.RadonUnique
-import HarmonicBalls.FirstPass.S8c.PhaseTail
-import HarmonicBalls.FirstPass.Frozen.S8c
-import HarmonicBalls.Draft.Section6
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Proofs.Sec8.UniformAnnulusThreshold
+module
+
+public import HarmonicBalls.FirstPass.S8d.ProfileTail
+public import HarmonicBalls.FirstPass.S8d.RadonUnique
+public import HarmonicBalls.FirstPass.S8c.PhaseTail
+public import HarmonicBalls.FirstPass.Frozen.S8c
+public import HarmonicBalls.Draft.Section6
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Proofs.Sec8.UniformAnnulusThreshold
+
+@[expose] public section
 
 /-! # helper: the phase-tail step `LocalPhaseTailStep`, from the frozen inputs
 

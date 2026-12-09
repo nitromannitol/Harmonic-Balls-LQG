@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+
+@[expose] public section
 
 /-! # A jointly measurable modification of the circle-average process -/
 

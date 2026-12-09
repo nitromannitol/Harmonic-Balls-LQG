@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.MassDiameterDyadicSelection
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiameterDyadicSelection
+
+@[expose] public section
 
 /-! # Parity classes of enlarged dyadic squares -/
 
@@ -49,7 +53,6 @@ theorem gridSquare_union_subset_classes {N : ℕ} (r : ℝ) :
   refine ⟨squareParity i, ?_⟩
   change x ∈ ⋃ k : Fin N × Fin N, if squareParity k = squareParity i then gridSquare r k else ∅
   exact mem_iUnion.mpr ⟨i, by simpa using hi⟩
-
 
 /-- Equal parity and distinct natural indices put the enlarged intervals
 strictly apart. -/

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.BrownianAllHorizonBallOccupation
-import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupationEvent
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianAllHorizonBallOccupation
+public import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupationEvent
+
+@[expose] public section
 
 /-! # Sharp Brownian occupation bounds on finite horizons
 

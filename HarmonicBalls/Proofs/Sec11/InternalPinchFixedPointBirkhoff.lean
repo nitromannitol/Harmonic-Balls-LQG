@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.InternalPinchFixedPoint
-import HarmonicBalls.Proofs.Sec8.BirkhoffPort
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalPinchFixedPoint
+public import HarmonicBalls.Proofs.Sec8.BirkhoffPort
+
+@[expose] public section
 
 /-! # Fixed-point pinch-scale density via Birkhoff's theorem
 
@@ -46,6 +50,5 @@ theorem ae_positive_internal_pinchBlockDensity_of_stationary_lqg_event_birkhoff
   · exact pointwiseBirkhoff_of_latticeProb _ _ _
   · exact hstat
   · exact hpos
-
 
 end HarmonicBalls

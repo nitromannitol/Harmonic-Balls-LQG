@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section6
+module
+
+public import HarmonicBalls.Draft.Section6
+
+@[expose] public section
 
 /-!
 # Section 6 steps: prevalence of good and very good annuli at `α₀ = 0` on the sub-range `[ε, ε^{3/4}]`

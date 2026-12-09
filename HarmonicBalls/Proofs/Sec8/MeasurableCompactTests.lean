@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.MeasurableConcentratedTests
+module
+
+public import HarmonicBalls.Proofs.Sec8.MeasurableConcentratedTests
+
+@[expose] public section
 
 /-! # Measurable strict compact-obstacle tests -/
 
@@ -61,7 +65,6 @@ theorem compact_obstacle_tests_iff_rational
       (measure_mono (show U \ rationalBallObstacle D s ⊆ U \ K from
         fun x hx => ⟨hx.1, fun hxK => hx.2 (hKs hxK)⟩)).trans_lt hmass
     exact (not_le_of_gt hprob) (htest s hsU hmass' u hu)
-
 
 open MarkovProcess in
 /-- Strict compact-obstacle tests define a Borel set of measures. -/

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.CanonicalMetricMeasureObservable
-import HarmonicBalls.Proofs.Sec11.PinchShiftLaw
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.Proofs.Sec11.CanonicalMetricMeasureObservable
+public import HarmonicBalls.Proofs.Sec11.PinchShiftLaw
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-! # Metric-measure observable under a sample-space shift
 
@@ -74,6 +78,5 @@ theorem exists_canonicalWeylShiftObservable_of_shiftMap
   obtain ⟨Y, hY, hac, hYdecode⟩ := canonicalWeylShiftObservable_of_shiftMap
     hgff hγ hγ₂ hα hμ hf X hX hdecode τ hτ hc hd
   exact ⟨X, Y, hX, hY, hac, hdecode, hYdecode⟩
-
 
 end HarmonicBalls

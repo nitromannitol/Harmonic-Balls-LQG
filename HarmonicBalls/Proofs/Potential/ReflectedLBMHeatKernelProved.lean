@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.ReflectedEigenHeatKernel
-import HarmonicBalls.Proofs.Potential.ReflectedLBMHeatKernelProposition
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedEigenHeatKernel
+public import HarmonicBalls.Proofs.Potential.ReflectedLBMHeatKernelProposition
+
+@[expose] public section
 
 /-!
 # Proposition 2.6 with no cited input

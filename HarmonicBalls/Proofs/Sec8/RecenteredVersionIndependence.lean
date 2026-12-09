@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RecenteredRootedObservation
-import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
+module
+
+public import HarmonicBalls.Proofs.Sec8.RecenteredRootedObservation
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
+
+@[expose] public section
 
 /-! # Recentered distribution-valued versions
 

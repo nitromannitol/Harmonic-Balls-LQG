@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFirstMoment
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFirstMoment
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
+
+@[expose] public section
 
 /-! # Route (A), Palm identity: the Fatou bound for the marked LQG mass
 

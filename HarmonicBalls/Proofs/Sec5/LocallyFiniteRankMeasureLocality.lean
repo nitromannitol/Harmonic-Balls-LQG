@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankRemoval
-import HarmonicBalls.Proofs.Sec5.FiniteRankMeasureLocality
-import HarmonicBalls.Proofs.Sec5.CountableDeletionLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankRemoval
+public import HarmonicBalls.Proofs.Sec5.FiniteRankMeasureLocality
+public import HarmonicBalls.Proofs.Sec5.CountableDeletionLocality
+
+@[expose] public section
 
 /-! # Measure locality outside finite-rank point sets -/
 

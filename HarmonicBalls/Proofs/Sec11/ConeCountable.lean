@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ConeAnnulus
-import HarmonicBalls.Steps.Sec11.BadScales
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConeAnnulus
+public import HarmonicBalls.Steps.Sec11.BadScales
+
+@[expose] public section
 
 /-! # Countably many cone mass events -/
 

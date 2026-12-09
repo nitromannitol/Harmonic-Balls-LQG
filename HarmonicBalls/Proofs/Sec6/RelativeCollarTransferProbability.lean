@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.ScaleUniformRelativeCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaleUniformRelativeCollar
+
+@[expose] public section
 
 /-! # Probability bounds for nearby good-annulus transfer
 

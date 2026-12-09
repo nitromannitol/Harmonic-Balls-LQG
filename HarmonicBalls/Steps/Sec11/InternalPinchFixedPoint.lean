@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchGermIndicator
-import HarmonicBalls.Steps.Sec11.InternalPinchPositiveDensityAE
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchGermIndicator
+public import HarmonicBalls.Steps.Sec11.InternalPinchPositiveDensityAE
+
+@[expose] public section
 
 /-! # Fixed-point pinch-scale density -/
 
@@ -64,6 +68,5 @@ theorem ae_positive_internal_pinchBlockDensity_of_stationary_lqg_event
   exact ae_eventually_internal_pinch_positive_block_density_of_ae_rep P μ D U T Q' Q M z X
     (fun ε => fieldSigmaAlgebra α₀ hC (ball z ε))
     (fun ε _ => hgff.fieldSigmaAlgebra_le α₀ (ball z ε)) hXgerm htrivial hXm hbound hX hb hs hpos
-
 
 end HarmonicBalls

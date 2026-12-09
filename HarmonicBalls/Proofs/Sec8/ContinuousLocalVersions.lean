@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec8.ContinuityExhaustion
+
+@[expose] public section
 
 /-! # Joint local versions of continuous random functions
 

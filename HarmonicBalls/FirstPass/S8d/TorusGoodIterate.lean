@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S8d.TorusDoubleIterate
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
-import HarmonicBalls.Proofs.Sec8.AnnulusComparisonStationarity
+module
+
+public import HarmonicBalls.FirstPass.S8d.TorusDoubleIterate
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
+public import HarmonicBalls.Proofs.Sec8.AnnulusComparisonStationarity
+
+@[expose] public section
 
 /-! # helper: the level-`n` torus good event under one dilation
 

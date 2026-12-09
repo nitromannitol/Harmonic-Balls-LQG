@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CompactUniformGoodAnnulus
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusPhaseProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.CompactUniformGoodAnnulus
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusPhaseProbability
+
+@[expose] public section
 
 /-! # Simultaneous good annuli for countable compact parameter families
 

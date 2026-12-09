@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.AccumulatingPointRemoval
+module
+
+public import HarmonicBalls.Proofs.Sec5.AccumulatingPointRemoval
+
+@[expose] public section
 
 /-! # Removal of finite-rank locally finite point sets -/
 
@@ -108,6 +112,5 @@ theorem leastSupersolutionOn_le_finiteRank_punctured_of_volumeGrowth
       (hsub.trans ball_subset_closedBall))
     ((greenPotentialBallLaplacianStep_holds μ hμ R βm βp hR (hV R hR)).mono_domain hsub)
     ht hx hxz
-
 
 end HarmonicBalls

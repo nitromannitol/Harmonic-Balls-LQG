@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchNormalizedFrequency
-import HarmonicBalls.Proofs.Sec11.PinchStationarityLQG
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchNormalizedFrequency
+public import HarmonicBalls.Proofs.Sec11.PinchStationarityLQG
+
+@[expose] public section
 
 /-! # Pinch block frequency from normalized LQG dilation
 
@@ -56,6 +60,5 @@ theorem IsWholePlaneGFF.ae_internal_pinch_frequency_of_normalizedLQG
     𝔇 h𝔇 hD haxioms hconfig M
   exact h.ae_internal_pinch_frequency_of_normalized_metric P hμ hfull hm hconfig M
     hmetric hs δ hδ
-
 
 end HarmonicBalls

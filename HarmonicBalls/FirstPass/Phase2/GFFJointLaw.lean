@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.GaussianProcessLaw
-import HarmonicBalls.FirstPass.Frozen.S11aj
+module
+
+public import HarmonicBalls.Steps.Sec11.GaussianProcessLaw
+public import HarmonicBalls.FirstPass.Frozen.S11aj
+
+@[expose] public section
 
 /-!
 # The joint law of the whole-plane GFF and its circle-average process

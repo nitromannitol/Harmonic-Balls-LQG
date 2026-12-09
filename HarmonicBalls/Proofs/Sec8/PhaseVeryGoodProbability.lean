@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
-import HarmonicBalls.Proofs.Sec8.UniformAnnulusThreshold
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseVeryGoodScaling
+public import HarmonicBalls.Proofs.Sec8.UniformAnnulusThreshold
+
+@[expose] public section
 
 /-! # Probability bounds for shifted very-good annuli
 

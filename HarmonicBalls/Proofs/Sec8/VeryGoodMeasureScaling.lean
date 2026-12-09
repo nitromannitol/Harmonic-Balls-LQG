@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Annuli
-import HarmonicBalls.Proofs.Sec8.AnnulusComparisonStationarity
+module
+
+public import HarmonicBalls.Defs.Annuli
+public import HarmonicBalls.Proofs.Sec8.AnnulusComparisonStationarity
+
+@[expose] public section
 
 /-! # Invariance of good annuli under a change of mass normalization
 

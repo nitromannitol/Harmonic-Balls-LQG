@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.FinitePunctureLogBarrier
-import HarmonicBalls.Proofs.Sec5.PuncturedMinorantComparison
-import HarmonicBalls.Proofs.Sec5.FinitePunctureCompetitorComparison
+module
+
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureLogBarrier
+public import HarmonicBalls.Proofs.Sec5.PuncturedMinorantComparison
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureCompetitorComparison
+
+@[expose] public section
 
 /-! # Green function of a finitely punctured disc -/
 
@@ -115,6 +119,5 @@ theorem disc_cluster_sdiff_subset_finite_punctured
       clusterOn μ (ball (0 : ℂ) R \ (K : Set ℂ)) z t :=
   disc_cluster_sdiff_subset_finite_punctured_of_green_eq hμ hR hV ht K
     (fun _ hx hxz => greenFunction_finset_punctured_ball K hK hz hx hxz)
-
 
 end HarmonicBalls

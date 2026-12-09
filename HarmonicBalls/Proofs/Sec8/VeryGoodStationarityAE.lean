@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PullbackRegularity
-import HarmonicBalls.Proofs.Sec8.LQGRandomGoodAnnulus
+module
+
+public import HarmonicBalls.Proofs.Sec8.PullbackRegularity
+public import HarmonicBalls.Proofs.Sec8.LQGRandomGoodAnnulus
+
+@[expose] public section
 
 /-! # Stationarity of very-good indicators up to null sets -/
 

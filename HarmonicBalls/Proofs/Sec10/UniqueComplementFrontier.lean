@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.ClusterClosureLocalConnectivity
+module
+
+public import HarmonicBalls.Proofs.Sec10.ClusterClosureLocalConnectivity
+
+@[expose] public section
 
 /-!
 # The complementary frontier under crossing containment

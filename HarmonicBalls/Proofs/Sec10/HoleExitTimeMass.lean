@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.HoleExitLowerSemicontinuity
-import HarmonicBalls.Proofs.Sec10.HoleExtinctionTotalMass
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleExitLowerSemicontinuity
+public import HarmonicBalls.Proofs.Sec10.HoleExtinctionTotalMass
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+
+@[expose] public section
 
 /-! # Mass of hole exit times
 

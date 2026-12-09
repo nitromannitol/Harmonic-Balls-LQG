@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedCircleMeasurableVersion
-import HarmonicBalls.Proofs.Sec8.RootedSamplingEquivalence
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedCircleMeasurableVersion
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingEquivalence
+
+@[expose] public section
 
 /-! # Normalization of rooted circle observation laws
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockSquareVisitComparison
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitUniformIntegrability
-import LatticeProb.Gauss.GFFAffineInvariance
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockSquareVisitComparison
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitUniformIntegrability
+public import LatticeProb.Gauss.GFFAffineInvariance
+
+@[expose] public section
 
 /-! # Smoothing-uniform moments of clock cells by scale recursion
 
@@ -1850,7 +1854,6 @@ theorem exists_halfDisc_cell_rpow_le
       calc (2 * N * (N * (C * ENNReal.ofReal (d ^ a)))) ≤
           (2 * N * (N * (C * ENNReal.ofReal (h ^ a)))) := by gcongr
         _ = _ := by ring
-
 
 /-- **Smoothing-uniform moments of inserted annular clock cells.** For `γ² < 4`, any
 insertion `α` and any inner radius `δ ∈ (0, 1/2]`, there are `p ∈ (1, 2]`, `a > 1` and

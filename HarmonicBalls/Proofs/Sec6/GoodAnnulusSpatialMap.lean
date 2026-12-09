@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.ExitTimeSpatialMap
-import HarmonicBalls.Proofs.Sec6.BrownianScaling
-import HarmonicBalls.Defs.Annuli
-import Mathlib.Analysis.Normed.Module.Ball.Pointwise
+module
+
+public import HarmonicBalls.Proofs.Sec6.ExitTimeSpatialMap
+public import HarmonicBalls.Proofs.Sec6.BrownianScaling
+public import HarmonicBalls.Defs.Annuli
+public import Mathlib.Analysis.Normed.Module.Ball.Pointwise
+
+@[expose] public section
 
 /-! # Transport of good annuli
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ConeMassSupport
-import HarmonicBalls.Steps.Sec11.PinchGreenFinite
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeMassSupport
+public import HarmonicBalls.Steps.Sec11.PinchGreenFinite
+
+@[expose] public section
 
 /-! # Positive-probability mass and Green thresholds -/
 

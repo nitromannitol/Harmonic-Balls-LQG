@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.UnitTailCountedForms
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsUniv
-import HarmonicBalls.FirstPass.LPBridge.M5b
-import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricFieldAxiomsOfHalfCrossings
+module
+
+public import HarmonicBalls.FirstPass.Phase2.UnitTailCountedForms
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsUniv
+public import HarmonicBalls.FirstPass.LPBridge.M5b
+public import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricFieldAxiomsOfHalfCrossings
+
+@[expose] public section
 
 /-!
 # The field axioms of Fact 2.2 from the unit-square crossing tail

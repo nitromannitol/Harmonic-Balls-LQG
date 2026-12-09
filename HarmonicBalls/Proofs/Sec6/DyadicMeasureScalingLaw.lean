@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.LQGSpatialDilation
-import HarmonicBalls.Proofs.Sec6.FixedScaleUniversalSizeWindows
+module
+
+public import HarmonicBalls.Proofs.Sec9.LQGSpatialDilation
+public import HarmonicBalls.Proofs.Sec6.FixedScaleUniversalSizeWindows
+
+@[expose] public section
 
 /-! # Dyadic laws of normalized LQG measures
 
@@ -37,7 +41,6 @@ theorem identDistrib_normalizedPullback_dyadic
     rw [hc]
     exact hμ'
   exact identDistrib_lqgMeasure_of_gff hG hG' hμ hμ''
-
 
 /-- Ball-mass ratios at radii differing by a power of two have the same law. -/
 theorem identDistrib_lqg_ballMassSizeRatio_dyadic
@@ -83,7 +86,6 @@ theorem identDistrib_lqg_greenSizeRatio_dyadic
   rw [annulusGreenPotentialSup_smul, Measure.smul_apply, smul_eq_mul,
     ENNReal.mul_div_mul_left _ _ (by positivity) ENNReal.ofReal_ne_top,
     annulusGreenPotentialRatio_map_inv_smul _ hk]
-
 
 universe u
 

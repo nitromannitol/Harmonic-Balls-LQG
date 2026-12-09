@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGActualContinuousGreenConvergence
-import HarmonicBalls.Proofs.Potential.LQGClockOfLocallyUniformLimit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGActualContinuousGreenConvergence
+public import HarmonicBalls.Proofs.Potential.LQGClockOfLocallyUniformLimit
+
+@[expose] public section
 
 /-!
 # Green integrals of smooth bounded domains against the approximating measures

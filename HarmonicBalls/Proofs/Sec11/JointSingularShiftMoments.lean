@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.JointSingularShiftShells
-import HarmonicBalls.Proofs.Sec11.PunctureMetricHypotheses
-import HarmonicBalls.Proofs.Sec11.InternalDiameterPositiveMoment
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointSingularShiftShells
+public import HarmonicBalls.Proofs.Sec11.PunctureMetricHypotheses
+public import HarmonicBalls.Proofs.Sec11.InternalDiameterPositiveMoment
+
+@[expose] public section
 
 /-! # Joint singular observables from diameter moments
 
@@ -101,6 +105,5 @@ theorem IsWholePlaneGFF.exists_joint_singular_weyl_shift_decoder_of_positive_dia
     exact hω a b (by simpa using ha.2) (by simpa using hb.2)
   exact h.exists_joint_singular_weyl_shift_decoder_of_point_removal hμ hfull hε 𝔇 h𝔇
     hD hDfield haxioms hγ hγ₂ hα hξ.le ψ hψ hψint f hf U hU p hp hp₂ hremove
-
 
 end HarmonicBalls

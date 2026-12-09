@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.WholePlaneNonatomic
-import HarmonicBalls.Proofs.Sec6.LQGLimitComparison
+module
+
+public import HarmonicBalls.Proofs.Sec6.WholePlaneNonatomic
+public import HarmonicBalls.Proofs.Sec6.LQGLimitComparison
+
+@[expose] public section
 
 /-! # Non-atomicity for nonpositive logarithmic singularities -/
 

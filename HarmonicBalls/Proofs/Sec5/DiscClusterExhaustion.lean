@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import HarmonicBalls.Proofs.Sec5.ObstacleCentreContinuity
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 /-!
 # Large-time exhaustion of the disc

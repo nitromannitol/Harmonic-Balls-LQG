@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylPathReverse
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpTopology
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylPathReverse
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpTopology
+
+@[expose] public section
 
 /-! # Symmetry of the singular-field Weyl bump
 

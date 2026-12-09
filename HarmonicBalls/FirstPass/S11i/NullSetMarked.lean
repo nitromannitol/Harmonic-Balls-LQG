@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Null sets from a vanishing marked expectation (Lemma 11.13, Fubini step)

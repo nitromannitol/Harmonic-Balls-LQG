@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
-import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+module
+
+public import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+
+@[expose] public section
 
 /-! # Joint measurability of random metric evaluations -/
 
@@ -29,6 +33,5 @@ theorem measurable_euclideanLengthMetric_translate
     measurable_fst.prodMk ((measurable_const.add measurable_snd).prodMk
       (measurable_const.add measurable_snd))
   exact (measurable_euclideanLengthMetric_pair hD hmetric).comp hm
-
 
 end HarmonicBalls

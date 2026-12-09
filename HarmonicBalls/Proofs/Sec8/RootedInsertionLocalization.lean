@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.WholePlaneRootInsertion
+module
+
+public import HarmonicBalls.Proofs.Sec8.WholePlaneRootInsertion
+
+@[expose] public section
 
 /-! # Localization of the whole-plane rooted insertion
 

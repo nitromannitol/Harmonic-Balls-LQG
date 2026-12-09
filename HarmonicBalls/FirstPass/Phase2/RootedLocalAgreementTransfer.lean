@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11r.RootedJoint
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementObs
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedJoint
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementObs
+
+@[expose] public section
 
 /-!
 # Campbell transfer of a measurable observation event (step 6 of the local-agreement route for `hN2`)

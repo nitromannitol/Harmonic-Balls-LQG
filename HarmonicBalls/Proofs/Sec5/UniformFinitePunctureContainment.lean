@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.FinitePunctureMeasureLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureMeasureLocality
+
+@[expose] public section
 
 /-! # Uniform small-time containment on punctured discs
 

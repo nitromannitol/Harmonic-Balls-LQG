@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PunctureMetricHypotheses
-import HarmonicBalls.Proofs.Sec11.PuncturedMetricOriginExtension
+module
+
+public import HarmonicBalls.Proofs.Sec11.PunctureMetricHypotheses
+public import HarmonicBalls.Proofs.Sec11.PuncturedMetricOriginExtension
+
+@[expose] public section
 
 /-! # Locality through the origin from diameter moments
 
@@ -85,6 +89,5 @@ theorem IsWholePlaneGFF.exists_modConst_locality_at_liouville_charge
   obtain ⟨𝔇, h𝔇, hrepr⟩ := hD
   exact ⟨𝔇, h𝔇, h.exists_modConst_internal_singularMetric_of_diameter_moments
     hAff 𝔇 h𝔇 hrepr hmetric s hs hξ hγ.le hγQ hV hne hVU hball ψ hψ hψint⟩
-
 
 end HarmonicBalls

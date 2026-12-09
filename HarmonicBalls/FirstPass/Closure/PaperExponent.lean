@@ -1,7 +1,11 @@
-import HarmonicBalls.Proposed.LQGDimension
-import HarmonicBalls.FirstPass.Closure.Sec11
-import HarmonicBalls.FirstPass.Closure.Sec11Canonical
-import HarmonicBalls.FirstPass.Closure.Main12Canonical
+module
+
+public import HarmonicBalls.Proposed.LQGDimension
+public import HarmonicBalls.FirstPass.Closure.Sec11
+public import HarmonicBalls.FirstPass.Closure.Sec11Canonical
+public import HarmonicBalls.FirstPass.Closure.Main12Canonical
+
+@[expose] public section
 
 /-! # Paper-exponent records of the canonical closures
 
@@ -178,6 +182,5 @@ theorem closure_1_2_paperExponent
   closure_1_2_faithful_canonical hDG hAff hCC hW hE hN hL1 hE1 hE3 hB hCamp hDecFrozen hDec hCM hAx hLen
     hN2 hμW hCanon hNonat hExists hfr hmass hCMAbs hCMRew hComp hMf hDiam hMk hholder hShift hFD hDC hCMT
     hPos10 hMassM hSupM hFin hWIC hM1 hM2 hId hTor
-
 
 end HarmonicBalls.Closure

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.BufferedNormalizedRestriction
-import HarmonicBalls.Proofs.Sec8.PhaseTorusLawTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec8.BufferedNormalizedRestriction
+public import HarmonicBalls.Proofs.Sec8.PhaseTorusLawTransfer
+
+@[expose] public section
 
 /-! # A locally finite reference law for phase frequency
 

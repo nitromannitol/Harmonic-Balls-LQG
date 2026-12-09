@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.RegularizedCountableRemoval
+module
+
+public import HarmonicBalls.Proofs.Sec5.RegularizedCountableRemoval
+
+@[expose] public section
 
 /-! # Exact cluster removal for compact regularized clusters -/
 
@@ -62,6 +66,5 @@ theorem clusterOn_two_countable_deletions_of_compact_regularizedFamily
     have h2 := regularizedFamily_closure_eq_sdiff_of_compact_original_of_boundary
       hμ hV hU hUL hUb ht hzL hL hboundary hΛ hcl
     exact h1.symm.trans h2
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LBMExpectedExitTimeGreenHolder
-import HarmonicBalls.Proofs.Potential.LQGClockOneStart
-import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
+module
+
+public import HarmonicBalls.Proofs.Potential.LBMExpectedExitTimeGreenHolder
+public import HarmonicBalls.Proofs.Potential.LQGClockOneStart
+public import HarmonicBalls.FirstPass.Phase2.GreenPotentialHolderHolds
+
+@[expose] public section
 
 /-! # The LBM clause of Proposition 2.5 for `γ² < 2`
 

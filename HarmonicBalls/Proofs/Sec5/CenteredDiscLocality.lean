@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
-import HarmonicBalls.Steps.Sec5.StrongCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+public import HarmonicBalls.Steps.Sec5.StrongCompatibility
+
+@[expose] public section
 
 /-! # Locality of harmonic balls in centred discs
 

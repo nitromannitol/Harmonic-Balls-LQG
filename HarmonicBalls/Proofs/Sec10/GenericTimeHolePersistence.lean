@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CountableContinuityExceptions
-import HarmonicBalls.Proofs.Sec10.HoleExtinctionMass
+module
+
+public import HarmonicBalls.Proofs.Sec5.CountableContinuityExceptions
+public import HarmonicBalls.Proofs.Sec10.HoleExtinctionMass
+
+@[expose] public section
 
 /-!
 # Complementary components at generic times

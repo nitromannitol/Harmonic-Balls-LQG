@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.HoleExtinctionEndpoint
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleExtinctionEndpoint
+
+@[expose] public section
 
 /-! # Remaining hole mass with boundary contact
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.RootedLocalAnnulusCountTail
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedLocalAnnulusCountTail
+
+@[expose] public section
 
 /-! # Rooted annulus count tails over finite covers
 

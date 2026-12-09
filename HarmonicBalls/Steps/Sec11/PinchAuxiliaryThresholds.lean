@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
-import HarmonicBalls.Steps.Sec11.PinchThresholdSelection
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
+public import HarmonicBalls.Steps.Sec11.PinchThresholdSelection
+
+@[expose] public section
 
 /-! # Thresholds for the second auxiliary pinch event
 

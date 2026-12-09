@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.SecA.Basic
-import HarmonicBalls.Proofs.Sec6.GreenIntegrability
-import HarmonicBalls.Proofs.Sec6.GreenTranslation
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import HarmonicBalls.Proofs.SecA.Basic
+public import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+public import HarmonicBalls.Proofs.Sec6.GreenTranslation
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+@[expose] public section
 
 /-! # Logarithmic kernels and local volume
 
@@ -258,6 +262,5 @@ theorem tendsto_greenFunction_local_volume_bound {R : ℝ} (hR : 0 < R) :
     (tendsto_const_nhds.mul hsum : Tendsto (fun r : ℝ => (2 * Real.pi)⁻¹ *
       (Real.pi * (r ^ 2 * log⁺ (2 * R / r)) +
         r ^ 2 * ∫ z : ℂ, log⁺ (1 / ‖z‖))) (𝓝[>] 0) (𝓝 ((2 * Real.pi)⁻¹ * 0)))
-
 
 end HarmonicBalls

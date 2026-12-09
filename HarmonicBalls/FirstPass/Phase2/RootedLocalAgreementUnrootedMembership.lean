@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementUnrootedDet
-import HarmonicBalls.FirstPass.Phase2.InternalMetricFineChains
-import LatticeProb.Topology.UnboundedRayCurveClasses.ChainsThroughDenseSet
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementUnrootedDet
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricFineChains
+public import LatticeProb.Topology.UnboundedRayCurveClasses.ChainsThroughDenseSet
+
+@[expose] public section
 
 /-!
 # Deterministic membership of the unrooted distance function in the local-agreement event (step 5)

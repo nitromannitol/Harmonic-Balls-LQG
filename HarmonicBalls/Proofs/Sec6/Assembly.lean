@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Sec6.HarnackType
-import HarmonicBalls.Proofs.Sec6.Prevalence
-import HarmonicBalls.Proofs.Sec6.HarnackIteration
-import HarmonicBalls.Proofs.Sec6.GreenMono
-import HarmonicBalls.Proofs.Sec6.LowMass
-import HarmonicBalls.Draft.Section3
+module
+
+public import HarmonicBalls.Proofs.Sec6.HarnackType
+public import HarmonicBalls.Proofs.Sec6.Prevalence
+public import HarmonicBalls.Proofs.Sec6.HarnackIteration
+public import HarmonicBalls.Proofs.Sec6.GreenMono
+public import HarmonicBalls.Proofs.Sec6.LowMass
+public import HarmonicBalls.Draft.Section3
+
+@[expose] public section
 
 /-!
 # Section 6 assembly

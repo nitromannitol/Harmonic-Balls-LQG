@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec3.Section3
-import HarmonicBalls.Proofs.SecA.ObstacleMonotone
+module
+
+public import HarmonicBalls.Steps.Sec3.Section3
+public import HarmonicBalls.Proofs.SecA.ObstacleMonotone
+
+@[expose] public section
 
 /-!
 # Section 3: the potential `q_{B_R}`, the substitution of lines 3574-3578, Lemmas 3.1 and 3.3

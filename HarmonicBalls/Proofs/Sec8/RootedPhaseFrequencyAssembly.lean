@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PhaseReferenceMeasure
-import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseReferenceMeasure
+public import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+
+@[expose] public section
 
 /-! # Rooted frequency from phase frequency
 

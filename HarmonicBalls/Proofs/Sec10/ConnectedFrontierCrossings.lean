@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec10.IntermediateFrontierCrossings
-import HarmonicBalls.Proofs.Sec10.IrreducibleTwoSidedConnected
-import HarmonicBalls.Proofs.Sec10.ClosedCrossingContinuum
-import HarmonicBalls.Proofs.Sec10.ContinuumBoundaryBumping
+module
+
+public import HarmonicBalls.Proofs.Sec10.IntermediateFrontierCrossings
+public import HarmonicBalls.Proofs.Sec10.IrreducibleTwoSidedConnected
+public import HarmonicBalls.Proofs.Sec10.ClosedCrossingContinuum
+public import HarmonicBalls.Proofs.Sec10.ContinuumBoundaryBumping
+
+@[expose] public section
 
 /-!
 # Connected frontier crossings

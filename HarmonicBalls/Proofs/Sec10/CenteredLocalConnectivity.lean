@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ClosedContinuumBoundaryBumping
-import HarmonicBalls.Proofs.Sec10.CompactBoundaryCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.ClosedContinuumBoundaryBumping
+public import HarmonicBalls.Proofs.Sec10.CompactBoundaryCrossings
+
+@[expose] public section
 
 /-!
 # Local connectivity of centered cluster complements

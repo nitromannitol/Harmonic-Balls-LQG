@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.MeasureConstruction.LQGMeasureSquare
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.MeasureConstruction.LQGMeasureSquare
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+
+@[expose] public section
 
 /-!
 # LP-stage bridge for the square measurability of the LQG area measure

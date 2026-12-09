@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.CompactPhaseProbability
-import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusReduction
+module
+
+public import HarmonicBalls.Proofs.Sec6.CompactPhaseProbability
+public import HarmonicBalls.Proofs.Sec6.SimultaneousPrevalenceZeroExistence
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusReduction
+
+@[expose] public section
 
 /-! # Good-annulus probability from zero-strength existence
 
@@ -92,7 +96,6 @@ theorem goodAnnulus_zero_probability_of_dyadic_phase
   · refine ⟨1 / 2, by norm_num, ?_⟩
     intro Ω m P hC hcirc μ h hμ r hr z hd
     exact False.elim (hex ⟨Ω, m, P, hC, hcirc, μ, h, hμ⟩)
-
 
 /-- Lemma 6.4 follows from the phase-uniform zero-strength estimate and
 zero-strength existence, without an additional Weyl-scaling input. -/

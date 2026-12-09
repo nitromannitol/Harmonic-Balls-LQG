@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedAnnealedSummability
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedAnnealedSummability
+
+@[expose] public section
 
 /-! # Uniform annular increment bounds
 
@@ -58,6 +62,5 @@ theorem exists_summable_uniform_inserted_annular_increment_bound
     _ ≤ ∫ b, A b * Real.exp (Real.log ((2 : ℝ)⁻¹ ^ (n+1))*c) +
         B b * Real.exp (Real.log ((2 : ℝ)⁻¹ ^ (n+1))*e) ∂(planarBrownianMotion x) := hb
     _ = _ := by rw [integral_add (hAi.mul_const _) (hBi.mul_const _), integral_mul_const, integral_mul_const]
-
 
 end HarmonicBalls

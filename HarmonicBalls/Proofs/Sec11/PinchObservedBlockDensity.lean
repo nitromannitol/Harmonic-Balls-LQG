@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchObservedRootLaw
-import HarmonicBalls.Steps.Sec11.PinchBlockMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchObservedRootLaw
+public import HarmonicBalls.Steps.Sec11.PinchBlockMeasurable
+
+@[expose] public section
 
 /-! # Rooted transfer of block-frequency bounds
 
@@ -36,6 +40,5 @@ theorem ae_ae_block_density_of_observed_rooted_law
       ({k : ℕ | N + 1 ≤ k ∧ k ≤ 2 * N ∧ E k (observe ω, z)}.ncard : ℝ) :=
   ae_ae_of_observed_unnormalized_rooted_law P R μ hμ hloc w hw hpos hfin observe hobserve
     ρ shift hshift Q (measurableSet_eventually_blockEvent_ncard E hE q) hrooted hac hfixed
-
 
 end HarmonicBalls

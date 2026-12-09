@@ -1,14 +1,18 @@
-import HarmonicBalls.FirstPass.Phase2.PinchExplicitGeometry
-import HarmonicBalls.FirstPass.Phase2.CameronMartinMutualDerived
-import HarmonicBalls.FirstPass.Phase2.GFFExistsConstructed
-import HarmonicBalls.FirstPass.LPBridge.M5b
-import HarmonicBalls.FirstPass.LPBridge.M1
-import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricPointScaling
-import LatticeProb.LQG.InternalMetric.InternalMetricSquareTail
-import LatticeProb.LQG.InternalMetric.LQGMetricMeasurable
-import LatticeProb.LQG.MeasureConstruction.LQGMeasureExistenceNonpos
-import LatticeProb.Gauss.GFFCovPSD7
-import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricUniv
+module
+
+public import HarmonicBalls.FirstPass.Phase2.PinchExplicitGeometry
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinMutualDerived
+public import HarmonicBalls.FirstPass.Phase2.GFFExistsConstructed
+public import HarmonicBalls.FirstPass.LPBridge.M5b
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricPointScaling
+public import LatticeProb.LQG.InternalMetric.InternalMetricSquareTail
+public import LatticeProb.LQG.InternalMetric.LQGMetricMeasurable
+public import LatticeProb.LQG.MeasureConstruction.LQGMeasureExistenceNonpos
+public import LatticeProb.Gauss.GFFCovPSD7
+public import LatticeProb.LQG.MetricAndGraphDistance.LQGMetricUniv
+
+@[expose] public section
 
 /-! # The Weyl scaling exponent of a γ-LQG metric is positive
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchRootedTransfer
-import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
-import Mathlib.MeasureTheory.Measure.GiryMonad
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchRootedTransfer
+public import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
+public import Mathlib.MeasureTheory.Measure.GiryMonad
+
+@[expose] public section
 
 /-! # Sampling kernels for weighted random measures
 
@@ -88,6 +92,5 @@ theorem ae_ae_of_rooted_weighted_cover_of_aemeasurable
   have (n : ℕ) : IsSFiniteKernel (κ n) := inferInstance
   exact ae_ae_of_rooted_weighted_cover P μ κ B hB hcover w hw hpos hfin
     (fun n => ae_weightedRestrictionKernel_eq P μ hμ (B n) (hB n) (w n) (hw n)) ν hac hp
-
 
 end HarmonicBalls

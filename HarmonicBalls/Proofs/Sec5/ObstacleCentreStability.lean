@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ObstaclePotentialStability
-import HarmonicBalls.Proofs.SecA.ObstacleLeastSuperharmonicMajorant
+module
+
+public import HarmonicBalls.Proofs.Sec5.ObstaclePotentialStability
+public import HarmonicBalls.Proofs.SecA.ObstacleLeastSuperharmonicMajorant
+
+@[expose] public section
 
 /-! # Stability of the obstacle problem under a change of pole -/
 

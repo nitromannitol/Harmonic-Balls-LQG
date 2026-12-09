@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec10.JordanScaling
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
-import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
-import HarmonicBalls.Proofs.Sec9.AffinePairingCovariance
-import HarmonicBalls.Proofs.Sec9.LQGSpatialDilation
+module
+
+public import HarmonicBalls.Proofs.Sec10.JordanScaling
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+public import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
+public import HarmonicBalls.Proofs.Sec9.AffinePairingCovariance
+public import HarmonicBalls.Proofs.Sec9.LQGSpatialDilation
+
+@[expose] public section
 
 /-! # Jordan boundaries via dyadic scaling -/
 

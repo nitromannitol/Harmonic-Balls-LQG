@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LocalizedRecenteredObservation
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalizedRecenteredObservation
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+
+@[expose] public section
 
 /-! # Null sets of rooted observations
 
@@ -75,7 +79,6 @@ theorem ae_exteriorBufferedRoots_side (ρ : Measure ℂ) (n : ℕ) :
         1 + 1 / ((n : ℝ) + 1) ≤ ‖z‖ := by
   filter_upwards [ae_restrict_mem (measurableSet_exteriorBufferedRoots n)] with z hz
   exact Or.inr (le_of_lt hz)
-
 
 /-- If the reference root measure is dominated by area, almost every sampled
 root lies in one of the interior or exterior buffered regions. -/

@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section1
+module
+
+public import HarmonicBalls.Draft.Section1
+
+@[expose] public section
 
 /-! # Exact zero-time harmonic ball containment -/
 

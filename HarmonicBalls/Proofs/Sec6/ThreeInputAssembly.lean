@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec6.DerivedInputAssembly
-import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import Lean.Elab.Command
-import Lean.Util.CollectAxioms
+module
+
+public import HarmonicBalls.Proofs.Sec6.DerivedInputAssembly
+public import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import Lean.Elab.Command
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
 
 /-!
 # Propositions 6.1 and 6.2 from three staged measure inputs and the open Section 6 leaves
@@ -141,7 +145,6 @@ theorem harnackTypeComponentStmt_of_three_inputs_steps
     h68 h610 hdec hdisc
 
 end Section6ThreeInput
-
 
 -- Guard: standard axioms only; each export takes exactly hDG, hCC, hE and its open leaves (no affine, Weyl or Lemma 3.2
 -- binder); the hE binder quantifies over every insertion α and equals the premise of the staged I2 export; the closure

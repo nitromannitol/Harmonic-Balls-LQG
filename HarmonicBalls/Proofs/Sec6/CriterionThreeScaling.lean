@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.CriterionThreeUniversalLaw
-import HarmonicBalls.Proofs.Sec6.SizeRatioScalingLaw
-import HarmonicBalls.Proofs.Sec8.GoodRadiusScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeUniversalLaw
+public import HarmonicBalls.Proofs.Sec6.SizeRatioScalingLaw
+public import HarmonicBalls.Proofs.Sec8.GoodRadiusScaling
+
+@[expose] public section
 
 /-! # Dilation of the third very-good-annulus criterion -/
 

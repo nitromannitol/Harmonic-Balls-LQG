@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
-import HarmonicBalls.Proofs.Sec6.GreenIntegrability
-import HarmonicBalls.Proofs.Sec6.TruncatedOdometerLaplacian
+module
+
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
+public import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+public import HarmonicBalls.Proofs.Sec6.TruncatedOdometerLaplacian
+
+@[expose] public section
 
 /-! # The auxiliary potential in the annular odometer estimate
 

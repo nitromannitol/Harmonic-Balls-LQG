@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Laplacian
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+module
+
+public import HarmonicBalls.Defs.Laplacian
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+
+@[expose] public section
 
 /-!
 A smooth perturbation on a neighborhood of a closed ball admits a compactly supported

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerProduct
-import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerProduct
+public import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
+
+@[expose] public section
 
 /-! # Inner clock occupation along smoothing sequences
 

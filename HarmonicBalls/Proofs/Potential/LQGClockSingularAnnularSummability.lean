@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockSingularInsertedIncrement
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCDyadicLimit
-import LatticeProb.Gauss.RegressionDualCauchy
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockSingularInsertedIncrement
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCDyadicLimit
+public import LatticeProb.Gauss.RegressionDualCauchy
+
+@[expose] public section
 
 /-! # Summable inserted annular increments
 

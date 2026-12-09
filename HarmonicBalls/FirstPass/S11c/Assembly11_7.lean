@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11c.CampbellIntegrand11_7
-import HarmonicBalls.FirstPass.S11c.LocalGlobal11_7
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11c.CampbellIntegrand11_7
+public import HarmonicBalls.FirstPass.S11c.LocalGlobal11_7
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Lemma 11.7, conditional assembly over the rational discs

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GoodEventWitnesses
-import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodEventWitnesses
+public import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
+
+@[expose] public section
 
 /-! # Compact obstacle exhaustion for bad annuli
 

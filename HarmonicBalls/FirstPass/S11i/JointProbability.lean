@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Joint probability at one level (Lemma 11.12 replacement, Theorem 2)

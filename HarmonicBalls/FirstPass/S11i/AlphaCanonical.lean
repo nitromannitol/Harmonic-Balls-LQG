@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.WindowFrequency
+module
+
+public import HarmonicBalls.FirstPass.S11i.WindowFrequency
+
+@[expose] public section
 
 /-!
 # Window frequencies of the canonical field `h^α` modulo constants (write-up Steps 7.1 and 9)

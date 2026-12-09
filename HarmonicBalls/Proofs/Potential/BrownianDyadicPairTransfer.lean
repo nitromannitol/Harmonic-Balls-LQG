@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianDyadicModulus
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianDyadicModulus
+
+@[expose] public section
 
 /-! # Occupation bounds and sampled paths
 

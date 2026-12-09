@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! # Harmonic balls in Liouville quantum gravity (Bou-Rabee, Gwynne; arXiv:2208.11795)
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.FirstPass.S11m.WeylShift
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.FirstPass.S11m.WeylShift
+
+@[expose] public section
 
 /-!
 # Normalised local field and its pairing σ-algebra

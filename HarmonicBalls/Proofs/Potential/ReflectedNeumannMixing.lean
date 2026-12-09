@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.ReflectedClockOccupationEveryStart
-import HarmonicBalls.Proofs.Potential.ReflectedClockGreenBound
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelUniqueness
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedClockOccupationEveryStart
+public import HarmonicBalls.Proofs.Potential.ReflectedClockGreenBound
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelUniqueness
+
+@[expose] public section
 
 /-!
 # The Chapman–Kolmogorov identity and exponential mixing of the Neumann kernel of the square

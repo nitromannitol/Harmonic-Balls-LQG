@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.DiscPotentialComparison
-import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
-import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+module
+
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialComparison
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
+public import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+
+@[expose] public section
 
 /-! # Disc mass and truncated odometers
 

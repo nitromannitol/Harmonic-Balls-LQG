@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockSingularWeightIncrement
-import HarmonicBalls.Proofs.Potential.LQGClockSingularInsertedIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockSingularWeightIncrement
+public import HarmonicBalls.Proofs.Potential.LQGClockSingularInsertedIncrement
+
+@[expose] public section
 
 /-! # Integrable envelopes for inserted clock increments
 
@@ -81,8 +85,6 @@ theorem ae_inserted_moving_annulus_integrable_envelope
     ring
   · rw [show S.indicator _ w = _ from Set.indicator_of_notMem hw _,
       show g w = _ from Set.indicator_of_notMem hw _, zero_mul]
-
-
 
 /-- The right-hand side of the moving-annulus bound is Brownian integrable. -/
 theorem integrable_inserted_increment_envelope (x : ℂ)

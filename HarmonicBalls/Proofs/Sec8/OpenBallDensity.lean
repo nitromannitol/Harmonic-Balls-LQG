@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQG
+module
+
+public import HarmonicBalls.Defs.LQG
+
+@[expose] public section
 
 /-!
 # From closed to open balls

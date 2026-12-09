@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11m.DecodedDomain
-import HarmonicBalls.FirstPass.S11m.DecodedRaw
+module
+
+public import HarmonicBalls.FirstPass.S11m.DecodedDomain
+public import HarmonicBalls.FirstPass.S11m.DecodedRaw
+
+@[expose] public section
 
 /-!
 # Decoded internal distances on the local domains

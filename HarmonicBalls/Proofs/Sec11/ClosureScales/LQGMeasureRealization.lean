@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasureAE
-import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalCircleLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasureAE
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalCircleLaw
+
+@[expose] public section
 
 /-!
 # The measure part of the universal realization

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockScalingDivergence
-import HarmonicBalls.Proofs.Potential.LQGClockScalingPrefactor
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockScalingDivergence
+public import HarmonicBalls.Proofs.Potential.LQGClockScalingPrefactor
+
+@[expose] public section
 
 /-! # Divergence of the LQG clock from the origin by scaling
 

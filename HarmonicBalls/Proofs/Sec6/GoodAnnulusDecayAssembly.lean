@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingGoodAnnulusDecay
-import HarmonicBalls.Proofs.Sec6.AnnulusMassOdometer
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingGoodAnnulusDecay
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassOdometer
+
+@[expose] public section
 
 /-! # Good-annulus decay from the Brownian odometer comparison -/
 

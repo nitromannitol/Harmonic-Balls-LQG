@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.Step8Calibration
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8Calibration
+
+@[expose] public section
 
 /-!
 # Step 8: the Lemma 11.12 certificate seed for one fixed LQG metric

@@ -1,7 +1,11 @@
-import HarmonicBalls.Audit.GreenSubharmonicTestClass
-import HarmonicBalls.Proofs.Potential.GeneralDomainGreenLaplacian
-import HarmonicBalls.Proofs.Potential.BoundedDensityGreenContinuity
-import HarmonicBalls.Proofs.Potential.Fundamental
+module
+
+public import HarmonicBalls.Audit.GreenSubharmonicTestClass
+public import HarmonicBalls.Proofs.Potential.GeneralDomainGreenLaplacian
+public import HarmonicBalls.Proofs.Potential.BoundedDensityGreenContinuity
+public import HarmonicBalls.Proofs.Potential.Fundamental
+
+@[expose] public section
 
 /-! # Smooth compactly supported functions lie in the bounded subharmonic test class
 

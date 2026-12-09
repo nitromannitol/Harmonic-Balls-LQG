@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedKernelMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedKernelMeasurability
+
+@[expose] public section
 
 /-! # Binding and composition-product conventions for rooted fields
 

@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.TypicalBlockDensityFromOrigin
-import HarmonicBalls.Proofs.Sec11.Closure.FixedGeometry
-import HarmonicBalls.Proofs.Sec11.InternalPinchFrequency
-import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
-import HarmonicBalls.Proofs.Sec11.StagedResultClosures
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.TypicalBlockDensityFromOrigin
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedGeometry
+public import HarmonicBalls.Proofs.Sec11.InternalPinchFrequency
+public import HarmonicBalls.Steps.Sec11.PinchMetricMeasure
+public import HarmonicBalls.Proofs.Sec11.StagedResultClosures
+
+@[expose] public section
 
 /-!
 # Lemma 11.13 (`ManyPinchScalesStmt`) from the rooted data step (draft lines 515-649)

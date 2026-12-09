@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGActualLimitBallPower
-import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGActualLimitBallPower
+public import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+
+@[expose] public section
 
 /-! # Green potentials of singular LQG measures on discs
 

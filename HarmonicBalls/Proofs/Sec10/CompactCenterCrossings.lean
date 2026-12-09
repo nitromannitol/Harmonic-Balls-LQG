@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.UniformPoleNeighborhood
+module
+
+public import HarmonicBalls.Proofs.Sec10.UniformPoleNeighborhood
+
+@[expose] public section
 
 /-!
 # Crossing estimates on compact subdiscs

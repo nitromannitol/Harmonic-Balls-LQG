@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
+
+@[expose] public section
 
 /-! # Random additive constants in local pairing laws
 
@@ -96,6 +100,5 @@ theorem ae_internal_pinchBlockDensity_of_randomConstant_pairing_law
   refine ⟨K, fun n hn => ?_⟩
   rw [← fieldSigmaAlgebraModConst_add_random_constant α hC c (ball 0 ε)]
   exact hK n hn
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11ah.LocalCert
-import HarmonicBalls.FirstPass.S11i.ReferenceNull
+module
+
+public import HarmonicBalls.FirstPass.S11ah.LocalCert
+public import HarmonicBalls.FirstPass.S11i.ReferenceNull
+
+@[expose] public section
 
 /-!
 # Step 5: the failure set and joint measurability

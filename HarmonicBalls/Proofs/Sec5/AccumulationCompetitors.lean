@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.AccumulationBarrierCover
-import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureCompetitors
+module
+
+public import HarmonicBalls.Proofs.Sec5.AccumulationBarrierCover
+public import HarmonicBalls.Proofs.Sec5.LocallyFinitePunctureCompetitors
+
+@[expose] public section
 
 /-! # Competitors for deletions with locally finite accumulation -/
 
@@ -111,6 +115,5 @@ theorem leastSupersolutionOn_accumulating_punctured_disc_eq_of_green_eq
       hL hK hz hx hxL hxz hgreen hw)
     (leastSupersolution_le_accumulating_punctured_disc hμ hR hV ht.le hLclosed hL hK
       (ball_subset_closedBall hx.1) hxz)
-
 
 end HarmonicBalls

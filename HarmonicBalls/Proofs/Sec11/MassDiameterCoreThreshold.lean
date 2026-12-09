@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
-import HarmonicBalls.Steps.Sec11.PinchThresholdSelection
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
+public import HarmonicBalls.Steps.Sec11.PinchThresholdSelection
+
+@[expose] public section
 
 /-! # Deterministic core threshold for the mass-diameter construction -/
 

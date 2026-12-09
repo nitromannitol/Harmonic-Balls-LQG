@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec8.GoodRadiusVersions
-import HarmonicBalls.Proofs.Sec8.CountableCompactObstacles
-import HarmonicBalls.Proofs.Sec8.PointPolarityApproximation
-import HarmonicBalls.Proofs.Sec8.BallMassCountable
-import Mathlib.MeasureTheory.Measure.Count
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodRadiusVersions
+public import HarmonicBalls.Proofs.Sec8.CountableCompactObstacles
+public import HarmonicBalls.Proofs.Sec8.PointPolarityApproximation
+public import HarmonicBalls.Proofs.Sec8.BallMassCountable
+public import Mathlib.MeasureTheory.Measure.Count
+
+@[expose] public section
 
 /-! # Borel versions on classes of measures
 

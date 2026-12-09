@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.ExactRadiusSelection
+module
+
+public import HarmonicBalls.Proofs.Sec10.ExactRadiusSelection
+
+@[expose] public section
 
 /-!
 # Smaller localization margins for crossing bounds

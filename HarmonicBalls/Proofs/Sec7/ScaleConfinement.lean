@@ -1,6 +1,10 @@
-import HarmonicBalls.Draft.Section7
-import HarmonicBalls.Proofs.Sec7.PrevalenceExistence
-import HarmonicBalls.Proofs.Sec7.UpperBoundReduction
+module
+
+public import HarmonicBalls.Draft.Section7
+public import HarmonicBalls.Proofs.Sec7.PrevalenceExistence
+public import HarmonicBalls.Proofs.Sec7.UpperBoundReduction
+
+@[expose] public section
 
 /-!
 # Cluster confinement at the annulus scale

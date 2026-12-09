@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenPoleL1Continuity
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenPoleL1Continuity
+
+@[expose] public section
 
 /-!
 # Interior continuity of the Green potential of a bounded density

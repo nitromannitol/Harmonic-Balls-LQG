@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.WeightedRootAbsoluteContinuity
-import HarmonicBalls.Proofs.Sec6.SingularRootAnnulusRegularity
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeightedRootAbsoluteContinuity
+public import HarmonicBalls.Proofs.Sec6.SingularRootAnnulusRegularity
+
+@[expose] public section
 
 /-! # Comparison of singular and zero-strength root laws
 

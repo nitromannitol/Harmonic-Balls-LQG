@@ -1,7 +1,11 @@
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.MeasureConstruction.LQGMeasureFullSupport3
+module
+
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.MeasureConstruction.LQGMeasureFullSupport3
+
+@[expose] public section
 
 /-!
 # LP-stage bridge for the full support of the LQG measure

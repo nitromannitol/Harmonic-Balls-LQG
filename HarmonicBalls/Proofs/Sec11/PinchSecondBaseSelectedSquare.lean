@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchSecondBaseDyadicTail
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchSquareContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchSecondBaseDyadicTail
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchSquareContinuity
+
+@[expose] public section
 
 /-! # A continuity square for the conditional second pinch
 

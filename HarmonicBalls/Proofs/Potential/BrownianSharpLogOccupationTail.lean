@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupation
+
+@[expose] public section
 
 /-! # Brownian occupation tail bound
 

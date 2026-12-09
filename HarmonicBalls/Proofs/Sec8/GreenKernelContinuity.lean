@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.VeryGoodGreenMeasurable
-import HarmonicBalls.Proofs.SecA.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec8.VeryGoodGreenMeasurable
+public import HarmonicBalls.Proofs.SecA.Basic
+
+@[expose] public section
 
 /-! # The extended Green kernel at the pole
 

@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellShiftCM
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
-import HarmonicBalls.FirstPass.S11r.RootedJoint
-import HarmonicBalls.FirstPass.S11w.MarkedKernel
-import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellShiftCM
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+public import HarmonicBalls.FirstPass.S11r.RootedJoint
+public import HarmonicBalls.FirstPass.S11w.MarkedKernel
+public import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
+
+@[expose] public section
 
 /-!
 # The local Campbell marked restriction, derived

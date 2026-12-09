@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianIncrementRieszMoment
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianIncrementRieszMoment
+
+@[expose] public section
 
 /-! # Scaling of inverse-power time energies
 
@@ -24,7 +28,6 @@ private lemma map_restrict_interval_affine (u h : ℝ) (hh : 0 < h) :
     simp [abs_of_pos (inv_pos.mpr hh), map_add_left_eq_self]
   rw [← hpre, ← Measure.restrict_map (by fun_prop) measurableSet_Icc, hmap,
     Measure.restrict_smul]
-
 
 /-- The time-lag energy scales under an affine map. -/
 private lemma time_energy_affine (u h q : ℝ) (hh : 0 < h) :
@@ -56,7 +59,6 @@ private lemma time_energy_affine (u h q : ℝ) (hh : 0 < h) :
   rw [lintegral_const_mul _ hK] at heq
   simpa only [pow_two, smul_eq_mul] using heq
 
-
 /-- The inverse-power time-lag energy of an interval has its expected scaling. -/
 theorem lintegral_interval_abs_sub_rpow_scale (u h q : ℝ) (hh : 0 < h) :
     let μ := volume.restrict (Icc (0 : ℝ) 1)
@@ -86,7 +88,6 @@ theorem lintegral_interval_abs_sub_rpow_scale (u h q : ℝ) (hh : 0 < h) :
       rw [← mul_assoc, ← ENNReal.rpow_ofNat, ← ENNReal.rpow_add _ _ hx0 hxt]
       congr 2
 
-
 /-- The subcritical extended-valued time-lag energy is finite on the unit square. -/
 theorem lintegral_unit_square_ennreal_abs_sub_rpow_lt_top {q : ℝ}
     (hq0 : 0 < q) (hq1 : q < 1) :
@@ -108,7 +109,6 @@ theorem lintegral_unit_square_ennreal_abs_sub_rpow_lt_top {q : ℝ}
   rw [show (volume.restrict (Icc (0 : ℝ) 1)).prod (volume.restrict (Icc (0 : ℝ) 1)) =
     μ.prod μ from rfl, heq]
   exact lintegral_unit_square_abs_sub_rpow_lt_top hq0 hq1
-
 
 /-- Nonnegative time pushforward preserves the inverse-power energy of a nonnegative interval. -/
 theorem lintegral_interval_time_lag_eq (u h q : ℝ) (hu : 0 ≤ u) :
@@ -137,7 +137,6 @@ theorem lintegral_interval_time_lag_eq (u h q : ℝ) (hu : 0 ≤ u) :
   simp only [Real.toNNReal_of_nonneg h1, Real.toNNReal_of_nonneg h2, coe_nndist, Real.dist_eq]
   rfl
 
-
 /-- The expected Brownian inverse-power energy on a time interval scales with its length. -/
 theorem lintegral_planarBrownianMotion_interval_pair_enorm_rpow_neg
     (x : ℂ) (u h a : ℝ) (hu : 0 ≤ u) (hh : 0 < h) :
@@ -155,7 +154,6 @@ theorem lintegral_planarBrownianMotion_interval_pair_enorm_rpow_neg
   have hlag := lintegral_interval_time_lag_eq u h (a / 2) hu
   have hscale := lintegral_interval_abs_sub_rpow_scale u h (a / 2) hh
   rw [neg_div, hlag, hscale]
-
 
 /-- Subcritical Brownian inverse-power interval energies have a finite scaling constant. -/
 theorem exists_planarBrownianMotion_interval_pair_enorm_rpow_neg (x : ℂ) {a : ℝ}

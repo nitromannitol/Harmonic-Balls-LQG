@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockFineInnerUniformTime
-import HarmonicBalls.Proofs.Potential.LQGClockCoarseInnerExpectation
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockFineInnerUniformTime
+public import HarmonicBalls.Proofs.Potential.LQGClockCoarseInnerExpectation
+
+@[expose] public section
 
 /-! # Expected inner occupations over all dyadic scales
 

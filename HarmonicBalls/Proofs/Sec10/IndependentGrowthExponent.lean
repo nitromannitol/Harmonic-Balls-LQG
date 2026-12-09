@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingCrossingThresholds
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingCrossingThresholds
+
+@[expose] public section
 
 /-! # Independent exponents for regularity and annular mass -/
 
@@ -83,7 +87,6 @@ theorem exists_pole_avoiding_mass_or_avoid_independent_exponent :
     exact pole_avoiding_component_lowMass_smallOdometer hμ hV hz ht hb hN₀ hC₃ hρ hball hVG3 hΛ hzΛ hdec j hj
   · intro d hd hempty
     exact pole_avoiding_component_inter_closedBall_eq_empty hμ hV hz ht hΛ hzΛ hd hempty
-
 
 /-- For each positive volume-growth exponent and good-annulus frequency,
 the decay factor and mass thresholds can be chosen before the measure,
@@ -199,7 +202,6 @@ theorem exists_pole_avoiding_mass_thresholds_independent_exponent
     exact havoid hμ hβ0 hV hz ht hρ hball hΛ hzΛ hN200 ha.1 ⟨hb0, hb1⟩ h1m h2p hC₃ hαpos.le
       hv1 hv2 hmass hα1 hα2 (hbpow N₀) (hN₁prop a ha C₁m C₂p h1m h2p N₀ hN₀) hVG3 hdec
 
-
 /-- Uniform mass thresholds give the sharp crossing count at a displaced good
 ball, assuming the one-good-annulus decay for every pole-avoiding component. -/
 theorem exists_pole_avoiding_crossing_thresholds_independent_exponent
@@ -238,6 +240,5 @@ theorem exists_pole_avoiding_crossing_thresholds_independent_exponent
   intro Λ hΛ hzΛ hsmall
   exact hmass hμ hV hz ht hρ hx₀ hΛ hzΛ a ha C₁m C₁p C₂m C₂p hC₁ hC₂ N₀ hN₀
     hmassratio hgreen hsmall hgood (hdec Λ hΛ hzΛ)
-
 
 end HarmonicBalls

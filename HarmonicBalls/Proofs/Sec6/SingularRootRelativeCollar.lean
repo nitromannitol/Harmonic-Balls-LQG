@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.RootedRelativeCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedRelativeCollar
+
+@[expose] public section
 
 /-! # Relative collar mass at singular LQG roots
 

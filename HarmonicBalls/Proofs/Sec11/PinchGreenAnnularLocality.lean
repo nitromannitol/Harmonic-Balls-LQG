@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchGreenRatioRepresentatives
-import HarmonicBalls.Proofs.Sec6.AnnularNormalizedRestriction
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchGreenRatioRepresentatives
+public import HarmonicBalls.Proofs.Sec6.AnnularNormalizedRestriction
+
+@[expose] public section
 
 /-! # Annular locality of the pinch Green threshold
 

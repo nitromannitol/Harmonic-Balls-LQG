@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
-import HarmonicBalls.Proofs.Sec11.WholePlanePinchThirdEvent
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
+public import HarmonicBalls.Proofs.Sec11.WholePlanePinchThirdEvent
+
+@[expose] public section
 
 /-! # Simultaneous whole-plane auxiliary events after a Weyl shift
 

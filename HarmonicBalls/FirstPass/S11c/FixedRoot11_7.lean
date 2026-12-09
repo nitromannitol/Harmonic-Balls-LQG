@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11c.FixedRootNull11_7
-import HarmonicBalls.FirstPass.S11c.CoordRooted11_7
-import HarmonicBalls.FirstPass.S11c.Origin11_7
-import HarmonicBalls.FirstPass.S8d.ProfileVersion
-import HarmonicBalls.FirstPass.Frozen.S8d
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.Draft.Section11
+module
+
+public import HarmonicBalls.FirstPass.S11c.FixedRootNull11_7
+public import HarmonicBalls.FirstPass.S11c.CoordRooted11_7
+public import HarmonicBalls.FirstPass.S11c.Origin11_7
+public import HarmonicBalls.FirstPass.S8d.ProfileVersion
+public import HarmonicBalls.FirstPass.Frozen.S8d
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.Draft.Section11
+
+@[expose] public section
 
 /-!
 # Lemma 11.7, the fixed-root null section on the origin route (assembled)

@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11r.Frozen
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11r.Frozen
+
+@[expose] public section
 
 /-!
 # A finite local measure decoder

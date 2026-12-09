@@ -1,9 +1,12 @@
-import HarmonicBalls.Proposed.LQGDimension
-import HarmonicBalls.FirstPass.Closure.Sec11CanonicalOf13
-import HarmonicBalls.FirstPass.Closure.Main12CanonicalOf13
+module
+
+public import HarmonicBalls.Proposed.LQGDimension
+public import HarmonicBalls.FirstPass.Closure.Sec11CanonicalOf13
+public import HarmonicBalls.FirstPass.Closure.Main12CanonicalOf13
+
+@[expose] public section
 
 /-! # Paper-exponent records of the counted canonical closures, fed by the numbered Lemma 11.13
-
 
 The counted canonical closures `closure_11_11_canonical_of_11_13` (`FirstPass/Closure/Sec11CanonicalOf13.lean:29`) and
 `closure_1_2_faithful_canonical_of_11_13` (`FirstPass/Closure/Main12CanonicalOf13.lean:70`) take the numbered canonical
@@ -78,6 +81,5 @@ theorem closure_1_2_paperExponent_of_11_13
     (hTor : TorhorstSimpleLoopFrozen) :
     HarmonicBallNoveltyFaithfulStmt.{u} :=
   closure_1_2_faithful_canonical_of_11_13 hDG hAff hCC hW hE hN hL1 hE1 hE3 hB hCamp hDecFrozen hDec hCM hAx h13 hTor
-
 
 end HarmonicBalls.Closure

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11ai.RootedIdentification
+module
+
+public import HarmonicBalls.FirstPass.S11ai.RootedIdentification
+
+@[expose] public section
 
 /-!
 # Step 3 of the rooted decoder identification: the local pairing identity

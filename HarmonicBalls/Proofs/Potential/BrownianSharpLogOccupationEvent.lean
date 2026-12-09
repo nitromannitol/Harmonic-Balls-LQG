@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupationTail
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSharpLogOccupationTail
+
+@[expose] public section
 
 /-! # Brownian occupation on finite grids
 

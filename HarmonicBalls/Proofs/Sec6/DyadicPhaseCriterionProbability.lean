@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.PhaseCriterionTranslationCovariance
-import HarmonicBalls.Proofs.Sec6.VeryGoodUnionBound
-import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+module
+
+public import HarmonicBalls.Proofs.Sec6.PhaseCriterionTranslationCovariance
+public import HarmonicBalls.Proofs.Sec6.VeryGoodUnionBound
+public import HarmonicBalls.Proofs.Sec8.GoodEventPointPolarity
+
+@[expose] public section
 
 /-! # Dyadic criterion-three bounds at arbitrary deterministic centres
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingMassAvoidance
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingMassAvoidance
+
+@[expose] public section
 
 /-! # Quantitative thresholds for component mass-or-avoidance -/
 

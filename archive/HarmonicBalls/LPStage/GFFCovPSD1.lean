@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFFCovSymm
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFFCovSymm
+
+@[expose] public section
 
 /-!
 # Positive semidefiniteness of the whole-plane covariance, 1: smearing representations

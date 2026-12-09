@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11s.Scaling
-import HarmonicBalls.FirstPass.S11q.Metric
+module
+
+public import HarmonicBalls.FirstPass.S11s.Scaling
+public import HarmonicBalls.FirstPass.S11q.Metric
+
+@[expose] public section
 
 /-!
 # B1 transfer of the LQG measure and metric under `h ↦ h̃ = h(·/2 ·) - h_{1/2}(0)`

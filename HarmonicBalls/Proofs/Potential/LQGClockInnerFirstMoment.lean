@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitUniformIntegrability
-import HarmonicBalls.Proofs.Potential.BrownianSingularOccupationTail
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitUniformIntegrability
+public import HarmonicBalls.Proofs.Potential.BrownianSingularOccupationTail
+
+@[expose] public section
 
 /-! # Clock density near the insertion
 

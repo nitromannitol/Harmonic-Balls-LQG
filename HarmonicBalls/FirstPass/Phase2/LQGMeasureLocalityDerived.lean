@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Proofs.Sec5.CircleAverageMeasurability
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+module
+
+public import Mathlib
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Proofs.Sec5.CircleAverageMeasurability
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+
+@[expose] public section
 
 /-!
 # Locality of the LQG measure (Fact 2.1 II), conditional on the circle-average link

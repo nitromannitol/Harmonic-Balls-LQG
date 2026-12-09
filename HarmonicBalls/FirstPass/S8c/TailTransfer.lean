@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8c.PhaseTail
-import HarmonicBalls.FirstPass.S8c.RootCount
+module
+
+public import HarmonicBalls.FirstPass.S8c.PhaseTail
+public import HarmonicBalls.FirstPass.S8c.RootCount
+
+@[expose] public section
 
 /-! # Transfer of the phase tail to the reference observations on the local domains
 
@@ -70,6 +74,5 @@ theorem localReference_ae_mem_of_tail {Ω : Type*} [MeasurableSpace Ω] (P : Mea
     simp only [Set.mem_ofPred_eq, recentredScalePred, hfp]
   rw [hset]
   exact hN
-
 
 end HarmonicBalls

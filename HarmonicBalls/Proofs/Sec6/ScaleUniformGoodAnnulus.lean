@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ScaleUniformCircleCrossing
-import HarmonicBalls.Proofs.Sec6.ScaleUniformInteriorNearby
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaleUniformCircleCrossing
+public import HarmonicBalls.Proofs.Sec6.ScaleUniformInteriorNearby
+
+@[expose] public section
 
 /-! # Scale-uniform good-annulus stability
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11c.ShiftObs11_7
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.FirstPass.S11c.ShiftObs11_7
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # Lemma 11.7, Cameron-Martin transfer to the Campbell reference observation (option A)

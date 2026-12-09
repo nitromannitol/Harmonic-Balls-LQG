@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.DilatePinch
+module
+
+public import HarmonicBalls.FirstPass.S11i.DilatePinch
+
+@[expose] public section
 
 /-!
 # The hypothesis `hcert` of `pinch_window_ae_of_cert`, reduced to the original model

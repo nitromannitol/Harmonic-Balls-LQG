@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.QuantitativeCollarMass
-import HarmonicBalls.Proofs.Sec6.SizeRatioSingularWeight
+module
+
+public import HarmonicBalls.Proofs.Sec6.QuantitativeCollarMass
+public import HarmonicBalls.Proofs.Sec6.SizeRatioSingularWeight
+
+@[expose] public section
 
 /-! # Relative mass bounds under singular Weyl weights
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.RationalTimeHoles
+module
+
+public import HarmonicBalls.Proofs.Sec10.RationalTimeHoles
+
+@[expose] public section
 
 /-! # Terminal exception in rational-time hole detection
 

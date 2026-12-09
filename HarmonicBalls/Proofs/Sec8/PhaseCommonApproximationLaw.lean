@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.FiniteMeasureApproximationLaw
-import HarmonicBalls.Proofs.Sec8.PhaseLocalLawTransfer
-import HarmonicBalls.Proofs.Sec8.CenteredMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec8.FiniteMeasureApproximationLaw
+public import HarmonicBalls.Proofs.Sec8.PhaseLocalLawTransfer
+public import HarmonicBalls.Proofs.Sec8.CenteredMeasureLaw
+
+@[expose] public section
 
 /-! # Local phase law from common normalized mass approximations
 

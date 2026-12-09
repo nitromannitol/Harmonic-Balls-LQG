@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.RootedGluing
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedGluing
+
+@[expose] public section
 
 /-!
 # rooted gluing with the internal physical metric (R2 repair)

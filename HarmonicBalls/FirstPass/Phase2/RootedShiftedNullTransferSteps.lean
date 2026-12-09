@@ -1,8 +1,12 @@
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmDMSConstant
-import HarmonicBalls.FirstPass.S8c.LocalObservation
-import HarmonicBalls.Proofs.Sec8.LocalSmoothShiftCutoff
+module
+
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmDMSConstant
+public import HarmonicBalls.FirstPass.S8c.LocalObservation
+public import HarmonicBalls.Proofs.Sec8.LocalSmoothShiftCutoff
+
+@[expose] public section
 
 /-! # Shifted-root null transfer: the local steps
 

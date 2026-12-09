@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs41
-import HarmonicBalls.FirstPass.Phase2.CampbellDerivedWrappers
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs41
+public import HarmonicBalls.FirstPass.Phase2.CampbellDerivedWrappers
+
+@[expose] public section
 
 /-!
 # Counted forms with the marked Campbell identity supplied

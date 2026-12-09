@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import Mathlib.Topology.Order.Monotone
+module
+
+public import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import Mathlib.Topology.Order.Monotone
+
+@[expose] public section
 
 /-! # Countably many possible right-continuity exceptions
 

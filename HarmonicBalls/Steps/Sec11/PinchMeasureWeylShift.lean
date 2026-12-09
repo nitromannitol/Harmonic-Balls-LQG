@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchFirstWeylPreservation
-import HarmonicBalls.Steps.Sec11.PinchLocalData
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchFirstWeylPreservation
+public import HarmonicBalls.Steps.Sec11.PinchLocalData
+
+@[expose] public section
 
 /-! # Weyl shifts of the measure in the second auxiliary event
 

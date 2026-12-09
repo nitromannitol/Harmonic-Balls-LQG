@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.UniformCentreExhaustion
-import HarmonicBalls.Steps.Sec4.ClusterLowerBound
-import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+module
+
+public import HarmonicBalls.Proofs.Sec5.UniformCentreExhaustion
+public import HarmonicBalls.Steps.Sec4.ClusterLowerBound
+public import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+
+@[expose] public section
 
 /-! # Uniform exhaustion of compact subsets
 
@@ -150,6 +154,5 @@ theorem ae_uniform_compact_entry_time
   intro R hR K L hK hL hKsub hLsub
   exact exists_uniform_compact_entry_time_of_volumeGrowth hω.1 hR (hω.2 R hR)
     hK hL hKsub hLsub
-
 
 end HarmonicBalls

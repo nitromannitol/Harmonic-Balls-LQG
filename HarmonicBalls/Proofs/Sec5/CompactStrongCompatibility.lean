@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CompactGeneralDomainCompatibility
-import HarmonicBalls.Steps.Sec5.StrongCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.CompactGeneralDomainCompatibility
+public import HarmonicBalls.Steps.Sec5.StrongCompatibility
+
+@[expose] public section
 
 /-! # Strong compatibility from compact general-domain clusters -/
 

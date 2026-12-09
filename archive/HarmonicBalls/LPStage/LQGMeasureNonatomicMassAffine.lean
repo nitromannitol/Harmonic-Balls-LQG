@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGMeasureInputs
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGMeasureInputs
+
+@[expose] public section
 
 /-!
 # The whole-plane GFF and its LQG measure under a complex affine map

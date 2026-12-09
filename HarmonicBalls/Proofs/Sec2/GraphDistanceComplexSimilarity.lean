@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGGraphDistance
+module
+
+public import HarmonicBalls.Defs.LQGGraphDistance
+
+@[expose] public section
 
 /-!
 # Complex similarity covariance of Liouville graph distance
@@ -106,6 +110,5 @@ theorem isLiouvilleGraphDimension_complex_similarity_iff (μ : Measure ℂ) (z w
     rw [liouvilleGraphDistance_complex_similarity μ _ z w r hr b]
   simp only [IsLiouvilleGraphDimension, he,
     liouvilleGraphDistance_complex_similarity μ _ z w r hr b]
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.LQGMetricAxiomsUniv
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.FirstPass.S11e
+module
+
+public import HarmonicBalls.FirstPass.Phase2.LQGMetricAxiomsUniv
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.FirstPass.S11e
+
+@[expose] public section
 
 /-!
 # The field axioms at `α₀ = 0` from the axioms of a γ-LQG metric

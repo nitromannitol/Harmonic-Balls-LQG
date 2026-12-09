@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.ReferenceNull
-import HarmonicBalls.FirstPass.S11i.RootedLocalLimit
-import HarmonicBalls.FirstPass.S11w
+module
+
+public import HarmonicBalls.FirstPass.S11i.ReferenceNull
+public import HarmonicBalls.FirstPass.S11i.RootedLocalLimit
+public import HarmonicBalls.FirstPass.S11w
+
+@[expose] public section
 
 /-!
 # Steps 6 and 7 of the Lean route for equation (34)

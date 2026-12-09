@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.JointSmoothShiftCircle
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointSmoothShiftCircle
+
+@[expose] public section
 
 /-! # Reduction of absolute circle decoders to radial references
 
@@ -40,6 +44,5 @@ theorem IsWholePlaneGFF.exists_joint_absolute_circle_shift_decoders_of_radial
   · filter_upwards [ae_all_iff.mpr hCe, hR] with ω hCω hRω n g hg hpin z hz
     rw [hCω n g hg z hz, hRω n g hg hpin]
     ring
-
 
 end HarmonicBalls

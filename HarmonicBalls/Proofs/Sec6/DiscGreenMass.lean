@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GreenTranslation
-import HarmonicBalls.Proofs.Potential.GreenPositivity
-import HarmonicBalls.Proofs.Potential.GreenBall
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenTranslation
+public import HarmonicBalls.Proofs.Potential.GreenPositivity
+public import HarmonicBalls.Proofs.Potential.GreenBall
+
+@[expose] public section
 
 /-! # Lower bounds for disc Green potentials
 

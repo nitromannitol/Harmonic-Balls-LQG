@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ComplementaryHoleCrossing
-import HarmonicBalls.Proofs.Sec6.HarnackIteration
+module
+
+public import HarmonicBalls.Proofs.Sec10.ComplementaryHoleCrossing
+public import HarmonicBalls.Proofs.Sec6.HarnackIteration
+
+@[expose] public section
 
 /-! # A whole annulus as a crossing in a complementary hole
 

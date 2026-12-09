@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.IntermediateFrontierCrossings
-import Mathlib.MeasureTheory.Measure.Hausdorff
+module
+
+public import HarmonicBalls.Proofs.Sec10.IntermediateFrontierCrossings
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+
+@[expose] public section
 
 /-! # Frontier length forced by multiple annular crossings -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11c.Identify
+module
+
+public import HarmonicBalls.FirstPass.S11c.Identify
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, nested closed dyadic squares on a common grid

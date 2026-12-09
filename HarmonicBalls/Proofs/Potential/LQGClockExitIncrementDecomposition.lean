@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExpectationConvergence
-import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExpectationConvergence
+public import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
+
+@[expose] public section
 
 /-! # Exit-time clock increments from unit-horizon increments
 

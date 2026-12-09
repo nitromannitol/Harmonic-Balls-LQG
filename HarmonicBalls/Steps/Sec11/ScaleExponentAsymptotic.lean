@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PowerBoundPunctureCriterion
+module
+
+public import HarmonicBalls.Steps.Sec11.PowerBoundPunctureCriterion
+
+@[expose] public section
 
 /-! # From small-scale exponents to discrete metric scales
 
@@ -67,6 +71,5 @@ theorem eventually_exponential_scale_bound_of_exponent_error
       C * ENNReal.ofReal (Real.exp (-θ * (s + (n : ℝ)))) :=
   eventually_exponential_scale_power_bound a s θ C
     (eventually_power_bound_of_exponent_error a q θ e C hθ he ha)
-
 
 end HarmonicBalls

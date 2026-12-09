@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.FixedSquareFrontierNull
+module
+
+public import HarmonicBalls.Proofs.Sec11.FixedSquareFrontierNull
+
+@[expose] public section
 
 /-!
 # Moments of the circle-average lognormal prefactor
@@ -119,6 +123,5 @@ theorem IsWholePlaneGFF.measure_circleAverage_lognormal_gt_le
   refine (measure_mono hsub).trans (hmarkov.trans ?_)
   gcongr
   exact hgff.lintegral_circleAverage_lognormal_rpow_le hL hL1 hR ξ q hz
-
 
 end HarmonicBalls

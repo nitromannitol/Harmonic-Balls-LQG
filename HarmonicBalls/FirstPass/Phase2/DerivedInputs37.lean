@@ -1,12 +1,16 @@
-import HarmonicBalls.FirstPass.Closure.Sec11
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs22
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs28
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs30
-import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
-import HarmonicBalls.FirstPass.S11d
-import HarmonicBalls.FirstPass.S11h.PinchCertificateProof11_17
-import HarmonicBalls.FirstPass.S11j.FieldAssembly11_15
+module
+
+public import HarmonicBalls.FirstPass.Closure.Sec11
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs22
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs28
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs30
+public import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
+public import HarmonicBalls.FirstPass.S11d
+public import HarmonicBalls.FirstPass.S11h.PinchCertificateProof11_17
+public import HarmonicBalls.FirstPass.S11j.FieldAssembly11_15
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 37: proved inputs supplied

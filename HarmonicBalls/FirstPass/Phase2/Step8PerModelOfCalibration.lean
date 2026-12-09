@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.Step8PerModelFrequency
-import HarmonicBalls.FirstPass.Phase2.DerivedInputsStep8Calibration
-import HarmonicBalls.FirstPass.S11i.GammaModel
-import HarmonicBalls.FirstPass.S11i.Step8Event
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8PerModelFrequency
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputsStep8Calibration
+public import HarmonicBalls.FirstPass.S11i.GammaModel
+public import HarmonicBalls.FirstPass.S11i.Step8Event
+
+@[expose] public section
 
 /-!
 # The per-model certificate frequency follows from the Step 8 identity

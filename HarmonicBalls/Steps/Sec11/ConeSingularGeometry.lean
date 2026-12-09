@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SizeRatioSingularWeight
+module
+
+public import HarmonicBalls.Proofs.Sec6.SizeRatioSingularWeight
+
+@[expose] public section
 
 /-! # Oscillation of the singular Weyl weight on cone annuli -/
 

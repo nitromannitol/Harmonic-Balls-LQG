@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.GoodWitnessStrict
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodWitnessStrict
+
+@[expose] public section
 
 /-! # Removing a rare compact obstacle from a witness
 

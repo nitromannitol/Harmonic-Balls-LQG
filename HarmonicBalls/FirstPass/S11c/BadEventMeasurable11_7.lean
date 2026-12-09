@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.Steps.Sec11.PinchJointMeasure
+module
+
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.Steps.Sec11.PinchJointMeasure
+
+@[expose] public section
 
 /-!
 # Lemma 11.7: joint measurability of the cone-mass event in the sample and the root

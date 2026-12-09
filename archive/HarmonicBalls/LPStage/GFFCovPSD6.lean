@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFFCovPSD2
-import HarmonicBalls.LPStage.GFFCovPSD5
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFFCovPSD2
+public import HarmonicBalls.LPStage.GFFCovPSD5
+
+@[expose] public section
 
 /-!
 # Logarithmic potentials, the unit circle, and the covariance decomposition

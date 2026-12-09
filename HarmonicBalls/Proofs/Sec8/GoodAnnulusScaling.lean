@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.GoodRadiusScaling
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodRadiusScaling
+
+@[expose] public section
 
 /-! # Dilation of the good-annulus condition -/
 

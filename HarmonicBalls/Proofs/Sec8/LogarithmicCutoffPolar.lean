@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.LogarithmicCutoff
-import HarmonicBalls.Proofs.Sec8.CircleDensityRadial
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec8.LogarithmicCutoff
+public import HarmonicBalls.Proofs.Sec8.CircleDensityRadial
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+@[expose] public section
 
 /-! # Polar integral for logarithmic-capacity cutoffs
 

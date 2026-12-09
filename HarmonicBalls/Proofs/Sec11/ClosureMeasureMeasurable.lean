@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.Closure.PinchEventTypeZero
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.PinchEventTypeZero
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-!
 # Lemma 11.12 at zero log-charge with the measurability of the LQG measure from the GFF (Section 11, draft lines 376–446)
@@ -92,6 +96,5 @@ theorem exists_pinchEvent_typeZero_fixed_of_raw_gff
           MeasurableSet A ∧ 0 < P A := by
   refine ⟨fixedU, fixedT, fixedQ', fixedQ, isPinchPointConfiguration_fixed, ?_⟩
   exact pinchEventPositive_typeZero_of_raw_gff isPinchPointConfiguration_fixed hraw
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.ClusterMassJump
+module
+
+public import HarmonicBalls.Proofs.Sec5.ClusterMassJump
+
+@[expose] public section
 
 /-! # Immediate cluster growth and the mass deficit -/
 

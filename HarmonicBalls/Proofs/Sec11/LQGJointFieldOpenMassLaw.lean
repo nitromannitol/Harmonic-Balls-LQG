@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.LQGJointFieldIntegralLaw
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.LQGJointFieldIntegralLaw
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-! # Joint laws of LQG open masses and field observables -/
 
@@ -54,6 +58,5 @@ theorem IsWholePlaneGFF.identDistrib_lqg_open_masses_with_observable
     · rfl
   exact ((IdentDistrib.of_ae_eq hd.aemeasurable_fst heq).symm.trans hd).trans
     (IdentDistrib.of_ae_eq hd.aemeasurable_snd heq')
-
 
 end HarmonicBalls

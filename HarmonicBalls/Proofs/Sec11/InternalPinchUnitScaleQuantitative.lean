@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchInitialScale
-import HarmonicBalls.Steps.Sec11.InternalPinchFixedPointQuantitative
-import HarmonicBalls.Proofs.Sec8.BirkhoffPort
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchInitialScale
+public import HarmonicBalls.Steps.Sec11.InternalPinchFixedPointQuantitative
+public import HarmonicBalls.Proofs.Sec8.BirkhoffPort
+
+@[expose] public section
 
 /-! # Unit-scale positivity and internal pinch density
 
@@ -78,7 +82,5 @@ theorem ae_internal_pinchBlockDensity_of_unitScale_stationary_lqg_event_of_lt_pr
   exact ae_internal_pinchBlockDensity_of_stationary_lqg_event_of_lt_prob hconfig M z
     hγ hγ₂ hα hgff hμ hD hmloc haxioms htrivial
     (pointwiseBirkhoff_of_latticeProb _ _ _) hstat' δ hδ' 
-
-
 
 end HarmonicBalls

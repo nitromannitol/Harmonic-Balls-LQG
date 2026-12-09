@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-!
 # The multiscale ball bound for `h^ℂ` around the origin from the rescaled fields

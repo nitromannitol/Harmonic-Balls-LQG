@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.SharpLocalizationMargins
+module
+
+public import HarmonicBalls.Proofs.Sec10.SharpLocalizationMargins
+
+@[expose] public section
 
 /-!
 # Boundary localization for contained clusters

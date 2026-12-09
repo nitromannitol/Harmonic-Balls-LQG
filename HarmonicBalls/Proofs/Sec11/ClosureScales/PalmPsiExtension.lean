@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmBorelExtension
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmBorelExtension
+
+@[expose] public section
 
 /-! # Route (A), Step M: the Palm identity for measurable functionals of the pairing (P3.5)
 

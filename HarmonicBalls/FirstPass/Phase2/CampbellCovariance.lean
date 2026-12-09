@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.GFF.FullObservableDilationMixing
-import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
+module
+
+public import HarmonicBalls.Proofs.GFF.FullObservableDilationMixing
+public import HarmonicBalls.Proofs.Sec6.ContinuousWeylCircleAverage
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+
+@[expose] public section
 
 /-!
 # Covariance facts for the Campbell identity of the whole-plane LQG measure

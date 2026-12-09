@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CountableCircleDecoder
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CountableCircleDecoder
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
+
+@[expose] public section
 
 /-! # Borel circle-limit decoder
 

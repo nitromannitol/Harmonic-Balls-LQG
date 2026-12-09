@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Sec6.PhaseCriterionThreeProbability
-import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
-import HarmonicBalls.Proofs.Sec6.SubrangePrevalenceMeasurable
-import HarmonicBalls.Proofs.Sec8.UniversalPhaseProbability
-import HarmonicBalls.Proofs.Sec6.DyadicMeasureScalingLaw
-import HarmonicBalls.Proofs.Sec6.CriterionThreeScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.PhaseCriterionThreeProbability
+public import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
+public import HarmonicBalls.Proofs.Sec6.SubrangePrevalenceMeasurable
+public import HarmonicBalls.Proofs.Sec8.UniversalPhaseProbability
+public import HarmonicBalls.Proofs.Sec6.DyadicMeasureScalingLaw
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeScaling
+
+@[expose] public section
 
 /-! # Phase criterion from translation covariance
 
@@ -57,7 +61,6 @@ theorem measure_subrange_prevalence_failure_translate_of_affine
           (∃ k : ℕ, r = (7 : ℝ)⁻¹ ^ k) ∧
             IsGoodAnnulus (affineMeasure γ hcirc μ 1 y ω) r z a b}.ncard : ℝ)} at heq
   simpa only [htransport] using heq
-
 
 /-- A subrange prevalence estimate gives a phase-uniform unit criterion
 without assuming a general coordinate-change law. -/
@@ -114,7 +117,6 @@ theorem exists_phase_uniform_unit_criterionThree_probability_of_affine
           (hN₀.trans (hN.trans hn)) (hy n) (hxy n) (hgood n hn)
     _ ≤ δ := hbound N hN F hF
 
-
 /-- Phase-uniform prevalence expressed using the phase criterion. -/
 theorem exists_phaseVeryGoodCriterionThree_probability_of_affine
     {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) {γ : ℝ}
@@ -135,7 +137,6 @@ theorem exists_phaseVeryGoodCriterionThree_probability_of_affine
   refine ⟨N₀, hN₀, ?_⟩
   intro N hN x phase
   simpa only [PhaseVeryGoodCriterionThree, mul_one] using hbound N hN x phase
-
 
 /-- A reference prevalence estimate bounds every whole-plane realization. -/
 theorem exists_universal_phaseCriterion_probability_of_affine
@@ -219,6 +220,5 @@ theorem exists_universal_dyadic_criterionThree_probability_of_affine
   intro N hN Ω _ P hC hcirc ν h hν hAff n
   rw [measure_criterionThree_failure_dyadic_of_affine hγ h hν hAff n N a b c hunit]
   simpa only [phaseVeryGoodCriterionThree_zero] using hbound N hN Ω P hC hcirc ν h hν 0
-
 
 end HarmonicBalls.Section6

@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchAnnulusConnected
-import HarmonicBalls.Steps.Sec11.PinchAuxiliaryThresholds
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchAnnulusConnected
+public import HarmonicBalls.Steps.Sec11.PinchAuxiliaryThresholds
+
+@[expose] public section
 
 /-! # Strict thresholds for the third auxiliary event
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ScaledPhaseCriterionGrid
-import HarmonicBalls.Proofs.Sec6.ScaledSubrangeGridProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledPhaseCriterionGrid
+public import HarmonicBalls.Proofs.Sec6.ScaledSubrangeGridProbability
+
+@[expose] public section
 
 /-! # One-scale third-criterion estimate
 

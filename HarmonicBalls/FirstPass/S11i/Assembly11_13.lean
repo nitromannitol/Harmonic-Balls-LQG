@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Closure.Sec11
+module
+
+public import HarmonicBalls.FirstPass.Closure.Sec11
+
+@[expose] public section
 
 /-!
 # Lemma 11.13 (canonical): assembly map with every available provider

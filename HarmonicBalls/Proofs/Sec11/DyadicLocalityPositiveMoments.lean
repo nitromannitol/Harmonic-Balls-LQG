@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.InternalDiameterPositiveMoment
-import HarmonicBalls.Proofs.Sec11.DyadicLocalityFiniteMoments
-import HarmonicBalls.Proofs.Sec11.PinchUnitScalesFiniteMoments
+module
+
+public import HarmonicBalls.Proofs.Sec11.InternalDiameterPositiveMoment
+public import HarmonicBalls.Proofs.Sec11.DyadicLocalityFiniteMoments
+public import HarmonicBalls.Proofs.Sec11.PinchUnitScalesFiniteMoments
+
+@[expose] public section
 
 /-! # Dyadic locality from positive diameter moments
 
@@ -117,7 +121,6 @@ theorem IsWholePlaneGFF.exists_dyadic_locality_criterion_of_positive_diameter_mo
     (by intro a ha b hb; exact hω a b (by simpa using ha.2) (by simpa using hb.2))
   exact hres x y (by simpa using hx.2) (by simpa using hy.2)
 
-
 open Classical in
 /-- At Liouville charge, finitely many base-metric diameter moments and
 positive unit-scale internal-pinch probability imply arbitrarily small
@@ -171,6 +174,5 @@ theorem IsWholePlaneGFF.exists_small_pinch_scales_of_unit_probability_and_positi
   filter_upwards [hfreq, hm] with ω hω hmetric r hr
   obtain ⟨n, hn, hevent⟩ := exists_small_dyadic_scale_of_positive_block_density hδ.1 hω r hr
   exact ⟨n, hn, hevent, pinchPointEvent_of_internalBounds hmetric hevent⟩
-
 
 end HarmonicBalls

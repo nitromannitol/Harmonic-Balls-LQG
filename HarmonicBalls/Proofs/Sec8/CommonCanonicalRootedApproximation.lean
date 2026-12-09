@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CanonicalRootedApproximation
-import HarmonicBalls.Proofs.Sec8.CommonContinuityApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.CanonicalRootedApproximation
+public import HarmonicBalls.Proofs.Sec8.CommonContinuityApproximation
+
+@[expose] public section
 
 /-! # Common continuity sets for canonical rooted approximations
 

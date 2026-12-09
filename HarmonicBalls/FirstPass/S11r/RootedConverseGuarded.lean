@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.RootedConverse
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedConverse
+
+@[expose] public section
 
 /-!
 # Guarded converse of the rooted metric identification on buffered windows
@@ -94,6 +98,5 @@ theorem ae_rootedLocalIdent_windowConverse_buffered_guarded {Ω : Type u} [Measu
   refine ⟨c, ρ, hc, hρ, hρD, fun x hx y hy => ?_⟩
   rw [← hobs]
   exact hid x hx y hy
-
 
 end HarmonicBalls

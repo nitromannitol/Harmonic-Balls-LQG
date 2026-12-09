@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.WeakUniquenessInclusions
-import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+module
+
+public import HarmonicBalls.Proofs.Sec9.WeakUniquenessInclusions
+public import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+
+@[expose] public section
 
 /-! # Weak uniqueness from volume growth and typical scales
 

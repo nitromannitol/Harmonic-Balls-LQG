@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.ReflectedRevuzFormula
-import LatticeProb.Prob.VitaliSquareBounded
-import LatticeProb.MeasureTheory.ExtOfLintegralCompactlySupported
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedRevuzFormula
+public import LatticeProb.Prob.VitaliSquareBounded
+public import LatticeProb.MeasureTheory.ExtOfLintegralCompactlySupported
+
+@[expose] public section
 
 /-!
 # Identification of the Revuz measure of a limit of clocks with densities

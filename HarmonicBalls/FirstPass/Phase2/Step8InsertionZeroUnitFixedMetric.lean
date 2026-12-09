@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.Step8HrefFixedMetric
-import HarmonicBalls.FirstPass.Phase2.Step8InsertionZeroUnitSeed
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8HrefFixedMetric
+public import HarmonicBalls.FirstPass.Phase2.Step8InsertionZeroUnitSeed
+
+@[expose] public section
 
 /-!
 # Step 8 of Lemma 11.13: insertion-zero unit frequency for one fixed LQG metric

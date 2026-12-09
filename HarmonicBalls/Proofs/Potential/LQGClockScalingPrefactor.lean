@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.LQGClockTimeChangeReduction
-import HarmonicBalls.Proofs.Sec6.BrownianScaling
-import HarmonicBalls.Proofs.Sec11.SingularCompactNull
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCCircleLaw
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockTimeChangeReduction
+public import HarmonicBalls.Proofs.Sec6.BrownianScaling
+public import HarmonicBalls.Proofs.Sec11.SingularCompactNull
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCCircleLaw
+
+@[expose] public section
 
 /-! # Scaling of the LQG clock of the inserted field
 

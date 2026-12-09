@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.PlanarGaussianCoordinate
+module
+
+public import HarmonicBalls.Proofs.Sec6.PlanarGaussianCoordinate
+
+@[expose] public section
 
 /-! # Decomposition of planar Gaussian difference quotients -/
 

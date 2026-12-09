@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.LateTimeHoles
-import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
+module
+
+public import HarmonicBalls.Proofs.Sec10.LateTimeHoles
+public import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
+
+@[expose] public section
 
 /-! # Quantitative packing of bounded holes
 

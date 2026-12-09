@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.JointPhaseFrequencyTransfer
-import HarmonicBalls.Proofs.Sec8.InsertedPhaseFrequencyEvent
+module
+
+public import HarmonicBalls.Proofs.Sec8.JointPhaseFrequencyTransfer
+public import HarmonicBalls.Proofs.Sec8.InsertedPhaseFrequencyEvent
+
+@[expose] public section
 
 /-! # A shared local phase-frequency certificate
 

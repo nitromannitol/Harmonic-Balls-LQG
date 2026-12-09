@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.GFF.PureGFFPfefferCrossingTightness
-import HarmonicBalls.Proofs.GFF.ContinuousShiftWeakMetricAxioms
-import HarmonicBalls.FirstPass.S11m.LocalDecoder
-import HarmonicBalls.Steps.Sec11.PinchLocalContraction
+module
+
+public import HarmonicBalls.Proofs.GFF.PureGFFPfefferCrossingTightness
+public import HarmonicBalls.Proofs.GFF.ContinuousShiftWeakMetricAxioms
+public import HarmonicBalls.FirstPass.S11m.LocalDecoder
+public import HarmonicBalls.Steps.Sec11.PinchLocalContraction
+
+@[expose] public section
 
 /-! # Axiom V of Pfeffer's Definition 1.6 for a whole-plane GFF plus a bounded continuous function
 

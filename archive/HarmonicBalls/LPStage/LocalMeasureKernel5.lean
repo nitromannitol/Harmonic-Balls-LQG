@@ -1,4 +1,8 @@
-import HarmonicBalls.LPStage.LocalMeasureKernel4
+module
+
+public import HarmonicBalls.LPStage.LocalMeasureKernel4
+
+@[expose] public section
 
 /-! # Common measure kernels for original and rooted field observations -/
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.ClusterLeftContinuity
-import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+module
+
+public import HarmonicBalls.Proofs.Sec5.ClusterLeftContinuity
+public import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+
+@[expose] public section
 
 /-! # Continuity at fixed time under mass scaling
 

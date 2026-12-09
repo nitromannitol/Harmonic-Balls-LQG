@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.AreaPunctureObstruction
-import HarmonicBalls.Proofs.Sec5.LaplacianScaling
-import HarmonicBalls.Proofs.Sec5.RestrictedClusterLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.AreaPunctureObstruction
+public import HarmonicBalls.Proofs.Sec5.LaplacianScaling
+public import HarmonicBalls.Proofs.Sec5.RestrictedClusterLocality
+
+@[expose] public section
 
 /-! # Inadmissibility for every positive multiple of area measure -/
 
@@ -65,6 +69,5 @@ theorem punctured_disc_infimum_not_admissible_of_area_lower_bound
   obtain ⟨w, hw, hn⟩ := exists_area_supersolution_neg_at_of_pos hz.1 ha haz ht hC
   exact leastSupersolutionOn_punctured_disc_not_mem_of_negative ha hz ht.le
     (supersolutions_mono_measure hμ hw) hn
-
 
 end HarmonicBalls

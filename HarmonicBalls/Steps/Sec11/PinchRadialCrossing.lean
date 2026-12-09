@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.LocalPathLength
-import HarmonicBalls.Steps.Sec11.PinchInequalities
+module
+
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+public import HarmonicBalls.Steps.Sec11.PinchInequalities
+
+@[expose] public section
 
 /-! # Radial crossings for the pinch-point argument
 

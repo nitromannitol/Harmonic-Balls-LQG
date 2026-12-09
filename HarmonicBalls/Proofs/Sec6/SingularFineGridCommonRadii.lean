@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.FineGridCommonRadii
-import HarmonicBalls.Proofs.Sec6.SingularMiddleAnnulusSmallTolerance
+module
+
+public import HarmonicBalls.Proofs.Sec6.FineGridCommonRadii
+public import HarmonicBalls.Proofs.Sec6.SingularMiddleAnnulusSmallTolerance
+
+@[expose] public section
 
 /-! # Common nearby-centre radii for singular LQG
 

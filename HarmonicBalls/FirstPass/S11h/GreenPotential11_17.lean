@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11h.GreenKernel11_17
+module
+
+public import HarmonicBalls.FirstPass.S11h.GreenKernel11_17
+
+@[expose] public section
 
 /-!
 # Lemma 11.17: the annulus Green potential as a supremum over a countable set

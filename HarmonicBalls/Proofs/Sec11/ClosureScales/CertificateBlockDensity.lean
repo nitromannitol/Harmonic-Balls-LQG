@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchStationaryMean
-import HarmonicBalls.Steps.Sec11.PinchPositiveDensity
-import HarmonicBalls.Proposed.Birkhoff
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchStationaryMean
+public import HarmonicBalls.Steps.Sec11.PinchPositiveDensity
+public import HarmonicBalls.Proposed.Birkhoff
+
+@[expose] public section
 
 /-!
 # Frozen pinch block density from a certificate family at the origin

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.OpenBoundaryJumpModel
-import HarmonicBalls.Proofs.Sec5.InteriorHausdorffContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.OpenBoundaryJumpModel
+public import HarmonicBalls.Proofs.Sec5.InteriorHausdorffContinuity
+
+@[expose] public section
 
 /-! # Interior continuity and boundary contact
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedClockOptionalAdditivity
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedClockOptionalAdditivity
+
+@[expose] public section
 
 /-!
 # The semigroup property of the time change of reflected Brownian motion by a clock

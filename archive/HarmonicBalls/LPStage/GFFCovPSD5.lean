@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFFCovPSD4
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFFCovPSD4
+
+@[expose] public section
 
 /-!
 # Frullani representation of the logarithmic energy, and conditional negativity

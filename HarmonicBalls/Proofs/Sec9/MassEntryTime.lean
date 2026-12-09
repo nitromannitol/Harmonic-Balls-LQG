@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.JointMassRepresentatives
+module
+
+public import HarmonicBalls.Proofs.Sec9.JointMassRepresentatives
+
+@[expose] public section
 
 /-! # Entry time for a mass-parametrized subharmonic-ball family
 

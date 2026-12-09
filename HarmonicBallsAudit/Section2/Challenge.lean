@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Cited.Section2Facts
+module
+
+public import HarmonicBalls.FirstPass.Cited.Section2Facts
+
+@[expose] public section
 
 universe u
 

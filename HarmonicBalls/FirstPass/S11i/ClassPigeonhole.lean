@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Measure pigeonhole over four classes (Lemma 11.12 replacement, Theorem 2)

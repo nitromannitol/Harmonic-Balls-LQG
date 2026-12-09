@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ConeSingularUniform
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeSingularUniform
+
+@[expose] public section
 
 /-! # Universal singular cone-event witnesses -/
 

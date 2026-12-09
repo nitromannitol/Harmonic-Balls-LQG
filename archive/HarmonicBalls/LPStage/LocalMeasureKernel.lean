@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! # A measurable decoder of Radon measures from countably many compactly supported tests -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.ExceptionalStartingAtoms
+module
+
+public import HarmonicBalls.Proofs.Sec8.ExceptionalStartingAtoms
+
+@[expose] public section
 
 /-! # Reduction to concentrated bad witnesses
 

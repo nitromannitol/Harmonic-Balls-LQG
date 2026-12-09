@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusMassOdometer
-import HarmonicBalls.Proofs.Sec2.Assembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassOdometer
+public import HarmonicBalls.Proofs.Sec2.Assembly
+
+@[expose] public section
 
 /-! # Lemma 6.8 from LQG inputs
 

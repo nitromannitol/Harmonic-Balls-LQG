@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
-import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
-import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+module
+
+public import HarmonicBalls.Proofs.Sec11.ModConstPairingLaw
+public import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
+public import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+
+@[expose] public section
 
 /-!
 # Generator-level composition for the exterior mass

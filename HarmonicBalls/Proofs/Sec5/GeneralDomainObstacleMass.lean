@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainNoncontactHarmonicity
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainNoncontactHarmonicity
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
+
+@[expose] public section
 
 /-! # General-domain obstacle mass
 
@@ -62,7 +66,6 @@ theorem hasLaplacian_general_green {U : Set ℂ} (hU : IsOpen U)
   rw [he, integral_add (integrable_mul_laplacian_of_test hd.1 hφ)
     (integrable_mul_laplacian_of_test hhL.1 hφ), hhφ, add_zero]
   exact hdφ
-
 
 /-- The actual infimum lies above its Green obstacle away from the pole. -/
 theorem green_obstacle_le_leastSupersolutionOn
@@ -282,9 +285,5 @@ theorem general_clusterOn_mass_le_of_compact_containment
     μ (clusterOn μ U z t) ≤ ENNReal.ofReal t := by
   obtain ⟨ν, -, -, hm⟩ := general_odometer_mass_of_compact_containment hμ hR hV hU hsub hz ht hcl
   exact le_trans (le_add_right le_rfl) (le_of_eq hm)
-
-
-
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Frozen.S11d
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11d
+
+@[expose] public section
 
 /-! # Measurability of the weighted internal metric: reduction to one deterministic fact
 

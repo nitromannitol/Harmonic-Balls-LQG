@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec11.AnnulusMassComparison
-import HarmonicBalls.Proofs.Sec11.NotLipschitz
-import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+module
+
+public import HarmonicBalls.Proofs.Sec11.AnnulusMassComparison
+public import HarmonicBalls.Proofs.Sec11.NotLipschitz
+public import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+
+@[expose] public section
 
 /-! # Consequences of the annulus comparison -/
 

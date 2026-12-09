@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootRelativeCollar
-import HarmonicBalls.Proofs.Sec6.RelativeCollarTransferProbability
-import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
-import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootRelativeCollar
+public import HarmonicBalls.Proofs.Sec6.RelativeCollarTransferProbability
+public import HarmonicBalls.Proofs.Sec6.PhaseGridApprox
+public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+
+@[expose] public section
 
 /-! # Fixed relative displacement from summable rooted collar failures
 

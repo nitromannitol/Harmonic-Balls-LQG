@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.RootedNearbyAnnulusCounts
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusJointMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedNearbyAnnulusCounts
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusJointMeasurability
+
+@[expose] public section
 
 /-! # Annulus counts for dominated root sampling
 

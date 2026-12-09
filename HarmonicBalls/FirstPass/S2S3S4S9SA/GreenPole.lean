@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S2S3S4S9SA
-import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
+module
+
+public import HarmonicBalls.FirstPass.S2S3S4S9SA
+public import HarmonicBalls.Proofs.Sec8.GreenKernelContinuity
+
+@[expose] public section
 
 /-!
 # Proposition 2.3 with the pole clause

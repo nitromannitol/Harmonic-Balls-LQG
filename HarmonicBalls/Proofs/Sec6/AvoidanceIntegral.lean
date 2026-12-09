@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
-import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
+public import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+
+@[expose] public section
 
 /-! # Integrated Brownian avoidance probabilities -/
 

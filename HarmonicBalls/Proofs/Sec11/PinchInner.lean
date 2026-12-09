@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchInequalities
-import HarmonicBalls.Steps.Sec11.ApproximatePaths
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchInequalities
+public import HarmonicBalls.Steps.Sec11.ApproximatePaths
+
+@[expose] public section
 
 /-!
 # The inner inclusion of Lemma 11.14

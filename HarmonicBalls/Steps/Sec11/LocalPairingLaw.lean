@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.GFF
-import Mathlib.MeasureTheory.Measure.Trim
-import Mathlib.MeasureTheory.Measure.AbsolutelyContinuous
+module
+
+public import HarmonicBalls.Defs.GFF
+public import Mathlib.MeasureTheory.Measure.Trim
+public import Mathlib.MeasureTheory.Measure.AbsolutelyContinuous
+
+@[expose] public section
 
 /-! # Local pairing laws
 
@@ -82,6 +86,5 @@ theorem fieldSigmaAlgebra_trim_absolutelyContinuous_of_pairing_law
   rw [trim_measurableSet_eq hm hs] at hQs ⊢
   rw [← Measure.map_apply hf ht] at hQs ⊢
   exact hAC hQs
-
 
 end HarmonicBalls

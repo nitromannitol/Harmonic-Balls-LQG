@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.SigmaFiniteDensitySourceFreeHarmonicity
+module
+
+public import HarmonicBalls.Proofs.Potential.SigmaFiniteDensitySourceFreeHarmonicity
+
+@[expose] public section
 
 /-! # Local uniform convergence of source-free Green potentials
 

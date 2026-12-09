@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularFineGridCommonRadii
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularFineGridCommonRadii
+
+@[expose] public section
 
 /-! # Common singular good-annulus radii in the middle annulus
 

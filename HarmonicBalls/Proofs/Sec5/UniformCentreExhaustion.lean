@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.DiscClusterExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec5.DiscClusterExhaustion
+
+@[expose] public section
 
 /-! # Late-time exhaustion uniformly over compact sets of centres
 
@@ -113,6 +117,5 @@ theorem ae_uniform_centre_large_time_exhaustion
   filter_upwards [hV] with ω hω
   intro R hR K hK ε hε
   exact uniform_centre_large_time_exhaustion_of_volumeGrowth hω.1 hR (hω.2 R hR) hK hε
-
 
 end HarmonicBalls

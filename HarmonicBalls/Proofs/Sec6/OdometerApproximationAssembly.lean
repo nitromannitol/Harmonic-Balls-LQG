@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.OdometerPoleRemoval
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusDecayAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.OdometerPoleRemoval
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusDecayAssembly
+
+@[expose] public section
 
 /-! # The odometer comparison from compact-local subharmonic approximation -/
 

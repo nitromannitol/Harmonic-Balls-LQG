@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExistenceProved
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCL1Rate
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExistenceProved
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCL1Rate
+
+@[expose] public section
 
 /-! # Field increment bounds at an arbitrary normalization radius
 

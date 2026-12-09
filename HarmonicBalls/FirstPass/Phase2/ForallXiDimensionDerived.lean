@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.ForallXiDecodersDerived
-import HarmonicBalls.FirstPass.Phase2.LQGGraphDimensionDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.ForallXiDecodersDerived
+public import HarmonicBalls.FirstPass.Phase2.LQGGraphDimensionDerived
+
+@[expose] public section
 
 /-!
 # The forall-`ξ` results without the dimension input

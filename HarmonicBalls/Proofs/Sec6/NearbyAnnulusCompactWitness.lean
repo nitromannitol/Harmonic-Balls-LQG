@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.NearbyAnnulusCollar
-import HarmonicBalls.Proofs.Sec6.CircleCrossingProbability
-import HarmonicBalls.Proofs.Sec6.UniformCollarReturn
-import Mathlib.MeasureTheory.Measure.RegularityCompacts
+module
+
+public import HarmonicBalls.Proofs.Sec6.NearbyAnnulusCollar
+public import HarmonicBalls.Proofs.Sec6.CircleCrossingProbability
+public import HarmonicBalls.Proofs.Sec6.UniformCollarReturn
+public import Mathlib.MeasureTheory.Measure.RegularityCompacts
+
+@[expose] public section
 
 /-! # Compact obstacles for annular witness transfer -/
 

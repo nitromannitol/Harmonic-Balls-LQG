@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11ae
+module
+
+public import HarmonicBalls.FirstPass.S11ae
+
+@[expose] public section
 
 /-! # Metric part of the second local event
 

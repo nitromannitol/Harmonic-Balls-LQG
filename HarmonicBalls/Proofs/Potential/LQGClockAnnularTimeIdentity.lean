@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
-import HarmonicBalls.Defs.LBM
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
+public import HarmonicBalls.Defs.LBM
+
+@[expose] public section
 
 /-! # Annular clock time integrals
 
@@ -81,7 +85,6 @@ theorem ae_annular_inserted_occupation_eq_time_integral
     · rfl
   rw [← heq]
   exact stopped_occupation_integral_eq_time b T F hF
-
 
 /-- The annular occupation increment is the integral of the actual inserted
 clock density difference over the same bounded path-dependent horizon. -/

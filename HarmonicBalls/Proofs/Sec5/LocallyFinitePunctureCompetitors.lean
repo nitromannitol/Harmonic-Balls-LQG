@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFinitePointRemoval
-import HarmonicBalls.Proofs.Sec5.FinitePunctureStrongCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFinitePointRemoval
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureStrongCompatibility
+
+@[expose] public section
 
 /-! # Competitors after locally finite deletion -/
 

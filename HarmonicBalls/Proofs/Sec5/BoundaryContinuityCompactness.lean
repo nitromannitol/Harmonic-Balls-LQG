@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec5.ContinuityAssembly
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import HarmonicBalls.Steps.Sec5.ContinuityAssembly
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 /-!
 # Compactness reduction for right continuity

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11c.BadEventMeasurable11_7
+module
+
+public import HarmonicBalls.FirstPass.S11c.BadEventMeasurable11_7
+
+@[expose] public section
 
 /-!
 # Lemma 11.7: measurability of the local bad set

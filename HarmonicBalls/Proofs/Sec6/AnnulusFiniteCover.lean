@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Annuli
-import Mathlib.Topology.MetricSpace.Pseudo.Basic
+module
+
+public import HarmonicBalls.Defs.Annuli
+public import Mathlib.Topology.MetricSpace.Pseudo.Basic
+
+@[expose] public section
 
 /-! # Finite covers of annuli
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GermConditionalKernel
-import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+module
+
+public import HarmonicBalls.Proofs.Sec8.GermConditionalKernel
+public import HarmonicBalls.Proofs.Sec5.LocalMeasureEvaluations
+
+@[expose] public section
 
 /-! # Normalized LQG measure from the ordinary local field -/
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec2.ScaledBallMass
-import HarmonicBalls.Proofs.Sec2.AffineField
-import HarmonicBalls.Proofs.Sec2.Mixture
+module
+
+public import HarmonicBalls.Proofs.Sec2.ScaledBallMass
+public import HarmonicBalls.Proofs.Sec2.AffineField
+public import HarmonicBalls.Proofs.Sec2.Mixture
+
+@[expose] public section
 
 /-!
 # Ding-Gwynne Lemma 3.8 for the rescaled fields, uniformly in the scale

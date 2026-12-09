@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section5
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+module
+
+public import HarmonicBalls.Draft.Section5
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+
+@[expose] public section
 
 /-! # Subharmonic balls and harmonic tests
 

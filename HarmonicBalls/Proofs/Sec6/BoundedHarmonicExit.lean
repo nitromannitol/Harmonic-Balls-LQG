@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.HarmonicCompactExtension
-import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+module
+
+public import HarmonicBalls.Proofs.Sec6.HarmonicCompactExtension
+public import HarmonicBalls.Proofs.Sec6.PlanarBrownianGenerator
+
+@[expose] public section
 
 /-! # Brownian exit representation for bounded harmonic functions
 

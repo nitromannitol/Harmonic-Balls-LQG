@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11r
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Defs.LQGMetric
+module
+
+public import HarmonicBalls.FirstPass.S11r
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Defs.LQGMetric
+
+@[expose] public section
 
 /-!
 # Insertion-`γ` model on the realization of an insertion-`α₀` model

@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec10.CrossingScaling
-import HarmonicBalls.Proofs.Sec10.SharpLocalizationMargins
-import HarmonicBalls.Proofs.Sec10.JordanScaling
-import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
-import HarmonicBalls.Proofs.Sec10.CompactCenterCrossings
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingScaling
+public import HarmonicBalls.Proofs.Sec10.SharpLocalizationMargins
+public import HarmonicBalls.Proofs.Sec10.JordanScaling
+public import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+public import HarmonicBalls.Proofs.Sec10.CompactCenterCrossings
+
+@[expose] public section
 
 /-!
 # Crossing bounds from a larger disc

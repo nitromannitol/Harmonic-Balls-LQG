@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LQGMetric
-import Mathlib.Topology.EMetricSpace.BoundedVariation
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
+
+@[expose] public section
 
 /-! # Subdivided paths and internal metrics of pieces
 

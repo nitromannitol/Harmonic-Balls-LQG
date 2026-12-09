@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec7.AnnulusMass
-import HarmonicBalls.Proofs.Sec7.LatticeApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec7.AnnulusMass
+public import HarmonicBalls.Proofs.Sec7.LatticeApproximation
+
+@[expose] public section
 
 /-!
 # The mass estimate in the Section 7 circle barrier

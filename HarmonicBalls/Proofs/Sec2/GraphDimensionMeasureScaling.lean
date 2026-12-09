@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec2.GraphDimensionScaleInterpolation
+module
+
+public import HarmonicBalls.Proofs.Sec2.GraphDimensionScaleInterpolation
+
+@[expose] public section
 
 /-!
 # Mass normalization of Liouville graph distance
@@ -99,6 +103,5 @@ theorem isLiouvilleGraphDimension_smul_iff {μ : Measure ℂ} {z w : ℂ} {d c :
       inv_mul_cancel₀ (ne_of_gt hc), ENNReal.ofReal_one, one_smul] using h'
   · intro h
     exact h.smul hc
-
 
 end HarmonicBalls

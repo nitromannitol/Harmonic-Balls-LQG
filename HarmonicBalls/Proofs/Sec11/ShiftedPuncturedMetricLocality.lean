@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PuncturedSingularMetricLocality
-import HarmonicBalls.Proofs.Sec11.ShiftedSingularMetricLocality
+module
+
+public import HarmonicBalls.Proofs.Sec11.PuncturedSingularMetricLocality
+public import HarmonicBalls.Proofs.Sec11.ShiftedSingularMetricLocality
+
+@[expose] public section
 
 /-! # Locality on nested punctured domains
 
@@ -103,6 +107,5 @@ theorem IsWholePlaneGFF.exists_modConst_nested_internal_singularMetric_away_zero
     ψ hψ hψint
     (h.exists_shifted_internal_singularMetric_away_zero 𝔇 h𝔇 hD hmetric
       (fun ω => -hC ω ψ) hc hV hVU hr haway)
-
 
 end HarmonicBalls

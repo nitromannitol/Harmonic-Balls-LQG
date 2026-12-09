@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11m.ClearanceLocal
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import HarmonicBalls.Steps.Sec11.InternalMetricPaths
-import HarmonicBalls.Steps.Sec11.LocalPathLength
-import HarmonicBalls.FirstPass.S11r.CurveLengthPieces
-import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
-import HarmonicBalls.FirstPass.S11m.Finiteness
+module
+
+public import HarmonicBalls.FirstPass.S11m.ClearanceLocal
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+public import HarmonicBalls.FirstPass.S11r.CurveLengthPieces
+public import HarmonicBalls.Steps.Sec11.WeylPathConcatenation
+public import HarmonicBalls.FirstPass.S11m.Finiteness
+
+@[expose] public section
 
 /-!
 # Internalization of the localized clearance chains

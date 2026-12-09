@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Proofs.GFF.CoordinateModification
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Proofs.GFF.CoordinateModification
+
+@[expose] public section
 
 /-!
 # The axioms of an LQG metric on probability spaces of every universe

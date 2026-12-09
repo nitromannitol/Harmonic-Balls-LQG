@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ConeConclusion
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConeConclusion
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-! # Lemma 11.5 from cone scales and annulus comparison -/
 

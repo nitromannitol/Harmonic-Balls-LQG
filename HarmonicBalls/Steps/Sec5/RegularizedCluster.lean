@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.RegularizedMeasure
-import HarmonicBalls.Steps.Sec5.ClusterContinuity
-import HarmonicBalls.Draft.Section3
+module
+
+public import HarmonicBalls.Proofs.Sec5.RegularizedMeasure
+public import HarmonicBalls.Steps.Sec5.ClusterContinuity
+public import HarmonicBalls.Draft.Section3
+
+@[expose] public section
 
 /-!
 # Proposition 5.4 from exit time and Hausdorff continuity

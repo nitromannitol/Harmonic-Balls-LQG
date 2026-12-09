@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Patching local LQG measure decoders over a countable cover of `ℂ \ {0}`

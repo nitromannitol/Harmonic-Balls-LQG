@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LQGFrequencyFromRatios
-import HarmonicBalls.Proofs.Sec8.AENormalizedRestriction
+module
+
+public import HarmonicBalls.Proofs.Sec8.LQGFrequencyFromRatios
+public import HarmonicBalls.Proofs.Sec8.AENormalizedRestriction
+
+@[expose] public section
 
 /-! # Origin good scales from almost-everywhere normalized restrictions
 
@@ -65,7 +69,6 @@ theorem ae_eventually_lqg_goodScaleCount_of_ae_normalizedRestriction
     hGFF hμ hatom hAff hCC β N₀ a b C₁m C₁p C₂m C₂p C₃ m ζ ha hpolar
     germ r hr hcofinal hrmono hgmono hlocal htrivial hq
 
-
 open Classical MarkovProcess in
 /-- Uniform parameter choice for the origin good-scale estimate, conditional
 on point avoidance, almost-sure normalized measure versions, triviality of the
@@ -117,6 +120,5 @@ theorem origin_many_good_scales_of_ae_normalizedRestriction
     dyadicScale_pos dyadicScale_germ_cofinal.2 dyadicScale_germ_cofinal.1
     (monotone_fieldSigmaAlgebraModConst_ball α₀ hC 0) hrep htrivial hδ.1.le hδζ
     (hfail Ω P hC hcirc μ hGFF hμ hAff hCC 0)
-
 
 end HarmonicBalls

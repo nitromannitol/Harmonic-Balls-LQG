@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.UniqueComplementFrontier
-import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec10.UniqueComplementFrontier
+public import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+
+@[expose] public section
 
 /-! # Local connectivity from volume growth and LQG existence
 

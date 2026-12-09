@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFFCovPSD1
-import HarmonicBalls.LPStage.GFFCovPSD3
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFFCovPSD1
+public import HarmonicBalls.LPStage.GFFCovPSD3
+
+@[expose] public section
 
 /-!
 # Gaussian positive semidefiniteness of the smeared logarithmic kernel

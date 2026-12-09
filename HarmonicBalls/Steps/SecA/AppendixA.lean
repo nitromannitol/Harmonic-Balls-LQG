@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.SecA.ObstacleConservationOfMass
-import HarmonicBalls.Steps.SecA.ObstacleMonotone
-import HarmonicBalls.Steps.SecA.ObstacleCompatibility
+module
+
+public import HarmonicBalls.Steps.SecA.ObstacleConservationOfMass
+public import HarmonicBalls.Steps.SecA.ObstacleMonotone
+public import HarmonicBalls.Steps.SecA.ObstacleCompatibility
+
+@[expose] public section
 
 /-!
 # Appendix A from its steps

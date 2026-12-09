@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.FineGridSmallTolerance
-import HarmonicBalls.Proofs.Sec6.JointCollarSameRadii
+module
+
+public import HarmonicBalls.Proofs.Sec6.FineGridSmallTolerance
+public import HarmonicBalls.Proofs.Sec6.JointCollarSameRadii
+
+@[expose] public section
 
 /-! # Common good-annulus radii near fine-grid centres
 
@@ -83,6 +87,5 @@ theorem exists_common_goodAnnulus_fineGrid_smallTolerance
   apply (hω.1 z hz).trans
   simp only [T, Set.mem_ofPred_eq, and_assoc] at hcount
   exact_mod_cast hcount
-
 
 end HarmonicBalls.Section6

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
-import Mathlib.Analysis.Normed.Module.Convex
+module
+
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
+public import Mathlib.Analysis.Normed.Module.Convex
+
+@[expose] public section
 
 /-! # Green potentials of dominated measures on translated discs
 

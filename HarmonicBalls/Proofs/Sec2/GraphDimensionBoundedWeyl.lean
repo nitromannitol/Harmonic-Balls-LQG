@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec2.GraphDimensionComparableMeasures
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.Proofs.Sec2.GraphDimensionComparableMeasures
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-!
 # Graph dimension under bounded Weyl perturbations
@@ -58,6 +62,5 @@ theorem ae_lqgLimit_addCircleAverage_graphDimension
     have h := mul_le_mul_of_nonneg_left (hB x) (abs_nonneg γ)
     rw [← abs_mul] at h
     first | exact (abs_le.mp h).1 | exact (abs_le.mp h).2
-
 
 end HarmonicBalls

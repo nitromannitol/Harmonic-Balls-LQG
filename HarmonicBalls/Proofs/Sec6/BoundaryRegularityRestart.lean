@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.BrownianHittingTransfer
-import HarmonicBalls.Proofs.Sec6.CollarReturnOuterApprox
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianHittingTransfer
+public import HarmonicBalls.Proofs.Sec6.CollarReturnOuterApprox
+
+@[expose] public section
 
 /-! # Boundary regularity by restarting Brownian motion
 

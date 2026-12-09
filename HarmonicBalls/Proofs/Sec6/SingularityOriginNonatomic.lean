@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.NonpositiveSingularityNonatomic
-import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+module
+
+public import HarmonicBalls.Proofs.Sec6.NonpositiveSingularityNonatomic
+public import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+
+@[expose] public section
 
 /-! # Absence of an atom at the logarithmic singularity -/
 

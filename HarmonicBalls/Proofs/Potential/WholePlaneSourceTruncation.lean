@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.GeneralDomainFiniteSourceCorrection
-import HarmonicBalls.Proofs.Potential.LogPotentialExceptionalSet
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.GeneralDomainFiniteSourceCorrection
+public import HarmonicBalls.Proofs.Potential.LogPotentialExceptionalSet
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! # Whole-plane source truncation
 
@@ -117,6 +121,5 @@ theorem wholePlane_source_truncation_ae {K : Set ℂ} {ν : Measure ℂ}
     (fun n : ℕ => ball (0 : ℂ) n) _).2 (fun n =>
       (wholePlane_source_truncation_on hK hν isBounded_ball E hE hmono hcover).1)
   simpa only [Metric.iUnion_ball_nat, Measure.restrict_univ] using h
-
 
 end HarmonicBalls

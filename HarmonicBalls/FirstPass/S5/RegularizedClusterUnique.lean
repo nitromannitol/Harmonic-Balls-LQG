@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.FamilyUniqueness
+module
+
+public import HarmonicBalls.Proofs.Sec5.FamilyUniqueness
+
+@[expose] public section
 
 /-!
 # Determination of the regularized cluster family (Proposition 5.6, Lemma 5.8)

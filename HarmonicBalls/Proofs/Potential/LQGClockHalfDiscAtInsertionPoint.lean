@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertionPointInner
-import HarmonicBalls.Proofs.Potential.ClockConvergenceInProbability
-import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscAwayFromInsertion
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertionPointInner
+public import HarmonicBalls.Proofs.Potential.ClockConvergenceInProbability
+public import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscAwayFromInsertion
+
+@[expose] public section
 
 /-! # Half-disc clocks for Brownian motion started at the insertion point
 

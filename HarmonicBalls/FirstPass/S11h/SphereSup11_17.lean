@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import HarmonicBalls.FirstPass.S11j.CertificateE1
-import HarmonicBalls.FirstPass.S11h.OuterDiamFinite
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import HarmonicBalls.FirstPass.S11j.CertificateE1
+public import HarmonicBalls.FirstPass.S11h.OuterDiamFinite
+
+@[expose] public section
 
 /-!
 # Lemma 11.17: the closed corridor is continuous on an open set inside it

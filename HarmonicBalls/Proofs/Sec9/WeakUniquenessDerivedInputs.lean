@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec2.SingularAtomAtZero
-import HarmonicBalls.Proofs.Sec3.DerivedInputAssembly
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
-import Lean.Elab.Command
-import Lean.Util.CollectAxioms
+module
+
+public import HarmonicBalls.Proofs.Sec2.SingularAtomAtZero
+public import HarmonicBalls.Proofs.Sec3.DerivedInputAssembly
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+public import Lean.Elab.Command
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
 
 /-! # Weak Proposition 9.2 from the staged measure inputs and the open Lemma 8.2
 

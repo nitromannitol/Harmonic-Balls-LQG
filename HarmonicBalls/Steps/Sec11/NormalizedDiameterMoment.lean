@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ExponentialCircleAverageTail
-import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+module
+
+public import HarmonicBalls.Steps.Sec11.ExponentialCircleAverageTail
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+
+@[expose] public section
 
 /-! # Normalized internal-diameter moments
 
@@ -112,7 +116,5 @@ theorem exists_scaled_ball_criterion_of_normalized_moments
         (fun ω => ξ * hcirc ω (Real.exp (-(s + n))) 0) (X n i) _ _ η κ n (hbound n i hi)
     _ ≤ C * q ^ n := measure_exp_threshold_le_of_lintegral_le P (X n i) C
       (η - κ) n (hmeas n i hi) (hmoment n i hi)
-
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.CircleAverageRadialIncrements
-import LatticeProb.Prob.BrownianPathLaws.BrownianMomentsCore
+module
+
+public import HarmonicBalls.Proofs.GFF.CircleAverageRadialIncrements
+public import LatticeProb.Prob.BrownianPathLaws.BrownianMomentsCore
+
+@[expose] public section
 
 /-! # Fourth moments of log-radius circle-average increments
 
@@ -71,6 +75,5 @@ theorem IsWholePlaneGFF.integral_logRadius_circle_increment_fourth_le
       3 * |s - t| ^ 2 := by
   simpa only [(show Even 4 by decide).pow_abs] using
     (h.integral_logRadius_circle_increment_fourth s t).le
-
 
 end HarmonicBalls

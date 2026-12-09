@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec2.SingularWeight
-import HarmonicBalls.Proofs.Sec2.MultiscaleMass
+module
+
+public import HarmonicBalls.Proofs.Sec2.SingularWeight
+public import HarmonicBalls.Proofs.Sec2.MultiscaleMass
+
+@[expose] public section
 
 /-!
 # The ball clause of Lemma 2.4 from the multiscale bound for `h^ℂ` and the singular weight

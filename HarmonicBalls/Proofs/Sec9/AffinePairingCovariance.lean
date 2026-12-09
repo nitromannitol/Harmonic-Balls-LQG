@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.AffineMixedCovariance
-import HarmonicBalls.Proofs.Sec9.WholePlaneCovAffine
-import HarmonicBalls.Proofs.Sec8.CircleDensityDoubleLog
+module
+
+public import HarmonicBalls.Proofs.Sec9.AffineMixedCovariance
+public import HarmonicBalls.Proofs.Sec9.WholePlaneCovAffine
+public import HarmonicBalls.Proofs.Sec8.CircleDensityDoubleLog
+
+@[expose] public section
 
 /-! # Affine transformation of pairing covariances
 

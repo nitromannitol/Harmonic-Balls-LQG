@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.ForallXiCalibrationDerived
-import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementR4Derived
-import HarmonicBalls.FirstPass.Phase2.LQGXiCanonical
-import HarmonicBalls.FirstPass.Phase2.CanonicalDecodersCanonXi
+module
+
+public import HarmonicBalls.FirstPass.Phase2.ForallXiCalibrationDerived
+public import HarmonicBalls.FirstPass.Phase2.LocalMetricReplacementR4Derived
+public import HarmonicBalls.FirstPass.Phase2.LQGXiCanonical
+public import HarmonicBalls.FirstPass.Phase2.CanonicalDecodersCanonXi
+
+@[expose] public section
 
 /-!
 # Lemma 11.13, Proposition 11.11 and Theorem 1.2 for every Weyl exponent, without the local metric replacement

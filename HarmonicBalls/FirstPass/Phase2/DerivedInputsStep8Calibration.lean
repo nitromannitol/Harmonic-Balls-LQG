@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.Step8IdentityUniv
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+module
+
+public import HarmonicBalls.FirstPass.Phase2.Step8IdentityUniv
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+
+@[expose] public section
 
 /-!
 # Lemma 11.13 (canonical exponent) with the Step 8 identity supplied

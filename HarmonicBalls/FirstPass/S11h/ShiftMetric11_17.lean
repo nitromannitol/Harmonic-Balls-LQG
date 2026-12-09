@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11h.CoordDistDiam11_17
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.FirstPass.S11h.CoordDistDiam11_17
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Lemma 11.17: the metric of the Weyl-shifted pair equals the field metric of the shifted field

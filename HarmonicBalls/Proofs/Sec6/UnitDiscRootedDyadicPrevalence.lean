@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.UnitDiscRootedPolynomialTail
-import HarmonicBalls.Proofs.Sec6.PathwiseScaleUniformAnnuli
-import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+module
+
+public import HarmonicBalls.Proofs.Sec6.UnitDiscRootedPolynomialTail
+public import HarmonicBalls.Proofs.Sec6.PathwiseScaleUniformAnnuli
+public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+
+@[expose] public section
 
 /-! # Dyadic annulus counts under unit-disc LQG sampling
 

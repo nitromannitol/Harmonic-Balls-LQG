@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs21
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs21
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
+
+@[expose] public section
 
 /-!
 # Row 28 binder trade

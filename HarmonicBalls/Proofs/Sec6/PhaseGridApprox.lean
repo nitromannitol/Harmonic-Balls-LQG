@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.CriterionThreeLatticeApprox
+module
+
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeLatticeApprox
+
+@[expose] public section
 
 /-! # Phase-independent lattice approximation
 

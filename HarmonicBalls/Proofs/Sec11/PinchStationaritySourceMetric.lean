@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.PinchCommonObservation
-import HarmonicBalls.Steps.Sec11.PinchMetricDilation
-import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
-import HarmonicBalls.Steps.Sec11.InternalMetricPullback
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchCommonObservation
+public import HarmonicBalls.Steps.Sec11.PinchMetricDilation
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+public import HarmonicBalls.Steps.Sec11.InternalMetricPullback
+
+@[expose] public section
 
 /-! # Pinch stationarity from a joint scaling law and a length metric -/
 
@@ -75,6 +79,5 @@ theorem identDistrib_pinchIndicators_of_normalized_dilation_of_ae_lengthMetric
     simp [pow_succ, mul_comm]
   exact (IdentDistrib.of_ae_eq hd.aemeasurable_fst hEq₀).symm.trans
     (hd.trans (IdentDistrib.of_ae_eq hd.aemeasurable_snd hEq₁))
-
 
 end HarmonicBalls

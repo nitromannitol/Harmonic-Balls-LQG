@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ArbitraryRadiusGoodAnnulus
-import HarmonicBalls.Proofs.Sec6.EightAdicGoodPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.ArbitraryRadiusGoodAnnulus
+public import HarmonicBalls.Proofs.Sec6.EightAdicGoodPrevalence
+
+@[expose] public section
 
 /-! # Seven-adic good-annulus probability reduction
 

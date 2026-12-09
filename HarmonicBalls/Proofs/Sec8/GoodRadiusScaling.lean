@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.BallMassSizeScaling
-import HarmonicBalls.Proofs.Sec8.GreenPotentialScaling
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+module
+
+public import HarmonicBalls.Proofs.Sec8.BallMassSizeScaling
+public import HarmonicBalls.Proofs.Sec8.GreenPotentialScaling
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureScaling
+
+@[expose] public section
 
 /-! # Dilation of the good-radius count -/
 

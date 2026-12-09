@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExpectationConvergence
-import HarmonicBalls.Proofs.Potential.LQGClockExitQuenchedUniformIntegrability
-import HarmonicBalls.Proofs.Potential.LBMExpectedClockExit
-import HarmonicBalls.Proofs.Potential.LQGClockTimeChangeReduction
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExpectationConvergence
+public import HarmonicBalls.Proofs.Potential.LQGClockExitQuenchedUniformIntegrability
+public import HarmonicBalls.Proofs.Potential.LBMExpectedClockExit
+public import HarmonicBalls.Proofs.Potential.LQGClockTimeChangeReduction
+
+@[expose] public section
 
 /-!
 # Comparison of expected Liouville exit times from nested domains

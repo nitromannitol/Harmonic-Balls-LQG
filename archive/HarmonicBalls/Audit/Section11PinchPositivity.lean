@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec11.BufferedPinchCanonicalLaw
-import HarmonicBalls.Proofs.Sec11.PinchRadialProductShift
-import HarmonicBalls.Steps.Sec11.PinchBufferCompatibility
-import HarmonicBalls.Steps.Sec11.InternalPinchScales
-import HarmonicBalls.Steps.Sec11.ScalePowerBounds
+module
+
+public import HarmonicBalls.Proofs.Sec11.BufferedPinchCanonicalLaw
+public import HarmonicBalls.Proofs.Sec11.PinchRadialProductShift
+public import HarmonicBalls.Steps.Sec11.PinchBufferCompatibility
+public import HarmonicBalls.Steps.Sec11.InternalPinchScales
+public import HarmonicBalls.Steps.Sec11.ScalePowerBounds
+
+@[expose] public section
 
 /-! # Audit of conditional Section 11 positivity
 

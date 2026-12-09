@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.UniformSingularGoodAnnulus
+module
+
+public import HarmonicBalls.Proofs.Sec6.UniformSingularGoodAnnulus
+
+@[expose] public section
 
 /-! # Multiscale good annuli for bounded singularity strengths
 

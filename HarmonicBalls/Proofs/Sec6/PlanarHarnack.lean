@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.ContinuousHarmonic
+module
+
+public import HarmonicBalls.Proofs.Sec6.ContinuousHarmonic
+
+@[expose] public section
 
 /-! # A local planar Harnack inequality
 

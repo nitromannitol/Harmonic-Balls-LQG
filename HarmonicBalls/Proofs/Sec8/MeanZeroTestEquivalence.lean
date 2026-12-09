@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.WholePlaneRootInsertion
+module
+
+public import HarmonicBalls.Proofs.Sec8.WholePlaneRootInsertion
+
+@[expose] public section
 
 /-! # Equivalent mean-zero test-function conventions
 

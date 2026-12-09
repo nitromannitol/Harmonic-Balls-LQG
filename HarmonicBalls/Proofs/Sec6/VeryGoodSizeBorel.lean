@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.VeryGoodAnnulusSizeLocality
-import HarmonicBalls.Proofs.Sec6.AnnularNormalizedRestriction
-import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
-import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureVersion
+module
+
+public import HarmonicBalls.Proofs.Sec6.VeryGoodAnnulusSizeLocality
+public import HarmonicBalls.Proofs.Sec6.AnnularNormalizedRestriction
+public import HarmonicBalls.Proofs.Sec6.LogAnnulusHitting
+public import HarmonicBalls.Proofs.Sec8.VeryGoodMeasureVersion
+
+@[expose] public section
 
 /-! # Borel representation on a size annulus
 

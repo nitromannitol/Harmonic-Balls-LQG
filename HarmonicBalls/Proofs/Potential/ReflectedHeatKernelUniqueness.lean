@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedLQGRevuzMeasure
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedLQGRevuzMeasure
+
+@[expose] public section
 
 /-!
 # Uniqueness of jointly continuous heat kernels

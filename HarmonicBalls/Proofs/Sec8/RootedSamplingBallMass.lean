@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
-import HarmonicBalls.Proofs.Sec8.ObservedLocalRootTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
+public import HarmonicBalls.Proofs.Sec8.ObservedLocalRootTransfer
+
+@[expose] public section
 
 /-! # Positive local mass at a sampled root
 

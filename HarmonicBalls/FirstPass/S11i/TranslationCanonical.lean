@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
-import HarmonicBalls.FirstPass.S11c.TranslateField11_7
+module
+
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+public import HarmonicBalls.FirstPass.S11c.TranslateField11_7
+
+@[expose] public section
 
 /-!
 # Translation invariance of the canonical law (write-up Step 11)

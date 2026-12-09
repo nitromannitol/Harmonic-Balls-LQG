@@ -1,4 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
+module
+
+public import HarmonicBalls.Proofs.Sec8.OriginGermZeroOne
+
+@[expose] public section
+
 /-! # Completed generation of the punctured whole-plane field
 
 The imported Section 8 argument uses Leonardo Bonanno's LatticeProb

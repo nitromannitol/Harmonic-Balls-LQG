@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11ac
-import HarmonicBalls.FirstPass.S11ak.Dilation
+module
+
+public import HarmonicBalls.FirstPass.S11ac
+public import HarmonicBalls.FirstPass.S11ak.Dilation
+
+@[expose] public section
 
 /-! # The punctured-ball metric decoder on the ball of radius 7
 

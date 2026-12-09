@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.TruncatedOdometerRiesz
+module
+
+public import HarmonicBalls.Proofs.Sec6.TruncatedOdometerRiesz
+
+@[expose] public section
 
 /-! # Domination by the Laplacian of a zero extension
 

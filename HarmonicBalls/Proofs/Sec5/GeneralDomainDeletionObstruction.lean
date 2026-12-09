@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainGreenExtension
-import HarmonicBalls.Proofs.Potential.GreenPositivity
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainGreenExtension
+public import HarmonicBalls.Proofs.Potential.GreenPositivity
+
+@[expose] public section
 
 /-! # Compact containment after a thin deletion -/
 
@@ -137,7 +141,5 @@ theorem leastSupersolutionOn_mem_sdiff_iff_continuousOn
       (hUb.subset (show U \ K ⊆ U from sdiff_subset)) ht haCl
       (show a ∉ U \ K from fun ha => ha.2 haK) haz
     exact (heqV haV).symm.trans hzero
-
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveMeasurableLimit
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInsertedAnnealedTail
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveMeasurableLimit
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInsertedAnnealedTail
+
+@[expose] public section
 
 /-! # Nonpositive half-disc clock integrability
 
@@ -122,7 +126,6 @@ private theorem field_increment_le_rate
   refine hraw.trans ?_
   convert halg using 1; dsimp [p, q, u]; ring_nf
 
-
 /-- One choice of exponents controls weighted inner increments for every
 Brownian starting point, on a full event depending on that start. -/
 theorem exists_uniform_exponents_brownian_weighted_increment_le_riesz_energy
@@ -181,7 +184,6 @@ theorem exists_uniform_exponents_brownian_weighted_increment_le_riesz_energy
     convert hI' using 1; ring
   exact field_increment_le_rate hh hε μ hg hgi (fun z hz => by linarith [hgs z hz])
     hγθ.le hθ.le hA hI
-
 
 /-- Bounded inner weights have a summable annealed increment bound
 that is independent of the Brownian starting point. -/
@@ -271,7 +273,6 @@ theorem exists_uniform_summable_annealed_weighted_inner_increments
     _ ≤ ∫ b, R n b ∂(planarBrownianMotion x) := integral_mono_ae hsec hRi hbound
     _ = A n := (hA x n).2
 
-
 /-- Nonpositive insertion weights retain the same starting-point-uniform
 summable annealed estimate. -/
 theorem exists_uniform_summable_annealed_nonpositive_weighted_increments
@@ -299,7 +300,6 @@ theorem exists_uniform_summable_annealed_nonpositive_weighted_increments
     exact nonpositive_insertion_inner_weight_properties hγ0.le hα hpos hhalf (hδ n)
   exact exists_uniform_summable_annealed_weighted_inner_increments hh hγ0 hγ2 g
     (fun n => (hp n).1) (fun n => (hp n).2.1) (fun n => (hp n).2.2)
-
 
 /-- A single subcritical power bound controls expected unit-time ball
 occupation for all Brownian starts and ball centers. -/
@@ -412,7 +412,6 @@ theorem planarBrownianMotion_unit_single_ball_occupation_le_uniform {d : ℝ}
       dsimp [C]
       ring
 
-
 /-- Zero-insertion clock occupation obeys one subcritical power bound
 for every Brownian starting point. -/
 theorem exists_uniform_lintegral_prod_brownian_inner_zero_le
@@ -509,7 +508,6 @@ theorem exists_uniform_lintegral_prod_brownian_inner_zero_le
   filter_upwards [heq b] with ω hω
   exact hω
 
-
 /-- The smoothing correction has a single annealed power bound for all
 Brownian starting points. -/
 theorem exists_uniform_annealed_nonpositive_insertion_correction_le
@@ -565,7 +563,6 @@ theorem exists_uniform_annealed_nonpositive_insertion_correction_le
       exact (hbound x hε hεhalf hε hεhalf).trans (by
         gcongr
         exact le_add_right le_rfl)
-
 
 /-- Correction integrability and its geometric estimate hold with one
 constant for every Brownian start. -/
@@ -640,7 +637,6 @@ theorem exists_uniform_integrable_nonpositive_insertion_corrections
   exact ENNReal.mul_lt_top ENNReal.ofReal_lt_top
     (ENNReal.mul_lt_top (ENNReal.rpow_lt_top_of_nonneg (by norm_num) ENNReal.ofReal_ne_top) hC)
 
-
 /-- The correction expectations have a summable bound independent of the
 Brownian starting point. -/
 theorem exists_uniform_summable_annealed_nonpositive_insertion_corrections
@@ -704,7 +700,6 @@ theorem exists_uniform_summable_annealed_nonpositive_insertion_corrections
       dsimp [B]
       ring
 
-
 /-- Actual nonpositive inserted unit-time increments have summable
 annealed bounds shared by all Brownian starting points. -/
 theorem exists_uniform_summable_annealed_nonpositive_inserted_inner_increments
@@ -753,7 +748,6 @@ theorem exists_uniform_summable_annealed_nonpositive_inserted_inner_increments
         (∫ q, |nonpositiveInsertionCorrection hcirc γ α (δ n) n q| ∂μ) :=
       integral_add hW.abs hV.abs
     _ ≤ _ := add_le_add (hinc x n).2 (hcorr x n).2
-
 
 /-- A positive-time planar Brownian marginal is absolutely continuous
 with respect to area measure. -/
@@ -1138,7 +1132,6 @@ theorem exists_uniform_integrable_shifted_nonpositive_inner_base_clock
       filter_upwards [heq] with q hq
       exact hq.symm
     _ ≤ _ := hreal
-
 
 /-- Summable integral bounds yield an integrable envelope for every partial
 sum of absolute values. -/

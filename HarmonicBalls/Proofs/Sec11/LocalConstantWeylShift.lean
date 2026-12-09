@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.CanonicalPairingShift
-import HarmonicBalls.Steps.Sec11.WeylLocality
-import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
+module
+
+public import HarmonicBalls.Proofs.Sec11.CanonicalPairingShift
+public import HarmonicBalls.Steps.Sec11.WeylLocality
+public import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
+
+@[expose] public section
 
 /-! # Locally constant shifts of field and metric
 
@@ -162,8 +166,5 @@ theorem local_decoder_weyl_eq_of_constOn
   rw [localModConstPairings_observable_eq_of_eqOn α hC hg F ω, hF]
   exact (normalized_localMetricMeasure_weyl_eq_of_constOn hD ξ γ g hV hVU hg
     hE hscale x y b μ hB hR hBU hRU).symm
-
-
-
 
 end HarmonicBalls

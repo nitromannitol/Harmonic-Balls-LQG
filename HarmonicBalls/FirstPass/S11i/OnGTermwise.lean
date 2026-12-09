@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S11at
-import HarmonicBalls.FirstPass.S11r.CMTransfer
-import HarmonicBalls.FirstPass.S11ai.RootedInstance
-import HarmonicBalls.FirstPass.S11s.B1Covariance
-import HarmonicBalls.FirstPass.S11s.Inverse
-import HarmonicBalls.FirstPass.S11i.MixingCanonical
+module
+
+public import HarmonicBalls.FirstPass.S11at
+public import HarmonicBalls.FirstPass.S11r.CMTransfer
+public import HarmonicBalls.FirstPass.S11ai.RootedInstance
+public import HarmonicBalls.FirstPass.S11s.B1Covariance
+public import HarmonicBalls.FirstPass.S11s.Inverse
+public import HarmonicBalls.FirstPass.S11i.MixingCanonical
+
+@[expose] public section
 
 /-!
 # On-`G` termwise interface (Astra step 4)

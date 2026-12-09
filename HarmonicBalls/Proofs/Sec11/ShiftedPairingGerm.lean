@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchModConstGerm
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchModConstGerm
+
+@[expose] public section
 
 /-! # Germ triviality after deterministic field shifts
 
@@ -82,6 +86,5 @@ theorem origin_shifted_modConst_germ_trivial_of_pairing_law
   intro ε hε
   rw [← fieldSigmaAlgebraModConst_eq_of_deterministic_pairing_shift α hC hC' d hd]
   exact hA ε hε
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.Step8TransferMarked
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8TransferMarked
+
+@[expose] public section
 
 /-!
 # Joint measurability for the Campbell identity of the whole-plane LQG measure

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenPotentialExceptionalSet
+
+@[expose] public section
 
 /-!
 # Disc Green potentials of finite sources
@@ -80,6 +84,5 @@ theorem hasLaplacian_disc_greenPotential {ν : Measure ℂ} [IsFiniteMeasure ν]
           have h := ((greenFunctionBall R hR y hy).1.2 φ hφ).2.2
           simpa using h
     _ = (∫ x, φ x ∂(0 : Measure ℂ)) - ∫ x, φ x ∂ν := by rw [integral_zero_measure, zero_sub, integral_neg]
-
 
 end HarmonicBalls

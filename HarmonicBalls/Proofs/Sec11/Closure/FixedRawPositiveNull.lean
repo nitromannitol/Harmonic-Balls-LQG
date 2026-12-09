@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositive
-import HarmonicBalls.Proofs.Sec11.Closure.NullConditionalGrowth
-import HarmonicBalls.Proofs.Sec11.ConditionalCoreMeasurability
-import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveStaged
-import HarmonicBalls.Proofs.Sec11.Closure.PinchedSigmaLe
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositive
+public import HarmonicBalls.Proofs.Sec11.Closure.NullConditionalGrowth
+public import HarmonicBalls.Proofs.Sec11.ConditionalCoreMeasurability
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedRawPositiveStaged
+public import HarmonicBalls.Proofs.Sec11.Closure.PinchedSigmaLe
+
+@[expose] public section
 
 /-!
 # Raw positivity of the fixed corrected configuration with the null-measurable inside clause (Section 11)
@@ -69,7 +73,6 @@ theorem fixed_raw_positive_outside_null (hgrowth : LQGVolumeGrowthAllScalesStmt.
     isCorrectedPinchConfiguration_fixed hξ hγ hγ₂ hα P hC hcirc 𝔇 μ h𝔇 hgff hμ M
     (fixedPinnedSigma hC) hm A hA hArep ha hb hinside
 
-
 /-- Raw strengthened positivity of the fixed corrected configuration for `ξ > 0`, with the volume-growth input derived
 from the staged inputs `hDG`, `hCC`, `hE`, the pinned-σ-algebra premise `hm` proved (`fixedPinnedSigma_le`), and the
 null-measurable inside clause. The leftover premises are `hfront`, `hdata`, `A`, `hA`, `hArep`, `ha`, `hb`
@@ -98,6 +101,5 @@ theorem fixed_raw_positive_null_of_staged_volume_growth
     0 < P {ω | pinchPointEventWithInternalBounds (μ ω) (𝔇 (hC ω)) fixedU fixedT fixedQ' fixedQ M 1 0} :=
   fixed_raw_positive_outside_null (lqgVolumeGrowthAllScalesStmt_of_staged_inputs.{0} hDG hCC hE)
     hγ hγ₂ hξ P 𝔇 h𝔇 hgff hμ M hfront hdata (fixedPinnedSigma_le hgff) A hA hArep ha hb
-
 
 end HarmonicBalls

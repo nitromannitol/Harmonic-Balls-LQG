@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.DyadicGeometricScaling
-import HarmonicBalls.Proofs.Sec5.HorizonPositivity
-import HarmonicBalls.Proofs.Sec5.UniformContainment
-import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec5.DyadicGeometricScaling
+public import HarmonicBalls.Proofs.Sec5.HorizonPositivity
+public import HarmonicBalls.Proofs.Sec5.UniformContainment
+public import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+
+@[expose] public section
 
 /-! # Cofinal intervals from countable tests and centre coverage -/
 

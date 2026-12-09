@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.MetricInternalPinchWeyl
-import HarmonicBalls.Steps.Sec11.SingularFieldWeylForward
+module
+
+public import HarmonicBalls.Proofs.Sec11.MetricInternalPinchWeyl
+public import HarmonicBalls.Steps.Sec11.SingularFieldWeylForward
+
+@[expose] public section
 
 /-! # Strengthened pinch event for a singular-field Weyl shift
 

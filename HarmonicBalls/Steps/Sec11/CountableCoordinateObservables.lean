@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
-import HarmonicBalls.Steps.Sec11.LocalPairingLaw
-import Mathlib.MeasureTheory.Constructions.Cylinders
+module
+
+public import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+public import HarmonicBalls.Steps.Sec11.LocalPairingLaw
+public import Mathlib.MeasureTheory.Constructions.Cylinders
+
+@[expose] public section
 
 /-! # Almost-sure equality of field observables
 
@@ -82,6 +86,5 @@ theorem IsWholePlaneGFF.exists_modConst_observable_of_reference_shift
   filter_upwards [heq] with ω hω
   rw [Function.comp_apply, ← hω, hFeq]
   rfl
-
 
 end HarmonicBalls

@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAllStarts
-import HarmonicBalls.Proofs.Potential.LBMClauseSubcritical
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedExistence
-import HarmonicBalls.Proofs.Potential.LQGClockZeroInsertionConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAllStarts
+public import HarmonicBalls.Proofs.Potential.LBMClauseSubcritical
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedExistence
+public import HarmonicBalls.Proofs.Potential.LQGClockZeroInsertionConvergence
+
+@[expose] public section
 
 /-!
 # The LBM clause of Proposition 2.5 with a clock from every start

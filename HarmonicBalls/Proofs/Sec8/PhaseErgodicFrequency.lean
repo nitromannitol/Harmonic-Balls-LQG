@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.PhaseScaleTransport
-import HarmonicBalls.Proofs.Sec8.AEIndicatorFrequency
-import Mathlib.Dynamics.Ergodic.Function
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseScaleTransport
+public import HarmonicBalls.Proofs.Sec8.AEIndicatorFrequency
+public import Mathlib.Dynamics.Ergodic.Function
+
+@[expose] public section
 
 /-! # Ergodic averages for phase-shifted scales
 

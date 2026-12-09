@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.LQGMeasureLocalWeylScaling
+module
+
+public import HarmonicBalls.Proofs.GFF.LQGMeasureLocalWeylScaling
+
+@[expose] public section
 
 /-!
 # Local Weyl scaling for a random function almost surely continuous on an open set

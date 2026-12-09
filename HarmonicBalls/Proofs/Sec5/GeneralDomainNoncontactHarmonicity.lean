@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorInfimum
+module
+
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainInteriorInfimum
+
+@[expose] public section
 
 /-! # General-domain noncontact set
 
@@ -100,7 +104,6 @@ theorem exists_supersolutionOn_uniformly_lt
   obtain ⟨a, ha, hxa⟩ := mem_iUnion₂.mp (hF hx)
   exact hwlt a ha x hxa
 
-
 /-- A constant-barrier disc has the Poisson extension of the actual
 frozen infimum as its shifted infimum. -/
 theorem shifted_infimum_eq_discPoissonIntegral
@@ -162,7 +165,6 @@ theorem shifted_infimum_eq_discPoissonIntegral
     hρ hd hb ho hx).1 ⟨w, hw, rfl⟩
   exact hg.trans hmono
 
-
 /-- The shifted general-domain infimum is harmonic on its noncontact set. -/
 theorem harmonicOnNhd_shifted_infimum_clusterOn
     {μ : Measure ℂ} (hμ : IsLocallyFiniteMeasure μ) {R βm βp : ℝ}
@@ -206,7 +208,6 @@ theorem harmonicOnNhd_shifted_infimum_clusterOn
   filter_upwards [isOpen_ball.mem_nhds (mem_ball_self hρ)] with y hy
   exact shifted_infimum_eq_discPoissonIntegral hμ hR hV hU hsub hz ht hρ hd hb ho hy
 
-
 /-- Removing a potential from a distributionally harmonic sum gives the
 positive measure as the Laplacian. -/
 theorem hasLaplacian_of_add_potential_zero {μ : Measure ℂ} {U : Set ℂ}
@@ -245,6 +246,5 @@ theorem hasLaplacian_leastSupersolutionOn_clusterOn
     ((enclosingDisc_potential_shift_on_domain hμ hR hV hsub).2.mono_domain hsubset)
   exact hasLaplacian_zero_of_harmonicOnNhd hopen
     (harmonicOnNhd_shifted_infimum_clusterOn hμ hR hV hU hsub hz ht)
-
 
 end HarmonicBalls

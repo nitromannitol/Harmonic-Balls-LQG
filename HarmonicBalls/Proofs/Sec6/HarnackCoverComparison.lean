@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.PlanarHarnackReverse
+module
+
+public import HarmonicBalls.Proofs.Sec6.PlanarHarnackReverse
+
+@[expose] public section
 
 /-! # Harmonic comparison across intersecting discs -/
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchWholePlaneSmoothTransfer
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstSecondGrowth
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchWholePlaneSmoothTransfer
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstSecondGrowth
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-! # Conditional assembly of the whole-plane pinch event -/
 

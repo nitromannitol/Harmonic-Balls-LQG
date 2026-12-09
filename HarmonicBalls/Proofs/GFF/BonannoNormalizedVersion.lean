@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.FullTestDistributionVersion
+module
+
+public import HarmonicBalls.Proofs.GFF.FullTestDistributionVersion
+
+@[expose] public section
 
 /-! # The normalized distribution-valued GFF
 

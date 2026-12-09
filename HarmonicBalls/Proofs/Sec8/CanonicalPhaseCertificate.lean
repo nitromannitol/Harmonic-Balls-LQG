@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.InsertedPhaseFrequencyEvent
-import HarmonicBalls.Proofs.Sec8.MeanZeroDistributionVersion
-import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
-import Mathlib.MeasureTheory.Constructions.Cylinders
+module
+
+public import HarmonicBalls.Proofs.Sec8.InsertedPhaseFrequencyEvent
+public import HarmonicBalls.Proofs.Sec8.MeanZeroDistributionVersion
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
+public import Mathlib.MeasureTheory.Constructions.Cylinders
+
+@[expose] public section
 
 /-! # Canonical distribution and phase certificates
 

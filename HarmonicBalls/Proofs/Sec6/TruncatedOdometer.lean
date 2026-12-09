@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.TruncatedSubharmonic
-import HarmonicBalls.Steps.Sec11.OdometerMaximum
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+module
+
+public import HarmonicBalls.Proofs.Sec6.TruncatedSubharmonic
+public import HarmonicBalls.Steps.Sec11.OdometerMaximum
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+
+@[expose] public section
 
 /-! # Componentwise odometer truncation
 

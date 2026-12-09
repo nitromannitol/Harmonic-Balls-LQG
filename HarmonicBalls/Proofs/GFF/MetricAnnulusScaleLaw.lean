@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.MetricXiSign
-import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+module
+
+public import HarmonicBalls.Proofs.GFF.MetricXiSign
+public import HarmonicBalls.Steps.Sec11.WeylScalingOrder
+
+@[expose] public section
 
 /-! # Normalized across-annulus laws of the zero-charge LQG metric
 
@@ -396,6 +400,5 @@ theorem normalizedAcross_tight {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω}
           Set.Icc (ENNReal.ofReal ((N : ℝ) + 1)⁻¹) (ENNReal.ofReal ((N : ℝ) + 1))) := hmeas.symm
     _ = P {ω | ENNReal.ofReal ((N : ℝ) + 1)⁻¹ ≤ normalizedAcross γ ξ hC hcirc 𝔇 z₀ a b r ω ∧
           normalizedAcross γ ξ hC hcirc 𝔇 z₀ a b r ω ≤ ENNReal.ofReal ((N : ℝ) + 1)} := rfl
-
 
 end HarmonicBalls

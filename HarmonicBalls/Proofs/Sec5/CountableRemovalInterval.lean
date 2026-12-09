@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.CompactOriginalExactRemoval
-import HarmonicBalls.Proofs.Sec5.ComponentRelativeCountableLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.CompactOriginalExactRemoval
+public import HarmonicBalls.Proofs.Sec5.ComponentRelativeCountableLocality
+
+@[expose] public section
 
 /-! # Countable removal on a compactly contained time interval -/
 
@@ -43,6 +47,5 @@ theorem clusterOn_countable_removal_interval_of_compact_regularizedFamily
       hμ hν hVμ hVν hU hUK hUb hz hK hμν ht.1.le hw,
     regularizedFamily_closure_eq_sdiff_of_restrict_eq_of_boundary
       hμ hν hVμ hVν hU hUK hUb ht.1 hz hK hμν hboundary hΛ hclt⟩
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import Mathlib
-import MarkovProcess.Examples.HeatSemigroup
+module
+
+public import Mathlib
+public import MarkovProcess.Examples.HeatSemigroup
+
+@[expose] public section
 
 /-! # The planar heat semigroup
 
@@ -16,7 +20,6 @@ namespace HarmonicBalls
 
 open MeasureTheory ProbabilityTheory MarkovProcess
 open scoped ENNReal NNReal
-
 
 /-- The planar Gaussian law with mean `z` and covariance `t · I₂`: the image on `ℂ` of the product
 of the real Gaussians `𝒩(Re z, t)` and `𝒩(Im z, t)`. -/

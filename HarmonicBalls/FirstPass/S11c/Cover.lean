@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11c.Exterior
+module
+
+public import HarmonicBalls.FirstPass.S11c.Exterior
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, covering of the box by `K₁` and the enlarged blocks

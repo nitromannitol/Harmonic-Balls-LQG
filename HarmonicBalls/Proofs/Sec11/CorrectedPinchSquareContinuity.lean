@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.SquareContinuitySelection
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchCoreGeometry
+module
+
+public import HarmonicBalls.Proofs.Sec11.SquareContinuitySelection
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchCoreGeometry
+
+@[expose] public section
 
 /-! # A continuity square for corrected pinch geometry -/
 

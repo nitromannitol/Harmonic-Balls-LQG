@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideCircleBuffers
-import HarmonicBalls.Proofs.Sec11.RadialCirclePairingApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideCircleBuffers
+public import HarmonicBalls.Proofs.Sec11.RadialCirclePairingApproximation
+
+@[expose] public section
 
 /-! # Radial test functions outside the pinch core
 

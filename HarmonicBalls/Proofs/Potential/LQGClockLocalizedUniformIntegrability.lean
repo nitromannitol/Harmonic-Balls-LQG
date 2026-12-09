@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExpectationLimit
-import LatticeProb.Prob.WeakConvergenceAndTightness.UniformIntegrableDominated
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExpectationLimit
+public import LatticeProb.Prob.WeakConvergenceAndTightness.UniformIntegrableDominated
+
+@[expose] public section
 
 /-! # Localized increment bounds for stopped Liouville clocks
 

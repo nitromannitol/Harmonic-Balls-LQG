@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.FiniteRankGreen
+module
+
+public import HarmonicBalls.Proofs.Sec5.FiniteRankGreen
+
+@[expose] public section
 
 /-! # Disc clusters after finite-rank point deletion -/
 
@@ -158,6 +162,5 @@ theorem regularizedFamily_strongCompatibility_finiteRank_punctured_disc
     rw [hc]
     exact regularizedFamily_closure_eq_discCluster_of_compact_containment
       hR hz.1 ht hΛ hopen hv hdisc
-
 
 end HarmonicBalls

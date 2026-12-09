@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.PinchChainedForms
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsAlphaZero
-import Mathlib.Analysis.Normed.Module.Connected
+module
+
+public import HarmonicBalls.FirstPass.Phase2.PinchChainedForms
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsAlphaZero
+public import Mathlib.Analysis.Normed.Module.Connected
+
+@[expose] public section
 
 /-!
 # An explicit buffered pinch-point geometry

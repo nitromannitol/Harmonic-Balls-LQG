@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11j.Geometry
-import HarmonicBalls.FirstPass.S11j.C42Six
-import HarmonicBalls.Draft.Section11Corrected
+module
+
+public import HarmonicBalls.FirstPass.S11j.Geometry
+public import HarmonicBalls.FirstPass.S11j.C42Six
+public import HarmonicBalls.Draft.Section11Corrected
+
+@[expose] public section
 
 /-!
 # Section 11: the faithful buffered geometry as a corrected pinch configuration
@@ -31,6 +35,5 @@ theorem IsBufferedPinchGeometry.toIsCorrectedPinchConfiguration
   buffer_Q' := h.buffer_Q'
   buffer_Q := h.buffer_Q
   corridor_contains := h.corridor_contains
-
 
 end HarmonicBalls

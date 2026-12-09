@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
+
+@[expose] public section
 
 /-! # Local representatives of random extrema -/
 

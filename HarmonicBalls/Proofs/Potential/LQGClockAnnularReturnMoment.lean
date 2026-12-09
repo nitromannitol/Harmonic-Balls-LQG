@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularFineFractionalMoment
-import HarmonicBalls.Proofs.Potential.BrownianOccupationReturnIteration
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularFineFractionalMoment
+public import HarmonicBalls.Proofs.Potential.BrownianOccupationReturnIteration
+
+@[expose] public section
 
 /-! # Occupation moments of small discs before exit
 

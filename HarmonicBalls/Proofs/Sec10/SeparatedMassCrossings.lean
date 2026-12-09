@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.BoundaryCentersContained
-import HarmonicBalls.Proofs.Sec10.CompactPoleConfinement
+module
+
+public import HarmonicBalls.Proofs.Sec10.BoundaryCentersContained
+public import HarmonicBalls.Proofs.Sec10.CompactPoleConfinement
+
+@[expose] public section
 
 /-!
 # Crossing bounds outside an intermediate mass interval

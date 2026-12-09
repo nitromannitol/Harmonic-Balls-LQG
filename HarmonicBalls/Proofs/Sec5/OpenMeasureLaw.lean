@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.LQGIntegralLaw
-import Mathlib.MeasureTheory.Integral.Regular
-import Mathlib.Topology.ContinuousMap.SecondCountableSpace
+module
+
+public import HarmonicBalls.Proofs.Sec5.LQGIntegralLaw
+public import Mathlib.MeasureTheory.Integral.Regular
+public import Mathlib.Topology.ContinuousMap.SecondCountableSpace
+
+@[expose] public section
 
 /-! # Open-set masses from compactly supported test functions -/
 

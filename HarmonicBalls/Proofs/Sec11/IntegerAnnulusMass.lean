@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.UnitAnnulusMass
-import HarmonicBalls.Proofs.Sec9.BoundaryScaleField
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+module
+
+public import HarmonicBalls.Steps.Sec11.UnitAnnulusMass
+public import HarmonicBalls.Proofs.Sec9.BoundaryScaleField
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+
+@[expose] public section
 
 /-!
 # Annulus mass estimates at all integer radii

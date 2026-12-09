@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
-import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
+module
+
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+public import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
+
+@[expose] public section
 
 /-! # Transfer of laws through common local approximations
 
@@ -79,7 +83,6 @@ theorem countable_limit_law_absolutelyContinuous
     exact (hω i).symm
   rw [hQ, hP, ← Measure.map_map hF hY, ← Measure.map_map hF hX]
   exact hdom.map hF
-
 
 /-- If a countable family of observables measurably embeds the object space,
 common approximations transfer the law of the whole object. -/

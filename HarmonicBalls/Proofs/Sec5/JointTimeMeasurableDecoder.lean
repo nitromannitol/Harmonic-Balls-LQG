@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.PotentialMeasurableDecoder
-import HarmonicBalls.Proofs.Sec5.CountableTimeMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec5.PotentialMeasurableDecoder
+public import HarmonicBalls.Proofs.Sec5.CountableTimeMeasurability
+
+@[expose] public section
 
 /-! # Joint measure and time decoders for clusters -/
 

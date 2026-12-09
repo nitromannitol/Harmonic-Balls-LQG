@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.PunctureCapacityBarrier
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscContact
+module
+
+public import HarmonicBalls.Proofs.Sec5.PunctureCapacityBarrier
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscContact
+
+@[expose] public section
 
 /-! # Competitors on a punctured disc
 

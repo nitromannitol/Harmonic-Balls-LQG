@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmTestIdentity
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedComparison
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmTestIdentity
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPairingMeasurable
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedComparison
+
+@[expose] public section
 
 /-! # Route (A), Step M: the Palm identity in lintegral form
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.PinchConstrainedWitness
-import HarmonicBalls.Steps.Sec11.PinchProofAssembly
-import HarmonicBalls.Steps.Sec11.BoundaryClearance
-import HarmonicBalls.Steps.Sec11.PinchMetricBarrier
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchConstrainedWitness
+public import HarmonicBalls.Steps.Sec11.PinchProofAssembly
+public import HarmonicBalls.Steps.Sec11.BoundaryClearance
+public import HarmonicBalls.Steps.Sec11.PinchMetricBarrier
+
+@[expose] public section
 
 /-! # A metric barrier for obstacle-avoiding pinch paths
 
@@ -76,6 +80,5 @@ theorem IsEuclideanLengthMetric.pinchConstrainedPaths_of_radial_gaps
   apply hD.pinchConstrainedPaths_of_barrier hnonneg W Q' Q δ _ ?_ hfirst hgap
   intro w hw
   exact hD.center_to_complement_lower_bound hnonneg (by norm_num) (by norm_num) hw
-
 
 end HarmonicBalls

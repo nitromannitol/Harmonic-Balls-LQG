@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.FiniteWindowRootCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.FiniteWindowRootCollar
+
+@[expose] public section
 
 /-! # Singular-mass collars at singular LQG roots
 

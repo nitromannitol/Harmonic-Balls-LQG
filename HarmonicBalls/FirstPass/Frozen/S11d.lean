@@ -1,4 +1,8 @@
-import HarmonicBalls.Proposed.LQG
+module
+
+public import HarmonicBalls.Proposed.LQG
+
+@[expose] public section
 
 /-!
 # Frozen inputs for Proposition 11.9

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.PhaseTorusFrequency
-import HarmonicBalls.Proofs.Sec8.RootedVeryGoodTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseTorusFrequency
+public import HarmonicBalls.Proofs.Sec8.RootedVeryGoodTransfer
+
+@[expose] public section
 
 /-! # Transfer under absolute continuity of recentered measure laws
 

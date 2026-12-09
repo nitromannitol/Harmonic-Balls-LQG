@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
-import HarmonicBalls.Steps.Sec11.PinchJointMetric
-import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricHomeomorph
+public import HarmonicBalls.Steps.Sec11.PinchJointMetric
+public import HarmonicBalls.Steps.Sec11.CountableClearanceChains
+
+@[expose] public section
 
 /-! # Pullbacks of Euclidean length metrics -/
 
@@ -58,6 +62,5 @@ theorem measurable_internalMetric_translate
   convert hm using 1
   ext p
   exact (internalMetric_comp_homeomorph (D p.1) (Homeomorph.addRight p.2) U x y).symm
-
 
 end HarmonicBalls

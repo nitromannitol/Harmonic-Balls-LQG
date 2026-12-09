@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.InternalPinchScales
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalPinchScales
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 /-! # Positive block density and small pinch scales -/
 
@@ -48,6 +52,5 @@ theorem exists_small_dyadic_scale_of_positive_block_density
   have hsmall : ∀ᶠ n : ℕ in atTop, ((2 : ℝ)⁻¹) ^ n < r :=
     hlim.eventually (Iio_mem_nhds hr)
   exact (hsmall.and_frequently (frequently_of_positive_block_density hq hfreq)).exists
-
 
 end HarmonicBalls

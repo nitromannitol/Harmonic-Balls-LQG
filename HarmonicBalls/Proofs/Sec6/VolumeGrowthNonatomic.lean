@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.GoodPrevalenceVolumeGrowth
-import HarmonicBalls.Proofs.Sec6.Section6VolumeGrowthAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalenceVolumeGrowth
+public import HarmonicBalls.Proofs.Sec6.Section6VolumeGrowthAssembly
+
+@[expose] public section
 
 /-! # Non-atomicity and annulus prevalence from volume growth
 
@@ -80,8 +84,6 @@ theorem veryGoodAnnulusProbabilityStmt_of_volumeGrowth
   exact veryGoodAnnulusProbabilityStmt_of_disc_volumeGrowth hgrowth
     (fun _Ω _ P γ hC hcirc => lqgMeasureNonatomic_of_volumeGrowth hgrowth P γ 0 hC hcirc)
     hAff hCC hex hW
-
-
 
 /-- Very-good-annulus subrange prevalence from the explicit regularity and
 affine-law hypotheses. -/
@@ -168,7 +170,5 @@ theorem harnackTypeEstimateStmt_of_volumeGrowth_and_affine
       LQGMeasureWeylScaling P γ 0 hC hcirc) : HarnackTypeEstimateStmt.{u} :=
   harnackTypeEstimateStmt_of_volumeGrowth_and_prevalence hgrowth
     (veryGoodAnnuliSubRangeStep_of_volumeGrowth hgrowth hAff hCC) hex hW
-
-
 
 end HarmonicBalls.Section6

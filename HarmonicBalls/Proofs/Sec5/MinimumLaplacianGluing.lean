@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.DiscSupportedBoundary
+module
+
+public import HarmonicBalls.Proofs.Sec5.DiscSupportedBoundary
+
+@[expose] public section
 
 /-! # Minimum and gluing of distributional supersolutions -/
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.UniformLocalHorizon
-import HarmonicBalls.Proofs.Sec5.ScalingMeasure
-import HarmonicBalls.Proofs.Sec5.DyadicGeometricScaling
+module
+
+public import HarmonicBalls.Proofs.Sec5.UniformLocalHorizon
+public import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+public import HarmonicBalls.Proofs.Sec5.DyadicGeometricScaling
+
+@[expose] public section
 
 /-! # Uniform local properties at dyadic normalized horizons -/
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec9.CorrectedSubharmonicUniqueness
-import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
-import HarmonicBalls.Proofs.Sec3.Basic
-import HarmonicBalls.Draft.Section4
+module
+
+public import HarmonicBalls.Proofs.Sec9.CorrectedSubharmonicUniqueness
+public import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+public import HarmonicBalls.Proofs.Sec3.Basic
+public import HarmonicBalls.Draft.Section4
+
+@[expose] public section
 
 /-!
 # Continuity of circle-source disc potentials

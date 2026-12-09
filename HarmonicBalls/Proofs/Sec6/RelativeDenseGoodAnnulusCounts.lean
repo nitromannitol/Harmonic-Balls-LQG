@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.DenseNearbyGoodAnnulusTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec6.DenseNearbyGoodAnnulusTransfer
+
+@[expose] public section
 
 /-! # Good annuli at relatively dense centres -/
 

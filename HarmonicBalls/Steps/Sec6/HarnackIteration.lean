@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section6
+module
+
+public import HarmonicBalls.Draft.Section6
+
+@[expose] public section
 
 /-!
 # Section 6 steps for Lemma 6.11: the maximum principle on components and domain monotonicity

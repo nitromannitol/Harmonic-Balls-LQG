@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInsertedIncrementEnvelope
-import HarmonicBalls.Proofs.Potential.LQGClockSingularAnnularSummability
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInsertedIncrementEnvelope
+public import HarmonicBalls.Proofs.Potential.LQGClockSingularAnnularSummability
+
+@[expose] public section
 
 /-! # Annealed inserted annular increments
 

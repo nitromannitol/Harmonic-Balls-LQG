@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusDyadicLaw
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusReduction
-import HarmonicBalls.Proofs.Sec6.SingularDyadicSizeWindows
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusDyadicLaw
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusReduction
+public import HarmonicBalls.Proofs.Sec6.SingularDyadicSizeWindows
+
+@[expose] public section
 
 /-! # Singular good-annulus probabilities at dyadic scales
 

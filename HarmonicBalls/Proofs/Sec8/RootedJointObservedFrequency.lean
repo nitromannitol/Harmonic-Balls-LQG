@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.RootedJointContinuityApproximation
-import HarmonicBalls.Proofs.Sec8.ObservedFrequencyApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedJointContinuityApproximation
+public import HarmonicBalls.Proofs.Sec8.ObservedFrequencyApproximation
+
+@[expose] public section
 
 /-! # Observable rooted frequency under a joint field comparison
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LocalCirclePairingApproximation
-import HarmonicBalls.Proofs.Sec8.JointCircleLawFromDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalCirclePairingApproximation
+public import HarmonicBalls.Proofs.Sec8.JointCircleLawFromDecoder
+
+@[expose] public section
 
 /-! # Pairing convergence under dominated local field laws
 

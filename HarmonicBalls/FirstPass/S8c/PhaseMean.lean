@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S8c.Frequency
+module
+
+public import HarmonicBalls.FirstPass.S8c.Frequency
+
+@[expose] public section
 
 /-! # The mean of the good indicator over phases and fields (mean step of LocalPhaseTailStep)
 
@@ -47,6 +51,5 @@ theorem integral_indicator_prod_ge {Θ Ω : Type*} [MeasurableSpace Θ] [Measura
       ENNReal.toReal_one, ENNReal.toReal_ofReal hε0]
   calc 1 - ε = ((1 : ℝ≥0∞) - ENNReal.ofReal ε).toReal := hreal.symm
     _ ≤ ((μΘ.prod P) G).toReal := ENNReal.toReal_mono (measure_ne_top _ _) hle
-
 
 end HarmonicBalls

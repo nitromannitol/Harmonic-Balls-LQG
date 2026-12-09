@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.RelativeCollarScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.RelativeCollarScaling
+
+@[expose] public section
 
 /-! # Locality of relative collar events -/
 

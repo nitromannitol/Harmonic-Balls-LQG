@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec5.OpenFirstContact
-import HarmonicBalls.Proofs.Sec5.CenteredDiscLocality
-import HarmonicBalls.Steps.Sec5.ClusterBounds
-import HarmonicBalls.Proofs.Sec5.ClusterGeometricScaling
-import HarmonicBalls.Proofs.Sec5.ContactScaledContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.OpenFirstContact
+public import HarmonicBalls.Proofs.Sec5.CenteredDiscLocality
+public import HarmonicBalls.Steps.Sec5.ClusterBounds
+public import HarmonicBalls.Proofs.Sec5.ClusterGeometricScaling
+public import HarmonicBalls.Proofs.Sec5.ContactScaledContinuity
+
+@[expose] public section
 
 /-! # Positive open-domain containment horizons near the origin -/
 

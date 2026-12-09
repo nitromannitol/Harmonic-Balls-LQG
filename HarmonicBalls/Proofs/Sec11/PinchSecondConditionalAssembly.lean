@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ConditionalPinchThresholds
-import HarmonicBalls.Steps.Sec11.PinchAuxiliaryThresholds
+module
+
+public import HarmonicBalls.Proofs.Sec11.ConditionalPinchThresholds
+public import HarmonicBalls.Steps.Sec11.PinchAuxiliaryThresholds
+
+@[expose] public section
 
 /-! # Conditional assembly of the second pinch event -/
 

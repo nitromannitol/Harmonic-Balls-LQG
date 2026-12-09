@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstBumps
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThresholds
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstBumps
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThresholds
+
+@[expose] public section
 
 /-! # Weyl weights for the first auxiliary pinch event -/
 
@@ -115,7 +119,5 @@ theorem IsPinchPointProofConfiguration.exists_first_buffered_weight_corridor_bou
     have hq : x ∉ thickening δ Q := fun hxq => hx (Or.inl hxq)
     have h0 : x ∉ ball (0 : ℂ) δ := fun hx0 => hx (Or.inr hx0)
     simp [f, hQzero x hq, h0zero x h0]
-
-
 
 end HarmonicBalls

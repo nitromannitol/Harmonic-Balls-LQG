@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExistenceProved
-import HarmonicBalls.Proofs.Potential.BrownianOccupationWeightedMeasure
-import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCL1Rate
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExistenceProved
+public import HarmonicBalls.Proofs.Potential.BrownianOccupationWeightedMeasure
+public import LatticeProb.LQG.GaussianMultiplicativeChaos.GMCL1Rate
+
+@[expose] public section
 
 /-! # Annular increments of Liouville clocks
 

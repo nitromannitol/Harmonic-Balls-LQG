@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.PinchUnitFrequencyLQG
-import HarmonicBalls.Proofs.Sec11.DyadicLocalityFiniteMoments
-import HarmonicBalls.Steps.Sec11.PositiveBlockDensity
-import HarmonicBalls.Steps.Sec11.ScalePowerBounds
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchUnitFrequencyLQG
+public import HarmonicBalls.Proofs.Sec11.DyadicLocalityFiniteMoments
+public import HarmonicBalls.Steps.Sec11.PositiveBlockDensity
+public import HarmonicBalls.Steps.Sec11.ScalePowerBounds
+
+@[expose] public section
 
 /-! # Pinch scales from unit-scale probability and finite moments
 
@@ -68,6 +72,5 @@ theorem IsWholePlaneGFF.exists_small_pinch_scales_of_unit_probability_and_finite
   filter_upwards [hfreq, hm] with ω hω hmetric r hr
   obtain ⟨n, hn, hevent⟩ := exists_small_dyadic_scale_of_positive_block_density hδ.1 hω r hr
   exact ⟨n, hn, hevent, pinchPointEvent_of_internalBounds hmetric hevent⟩
-
 
 end HarmonicBalls

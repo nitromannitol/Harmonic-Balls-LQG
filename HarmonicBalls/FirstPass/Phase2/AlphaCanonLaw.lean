@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.CanonicalLawUniversal
-import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+module
+
+public import HarmonicBalls.FirstPass.S11i.CanonicalLawUniversal
+public import HarmonicBalls.FirstPass.S11i.AlphaCanonical
+
+@[expose] public section
 
 /-!
 # The law of the canonical field of `h - α log|·|` does not depend on the model

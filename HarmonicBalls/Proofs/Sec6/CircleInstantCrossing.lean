@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusBoundaryRegularity
-import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusBoundaryRegularity
+public import HarmonicBalls.Proofs.Sec6.BrownianAvoidance
+
+@[expose] public section
 
 /-! # Immediate Brownian crossings of a circle -/
 

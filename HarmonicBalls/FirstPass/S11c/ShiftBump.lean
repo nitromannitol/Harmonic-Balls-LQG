@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11d.SmoothCutoff
+module
+
+public import HarmonicBalls.FirstPass.S11d.SmoothCutoff
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, smooth bumps equal to one on a compact set and zero on a closed set

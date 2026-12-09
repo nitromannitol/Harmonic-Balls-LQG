@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.AnnularCenteredExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnularCenteredExhaustion
+
+@[expose] public section
 
 /-! # Annular normalized restrictions in the local field
 

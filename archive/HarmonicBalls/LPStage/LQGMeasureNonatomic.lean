@@ -1,11 +1,15 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGMeasureNonatomicOrigin
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassWholePlane
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassRescaled
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassTail
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassScaled
-import HarmonicBalls.LPStage.LQGMeasureNonatomicMassMixture
-import HarmonicBalls.LPStage.LQGMeasureInputs
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicOrigin
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassWholePlane
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassRescaled
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassTail
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassScaled
+public import HarmonicBalls.LPStage.LQGMeasureNonatomicMassMixture
+public import HarmonicBalls.LPStage.LQGMeasureInputs
+
+@[expose] public section
 
 /-!
 # Non-atomicity of the singular LQG measure (chain statement)

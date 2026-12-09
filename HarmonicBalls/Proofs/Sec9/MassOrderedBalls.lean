@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.GlobalBallUniqueness
-import HarmonicBalls.Proofs.Sec3.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec9.GlobalBallUniqueness
+public import HarmonicBalls.Proofs.Sec3.Basic
+
+@[expose] public section
 
 /-! # Mass ordering of subharmonic balls
 

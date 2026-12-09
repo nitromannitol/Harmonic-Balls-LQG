@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.WeylBoundaryGap
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylBoundaryGap
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
+
+@[expose] public section
 
 /-! # Lower bounds for first-exit distances under Weyl scaling -/
 
@@ -68,6 +72,5 @@ theorem ofReal_mul_setDist_boundary_le_of_inverse_weylScaling
     _ = _ := by
       rw [← mul_assoc, ← ENNReal.ofReal_mul (Real.exp_pos L).le, ← Real.exp_add]
       simp
-
 
 end HarmonicBalls

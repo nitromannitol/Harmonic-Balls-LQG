@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11ah.LocalMeasurable
-import HarmonicBalls.FirstPass.S11ah.FailureSet
-import HarmonicBalls.FirstPass.S11al
-import HarmonicBalls.FirstPass.S11ao
+module
+
+public import HarmonicBalls.FirstPass.S11ah.LocalMeasurable
+public import HarmonicBalls.FirstPass.S11ah.FailureSet
+public import HarmonicBalls.FirstPass.S11al
+public import HarmonicBalls.FirstPass.S11ao
+
+@[expose] public section
 
 /-!
 # Step 5 for the local decoders, almost surely

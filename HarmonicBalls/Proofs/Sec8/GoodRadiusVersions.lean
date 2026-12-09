@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.VeryGoodCountMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec8.VeryGoodCountMeasurable
+
+@[expose] public section
 
 /-! # Measurable versions of good-radius counts -/
 

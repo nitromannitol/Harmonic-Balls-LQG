@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.BrownianIncrementBlocks
-import Mathlib.Probability.Independence.InfinitePi
+module
+
+public import HarmonicBalls.Proofs.Sec6.BrownianIncrementBlocks
+public import Mathlib.Probability.Independence.InfinitePi
+
+@[expose] public section
 
 /-! # Planar Brownian increment blocks -/
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.LocalRelativeCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.LocalRelativeCollar
+
+@[expose] public section
 
 /-! # Mass normalization and rooted law comparison
 

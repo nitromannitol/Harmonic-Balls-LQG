@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Function.UniformIntegrable
-import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
+module
+
+public import Mathlib.MeasureTheory.Function.UniformIntegrable
+public import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
+
+@[expose] public section
 
 /-! Uniform absolute continuity of a finite measure, used for rooted laws. -/
 

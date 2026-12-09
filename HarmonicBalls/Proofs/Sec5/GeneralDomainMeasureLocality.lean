@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec1.Locality
-import HarmonicBalls.Proofs.Sec2.LQGLimitLocality
+module
+
+public import HarmonicBalls.Steps.Sec1.Locality
+public import HarmonicBalls.Proofs.Sec2.LQGLimitLocality
+
+@[expose] public section
 
 /-! # Dependence of the general-domain obstacle on the restricted measure -/
 

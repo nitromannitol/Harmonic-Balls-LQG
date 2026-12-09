@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.BoundaryDiscontinuityCount
+module
+
+public import HarmonicBalls.Proofs.Sec5.BoundaryDiscontinuityCount
+
+@[expose] public section
 
 /-! # Finiteness of large discontinuities of monotone cluster families -/
 

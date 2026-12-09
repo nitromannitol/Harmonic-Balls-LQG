@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.DMSInsertedMarkedMeasureTransfer
-import HarmonicBalls.FirstPass.S11i.Step8TransferMarked
+module
+
+public import HarmonicBalls.Proofs.GFF.DMSInsertedMarkedMeasureTransfer
+public import HarmonicBalls.FirstPass.S11i.Step8TransferMarked
+
+@[expose] public section
 
 /-!
 # Marked local event transfer for singular Liouville measure

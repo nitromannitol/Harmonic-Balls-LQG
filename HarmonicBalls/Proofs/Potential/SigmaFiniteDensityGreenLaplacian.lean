@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
-import HarmonicBalls.Proofs.Potential.SigmaFiniteSourceObserverDensity
+module
+
+public import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
+public import HarmonicBalls.Proofs.Potential.SigmaFiniteSourceObserverDensity
+
+@[expose] public section
 
 /-! # Sigma-finite density Green potentials
 
@@ -105,7 +109,6 @@ theorem hasLaplacian_sigmaFinite_density_transposedGreen {V : Set ℂ}
     hV.measurableSet
   filter_upwards [hae] with x hx
   exact hx.2.symm
-
 
 /-- Planar volume has the local upper growth needed for the observer estimates. -/
 private theorem planar_volume_upper_growth :

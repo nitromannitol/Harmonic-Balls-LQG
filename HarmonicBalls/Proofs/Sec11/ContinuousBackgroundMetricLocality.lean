@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
-import HarmonicBalls.Proofs.Sec11.MeasurableCenteredBaseLocality
+module
+
+public import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+public import HarmonicBalls.Proofs.Sec11.MeasurableCenteredBaseLocality
+
+@[expose] public section
 
 /-! # Normalized metric locality after a continuous background shift
 
@@ -106,6 +110,5 @@ theorem IsWholePlaneGFF.exists_modConst_internal_backgroundMetric
     (Section6.fieldSigmaAlgebraModConst α hC U) hU hne hmetric hcount
   exact ⟨fun ω => Real.exp (ξ * c ω), G,
     Filter.Eventually.of_forall (fun _ => Real.exp_pos _), hG, hGeq⟩
-
 
 end HarmonicBalls

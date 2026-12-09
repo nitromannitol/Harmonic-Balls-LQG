@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Potential.GreenPositivity
-import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
-import HarmonicBalls.Proofs.Sec6.GeneralDomainStopped
-import HarmonicBalls.Proofs.Sec6.PlanarHarnack
-import HarmonicBalls.Proofs.Sec5.GreenConnectedComponent
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenPositivity
+public import HarmonicBalls.Proofs.Potential.FiniteDiscGreenReciprocity
+public import HarmonicBalls.Proofs.Sec6.GeneralDomainStopped
+public import HarmonicBalls.Proofs.Sec6.PlanarHarnack
+public import HarmonicBalls.Proofs.Sec5.GreenConnectedComponent
+
+@[expose] public section
 
 /-! # Strict positivity of the Green function on a component
 
@@ -136,6 +140,5 @@ theorem greenFunction_eq_zero_iff_not_mem_component_or_eq
   rw [heq, greenFunction_pos_iff_mem_connectedComponentIn hU hUb z x]
   classical
   tauto
-
 
 end HarmonicBalls

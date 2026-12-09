@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchWeylBump
-import Mathlib.Geometry.Manifold.PartitionOfUnity
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchWeylBump
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+
+@[expose] public section
 
 /-! # Smooth Weyl weights for the auxiliary pinch event
 

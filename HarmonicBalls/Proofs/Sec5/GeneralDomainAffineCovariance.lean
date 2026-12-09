@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
-import HarmonicBalls.Proofs.Sec6.GreenDilation
-import HarmonicBalls.Proofs.Sec6.LaplacianTranslation
-import HarmonicBalls.Proofs.Sec5.IrregularLeastSupersolution
-import HarmonicBalls.Proofs.Sec5.PoleInfimumCharacterization
+module
+
+public import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+public import HarmonicBalls.Proofs.Sec6.GreenDilation
+public import HarmonicBalls.Proofs.Sec6.LaplacianTranslation
+public import HarmonicBalls.Proofs.Sec5.IrregularLeastSupersolution
+public import HarmonicBalls.Proofs.Sec5.PoleInfimumCharacterization
+
+@[expose] public section
 
 /-! # Affine covariance on general domains
 
@@ -463,7 +467,6 @@ theorem leastSupersolutionOn_map_real_smul_of_bddBelow {μ : Measure ℂ} {U : S
   rw [hset] at h
   simpa only [inv_inv, smul_smul, inv_mul_cancel₀ hk.ne', one_smul] using h
 
-
 theorem leastSupersolutionOn_positive_affine_of_bddBelow {μ : Measure ℂ} {U : Set ℂ}
     (hU : Bornology.IsBounded U) {k c t : ℝ} {z x : ℂ}
     (hk : 0 < k) (hc : 0 < c) (ht : 0 ≤ t)
@@ -490,7 +493,6 @@ theorem leastSupersolutionOn_positive_affine_of_bddBelow {μ : Measure ℂ} {U :
   simp only [add_neg_cancel, add_zero]
   exact leastSupersolutionOn_map_real_smul_of_bddBelow hU hk hc ht hbdd
 
-
 /-- At the pole the affine infimum identity follows from the standard
 local-finiteness and volume-growth estimate. -/
 theorem leastSupersolutionOn_positive_affine_at_pole {μ : Measure ℂ}
@@ -503,6 +505,5 @@ theorem leastSupersolutionOn_positive_affine_at_pole {μ : Measure ℂ}
         c * leastSupersolutionOn μ U z t z :=
   leastSupersolutionOn_positive_affine_of_bddBelow (Metric.isBounded_ball.subset hsub)
     hk hc ht (bddBelow_supersolutionsOn_values_pole hμ hR hV hU hsub hz) a
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.DyadicFailureTail
+module
+
+public import HarmonicBalls.Proofs.Sec6.DyadicFailureTail
+
+@[expose] public section
 
 /-! # Dyadic tails from uniform polynomial estimates -/
 
@@ -76,8 +80,6 @@ theorem dyadic_tail_of_uniform_polynomial_bounds
         have h1q : 0 < 1 - q := by linarith
         rw [div_mul_eq_mul_div, div_mul_eq_mul_div, mul_assoc, ← hxp']
         exact div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left hxp (le_max_right _ _)) h1q.le
-
-
 
 /-- A single index controls the probability of every dyadic failure family
 with a common polynomial bound. -/

@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11ak.Scaling
-import HarmonicBalls.FirstPass.S11v.Affine
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.S11ak.RandomConstant
-import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
+module
+
+public import HarmonicBalls.FirstPass.S11ak.Scaling
+public import HarmonicBalls.FirstPass.S11v.Affine
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.S11ak.RandomConstant
+public import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
+
+@[expose] public section
 
 /-! # The dilated normalised field for the punctured-ball decoder
 

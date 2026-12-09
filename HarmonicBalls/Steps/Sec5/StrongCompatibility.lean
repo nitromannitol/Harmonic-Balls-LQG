@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section5
-import HarmonicBalls.Draft.Section3
+module
+
+public import HarmonicBalls.Draft.Section5
+public import HarmonicBalls.Draft.Section3
+
+@[expose] public section
 
 /-!
 # Lemma 5.8 from compatibility with general open sets

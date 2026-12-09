@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.CrossingLocalization
-import HarmonicBalls.Proofs.Sec10.ComplementComponents
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingLocalization
+public import HarmonicBalls.Proofs.Sec10.ComplementComponents
+
+@[expose] public section
 
 /-!
 # Transferring crossing counts between complementary sets and clusters

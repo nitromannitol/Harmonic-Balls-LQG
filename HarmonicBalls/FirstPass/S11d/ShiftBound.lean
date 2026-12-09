@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
-import HarmonicBalls.Steps.Sec11.WeylInversePath
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
+public import HarmonicBalls.Steps.Sec11.WeylInversePath
+
+@[expose] public section
 
 /-!
 # Proposition 11.9, bounds for the Weyl-shifted metric

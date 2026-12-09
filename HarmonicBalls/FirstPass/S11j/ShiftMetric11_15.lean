@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11j.FieldLevel11_15
-import HarmonicBalls.FirstPass.Frozen.S11j
+module
+
+public import HarmonicBalls.FirstPass.S11j.FieldLevel11_15
+public import HarmonicBalls.FirstPass.Frozen.S11j
+
+@[expose] public section
 
 /-!
 # Section 11: the shifted metric in the faithful Lemma 11.15

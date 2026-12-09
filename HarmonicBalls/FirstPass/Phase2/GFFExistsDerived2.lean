@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.GFFExistsConstructed
-import LatticeProb.Gauss.GFFCovPSD7
+module
+
+public import HarmonicBalls.FirstPass.Phase2.GFFExistsConstructed
+public import LatticeProb.Gauss.GFFCovPSD7
+
+@[expose] public section
 
 /-!
 # Whole-plane GFF existence with the covariance positivity input proved

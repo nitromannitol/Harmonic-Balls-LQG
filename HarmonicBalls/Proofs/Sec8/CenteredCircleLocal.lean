@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CircleDensityDifferenceCovariance
-import HarmonicBalls.Proofs.Sec8.CircleDensityDoubleLog
+module
+
+public import HarmonicBalls.Proofs.Sec8.CircleDensityDifferenceCovariance
+public import HarmonicBalls.Proofs.Sec8.CircleDensityDoubleLog
+
+@[expose] public section
 
 /-! # Local centered circle averages
 

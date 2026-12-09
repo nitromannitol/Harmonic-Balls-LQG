@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodSizeBorel
-import HarmonicBalls.Proofs.Sec6.RecenteredAnnularNormalizedRestriction
+module
+
+public import HarmonicBalls.Proofs.Sec6.PhaseVeryGoodSizeBorel
+public import HarmonicBalls.Proofs.Sec6.RecenteredAnnularNormalizedRestriction
+
+@[expose] public section
 
 /-! # Fixed-phase field locality
 

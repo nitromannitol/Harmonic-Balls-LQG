@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.RadialCirclePairingApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec11.RadialCirclePairingApproximation
+
+@[expose] public section
 
 /-! # Absolute test-function pairings of the pinned field
 

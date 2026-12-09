@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CriterionThreeUniversalLaw
-import HarmonicBalls.Proofs.Sec6.AffineMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeUniversalLaw
+public import HarmonicBalls.Proofs.Sec6.AffineMeasureLaw
+
+@[expose] public section
 
 /-! # Measurability of subrange prevalence -/
 

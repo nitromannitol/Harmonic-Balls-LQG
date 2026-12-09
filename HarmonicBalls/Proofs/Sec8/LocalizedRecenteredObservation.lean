@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RecenteredRootedObservation
+module
+
+public import HarmonicBalls.Proofs.Sec8.RecenteredRootedObservation
+
+@[expose] public section
 
 /-! # Localizing recentered rooted observations
 
@@ -56,7 +60,6 @@ theorem IsWholePlaneGFF.localized_recentered_observation_ac_origin_insertion
     (hh.measurable_wholePlane_inserted_pairings γ) B hB] at h
   exact h
 
-
 /-- One global rooted comparison yields local reference properties at almost
 all roots in any measurable buffered subset of the sampling set. -/
 theorem IsWholePlaneGFF.ae_ae_localized_recentered_observation
@@ -93,7 +96,6 @@ theorem IsWholePlaneGFF.ae_ae_localized_recentered_observation
   exact ae_ae_mem_of_observed_restricted_bind P μ hμ (Section6.pairingProc hC)
     (Section6.measurable_pairingProc hh) A hA hfin hall
 
-
 /-- A single rooted-law comparison supplies local reference properties on
 all sets in a countable family, allowing the observation radius to vary. -/
 theorem IsWholePlaneGFF.ae_ae_countable_localized_recentered_observations
@@ -125,7 +127,6 @@ theorem IsWholePlaneGFF.ae_ae_countable_localized_recentered_observations
   filter_upwards [ae_all_iff.mpr h] with ω hω
   filter_upwards [ae_all_iff.mpr hω] with z hz hza n hzb
   exact hz n hza hzb
-
 
 /-- The roots at distance greater than `1 / (n + 1)` from the unit circle,
 on its interior side. -/

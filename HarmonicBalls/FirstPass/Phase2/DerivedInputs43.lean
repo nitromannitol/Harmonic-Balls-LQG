@@ -1,30 +1,34 @@
-import HarmonicBalls.Assembly.ExistenceUniqueness
-import HarmonicBalls.Assembly.Novelty
-import HarmonicBalls.FirstPass.Canonical.NotMetricBall
-import HarmonicBalls.FirstPass.Canonical.Novelty
-import HarmonicBalls.FirstPass.Closure.RetiredInputs
-import HarmonicBalls.FirstPass.Phase2.BallMassBoundsHolds
-import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftHolds
-import HarmonicBalls.FirstPass.Phase2.CampbellCountedForms
-import HarmonicBalls.FirstPass.Phase2.CampbellDerivedWrappers
-import HarmonicBalls.FirstPass.Phase2.CampbellRestrictionHolds
-import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
-import HarmonicBalls.FirstPass.Phase2.CoordChangeZeroHolds
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs36
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs38
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs39
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs40
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs41
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs42
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
-import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
-import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
-import HarmonicBalls.FirstPass.S11
-import HarmonicBalls.FirstPass.S1S10
-import HarmonicBalls.Proofs.Sec10.PrevalenceCrossingAssembly
-import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
-import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+module
+
+public import HarmonicBalls.Assembly.ExistenceUniqueness
+public import HarmonicBalls.Assembly.Novelty
+public import HarmonicBalls.FirstPass.Canonical.NotMetricBall
+public import HarmonicBalls.FirstPass.Canonical.Novelty
+public import HarmonicBalls.FirstPass.Closure.RetiredInputs
+public import HarmonicBalls.FirstPass.Phase2.BallMassBoundsHolds
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinLipschitzShiftHolds
+public import HarmonicBalls.FirstPass.Phase2.CampbellCountedForms
+public import HarmonicBalls.FirstPass.Phase2.CampbellDerivedWrappers
+public import HarmonicBalls.FirstPass.Phase2.CampbellRestrictionHolds
+public import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
+public import HarmonicBalls.FirstPass.Phase2.CoordChangeZeroHolds
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs36
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs38
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs39
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs40
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs41
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs42
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylLogTruncationDerivedInputs
+public import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
+public import HarmonicBalls.FirstPass.S11
+public import HarmonicBalls.FirstPass.S1S10
+public import HarmonicBalls.Proofs.Sec10.PrevalenceCrossingAssembly
+public import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
+public import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 43: unused hypotheses removed

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.AnnularNormalizedRestriction
-import HarmonicBalls.Proofs.Sec6.RecenteredGoodAnnulusLocality
-import HarmonicBalls.Proofs.Sec8.OrdinaryFieldNormalizedRestriction
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnularNormalizedRestriction
+public import HarmonicBalls.Proofs.Sec6.RecenteredGoodAnnulusLocality
+public import HarmonicBalls.Proofs.Sec8.OrdinaryFieldNormalizedRestriction
+
+@[expose] public section
 
 /-! # Recentered annular normalized restrictions
 

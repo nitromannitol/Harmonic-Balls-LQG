@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11j.Geometry
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenFirstShift
+module
+
+public import HarmonicBalls.FirstPass.S11j.Geometry
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenFirstShift
+
+@[expose] public section
 
 /-!
 # Section 11: the deterministic shift of the faithful Lemma 11.15

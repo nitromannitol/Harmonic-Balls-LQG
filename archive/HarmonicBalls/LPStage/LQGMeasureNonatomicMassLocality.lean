@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.LPStage.LQGMeasure
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.LQGMeasure
+
+@[expose] public section
 
 /-!
 # Deterministic locality of the vague LQG limit

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.ScaledPhaseCriterionUniformProbability
-import HarmonicBalls.Proofs.Sec8.SingularPhaseCriterionComparison
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledPhaseCriterionUniformProbability
+public import HarmonicBalls.Proofs.Sec8.SingularPhaseCriterionComparison
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-! # Phase criterion for singular LQG measures
 

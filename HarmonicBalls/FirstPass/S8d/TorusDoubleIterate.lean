@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.PhaseTorus
+module
+
+public import HarmonicBalls.Proofs.Sec8.PhaseTorus
+
+@[expose] public section
 
 /-! # helper: the torus phase of an iterate of the doubling map
 
@@ -42,6 +46,5 @@ theorem s8d_torusPhase_double_iterate (m : ℕ) (θ : PhaseTorus) :
     simp only [phaseTorusDouble] at hx1 hx2 ⊢
     push_cast at hx1 hx2 hjk ⊢
     linear_combination (2 : ℂ) * hjk + hx1 / 100 + (hx2 / 100) * Complex.I
-
 
 end HarmonicBalls

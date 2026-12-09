@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CountableNearbyAnnulusSelectors
-import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.CountableNearbyAnnulusSelectors
+public import HarmonicBalls.Proofs.Sec8.RootedSamplingProbability
+
+@[expose] public section
 
 /-! # Countable nearby-annulus bounds under normalized rooting
 

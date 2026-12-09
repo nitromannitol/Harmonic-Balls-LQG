@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proofs.Potential.PerronLift
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Potential.PerronLift
+
+@[expose] public section
 
 /-!
 # The Perron function is harmonic

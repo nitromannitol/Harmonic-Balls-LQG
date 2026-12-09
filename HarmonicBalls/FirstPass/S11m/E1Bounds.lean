@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11m.WeylShiftE1
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
+module
+
+public import HarmonicBalls.FirstPass.S11m.WeylShiftE1
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
+
+@[expose] public section
 
 /-!
 # Deterministic bounds for the first event `E₁`

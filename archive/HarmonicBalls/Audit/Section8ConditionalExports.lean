@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.OriginExplicitInputAssembly
-import HarmonicBalls.Proofs.Sec8.ClusterBoundary
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+module
+
+public import HarmonicBalls.Proofs.Sec8.OriginExplicitInputAssembly
+public import HarmonicBalls.Proofs.Sec8.ClusterBoundary
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+
+@[expose] public section
 
 /-! # Conditional Section 8 exports
 

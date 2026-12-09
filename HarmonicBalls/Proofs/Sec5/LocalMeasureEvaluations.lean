@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec1.Locality
-import HarmonicBalls.Proofs.Sec6.MeasureEvaluation
-import HarmonicBalls.Proofs.Sec5.PotentialMeasurableDecoder
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+module
+
+public import HarmonicBalls.Proofs.Sec1.Locality
+public import HarmonicBalls.Proofs.Sec6.MeasureEvaluation
+public import HarmonicBalls.Proofs.Sec5.PotentialMeasurableDecoder
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+
+@[expose] public section
 
 /-! # Local measurability of Borel mass evaluations -/
 

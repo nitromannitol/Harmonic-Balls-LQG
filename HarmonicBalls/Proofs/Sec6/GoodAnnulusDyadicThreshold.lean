@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.DiscDyadicRecurrence
-import HarmonicBalls.Proofs.Sec6.GoodPrevalenceBall
+module
+
+public import HarmonicBalls.Proofs.Sec6.DiscDyadicRecurrence
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalenceBall
+
+@[expose] public section
 
 /-! # Good-annulus thresholds from dyadic recurrence
 

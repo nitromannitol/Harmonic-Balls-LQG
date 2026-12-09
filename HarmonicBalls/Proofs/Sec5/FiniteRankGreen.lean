@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.FiniteRankBarrierCover
+module
+
+public import HarmonicBalls.Proofs.Sec5.FiniteRankBarrierCover
+
+@[expose] public section
 
 /-! # Green functions after finite-rank point deletion -/
 
@@ -114,6 +118,5 @@ theorem greenFunction_ball_sdiff_of_locallyFiniteRank
     greatestHarmonicMinorant_ball_sdiff_of_locallyFiniteRank hKclosed hK hz hx,
     EReal.toReal_coe, greenFunction, ite_eq_left ⟨hz.1, hx.1, Ne.symm hxz⟩,
     greatestHarmonicMinorant_ball hz.1 hx.1, EReal.toReal_coe]
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.WeylBoundaryGap
-import HarmonicBalls.Steps.Sec11.PinchWeylMonotonicity
-import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylBoundaryGap
+public import HarmonicBalls.Steps.Sec11.PinchWeylMonotonicity
+public import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
+
+@[expose] public section
 
 /-! # Preservation of the first auxiliary pinch event
 

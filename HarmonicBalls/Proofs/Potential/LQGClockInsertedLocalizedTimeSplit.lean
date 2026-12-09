@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockLocalizedTimeSplit
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockLocalizedTimeSplit
+
+@[expose] public section
 
 /-! # Inserted localized increments
 

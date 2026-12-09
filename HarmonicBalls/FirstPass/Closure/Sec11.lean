@@ -1,17 +1,21 @@
-import HarmonicBalls.FirstPass.S11
-import HarmonicBalls.FirstPass.S11c
-import HarmonicBalls.FirstPass.S11i.Corrected11_13
-import HarmonicBalls.FirstPass.S11i.Step8Event
-import HarmonicBalls.FirstPass.S11j.FieldAssembly11_15
-import HarmonicBalls.FirstPass.S11x
-import HarmonicBalls.FirstPass.Closure.Sec6
-import HarmonicBalls.FirstPass.Closure.SecA45
-import HarmonicBalls.FirstPass.Closure.Sec78910
-import HarmonicBalls.FirstPass.S11d
-import HarmonicBalls.FirstPass.S11h.PinchCertificateProof11_17
-import HarmonicBalls.FirstPass.S11k.FirstLExterior
-import HarmonicBalls.FirstPass.S11m.Final11_12
-import HarmonicBalls.FirstPass.Closure.Bridge12
+module
+
+public import HarmonicBalls.FirstPass.S11
+public import HarmonicBalls.FirstPass.S11c
+public import HarmonicBalls.FirstPass.S11i.Corrected11_13
+public import HarmonicBalls.FirstPass.S11i.Step8Event
+public import HarmonicBalls.FirstPass.S11j.FieldAssembly11_15
+public import HarmonicBalls.FirstPass.S11x
+public import HarmonicBalls.FirstPass.Closure.Sec6
+public import HarmonicBalls.FirstPass.Closure.SecA45
+public import HarmonicBalls.FirstPass.Closure.Sec78910
+public import HarmonicBalls.FirstPass.S11d
+public import HarmonicBalls.FirstPass.S11h.PinchCertificateProof11_17
+public import HarmonicBalls.FirstPass.S11k.FirstLExterior
+public import HarmonicBalls.FirstPass.S11m.Final11_12
+public import HarmonicBalls.FirstPass.Closure.Bridge12
+
+@[expose] public section
 
 /-!
 # Closure of the counted Section 11 results
@@ -149,7 +153,6 @@ theorem closure_11_15
     PinchFirstEventFaithfulStmt.{u} :=
   firstPass_11_15_corrected hCM hMet hWSC
     (lqgMetricExponentPositive_of_inputs hExists affineInvariance_proved_input) hAx
-
 
 /-- **Closure of Lemma 11.6** (`AnnulusMassBoundByHarmonicChainStmt`, `firstPass_11_6`). Paper-owned hypotheses:
 `AnnulusMassBoundByOdometerStmt` (Lemma 6.8) and `OdometerBoundByAnnulusMassStmt` (Lemma 6.10), discharged by the
@@ -343,7 +346,6 @@ theorem closure_11_17
     (closure_11_16 hAx hK1 hholder hEx hWeyl hNa0 hNa hCM hWSC hMet hExists hMass hShift hFD
       hDC hCMT hPos10 hMassM hSupM hFin hW hM1 hM2 hM hDiam hMk)
     hAx hCM hWSC hMet hMass hK1 hN2
-
 
 /-- **Closure of Lemma 11.12, corrected form** (`CorrectedLemma11_12Stmt`, `HarmonicBalls.S11m.Final11_12.firstPass_11_12_final`). The paper-owned hypothesis `SmallMetricDiameterLargeMassStmt` (Proposition 11.9) is discharged by
 `closure_11_9`. Remaining: the FROZEN inputs of the theorem (hAx, hLen, hN2, hLoc, hCanon, hNonat, hExists, hfr, hmass,

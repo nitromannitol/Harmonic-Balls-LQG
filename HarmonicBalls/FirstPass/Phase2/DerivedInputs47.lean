@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs45
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs46
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs45
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs46
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 47: Proposition 10.7 supplied to Theorem 1.2

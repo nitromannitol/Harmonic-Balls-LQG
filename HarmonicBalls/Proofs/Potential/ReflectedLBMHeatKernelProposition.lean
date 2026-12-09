@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelSymmetry
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelIrreducible
-import HarmonicBalls.Proofs.Potential.ReflectedLQGHeatKernelPositivity
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelSymmetry
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelIrreducible
+public import HarmonicBalls.Proofs.Potential.ReflectedLQGHeatKernelPositivity
+
+@[expose] public section
 
 /-!
 # Symmetry and irreducibility in Proposition 2.6

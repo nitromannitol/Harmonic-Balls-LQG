@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockExactUniformIncrement
-import HarmonicBalls.Proofs.GFF.JointLogInsertionCircleProfile
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockExactUniformIncrement
+public import HarmonicBalls.Proofs.GFF.JointLogInsertionCircleProfile
+
+@[expose] public section
 
 /-! # Jointly measurable uniform clock increments
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingRiesz
-import HarmonicBalls.Proofs.Sec6.DiscPotentialComparison
-import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingRiesz
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialComparison
+public import HarmonicBalls.Proofs.Sec6.GreenIntegrability
+
+@[expose] public section
 
 /-! # Disc potentials for local components avoiding the pole
 

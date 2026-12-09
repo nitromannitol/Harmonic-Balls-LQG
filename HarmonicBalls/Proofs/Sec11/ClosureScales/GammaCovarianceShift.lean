@@ -1,9 +1,13 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.Laplacian
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
-import HarmonicBalls.Proofs.Sec8.CircleLogPotential
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAKernel
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.Laplacian
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+public import HarmonicBalls.Proofs.Sec8.CircleLogPotential
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteAKernel
+
+@[expose] public section
 
 /-! # Route (A), Palm identity: the covariance shift of a marked circle observable
 

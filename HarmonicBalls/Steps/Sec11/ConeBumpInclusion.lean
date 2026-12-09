@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
-import Mathlib.Geometry.Manifold.PartitionOfUnity
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+
+@[expose] public section
 
 /-! # The bump inclusion for the cone mass event -/
 

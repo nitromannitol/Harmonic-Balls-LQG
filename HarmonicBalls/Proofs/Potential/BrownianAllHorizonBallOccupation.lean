@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
+
+@[expose] public section
 
 /-! # Brownian occupation on finite horizons
 

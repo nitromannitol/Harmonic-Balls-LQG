@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideAbsolutePairing
-import HarmonicBalls.Proofs.Sec11.PinchOutsideSphereDistance
-import HarmonicBalls.Proofs.Sec11.MeasurableCenteredBaseLocality
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideAbsolutePairing
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideSphereDistance
+public import HarmonicBalls.Proofs.Sec11.MeasurableCenteredBaseLocality
+
+@[expose] public section
 
 /-! # Absolute base-metric locality outside the core
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.CampbellTranslate
-import HarmonicBalls.FirstPass.Phase2.CampbellMarkedExt
-import HarmonicBalls.FirstPass.Frozen.S11c
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CampbellTranslate
+public import HarmonicBalls.FirstPass.Phase2.CampbellMarkedExt
+public import HarmonicBalls.FirstPass.Frozen.S11c
+
+@[expose] public section
 
 /-!
 # The rooted (Campbell) identity on a translated unit disc

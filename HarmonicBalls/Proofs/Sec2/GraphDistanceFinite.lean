@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQGGraphDistance
-import Mathlib.MeasureTheory.Measure.Regular
-import Mathlib.Topology.Homotopy.Affine
+module
+
+public import HarmonicBalls.Defs.LQGGraphDistance
+public import Mathlib.MeasureTheory.Measure.Regular
+public import Mathlib.Topology.Homotopy.Affine
+
+@[expose] public section
 
 /-!
 # Finiteness of Liouville graph distance
@@ -52,6 +56,5 @@ theorem liouvilleGraphDistance_ne_top (μ : Measure ℂ) [IsLocallyFiniteMeasure
     liouvilleGraphDistance μ ε z w ≠ ⊤ := by
   obtain ⟨n, hn⟩ := exists_isLiouvilleGraphCover μ hμ hε z w
   exact ne_top_of_le_ne_top (by simp) (liouvilleGraphDistance_le hn)
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.NearbyAnnulusBoundary
+module
+
+public import HarmonicBalls.Proofs.Sec6.NearbyAnnulusBoundary
+
+@[expose] public section
 
 /-! # Small-mass witnesses for nearby annuli
 

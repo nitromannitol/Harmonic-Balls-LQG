@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusPhaseProbability
-import HarmonicBalls.Proofs.Sec6.VeryGoodAllRadiiFineSupport
-import HarmonicBalls.Proofs.Sec6.Section6FromVolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusPhaseProbability
+public import HarmonicBalls.Proofs.Sec6.VeryGoodAllRadiiFineSupport
+public import HarmonicBalls.Proofs.Sec6.Section6FromVolumeGrowth
+
+@[expose] public section
 
 /-! # Section 6 from volume growth and zero-strength existence
 

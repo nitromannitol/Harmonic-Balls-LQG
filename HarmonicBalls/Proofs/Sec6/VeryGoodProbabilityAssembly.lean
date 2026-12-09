@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.SingularCriterionThreeProbability
-import HarmonicBalls.Proofs.Sec6.VeryGoodUnionBound
-import HarmonicBalls.Steps.Sec6.Prevalence
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularCriterionThreeProbability
+public import HarmonicBalls.Proofs.Sec6.VeryGoodUnionBound
+public import HarmonicBalls.Steps.Sec6.Prevalence
+
+@[expose] public section
 
 /-! # Probability of a very-good annulus
 

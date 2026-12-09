@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11c.UpperProb
+module
+
+public import HarmonicBalls.FirstPass.S11c.UpperProb
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the positivity of an intersection of events

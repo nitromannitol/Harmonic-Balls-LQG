@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8c.LocalObservation
-import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
+module
+
+public import HarmonicBalls.FirstPass.S8c.LocalObservation
+public import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
+
+@[expose] public section
 
 /-!
 # Absolute continuity of the local root kernel

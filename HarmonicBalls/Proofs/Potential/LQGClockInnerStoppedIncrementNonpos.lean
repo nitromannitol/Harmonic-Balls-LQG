@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformStartCore
-import HarmonicBalls.Proofs.Potential.LQGClockEnvelopeAnnularIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerUniformStartCore
+public import HarmonicBalls.Proofs.Potential.LQGClockEnvelopeAnnularIncrement
+
+@[expose] public section
 
 /-! # Inner clock increments for nonpositive insertions, uniformly over the start
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.HarmonicCompactExtension
-import HarmonicBalls.Proofs.Sec4.Sweep
+module
+
+public import HarmonicBalls.Proofs.Sec6.HarmonicCompactExtension
+public import HarmonicBalls.Proofs.Sec4.Sweep
+
+@[expose] public section
 
 /-! # Integrals of harmonic functions
 

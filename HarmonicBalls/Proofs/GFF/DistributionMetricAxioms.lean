@@ -1,13 +1,17 @@
-import HarmonicBalls.Proofs.GFF.BonannoFieldProjection
-import HarmonicBalls.Proofs.GFF.DistributionMetricDecoder
-import LatticeProb.LQG.WeylScalingAndLengthMetrics.LengthMetric
-import LatticeProb.LQG.ContinuousMetrics.ContMetricWeyl
-import LatticeProb.LQG.Metric.Metric.WeylMetric
-import LatticeProb.LQG.Metric.Statement.LQGMetric
-import LatticeProb.LQG.Metric.Metric.WeylScaling
-import HarmonicBalls.Proofs.GFF.DistMetricPairingCoord
-import LatticeProb.LQG.ContinuousMetrics.ContMetricLength
-import Mathlib.MeasureTheory.Function.FactorsThrough
+module
+
+public import HarmonicBalls.Proofs.GFF.BonannoFieldProjection
+public import HarmonicBalls.Proofs.GFF.DistributionMetricDecoder
+public import LatticeProb.LQG.WeylScalingAndLengthMetrics.LengthMetric
+public import LatticeProb.LQG.ContinuousMetrics.ContMetricWeyl
+public import LatticeProb.LQG.Metric.Metric.WeylMetric
+public import LatticeProb.LQG.Metric.Statement.LQGMetric
+public import LatticeProb.LQG.Metric.Metric.WeylScaling
+public import HarmonicBalls.Proofs.GFF.DistMetricPairingCoord
+public import LatticeProb.LQG.ContinuousMetrics.ContMetricLength
+public import Mathlib.MeasureTheory.Function.FactorsThrough
+
+@[expose] public section
 
 /-! # The metric assignment on distributions: length space, Weyl scaling, coordinate change
 

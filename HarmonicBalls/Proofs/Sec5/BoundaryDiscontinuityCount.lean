@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.BoundaryJumpDiameter
-import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
+module
+
+public import HarmonicBalls.Proofs.Sec5.BoundaryJumpDiameter
+public import HarmonicBalls.Proofs.Sec5.BoundaryContinuityCompactness
+
+@[expose] public section
 
 /-! # Counting boundary-only right-continuity failures -/
 

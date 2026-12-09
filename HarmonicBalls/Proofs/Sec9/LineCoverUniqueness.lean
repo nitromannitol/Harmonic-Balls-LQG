@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.CircleCoverUniqueness
+module
+
+public import HarmonicBalls.Proofs.Sec9.CircleCoverUniqueness
+
+@[expose] public section
 
 /-! # Weak uniqueness for frontiers covered by lines
 

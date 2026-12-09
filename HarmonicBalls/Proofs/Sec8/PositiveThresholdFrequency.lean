@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.PositiveThresholdLocalVersions
-import HarmonicBalls.Proofs.Sec8.PositiveThresholdStationarity
-import HarmonicBalls.Proofs.Sec8.LQGFrequencyFromRatios
+module
+
+public import HarmonicBalls.Proofs.Sec8.PositiveThresholdLocalVersions
+public import HarmonicBalls.Proofs.Sec8.PositiveThresholdStationarity
+public import HarmonicBalls.Proofs.Sec8.LQGFrequencyFromRatios
+
+@[expose] public section
 
 /-! # Positive-threshold good-scale frequency
 

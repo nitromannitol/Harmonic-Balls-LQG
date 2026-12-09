@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.RootedCollarCountTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedCollarCountTransfer
+
+@[expose] public section
 
 /-! # Good-annulus count transfer at singular-mass roots
 

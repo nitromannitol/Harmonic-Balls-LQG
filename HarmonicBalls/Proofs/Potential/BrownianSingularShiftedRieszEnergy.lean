@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.BrownianSingularPairAllRadius
-import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
-import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianSingularPairAllRadius
+public import HarmonicBalls.Proofs.Potential.BrownianUniformBallOccupation
+public import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+
+@[expose] public section
 
 /-! # Singular Brownian energies with a Riesz kernel
 

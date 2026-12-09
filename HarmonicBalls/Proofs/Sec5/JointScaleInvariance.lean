@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.ClusterMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec5.ClusterMeasurability
+
+@[expose] public section
 
 /-! # Simultaneous scaling in the center and time -/
 

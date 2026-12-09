@@ -1,5 +1,9 @@
-import HarmonicBalls.LPStage.LocalMeasureKernel3
-import HarmonicBalls.LPStage.MassFunctional
+module
+
+public import HarmonicBalls.LPStage.LocalMeasureKernel3
+public import HarmonicBalls.LPStage.MassFunctional
+
+@[expose] public section
 
 /-! # Local measure reconstruction under a logarithmic insertion -/
 
@@ -391,7 +395,6 @@ theorem clauseA_rooted {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsPro
   exact kernelMeas_restrict_eq γ α (fieldPairing α (hC ω) (bumpRho c hR) + ∫ w, rootShift γ z w * bumpRho c hR w)
     hR (rootedHc γ z (hcirc ω)) hcont' (μz ω) hμω hKs T
     (fun y => decode (fun n => localCoord c hR (d n) y)) ((campbellReferenceObs γ α (ball c R) (hC ω) z).2) hF
-
 
 end Rooted
 

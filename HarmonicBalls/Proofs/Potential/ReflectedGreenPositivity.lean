@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.ReflectedGreenOperator
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelChapmanKolmogorov
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedGreenOperator
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelChapmanKolmogorov
+
+@[expose] public section
 
 /-!
 # Positivity and injectivity of the centered Green operator on the functions of mean zero

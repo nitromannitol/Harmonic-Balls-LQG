@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11i.Step8CorrectedMarked
-import HarmonicBalls.FirstPass.S11at.Producers
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8CorrectedMarked
+public import HarmonicBalls.FirstPass.S11at.Producers
+
+@[expose] public section
 
 /-! # Cylinder π-system for the joint law of (field, circle profile, root)
 

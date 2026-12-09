@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.PotentialCutoffEnergy
+module
+
+public import HarmonicBalls.Proofs.Sec8.PotentialCutoffEnergy
+
+@[expose] public section
 
 /-! # Smooth logarithmic cutoffs near a planar point
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.CountableHoleCountExceptions
+module
+
+public import HarmonicBalls.Proofs.Sec10.CountableHoleCountExceptions
+
+@[expose] public section
 
 /-! # Hole-count measurability from volume growth -/
 
@@ -94,6 +98,5 @@ theorem ae_cluster_hole_count_measurable_of_volumeGrowth
   intro z hz
   apply measurable_zero_extend_of_nat_upper_levels
   exact fun n => (hlevel z hz n).1
-
 
 end HarmonicBalls

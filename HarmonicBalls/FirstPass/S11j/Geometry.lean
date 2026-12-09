@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchUniformFirstShift
+module
+
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchUniformFirstShift
+
+@[expose] public section
 
 /-!
 # Section 11: the faithful buffered geometry in the corpus shift core
@@ -82,6 +86,5 @@ theorem IsBufferedPinchGeometry.toPinchPointProofConfiguration
       thickening_W := hbW
       thickening_Q' := hbQ'
       thickening_Q := hbQ }
-
 
 end HarmonicBalls

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.TimeMetricBall
-import HarmonicBalls.Steps.Sec11.TimeFamily
-import HarmonicBalls.Steps.Sec11.TimeTransferAE
+module
+
+public import HarmonicBalls.Proofs.Sec11.TimeMetricBall
+public import HarmonicBalls.Steps.Sec11.TimeFamily
+public import HarmonicBalls.Steps.Sec11.TimeTransferAE
+
+@[expose] public section
 
 /-! # The time-to-boundary reduction for a harmonic-ball family -/
 

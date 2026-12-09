@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylInversePath
-import HarmonicBalls.Steps.Sec11.CurveLengthReparam
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylInversePath
+public import HarmonicBalls.Steps.Sec11.CurveLengthReparam
+
+@[expose] public section
 
 /-! # Inverse Weyl scaling for bounded nonpositive shifts -/
 
@@ -83,6 +87,5 @@ theorem IsEuclideanLengthMetric.inverse_weylScaling
     have h := hD.ofReal_le_inverse_weyl_cost hξ f hf hl hu hE hq
     rwa [hq0, hqT] at h
   · exact hD.inverse_weylScaling_le hξ f hf hl hu hE x y
-
 
 end HarmonicBalls

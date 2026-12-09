@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.SpacetimeCollarReturn
-import HarmonicBalls.Proofs.Sec6.UniformCollarReturn
-import Mathlib.Analysis.Normed.Module.Ball.Pointwise
+module
+
+public import HarmonicBalls.Proofs.Sec6.SpacetimeCollarReturn
+public import HarmonicBalls.Proofs.Sec6.UniformCollarReturn
+public import Mathlib.Analysis.Normed.Module.Ball.Pointwise
+
+@[expose] public section
 
 /-! # Scale-invariant Brownian annular return estimates -/
 

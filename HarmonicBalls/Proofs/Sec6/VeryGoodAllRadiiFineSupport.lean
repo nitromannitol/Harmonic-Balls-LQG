@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeUniformProbability
-import HarmonicBalls.Proofs.Sec6.SizeUniformProbability
-import HarmonicBalls.Proofs.Sec6.SingularDyadicVeryGoodProbability
-import HarmonicBalls.Proofs.Sec6.VeryGoodUnionBound
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeUniformProbability
+public import HarmonicBalls.Proofs.Sec6.SizeUniformProbability
+public import HarmonicBalls.Proofs.Sec6.SingularDyadicVeryGoodProbability
+public import HarmonicBalls.Proofs.Sec6.VeryGoodUnionBound
+
+@[expose] public section
 
 /-! # Very-good annuli at all positive radii
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.CountableDeletionLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.CountableDeletionLocality
+
+@[expose] public section
 
 /-! # Locality outside a relatively countable set
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs10
-import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs10
+public import HarmonicBalls.Proofs.Sec6.LQGWeylScaling
+
+@[expose] public section
 
 /-! Binder-hygiene wrappers.
 Each wrapper `<counted>_derivedInputs10` (Phase2/DerivedInputs10.lean) that has the binder `hμW`, the universal

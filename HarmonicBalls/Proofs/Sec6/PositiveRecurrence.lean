@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusThreshold
+module
+
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusThreshold
+
+@[expose] public section
 
 /-!
 # Positive recurrence from scale-invariant marginals

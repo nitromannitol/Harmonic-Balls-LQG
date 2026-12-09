@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.RegularizedGeometry
+module
+
+public import HarmonicBalls.Proofs.Sec5.RegularizedGeometry
+
+@[expose] public section
 
 /-!
 # Measure of regularized clusters

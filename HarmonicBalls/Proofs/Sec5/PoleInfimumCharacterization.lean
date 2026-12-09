@@ -1,5 +1,9 @@
-import HarmonicBalls.Audit.Section5InfimumSemantics
-import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
+module
+
+public import HarmonicBalls.Audit.Section5InfimumSemantics
+public import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
+
+@[expose] public section
 
 /-! # Infimum and noncontact near the pole
 

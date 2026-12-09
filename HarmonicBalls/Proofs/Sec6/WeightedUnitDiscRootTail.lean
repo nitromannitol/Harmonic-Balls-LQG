@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.UnitDiscRootedPolynomialTail
+module
+
+public import HarmonicBalls.Proofs.Sec6.UnitDiscRootedPolynomialTail
+
+@[expose] public section
 
 /-! # Weighted unit-disc rooted annulus tails
 

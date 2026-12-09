@@ -1,8 +1,12 @@
-import HarmonicBalls.Steps.SecA.ObstacleLeastSuperharmonicMajorant
-import HarmonicBalls.Steps.Sec2.GreenFunctionBall
-import HarmonicBalls.Proofs.Potential.DiscPoisson
-import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
-import HarmonicBalls.Proofs.SecA.Basic
+module
+
+public import HarmonicBalls.Steps.SecA.ObstacleLeastSuperharmonicMajorant
+public import HarmonicBalls.Steps.Sec2.GreenFunctionBall
+public import HarmonicBalls.Proofs.Potential.DiscPoisson
+public import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+public import HarmonicBalls.Proofs.SecA.Basic
+
+@[expose] public section
 
 /-!
 # Lemma A.1 (lemma:appendix-basic-properties, line 3589): proofs of the steps

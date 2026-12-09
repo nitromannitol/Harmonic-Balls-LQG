@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.PfefferSourceDistanceMeasurable
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferSourceDistanceMeasurable
+
+@[expose] public section
 
 /-! # Weyl scaling identities for Pfeffer weak LQG metrics
 

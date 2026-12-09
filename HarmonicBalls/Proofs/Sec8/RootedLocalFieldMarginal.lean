@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.BufferedRootedLocalEvents
+module
+
+public import HarmonicBalls.Proofs.Sec8.BufferedRootedLocalEvents
+
+@[expose] public section
 
 /-! # Marginal comparison of the recentered rooted field
 

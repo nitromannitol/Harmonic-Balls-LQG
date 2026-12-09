@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ExponentialAnnulusCorridors
+module
+
+public import HarmonicBalls.Steps.Sec11.ExponentialAnnulusCorridors
+
+@[expose] public section
 
 /-! # Finite chains of annular pieces
 
@@ -100,6 +104,5 @@ theorem measure_internalMetric_cover_chain_exceedance_le
       exact (not_lt_of_ge (hmetric.internalMetric_le_of_finite_cover_chain U K A W z N
         (C ω) hz hcover hWU hd hx hy)) hbad
     _ ≤ _ := measure_biUnion_finset_le _ _
-
 
 end HarmonicBalls

@@ -1,11 +1,15 @@
-import Mathlib
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFirstMoment
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFatou
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmTotalMass
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFirstMoment
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedFatou
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmTotalMass
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CircleAverageJointMeasurable
+
+@[expose] public section
 
 /-! # Route (A), Palm identity: the marked LQG mass has the Lebesgue first moment
 

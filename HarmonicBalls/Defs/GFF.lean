@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Defs.Laplacian
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.Laplacian
+
+@[expose] public section
 
 /-! # The whole-plane Gaussian free field
 

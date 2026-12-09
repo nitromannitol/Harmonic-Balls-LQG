@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchInequalities
-import HarmonicBalls.Steps.Sec11.ApproximatePaths
-import HarmonicBalls.Steps.Sec11.PathCrossings
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchInequalities
+public import HarmonicBalls.Steps.Sec11.ApproximatePaths
+public import HarmonicBalls.Steps.Sec11.PathCrossings
+
+@[expose] public section
 
 /-! # Strict outer metric obstruction -/
 
@@ -74,7 +78,6 @@ theorem pinch_outer_strict_metricDistance
   change u < D w a
   dsimp [ε] at hpath'
   linarith
-
 
 /-- The pinch event gives the strict outer metric obstruction. -/
 theorem pinchPointEvent_outer_strict_metricDistance

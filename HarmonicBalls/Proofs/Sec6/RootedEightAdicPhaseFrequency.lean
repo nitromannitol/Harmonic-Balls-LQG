@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.RootedSingularPhaseFrequency
-import HarmonicBalls.Proofs.Sec6.EightAdicBlockFrequency
-import HarmonicBalls.Proofs.Sec8.SingularRootedFrequencyExistingMeasure
-import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedSingularPhaseFrequency
+public import HarmonicBalls.Proofs.Sec6.EightAdicBlockFrequency
+public import HarmonicBalls.Proofs.Sec8.SingularRootedFrequencyExistingMeasure
+public import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+
+@[expose] public section
 
 /-! # Eight-adic frequency at sampled roots
 

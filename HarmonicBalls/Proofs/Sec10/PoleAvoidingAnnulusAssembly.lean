@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingComponentAnnulus
-import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingComponentAnnulus
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialTranslation
+
+@[expose] public section
 
 /-! # Annular mass estimates across the pole
 

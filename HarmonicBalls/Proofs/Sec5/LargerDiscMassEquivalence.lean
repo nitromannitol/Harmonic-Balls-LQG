@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.MassSaturationContinuity
-import HarmonicBalls.Proofs.Sec5.InteriorClusterBoundary
-import HarmonicBalls.Proofs.Sec6.TranslatedCircleNull
+module
+
+public import HarmonicBalls.Proofs.Sec5.MassSaturationContinuity
+public import HarmonicBalls.Proofs.Sec5.InteriorClusterBoundary
+public import HarmonicBalls.Proofs.Sec6.TranslatedCircleNull
+
+@[expose] public section
 
 /-! # Larger-disc closure comparison and conservation of mass -/
 

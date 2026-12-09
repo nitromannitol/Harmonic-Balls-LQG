@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.SquareClippedBallVolume
-import HarmonicBalls.Proofs.Potential.LQGClockSquareVisitComparison
-import HarmonicBalls.Proofs.Sec6.ExitTimeSpatialMap
+module
+
+public import HarmonicBalls.Proofs.Potential.SquareClippedBallVolume
+public import HarmonicBalls.Proofs.Potential.LQGClockSquareVisitComparison
+public import HarmonicBalls.Proofs.Sec6.ExitTimeSpatialMap
+
+@[expose] public section
 
 /-!
 # Scaling of reflected Liouville Brownian motion from the unit square to any square

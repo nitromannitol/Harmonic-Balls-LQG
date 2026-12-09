@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.WholePlaneObservableLaw
-import HarmonicBalls.Proofs.Sec8.CenteredLQGApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.WholePlaneObservableLaw
+public import HarmonicBalls.Proofs.Sec8.CenteredLQGApproximation
+
+@[expose] public section
 
 /-! # Common circle-average approximations
 

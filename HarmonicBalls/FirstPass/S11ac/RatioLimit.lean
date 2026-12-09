@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11ac.LocalIdentity
+module
+
+public import HarmonicBalls.FirstPass.S11ac.LocalIdentity
+
+@[expose] public section
 
 /-! # Local ratio constants between overlapping pieces
 

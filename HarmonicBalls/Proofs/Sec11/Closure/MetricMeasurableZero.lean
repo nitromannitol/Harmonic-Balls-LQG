@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.Closure.MetricBridgeZero
+module
+
+public import HarmonicBalls.Proofs.Sec11.Closure.MetricBridgeZero
+
+@[expose] public section
 
 /-!
 # Measurable version of the zero-charge metric bridge (Section 11)
@@ -52,6 +56,5 @@ theorem exists_measurable_metric_ae_eq_of_isLQGMetricOfField_zero {Ω : Type} [M
     show IsEuclideanLengthMetric (𝔇 (hC ω))
     rw [← h2]
     exact h1
-
 
 end HarmonicBalls

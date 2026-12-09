@@ -1,11 +1,15 @@
-import HarmonicBalls.Proofs.Sec11.AnnulusMassComparison
-import HarmonicBalls.Proofs.Sec6.AnnulusMassAssembly
-import HarmonicBalls.Proofs.Sec6.AnnulusOdometerAssembly
-import HarmonicBalls.Proofs.Sec2.Assembly
-import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
-import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+module
+
+public import HarmonicBalls.Proofs.Sec11.AnnulusMassComparison
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassAssembly
+public import HarmonicBalls.Proofs.Sec6.AnnulusOdometerAssembly
+public import HarmonicBalls.Proofs.Sec2.Assembly
+public import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec5.NoEntryPropagation
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+
+@[expose] public section
 
 /-!
 # Lemma 11.6 from the staged LQG inputs

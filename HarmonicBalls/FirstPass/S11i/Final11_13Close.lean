@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11i.Final11_13
-import HarmonicBalls.FirstPass.S11i.Step8CalibrationClose
-import HarmonicBalls.FirstPass.S11ak.BaseComparison
-import HarmonicBalls.FirstPass.S11t
+module
+
+public import HarmonicBalls.FirstPass.S11i.Final11_13
+public import HarmonicBalls.FirstPass.S11i.Step8CalibrationClose
+public import HarmonicBalls.FirstPass.S11ak.BaseComparison
+public import HarmonicBalls.FirstPass.S11t
+
+@[expose] public section
 
 /-!
 # Lemma 11.13 (canonical), closed: no OPEN binder
@@ -89,6 +93,5 @@ theorem firstPass_11_13_closed
         (fun γ α Ω _ P hC hcirc => hNonat γ α Ω P hC hcirc))
       hK hRootCont hPos10 hA10 hBirk hProf hWCont hCCα hE hCanonM hExists)
     hK
-
 
 end HarmonicBalls.FirstPassS11iFinal11_13Close

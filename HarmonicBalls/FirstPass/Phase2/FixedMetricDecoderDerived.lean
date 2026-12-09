@@ -1,13 +1,17 @@
-import HarmonicBalls.FirstPass.S11r.Frozen
-import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
-import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
-import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
-import HarmonicBalls.Steps.Sec11.MetricConstantScaling
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import HarmonicBalls.Steps.Sec11.CountableCoordinateObservables
-import HarmonicBalls.FirstPass.S11m.Finiteness
-import HarmonicBalls.FirstPass.S11m.LocalDecoder
-import HarmonicBalls.FirstPass.Phase2.AxiomsUnivDerived
+module
+
+public import HarmonicBalls.FirstPass.S11r.Frozen
+public import HarmonicBalls.Steps.Sec11.CenteredFieldSigma
+public import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+public import HarmonicBalls.Steps.Sec11.ContinuousFieldShift
+public import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import HarmonicBalls.Steps.Sec11.CountableCoordinateObservables
+public import HarmonicBalls.FirstPass.S11m.Finiteness
+public import HarmonicBalls.FirstPass.S11m.LocalDecoder
+public import HarmonicBalls.FirstPass.Phase2.AxiomsUnivDerived
+
+@[expose] public section
 
 /-!
 # Fixed-metric normalized measurable decoder, derived

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.DyadicIntermediateSeed
-import HarmonicBalls.Proofs.Sec11.ConditionalNullIntersection
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicIntermediateSeed
+public import HarmonicBalls.Proofs.Sec11.ConditionalNullIntersection
+
+@[expose] public section
 
 /-! # Conditional dyadic mass and diameter seeds -/
 
@@ -96,6 +100,5 @@ theorem IsWholePlaneGFF.exists_conditional_intermediate_seed
         dyadicIntermediateInternalDiameter D a L n i ω := by
       exact le_iSup_of_le x (le_iSup_of_le hx (le_iSup_of_le y (le_iSup_of_le hy le_rfl)))
     exact hle.trans (hω.2.1 i).le
-
 
 end HarmonicBalls

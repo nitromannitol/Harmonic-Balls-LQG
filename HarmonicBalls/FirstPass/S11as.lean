@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11aq
-import HarmonicBalls.FirstPass.S11al
-import HarmonicBalls.FirstPass.S11i.CertDilate
-import HarmonicBalls.FirstPass.S11ah.Cutoff
+module
+
+public import HarmonicBalls.FirstPass.S11aq
+public import HarmonicBalls.FirstPass.S11al
+public import HarmonicBalls.FirstPass.S11i.CertDilate
+public import HarmonicBalls.FirstPass.S11ah.Cutoff
+
+@[expose] public section
 
 /-!
 # Rooted covariance of the certificate event: reduction of `hCov` to a local rescaling identity

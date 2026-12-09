@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.BrownianOccupationRieszEnergy
+module
+
+public import HarmonicBalls.Proofs.Potential.BrownianOccupationRieszEnergy
+
+@[expose] public section
 
 /-! # Brownian near-diagonal occupation
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.LocalSmoothShiftCutoff
-import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalSmoothShiftCutoff
+public import HarmonicBalls.Proofs.Sec6.AnnulusLawTransfer
+
+@[expose] public section
 
 /-! # Local restriction of shifted field laws
 

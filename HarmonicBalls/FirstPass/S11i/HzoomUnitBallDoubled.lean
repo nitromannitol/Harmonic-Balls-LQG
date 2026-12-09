@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11i.HzoomUnitBallFit
-import HarmonicBalls.FirstPass.S11i.HzoomUnitBall
-import HarmonicBalls.FirstPass.S11i.HzoomScale
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+module
+
+public import HarmonicBalls.FirstPass.S11i.HzoomUnitBallFit
+public import HarmonicBalls.FirstPass.S11i.HzoomUnitBall
+public import HarmonicBalls.FirstPass.S11i.HzoomScale
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+
+@[expose] public section
 
 /-!
 # Unit-ball frequency of every normalized LQG model, on the doubled disc

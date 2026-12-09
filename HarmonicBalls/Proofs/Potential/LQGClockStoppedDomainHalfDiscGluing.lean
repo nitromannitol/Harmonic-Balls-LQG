@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Potential.LQGClockStoppedDomainGluing
-import HarmonicBalls.Proofs.Potential.LQGClockExteriorClockHorizon
-import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscConvergence
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveHalfDiscConvergence
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveHalfDiscHorizon
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockStoppedDomainGluing
+public import HarmonicBalls.Proofs.Potential.LQGClockExteriorClockHorizon
+public import HarmonicBalls.Proofs.Potential.LQGClockHalfDiscConvergence
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveHalfDiscConvergence
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveHalfDiscHorizon
+
+@[expose] public section
 
 /-! # Exit-stopped clocks from half-disc convergence
 

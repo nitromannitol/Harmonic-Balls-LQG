@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S11r.RootedConverse
-import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
-import HarmonicBalls.FirstPass.S11r.Frozen
-import HarmonicBalls.FirstPass.S11at.Producers
-import HarmonicBalls.FirstPass.S11d.Dyadic
-import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
+module
+
+public import HarmonicBalls.FirstPass.S11r.RootedConverse
+public import HarmonicBalls.FirstPass.S11r.LocalMetricReplacement
+public import HarmonicBalls.FirstPass.S11r.Frozen
+public import HarmonicBalls.FirstPass.S11at.Producers
+public import HarmonicBalls.FirstPass.S11d.Dyadic
+public import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
+
+@[expose] public section
 
 /-!
 # Assembly of the buffered rooted local identification
@@ -333,6 +337,5 @@ theorem ae_rootedLocalIdent_assembled {Ω : Type u} [MeasurableSpace Ω] {P : Me
     (fun (z : ℂ) (ω : Ω) (x y : ℂ) => (weylScaling (𝔇 (hC ω)) ξ (FirstPassS11atProducers.rootedWeight α₀ γ z) x y).toReal)
     hEuc hwin hLenC
   exact ⟨uc, dc, ur, dr, κ, m, hbuf, hWin, hκm, hmm, hwin, hRLI, hRLIm⟩
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputsContinuousShift
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputsContinuousShift
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedSupDerived2
+
+@[expose] public section
 
 /-!
 # The internal diameter of the LQG metric over a finite union of closed rectangles is a.s. measurable

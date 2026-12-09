@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section1
+module
+
+public import HarmonicBalls.Draft.Section1
+
+@[expose] public section
 
 /-! # Closure continuity of an increasing harmonic-ball family -/
 

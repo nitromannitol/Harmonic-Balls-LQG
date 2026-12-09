@@ -1,13 +1,17 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11ah.LQGDecoder
-import HarmonicBalls.FirstPass.S11r.RootedLocality
-import HarmonicBalls.FirstPass.S11r.RootedLocalBall
-import HarmonicBalls.FirstPass.S11r.InternalSubdomain
-import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
-import HarmonicBalls.FirstPass.S11m.Finiteness
-import HarmonicBalls.Steps.Sec11.InternalMetricNear
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
-import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11ah.LQGDecoder
+public import HarmonicBalls.FirstPass.S11r.RootedLocality
+public import HarmonicBalls.FirstPass.S11r.RootedLocalBall
+public import HarmonicBalls.FirstPass.S11r.InternalSubdomain
+public import HarmonicBalls.FirstPass.S11m.WeylLengthCompact
+public import HarmonicBalls.FirstPass.S11m.Finiteness
+public import HarmonicBalls.Steps.Sec11.InternalMetricNear
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+public import HarmonicBalls.Steps.Sec11.InternalMetricPaths
+
+@[expose] public section
 
 /-!
 # Proof of the cutoff transfer R1

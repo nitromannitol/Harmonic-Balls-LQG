@@ -1,12 +1,15 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11u
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureLocalityDerived
-import HarmonicBalls.FirstPass.Phase2.SquareMeasurableDerived
-import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11u
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureLocalityDerived
+public import HarmonicBalls.FirstPass.Phase2.SquareMeasurableDerived
+public import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
+
+@[expose] public section
 
 /-!
 # Derived circle-average locality link and the locality of the LQG measure (Fact 2.1 II)
-
 
 * `lqgCircleAverageLocalityLink_derived`: `LQGCircleAverageLocalityLink` (the link hypothesis of
   `lqgMeasureLocality_of_circleLink`) under the whole-plane GFF premise `IsWholePlaneGFF P hC hcirc`.

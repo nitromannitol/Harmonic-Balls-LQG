@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Defs.Notation
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Defs.Notation
+
+@[expose] public section
 
 /-! # The γ-LQG metric
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.CrossingIntermediateCircle
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingIntermediateCircle
+
+@[expose] public section
 
 /-!
 # Compact continua from crossings of closed sets

@@ -1,10 +1,14 @@
-import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
-import HarmonicBalls.Proofs.Sec8.VagueMassConvergence
-import HarmonicBalls.Proofs.Sec8.AEGermTriviality
-import HarmonicBalls.Proofs.Sec8.AEPiSystemRatioRepresentatives
-import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
-import HarmonicBalls.Proofs.Sec8.PositiveThresholdStationarity
-import HarmonicBalls.Proofs.Sec8.LQGFrequencyFromRatios
+module
+
+public import HarmonicBalls.Proofs.Sec8.RandomMeasureContinuitySets
+public import HarmonicBalls.Proofs.Sec8.VagueMassConvergence
+public import HarmonicBalls.Proofs.Sec8.AEGermTriviality
+public import HarmonicBalls.Proofs.Sec8.AEPiSystemRatioRepresentatives
+public import HarmonicBalls.Proofs.Sec8.GoodEventMeasurablePositive
+public import HarmonicBalls.Proofs.Sec8.PositiveThresholdStationarity
+public import HarmonicBalls.Proofs.Sec8.LQGFrequencyFromRatios
+
+@[expose] public section
 
 /-! # Continuity-set exhaustions for LQG
 

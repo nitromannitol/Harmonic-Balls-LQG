@@ -1,11 +1,15 @@
-import HarmonicBalls.FirstPass.Frozen.S8d
-import HarmonicBalls.FirstPass.S8c.TorusTail
-import HarmonicBalls.FirstPass.S8c.LocalObservation
-import HarmonicBalls.Proofs.Sec8.PhaseTorus
-import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
-import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
-import LatticeProb.Prob.TotalVariationAndPhaseConvergence.PhaseTorus
-import LatticeProb.Prob.LocalObservation
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S8d
+public import HarmonicBalls.FirstPass.S8c.TorusTail
+public import HarmonicBalls.FirstPass.S8c.LocalObservation
+public import HarmonicBalls.Proofs.Sec8.PhaseTorus
+public import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
+public import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
+public import LatticeProb.Prob.TotalVariationAndPhaseConvergence.PhaseTorus
+public import LatticeProb.Prob.LocalObservation
+
+@[expose] public section
 
 /-!
 # Bridge to the staged phase-torus and local-observation definitions

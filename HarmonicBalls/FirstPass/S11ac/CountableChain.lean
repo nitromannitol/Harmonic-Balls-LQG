@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11ac.ChainGlue
+module
+
+public import HarmonicBalls.FirstPass.S11ac.ChainGlue
+
+@[expose] public section
 
 /-! # Countable index for the piece-chain infimum
 

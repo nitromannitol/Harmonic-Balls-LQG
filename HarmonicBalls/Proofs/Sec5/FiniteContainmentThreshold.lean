@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.ExactContainmentHorizon
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Proofs.Sec5.ContactMassContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec5.ExactContainmentHorizon
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Proofs.Sec5.ContactMassContinuity
+
+@[expose] public section
 
 /-! # Mass bound for the exact containment threshold -/
 

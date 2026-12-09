@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.WeightedRootAnnulusRegularity
-import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
+module
+
+public import HarmonicBalls.Proofs.Sec6.WeightedRootAnnulusRegularity
+public import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
+
+@[expose] public section
 
 /-! # Zero-singularity annuli at singular LQG roots
 

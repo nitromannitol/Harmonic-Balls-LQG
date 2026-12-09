@@ -1,5 +1,9 @@
-import HarmonicBalls.Proposed.LQG
-import LatticeProb.LQG.Metric.Statement.Dimension
+module
+
+public import HarmonicBalls.Proposed.LQG
+public import LatticeProb.LQG.Metric.Statement.Dimension
+
+@[expose] public section
 
 /-! # The measure and metric properties of Facts 2.1 and 2.2 -/
 

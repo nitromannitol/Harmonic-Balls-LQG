@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
-import HarmonicBalls.Draft.Section6
+module
+
+public import HarmonicBalls.Proofs.Sec5.SupersolutionScaling
+public import HarmonicBalls.Draft.Section6
+
+@[expose] public section
 
 /-!
 # Dilation of the finite-radius odometer

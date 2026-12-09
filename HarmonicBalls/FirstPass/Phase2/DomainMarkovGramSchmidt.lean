@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
-import HarmonicBalls.Proofs.Sec8.LaplacianCovarianceEnergy
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
+module
+
+public import HarmonicBalls.Steps.Sec11.PairingCovarianceLinearity
+public import HarmonicBalls.Proofs.Sec8.LaplacianCovarianceEnergy
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep2
+
+@[expose] public section
 
 /-!
 # Orthogonal outer coordinates of the whole-plane GFF

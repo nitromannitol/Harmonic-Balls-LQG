@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.BoundaryClearanceChains
+module
+
+public import HarmonicBalls.Steps.Sec11.BoundaryClearanceChains
+
+@[expose] public section
 
 /-! # Stability of boundary-clearance edges -/
 

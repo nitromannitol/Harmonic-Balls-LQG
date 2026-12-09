@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalRealization
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.UniversalRealization
+
+@[expose] public section
 
 /-! # Route (A) codes of the canonical circle-average profile: measurability
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstEventTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstEventTransfer
+
+@[expose] public section
 
 /-! Uniform deterministic thresholds for the first Weyl-shifted pinch event. -/
 
@@ -39,6 +43,5 @@ theorem IsPinchPointProofConfiguration.first_event_of_thresholds
   · apply lt_of_le_of_lt (show _ ≤ ENNReal.ofReal (Real.exp (ξ * b)) * m by gcongr)
     exact lt_of_lt_of_le hnumQ (by gcongr)
   · exact lt_of_le_of_lt hdiam (lt_of_lt_of_le hnum0 (by gcongr))
-
 
 end HarmonicBalls

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankInteriorAdmissibility
-import HarmonicBalls.Proofs.Sec5.AllCentrePunctureInadmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.LocallyFiniteRankInteriorAdmissibility
+public import HarmonicBalls.Proofs.Sec5.AllCentrePunctureInadmissibility
+
+@[expose] public section
 
 /-! # Accumulating deletions at all centres
 

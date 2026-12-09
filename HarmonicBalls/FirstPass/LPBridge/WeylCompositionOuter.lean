@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.LPBridge.M5c
-import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylCompositionOuter2
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.LPBridge.M5c
+public import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylCompositionOuter2
+
+@[expose] public section
 
 /-!
 # Bridge: the LP derived Weyl composition gives the frozen HB statement

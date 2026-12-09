@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.NearbyGoodAnnulusContinuity
-import HarmonicBalls.Proofs.Sec9.CircleCoverUniqueness
+module
+
+public import HarmonicBalls.Proofs.Sec6.NearbyGoodAnnulusContinuity
+public import HarmonicBalls.Proofs.Sec9.CircleCoverUniqueness
+
+@[expose] public section
 
 /-! # Stability of good-annulus counts at mass-typical centres -/
 

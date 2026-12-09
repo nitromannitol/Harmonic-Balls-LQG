@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGClockTimeChangeReduction
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockTimeChangeReduction
+
+@[expose] public section
 
 /-! # Divergence of a clock from a scaling identity
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.LQGBaseMetricObservable
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
-import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
+module
+
+public import HarmonicBalls.Proofs.Sec11.LQGBaseMetricObservable
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+public import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
+
+@[expose] public section
 
 /-! # Composition of continuous field shifts
 
@@ -139,6 +143,5 @@ theorem IsWholePlaneGFF.ae_metric_background_add_random_constant
   rw [ENNReal.toReal_ofReal hshift, ENNReal.toReal_mul,
     ENNReal.toReal_ofReal (Real.exp_nonneg _), ENNReal.toReal_ofReal horig] at hr
   exact hr
-
 
 end HarmonicBalls

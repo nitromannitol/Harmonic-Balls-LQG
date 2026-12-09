@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11y.ShiftGeom
-import HarmonicBalls.FirstPass.S11m.E1Bounds
-import HarmonicBalls.FirstPass.S11m.WeylShift
-import HarmonicBalls.FirstPass.S11i.Crossing
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
-import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
+module
+
+public import HarmonicBalls.FirstPass.S11y.ShiftGeom
+public import HarmonicBalls.FirstPass.S11m.E1Bounds
+public import HarmonicBalls.FirstPass.S11m.WeylShift
+public import HarmonicBalls.FirstPass.S11i.Crossing
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
+public import HarmonicBalls.Steps.Sec11.WeylAnnulusBounds
+
+@[expose] public section
 
 /-!
 # The deterministic third shift (Lemma 11.12, E3; corrected paper lines 3729-3755)

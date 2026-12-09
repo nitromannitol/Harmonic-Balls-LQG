@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11i.Step8PhysExists
-import HarmonicBalls.FirstPass.S11i.InsertionTransfer
-import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
-import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
-import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
-import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8PhysExists
+public import HarmonicBalls.FirstPass.S11i.InsertionTransfer
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
+public import HarmonicBalls.FirstPass.Phase2.LQGMeasureExistenceDerived
+public import HarmonicBalls.FirstPass.Phase2.NonatomicHolds
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+public import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
+
+@[expose] public section
 
 /-!
 # Insertion transfer at unit scale (proof of Lemma 11.13, Step 8): reduction to the metric inputs

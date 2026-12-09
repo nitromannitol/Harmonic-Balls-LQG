@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.PinchOutsideCircleBuffers
-import HarmonicBalls.Proofs.Sec11.PinchOutsideRadialTests
-import HarmonicBalls.Steps.Sec11.LocalExtremaRepresentatives
-import HarmonicBalls.Steps.Sec11.PinchLocalSetDist
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideCircleBuffers
+public import HarmonicBalls.Proofs.Sec11.PinchOutsideRadialTests
+public import HarmonicBalls.Steps.Sec11.LocalExtremaRepresentatives
+public import HarmonicBalls.Steps.Sec11.PinchLocalSetDist
+
+@[expose] public section
 
 /-! # Locality of the inner sphere separation -/
 

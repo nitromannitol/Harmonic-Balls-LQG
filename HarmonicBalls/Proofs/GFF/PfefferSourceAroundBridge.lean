@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.GFF.PfefferLscAroundMeasurable
+module
+
+public import HarmonicBalls.Proofs.GFF.PfefferLscAroundMeasurable
+
+@[expose] public section
 
 /-! # Open-infimum reconstruction for lower semicontinuous distances
 
@@ -71,7 +75,6 @@ theorem PfefferIsLscMetric.eq_of_basis_inf_eq {D E : ℂ → ℂ → ℝ}
   have ht := congrArg ENNReal.toReal he
   simpa only [ENNReal.toReal_ofReal (hD.2.1 x y),
     ENNReal.toReal_ofReal (hE.2.1 x y)] using ht
-
 
 /-- Measurable basis infima give joint evaluation of a nonnegative lower
 semicontinuous family on the full plane-pair space. -/

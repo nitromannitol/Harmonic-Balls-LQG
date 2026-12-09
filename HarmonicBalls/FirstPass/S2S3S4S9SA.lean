@@ -1,18 +1,22 @@
-import HarmonicBalls.Steps.Sec2.GreenFunctionBall
-import HarmonicBalls.Proofs.Sec2.Assembly
-import HarmonicBalls.Proofs.Sec3.Assembly
-import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
-import HarmonicBalls.Proofs.Sec4.LeastSupersolutionHolder
-import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
-import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec9.NumberedResultsAssembly
-import HarmonicBalls.Proofs.SecA.Basic
-import HarmonicBalls.Proofs.SecA.ObstacleLeastSuperharmonicMajorant
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
-import HarmonicBalls.Proofs.SecA.ObstacleMonotone
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+module
+
+public import HarmonicBalls.Steps.Sec2.GreenFunctionBall
+public import HarmonicBalls.Proofs.Sec2.Assembly
+public import HarmonicBalls.Proofs.Sec3.Assembly
+public import HarmonicBalls.Proofs.Sec4.ClusterLowerBound
+public import HarmonicBalls.Proofs.Sec4.LeastSupersolutionHolder
+public import HarmonicBalls.Proofs.Sec4.ClusterGreenIdentity
+public import HarmonicBalls.Proofs.Sec9.RegularOpenEqOfAEEq
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec9.NumberedResultsAssembly
+public import HarmonicBalls.Proofs.SecA.Basic
+public import HarmonicBalls.Proofs.SecA.ObstacleLeastSuperharmonicMajorant
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+public import HarmonicBalls.Proofs.SecA.ObstacleMonotone
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+
+@[expose] public section
 
 /-!
 # Sections 2, 3, 4, 9 and Appendix A

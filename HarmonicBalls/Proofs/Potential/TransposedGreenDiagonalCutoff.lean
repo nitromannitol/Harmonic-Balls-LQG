@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! # Diagonal cutoffs of transposed Green potentials
 
@@ -95,6 +99,5 @@ theorem transposedGreen_diagonal_cutoff
   · filter_upwards [hpoint] with x hx
     simpa [A, G, Set.indicator_apply] using hx
   · simpa [A, G, Set.indicator_apply] using hlim
-
 
 end HarmonicBalls

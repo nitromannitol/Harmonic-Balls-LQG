@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.MeasureConstruction.MassFunctional
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.MeasureConstruction.MassFunctional
+
+@[expose] public section
 
 /-!
 # Measurability of the LQG mass of a closed set: frozen Prop from the LP stage

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.CollarGoodAnnulusCounts
-import HarmonicBalls.Proofs.Sec6.RootedRelativeCollar
-import HarmonicBalls.Proofs.Sec6.RelativeCollarScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.CollarGoodAnnulusCounts
+public import HarmonicBalls.Proofs.Sec6.RootedRelativeCollar
+public import HarmonicBalls.Proofs.Sec6.RelativeCollarScaling
+
+@[expose] public section
 
 /-! # Finite frequencies of collar failures
 

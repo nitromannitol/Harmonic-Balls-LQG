@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CommonContinuityApproximation
-import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
+module
+
+public import HarmonicBalls.Proofs.Sec8.CommonContinuityApproximation
+public import HarmonicBalls.Proofs.Sec11.PinchRootedKernel
+
+@[expose] public section
 
 /-! # Probability law of a normalized root
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
-import HarmonicBalls.Steps.Sec11.PinchConstrainedWeylShift
-import HarmonicBalls.Steps.Sec11.PinchProofAssembly
-import HarmonicBalls.Proofs.Sec11.WholePlanePinchThirdEvent
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchMeasureWeylShift
+public import HarmonicBalls.Steps.Sec11.PinchConstrainedWeylShift
+public import HarmonicBalls.Steps.Sec11.PinchProofAssembly
+public import HarmonicBalls.Proofs.Sec11.WholePlanePinchThirdEvent
+
+@[expose] public section
 
 /-! # Whole-plane strengthened pinch event after a Weyl shift
 

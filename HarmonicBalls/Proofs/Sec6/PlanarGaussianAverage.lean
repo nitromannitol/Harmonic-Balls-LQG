@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.PlanarGaussianSlices
+module
+
+public import HarmonicBalls.Proofs.Sec6.PlanarGaussianSlices
+
+@[expose] public section
 
 /-! # Uniform convergence of planar Gaussian coordinate averages -/
 

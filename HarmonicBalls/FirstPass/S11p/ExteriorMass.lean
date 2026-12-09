@@ -1,12 +1,16 @@
-import HarmonicBalls.FirstPass.S11p
-import HarmonicBalls.FirstPass.S11p.NullSigma
-import HarmonicBalls.FirstPass.S11p.ModConstComposition
-import HarmonicBalls.FirstPass.S11p.FiniteWeighted
-import HarmonicBalls.FirstPass.S11p.BaseFinite
-import HarmonicBalls.FirstPass.S11p.BufferedGeometry
-import HarmonicBalls.FirstPass.Frozen.S11p
-import HarmonicBalls.FirstPass.Frozen.S11k
-import HarmonicBalls.FirstPass.S11u
+module
+
+public import HarmonicBalls.FirstPass.S11p
+public import HarmonicBalls.FirstPass.S11p.NullSigma
+public import HarmonicBalls.FirstPass.S11p.ModConstComposition
+public import HarmonicBalls.FirstPass.S11p.FiniteWeighted
+public import HarmonicBalls.FirstPass.S11p.BaseFinite
+public import HarmonicBalls.FirstPass.S11p.BufferedGeometry
+public import HarmonicBalls.FirstPass.Frozen.S11p
+public import HarmonicBalls.FirstPass.Frozen.S11k
+public import HarmonicBalls.FirstPass.S11u
+
+@[expose] public section
 
 /-!
 # Exterior measurability of the LQG mass in the annulus
@@ -211,5 +215,4 @@ theorem exists_exterior_annulusGreenPotentialSup_of_buffered_singular {Ω : Type
     (singular_measure_identity P hGFF hγ0 hγ2 hα hWeyl hNa0 hNa h₀ hLQG)
 
 end HarmonicBalls
-
 

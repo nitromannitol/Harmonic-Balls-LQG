@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.FinitePunctureMaximum
+module
+
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureMaximum
+
+@[expose] public section
 
 /-! # Limits of finite logarithmic barriers -/
 
@@ -116,7 +120,5 @@ theorem IsHarmonicMinorant.sub_le_of_boundary_finset_punctured
   apply ge_of_tendsto hlim
   filter_upwards [self_mem_nhdsWithin] with ε hεpos
   exact hε ε hεpos
-
-
 
 end HarmonicBalls

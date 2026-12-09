@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.BirkhoffPort
+module
+
+public import HarmonicBalls.Proofs.Sec8.BirkhoffPort
+
+@[expose] public section
 
 /-! # Good-scale frequencies from almost-everywhere indicator versions
 

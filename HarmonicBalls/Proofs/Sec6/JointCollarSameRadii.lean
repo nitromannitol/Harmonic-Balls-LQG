@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.JointCollarNearbyCounts
+module
+
+public import HarmonicBalls.Proofs.Sec6.JointCollarNearbyCounts
+
+@[expose] public section
 
 /-! # Common good-annulus radii at nearby centres
 

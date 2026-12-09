@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
-import HarmonicBalls.FirstPass.Canonical.Stmts
+module
+
+public import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
+public import HarmonicBalls.FirstPass.Canonical.Stmts
+
+@[expose] public section
 
 /-!
 # The every-`ξ` and canonical-exponent forms of Theorem 1.2, Proposition 11.11 and Lemma 11.13

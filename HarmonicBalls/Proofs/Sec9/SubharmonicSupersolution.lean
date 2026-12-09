@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.SubharmonicUniqueness
-import HarmonicBalls.Proofs.Sec9.DominatedGreenPotential
+module
+
+public import HarmonicBalls.Proofs.Sec9.SubharmonicUniqueness
+public import HarmonicBalls.Proofs.Sec9.DominatedGreenPotential
+
+@[expose] public section
 
 /-! # The supersolution associated with a subharmonic ball -/
 

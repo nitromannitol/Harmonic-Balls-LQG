@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootCommonRadii
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootCommonRadii
+
+@[expose] public section
 
 /-! # Prescribed-grid common radii at singular roots
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.FinitePhaseProbability
-import HarmonicBalls.Proofs.Sec6.UniformPolynomialDyadicTail
+module
+
+public import HarmonicBalls.Proofs.Sec6.FinitePhaseProbability
+public import HarmonicBalls.Proofs.Sec6.UniformPolynomialDyadicTail
+
+@[expose] public section
 
 /-! # Field-dependent lattice phases with growing finite ranges
 
@@ -95,7 +99,6 @@ theorem exists_universal_growing_phaseCriterion_probability
         exact fun he => hg ⟨phase ω n, hphase ω n, he⟩
       exact Classical.not_not.mp hnot z hz hlat
     _ ≤ δ := htail N hN Ω P G hG
-
 
 /-- The growing-range estimate also holds for separated singular LQG
 annuli, by the pathwise Weyl-weight comparison. -/

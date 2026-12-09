@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11n
-import HarmonicBalls.FirstPass.S11s.B1Covariance
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11n
+public import HarmonicBalls.FirstPass.S11s.B1Covariance
+
+@[expose] public section
 
 /-!
 # Canonical decoder data from the frozen measurable existence

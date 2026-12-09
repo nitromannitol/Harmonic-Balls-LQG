@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalCircleDecoder
+
+@[expose] public section
 
 /-! # Joint circle laws from a local field decoder
 

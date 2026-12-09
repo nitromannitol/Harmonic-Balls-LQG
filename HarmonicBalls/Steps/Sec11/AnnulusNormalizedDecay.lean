@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.AnnulusBorelCantelli
+module
+
+public import HarmonicBalls.Steps.Sec11.AnnulusBorelCantelli
+
+@[expose] public section
 
 /-! # Annular decay with a random normalization
 
@@ -100,6 +104,5 @@ theorem ae_internalMetric_sdiff_zero_eq_of_normalized_annulus_exceedance
   intro x y hx hy
   exact hDω.internalMetric_sdiff_zero_eq_of_exponential_annuli hEω hEωnonneg hξ hα
     hgap V hball hzeroω hscaleω hC hbase hx hy
-
 
 end HarmonicBalls

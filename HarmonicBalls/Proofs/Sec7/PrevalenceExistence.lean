@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section6
-import HarmonicBalls.Proofs.Sec2.PolyHighProb
+module
+
+public import HarmonicBalls.Draft.Section6
+public import HarmonicBalls.Proofs.Sec2.PolyHighProb
+
+@[expose] public section
 
 /-!
 # A good annulus at each point of the prevalence grid

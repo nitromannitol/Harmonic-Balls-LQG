@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ScalingMomentComparison
+module
+
+public import HarmonicBalls.Steps.Sec11.ScalingMomentComparison
+
+@[expose] public section
 
 /-! # Puncture criterion with deterministic scale constants
 
@@ -139,6 +143,5 @@ theorem exists_scaled_ball_criterion_of_centerwise_diameter_moments
   obtain ⟨C, hCfin, hbound⟩ := exists_uniform_lintegral_bound_of_finite_centers P
     (scaledBallDiameterWithScale D hcirc s ξ ε c a) N hmoment
   exact hcriterion a A C ha0 hatop hAtop hCfin hratio hbound
-
 
 end HarmonicBalls

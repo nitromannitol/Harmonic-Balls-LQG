@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootAnnulusRegularity
-import HarmonicBalls.Proofs.Sec6.RandomCentreAnnulusTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootAnnulusRegularity
+public import HarmonicBalls.Proofs.Sec6.RandomCentreAnnulusTransfer
+
+@[expose] public section
 
 /-! # Annular regularity under rooted laws
 

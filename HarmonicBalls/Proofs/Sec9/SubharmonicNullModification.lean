@@ -1,4 +1,8 @@
-import HarmonicBalls.Draft.Section4
+module
+
+public import HarmonicBalls.Draft.Section4
+
+@[expose] public section
 
 /-! # Puncturing real signed Green tests
 

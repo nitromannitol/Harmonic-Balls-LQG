@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Topology.Connected.Basic
+module
+
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Topology.Connected.Basic
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, connectivity of the exterior set

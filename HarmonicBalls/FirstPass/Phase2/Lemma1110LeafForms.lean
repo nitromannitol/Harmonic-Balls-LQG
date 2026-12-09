@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.ConnectedSquareUnionDiamDerived
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveCountedForms
-import HarmonicBalls.FirstPass.Phase2.Step8WholePlaneFromSeed
+module
+
+public import HarmonicBalls.FirstPass.Phase2.ConnectedSquareUnionDiamDerived
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveCountedForms
+public import HarmonicBalls.FirstPass.Phase2.Step8WholePlaneFromSeed
+
+@[expose] public section
 
 /-!
 # Lemma 11.10 (closed squares) and Lemma 11.13 (canonical exponent) from the LQG metric inputs

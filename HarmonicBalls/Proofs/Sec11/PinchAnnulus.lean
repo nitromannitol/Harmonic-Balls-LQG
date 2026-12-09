@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchMetricBall
-import HarmonicBalls.Proofs.Sec11.AnnulusComparison
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchMetricBall
+public import HarmonicBalls.Proofs.Sec11.AnnulusComparison
+
+@[expose] public section
 
 /-! # The deterministic contradiction in Proposition 11.11 -/
 

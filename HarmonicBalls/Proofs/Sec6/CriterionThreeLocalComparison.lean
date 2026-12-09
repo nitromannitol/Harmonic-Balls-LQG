@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SizeRatioSingularWeight
+module
+
+public import HarmonicBalls.Proofs.Sec6.SizeRatioSingularWeight
+
+@[expose] public section
 
 /-! # Local comparison for the good-annulus count -/
 
@@ -70,7 +74,6 @@ theorem veryGoodCriterionThree_of_singular_weight
   obtain ⟨c, hc⟩ := isComparableOnWith_size_annulus_of_weight hρ hd hμ
   exact veryGoodCriterionThree_of_comparableWith hc hρ
     (sq_pos_of_pos (Real.rpow_pos_of_pos (by norm_num) _)) hN₀ hv
-
 
 /-- The failure probability of criterion three under a singular weight is at
 most the corresponding whole-plane failure probability. -/

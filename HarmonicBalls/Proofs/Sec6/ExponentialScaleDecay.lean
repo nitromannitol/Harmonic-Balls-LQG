@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.GeometricScaleWindow
+module
+
+public import HarmonicBalls.Proofs.Sec6.GeometricScaleWindow
+
+@[expose] public section
 
 /-! # Exponential decay in a logarithmic scale window -/
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.InternalMetricWeylAeMeasurableDerived
-import HarmonicBalls.FirstPass.Phase2.DerivedInputsContinuousShift
-import HarmonicBalls.FirstPass.Phase2.WeylShiftedChainDerived
-import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylLogTruncation
+module
+
+public import HarmonicBalls.FirstPass.Phase2.InternalMetricWeylAeMeasurableDerived
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputsContinuousShift
+public import HarmonicBalls.FirstPass.Phase2.WeylShiftedChainDerived
+public import LatticeProb.LQG.WeylScalingAndLengthMetrics.WeylLogTruncation
+
+@[expose] public section
 
 /-!
 # Internal-metric measurability and the Cameron-Martin event transfer from the field axioms

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.UniformGoodAnnulusFineSupport
-import HarmonicBalls.Proofs.Sec6.CompactPhaseProbability
-import HarmonicBalls.Proofs.Sec6.AffineInvarianceAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec6.UniformGoodAnnulusFineSupport
+public import HarmonicBalls.Proofs.Sec6.CompactPhaseProbability
+public import HarmonicBalls.Proofs.Sec6.AffineInvarianceAssembly
+
+@[expose] public section
 
 /-! # Seven-adic prevalence from fine support
 

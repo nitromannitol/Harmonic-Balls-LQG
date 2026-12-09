@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PuncturedShellChains
+module
+
+public import HarmonicBalls.Steps.Sec11.PuncturedShellChains
+
+@[expose] public section
 
 /-! # Geometric annuli around the origin
 
@@ -69,6 +73,5 @@ theorem IsEuclideanLengthMetric.internalMetric_sdiff_zero_eq_of_geometric_shells
     exact ⟨r, hr, fun a _ ha har => hcover a ha har⟩
   · exact hx
   · exact hy
-
 
 end HarmonicBalls

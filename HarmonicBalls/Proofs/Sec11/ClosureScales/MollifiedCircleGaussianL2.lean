@@ -1,10 +1,14 @@
-import Mathlib
-import HarmonicBalls.Defs.GFF
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedLogCircleLimit
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedContinuousCircleLimit
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteACircleSmooth
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
-import HarmonicBalls.Proofs.Potential.Fundamental
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.GFF
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedLogCircleLimit
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedContinuousCircleLimit
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RouteACircleSmooth
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
+public import HarmonicBalls.Proofs.Potential.Fundamental
+
+@[expose] public section
 
 /-!
 # L² convergence of the literal mollified circle pairing for the whole-plane GFF

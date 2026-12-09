@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11ah.LocalObsHae
-import HarmonicBalls.FirstPass.S11i.Step8CorrectedMarked
+module
+
+public import HarmonicBalls.FirstPass.S11ah.LocalObsHae
+public import HarmonicBalls.FirstPass.S11i.Step8CorrectedMarked
+
+@[expose] public section
 
 /-!
 # Marked observations lie in the modification set

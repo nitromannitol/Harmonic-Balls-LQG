@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.FiniteSourceTransposedSourceFreeHarmonicity
+module
+
+public import HarmonicBalls.Proofs.Potential.FiniteSourceTransposedSourceFreeHarmonicity
+
+@[expose] public section
 
 /-! # Uniform bounds for source-free transposed Green potentials
 
@@ -57,6 +61,5 @@ theorem uniform_zero_and_harmonic_transposed_green_of_mass_tendsto_zero
   intro ε hε
   filter_upwards [(tendsto_order.1 hlim).2 ε hε] with n hn x hx
   exact lt_of_le_of_lt (hC (ν n) (hνV n) (hνU n) x hx) hn
-
 
 end HarmonicBalls

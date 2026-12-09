@@ -1,7 +1,11 @@
-import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
-import Mathlib.Probability.Distributions.Gaussian.Real
-import Mathlib.Probability.Moments.Covariance
-import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+module
+
+public import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Probability.Moments.Covariance
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+
+@[expose] public section
 
 /-!
 # Step 8 helper: characteristic functions of finite Gaussian families

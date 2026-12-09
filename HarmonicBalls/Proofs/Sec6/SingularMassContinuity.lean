@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.SingularityParameterContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularityParameterContinuity
+
+@[expose] public section
 
 /-! # Continuity of bounded singular LQG masses
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.RootedFiniteCoverAnnulusTail
-import HarmonicBalls.Proofs.Sec6.BoundedLatticeCover
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedFiniteCoverAnnulusTail
+public import HarmonicBalls.Proofs.Sec6.BoundedLatticeCover
+
+@[expose] public section
 
 /-! # Rooted annulus count tail on the unit disc
 

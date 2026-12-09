@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.Section6FromExistence
+module
+
+public import HarmonicBalls.Proofs.Sec6.Section6FromExistence
+
+@[expose] public section
 
 /-! # Section 6 from a cofinal sequence of singularities
 

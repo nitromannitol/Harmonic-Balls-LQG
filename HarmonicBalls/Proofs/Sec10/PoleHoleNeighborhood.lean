@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.PoleHoleStability
-import HarmonicBalls.Proofs.Sec10.VolumeGrowthHoleCriteria
-import Mathlib.Topology.Sequences
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleHoleStability
+public import HarmonicBalls.Proofs.Sec10.VolumeGrowthHoleCriteria
+public import Mathlib.Topology.Sequences
+
+@[expose] public section
 
 /-! # Neighborhood persistence of holes under pole motion
 

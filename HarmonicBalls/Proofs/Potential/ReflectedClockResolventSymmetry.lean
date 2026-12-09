@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedClockResolvent
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedClockResolvent
+
+@[expose] public section
 
 /-!
 # Symmetry of the resolvent of the time change

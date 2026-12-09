@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DecoderRootedTransfer
-import LatticeProb.Prob.ProportionalContinuousMaps
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DecoderRootedTransfer
+public import LatticeProb.Prob.ProportionalContinuousMaps
+
+@[expose] public section
 
 /-!
 # The rooted identity does not depend on the choice of decoder

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11k
-import HarmonicBalls.FirstPass.S11k.ExteriorDistances
-import HarmonicBalls.FirstPass.S11u
+module
+
+public import HarmonicBalls.FirstPass.S11k
+public import HarmonicBalls.FirstPass.S11k.ExteriorDistances
+public import HarmonicBalls.FirstPass.S11u
+
+@[expose] public section
 
 /-!
 # Section 11: the exterior version bundle from its parts

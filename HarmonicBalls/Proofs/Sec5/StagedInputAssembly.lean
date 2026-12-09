@@ -1,24 +1,28 @@
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Proofs.Sec3.Basic
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
-import HarmonicBalls.Proofs.Sec5.ExitTime
-import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
-import HarmonicBalls.Proofs.Sec5.UniquenessFromVolumeGrowth
-import HarmonicBalls.Proofs.Sec5.StrongCompatibilityAssembly
-import HarmonicBalls.Proofs.Sec5.PotentialMeasurableDecoder
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
-import HarmonicBalls.Proofs.Sec6.FullThreeInputAssembly
-import HarmonicBalls.Proofs.Sec7.ClusterUpperBound
-import HarmonicBalls.Proofs.Sec7.ClusterContinuity
-import HarmonicBalls.Proofs.Sec8.ClusterBoundary
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec9.VolumeGrowthAssembly
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
-import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
-import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
-import HarmonicBalls.Steps.Sec5.ClusterBounds
-import HarmonicBalls.Steps.Sec5.ContinuityAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Proofs.Sec3.Basic
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassLemma
+public import HarmonicBalls.Proofs.Sec5.ExitTime
+public import HarmonicBalls.Proofs.Sec5.ExistenceFromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec5.UniquenessFromVolumeGrowth
+public import HarmonicBalls.Proofs.Sec5.StrongCompatibilityAssembly
+public import HarmonicBalls.Proofs.Sec5.PotentialMeasurableDecoder
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+public import HarmonicBalls.Proofs.Sec6.FullThreeInputAssembly
+public import HarmonicBalls.Proofs.Sec7.ClusterUpperBound
+public import HarmonicBalls.Proofs.Sec7.ClusterContinuity
+public import HarmonicBalls.Proofs.Sec8.ClusterBoundary
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec9.VolumeGrowthAssembly
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+public import HarmonicBalls.Proofs.Sec9.WeakUniquenessDerivedInputs
+public import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+public import HarmonicBalls.Steps.Sec5.ClusterBounds
+public import HarmonicBalls.Steps.Sec5.ContinuityAssembly
+
+@[expose] public section
 
 /-!
 # Section 5 results from the staged measure inputs

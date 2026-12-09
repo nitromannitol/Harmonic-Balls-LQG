@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.UniformCollarReturn
+module
+
+public import HarmonicBalls.Proofs.Sec6.UniformCollarReturn
+
+@[expose] public section
 
 /-! # Reverse nearby-annulus collar comparison -/
 

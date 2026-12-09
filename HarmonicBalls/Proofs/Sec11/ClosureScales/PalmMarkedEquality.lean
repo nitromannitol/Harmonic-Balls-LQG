@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPsiExtension
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmMarkedMeasures
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmCylinderPiSystem
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmPsiExtension
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmMarkedMeasures
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmCylinderPiSystem
+
+@[expose] public section
 
 /-! # Route (A), Step M: the left and right marked measures agree (P3.6)
 

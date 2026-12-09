@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGCoarseSmoothingBallPower
-import HarmonicBalls.Proofs.Potential.LQGApproxGreenTail
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGCoarseSmoothingBallPower
+public import HarmonicBalls.Proofs.Potential.LQGApproxGreenTail
+
+@[expose] public section
 
 /-! # Singular approximants at the insertion
 

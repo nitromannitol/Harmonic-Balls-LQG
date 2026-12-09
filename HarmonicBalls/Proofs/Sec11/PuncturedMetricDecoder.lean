@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ExhaustionDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec11.ExhaustionDecoder
+
+@[expose] public section
 
 /-! # Singular internal-metric decoders on open exhaustions
 
@@ -214,7 +218,5 @@ theorem IsWholePlaneGFF.exists_punctured_singularMetric_shift_decoder
   · intro g hg hc hu hm
     filter_upwards [hs g hg hc hu hm] with ω hω n
     simpa only [hunion] using hω n
-
-
 
 end HarmonicBalls

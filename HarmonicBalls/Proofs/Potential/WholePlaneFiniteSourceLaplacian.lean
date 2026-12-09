@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Potential.TranslatedDiscFiniteSourceLaplacian
-import HarmonicBalls.Proofs.Potential.TranslatedFiniteSourceDiscCorrection
-import HarmonicBalls.Proofs.Potential.BoundedSubharmonicRepresentatives
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+module
+
+public import HarmonicBalls.Proofs.Potential.TranslatedDiscFiniteSourceLaplacian
+public import HarmonicBalls.Proofs.Potential.TranslatedFiniteSourceDiscCorrection
+public import HarmonicBalls.Proofs.Potential.BoundedSubharmonicRepresentatives
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+
+@[expose] public section
 
 /-! # Whole-plane potentials of finite compactly supported measures
 
@@ -60,6 +64,5 @@ theorem hasLaplacian_wholePlane_greenPotential {ν : Measure ℂ} [IsFiniteMeasu
     obtain ⟨R, hR, hsub⟩ := (hK.union hφ.2.1).isBounded.subset_ball_lt 0 (0 : ℂ)
     have hlocal := wholePlane_on_disc hR hK (subset_union_left.trans hsub) hν
     exact hlocal.2 φ ⟨hφ.1, hφ.2.1, subset_union_right.trans hsub⟩
-
 
 end HarmonicBalls

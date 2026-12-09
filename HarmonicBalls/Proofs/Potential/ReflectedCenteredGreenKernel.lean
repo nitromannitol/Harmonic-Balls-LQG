@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.ReflectedNeumannMixing
-import HarmonicBalls.Proofs.Potential.HeatKernelL2Operator
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedNeumannMixing
+public import HarmonicBalls.Proofs.Potential.HeatKernelL2Operator
+
+@[expose] public section
 
 /-!
 # The centered Green kernel of the Neumann kernel of the square

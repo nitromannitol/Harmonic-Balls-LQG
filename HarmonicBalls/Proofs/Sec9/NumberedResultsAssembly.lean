@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
-import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
-import HarmonicBalls.Proofs.Sec9.VolumeGrowthAssembly
-import HarmonicBalls.Proofs.Sec10.DyadicCrossingAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+public import HarmonicBalls.Proofs.Sec9.HarmonicBoundaryAssembly
+public import HarmonicBalls.Proofs.Sec9.VolumeGrowthAssembly
+public import HarmonicBalls.Proofs.Sec10.DyadicCrossingAssembly
+
+@[expose] public section
 
 /-! # Section 9 and 10 statements from volume growth inputs
 

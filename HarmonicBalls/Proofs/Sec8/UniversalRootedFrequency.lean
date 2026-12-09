@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.UniversalPhaseProbability
-import HarmonicBalls.Proofs.Sec8.RootedSingularPhaseFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec8.UniversalPhaseProbability
+public import HarmonicBalls.Proofs.Sec8.RootedSingularPhaseFrequency
+
+@[expose] public section
 
 /-! # Model-independent rooted good-scale frequency -/
 

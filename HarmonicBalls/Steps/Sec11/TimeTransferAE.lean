@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.FullCompactCover
-import HarmonicBalls.Steps.Sec11.TimeTransfer
+module
+
+public import HarmonicBalls.Steps.Sec11.FullCompactCover
+public import HarmonicBalls.Steps.Sec11.TimeTransfer
+
+@[expose] public section
 
 /-! # Transfer through an almost-everywhere continuous map -/
 

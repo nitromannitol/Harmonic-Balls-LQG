@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmLintegralPalm
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmInnerApprox
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmLintegralPalm
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmInnerApprox
+
+@[expose] public section
 
 /-! # Route (A), Step M: the Palm identity in lintegral form for open sets of marked points
 

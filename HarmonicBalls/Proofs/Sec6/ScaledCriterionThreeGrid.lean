@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CriterionThreeLatticeApprox
-import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeCount
+module
+
+public import HarmonicBalls.Proofs.Sec6.CriterionThreeLatticeApprox
+public import HarmonicBalls.Proofs.Sec6.ScaledCriterionThreeCount
+
+@[expose] public section
 
 /-! # Rescaling the lattice for the third criterion -/
 

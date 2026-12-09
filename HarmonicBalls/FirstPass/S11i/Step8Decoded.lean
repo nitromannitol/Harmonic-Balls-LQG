@@ -1,7 +1,11 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11i.Step8PerBall
-import HarmonicBalls.FirstPass.S11i.Step8Fitting
-import HarmonicBalls.FirstPass.S11i.Step8LengthMetric
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11i.Step8PerBall
+public import HarmonicBalls.FirstPass.S11i.Step8Fitting
+public import HarmonicBalls.FirstPass.S11i.Step8LengthMetric
+
+@[expose] public section
 
 /-!
 # Step 8: the per-ball unit-scale limit with the decoded fitting identity discharged

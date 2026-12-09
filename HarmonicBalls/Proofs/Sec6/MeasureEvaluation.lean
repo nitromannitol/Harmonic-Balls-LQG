@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.PotentialRatioAEMeasurable
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec6.PotentialRatioAEMeasurable
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
+
+@[expose] public section
 
 /-! # Almost-everywhere measurable evaluations of locally finite random measures -/
 

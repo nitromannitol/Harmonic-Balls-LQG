@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFFAffineInvariance
-import HarmonicBalls.LPStage.LQGMeasureDerived
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFFAffineInvariance
+public import HarmonicBalls.LPStage.LQGMeasureDerived
+
+@[expose] public section
 
 /-!
 # Gaussian tail of the circle average of the whole-plane GFF at the origin

@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.LQG
-import HarmonicBalls.Defs.GFF
+module
+
+public import HarmonicBalls.Defs.LQG
+public import HarmonicBalls.Defs.GFF
+
+@[expose] public section
 
 /-! # helper: constant shifts of the LQG approximations and limits
 
@@ -51,6 +55,5 @@ theorem isLQGLimit_add_const (γ : ℝ) (hε : ℝ → ℂ → ℝ) (m : Measure
     have hlim := h.tendsto_integral f hf hc
     simp only [lqgApprox_add_const, integral_smul_measure, smul_eq_mul]
     exact hlim.const_mul _
-
 
 end HarmonicBalls

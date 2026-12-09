@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec8.OrdinaryFieldNormalizedRestriction
-import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
-import HarmonicBalls.Proofs.Sec8.AnnulusComparisonStationarity
-import HarmonicBalls.Proofs.Sec8.GermPathErgodic
+module
+
+public import HarmonicBalls.Proofs.Sec8.OrdinaryFieldNormalizedRestriction
+public import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
+public import HarmonicBalls.Proofs.Sec8.AnnulusComparisonStationarity
+public import HarmonicBalls.Proofs.Sec8.GermPathErgodic
+
+@[expose] public section
 
 /-! # Stationary localized normalized measures
 

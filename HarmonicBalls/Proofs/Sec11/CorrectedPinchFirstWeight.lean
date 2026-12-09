@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstBumps
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThresholds
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstBumps
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchOpenThresholds
+
+@[expose] public section
 
 /-! # Weyl weights for the first auxiliary pinch event -/
 
@@ -102,6 +106,5 @@ theorem IsEuclideanLengthMetric.first_weight_metric_bounds
       intro z hz
       simp [houter z hz])
   simpa using hd
-
 
 end HarmonicBalls

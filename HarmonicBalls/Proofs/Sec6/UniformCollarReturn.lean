@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusRadialApproximation
-import HarmonicBalls.Proofs.Sec6.CollarAvoidanceComparison
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusRadialApproximation
+public import HarmonicBalls.Proofs.Sec6.CollarAvoidanceComparison
+
+@[expose] public section
 
 /-! # Uniform collar-return probabilities -/
 

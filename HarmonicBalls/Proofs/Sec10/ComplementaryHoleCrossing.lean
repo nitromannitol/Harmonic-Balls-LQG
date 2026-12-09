@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.IrreducibleTwoSidedConnected
+module
+
+public import HarmonicBalls.Proofs.Sec10.IrreducibleTwoSidedConnected
+
+@[expose] public section
 
 /-!
 # Annular crossings in complementary holes

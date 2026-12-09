@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ShiftedPuncturedMetricLocality
-import HarmonicBalls.Steps.Sec11.InternalMetricExhaustion
+module
+
+public import HarmonicBalls.Proofs.Sec11.ShiftedPuncturedMetricLocality
+public import HarmonicBalls.Steps.Sec11.InternalMetricExhaustion
+
+@[expose] public section
 
 /-! # Locality on increasing open domains
 
@@ -144,6 +148,5 @@ theorem IsWholePlaneGFF.exists_modConst_internal_singularMetric_punctured
   refine ⟨G, hG, ?_⟩
   filter_upwards [hGeq] with ω hω x hx y hy
   exact hω x y
-
 
 end HarmonicBalls

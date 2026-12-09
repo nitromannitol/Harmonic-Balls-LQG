@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.FiniteHoleCounts
-import Mathlib.Topology.Order.LeftRightNhds
+module
+
+public import HarmonicBalls.Proofs.Sec10.FiniteHoleCounts
+public import Mathlib.Topology.Order.LeftRightNhds
+
+@[expose] public section
 
 /-! # Measurability of hole-count times
 

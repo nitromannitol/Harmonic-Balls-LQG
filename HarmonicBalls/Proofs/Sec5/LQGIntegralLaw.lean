@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
-import HarmonicBalls.Proofs.Sec5.ScalingMeasure
-import Mathlib.Probability.Kernel.MeasurableIntegral
-import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+module
+
+public import HarmonicBalls.Proofs.Sec5.LQGApproxDecoder
+public import HarmonicBalls.Proofs.Sec5.ScalingMeasure
+public import Mathlib.Probability.Kernel.MeasurableIntegral
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+
+@[expose] public section
 
 /-! # Test-function laws of normalized LQG measures -/
 

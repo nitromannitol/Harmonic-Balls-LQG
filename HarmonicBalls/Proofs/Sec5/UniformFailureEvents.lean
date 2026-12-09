@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.CofinalIntervals
+module
+
+public import HarmonicBalls.Proofs.Sec5.CofinalIntervals
+
+@[expose] public section
 
 /-! # Frequently occurring events without measurability assumptions -/
 

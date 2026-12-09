@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusOdometerBound
-import HarmonicBalls.Proofs.Sec6.AnnulusMassOdometer
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusOdometerBound
+public import HarmonicBalls.Proofs.Sec6.AnnulusMassOdometer
+
+@[expose] public section
 
 /-! # Lemma 6.10 from LQG volume growth -/
 

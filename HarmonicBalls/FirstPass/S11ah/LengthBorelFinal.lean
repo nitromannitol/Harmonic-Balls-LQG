@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11ah.LengthChainReverse
-import HarmonicBalls.FirstPass.S11ah.LengthForwardChain
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11ah.LengthChainReverse
+public import HarmonicBalls.FirstPass.S11ah.LengthForwardChain
+
+@[expose] public section
 
 /-!
 # The length clause of `IsLengthMetricOn B (decoderOn B d)` is Borel

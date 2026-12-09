@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
-import HarmonicBalls.Proofs.Sec6.SingularDyadicVeryGoodProbability
+module
+
+public import HarmonicBalls.Proofs.Sec6.SevenAdicFineSupportPrevalence
+public import HarmonicBalls.Proofs.Sec6.SingularDyadicVeryGoodProbability
+
+@[expose] public section
 
 /-! # Very-good annuli at inverse dyadic radii
 

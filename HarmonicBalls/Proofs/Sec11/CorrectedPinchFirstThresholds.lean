@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchCorridor
-import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
-import HarmonicBalls.Steps.Sec11.PinchThresholdSelection
-import HarmonicBalls.Steps.Sec11.PinchAnnulusConnected
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchCorridor
+public import HarmonicBalls.Steps.Sec11.PinchDistancePositivity
+public import HarmonicBalls.Steps.Sec11.PinchThresholdSelection
+public import HarmonicBalls.Steps.Sec11.PinchAnnulusConnected
+
+@[expose] public section
 
 /-! # Deterministic thresholds for the first pinch certificate
 
@@ -93,6 +97,5 @@ theorem IsCorrectedPinchConfiguration.exists_first_certificate_thresholds
   refine ⟨n, m, k, l, hn, hk, hp'.trans_le (measure_mono ?_)⟩
   intro ω hω
   exact ⟨hω.1.1.1, hω.1.2.1, hω.1.2.2, hω.2.1, hω.2.2⟩
-
 
 end HarmonicBalls

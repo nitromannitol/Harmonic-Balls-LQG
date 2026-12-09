@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11r.UnrootedFixed
+module
+
+public import HarmonicBalls.FirstPass.S11r.UnrootedFixed
+
+@[expose] public section
 
 /-!
 # The unrooted identity (18) with an explicit constant (step 1 of the local-agreement route for `hN2`)

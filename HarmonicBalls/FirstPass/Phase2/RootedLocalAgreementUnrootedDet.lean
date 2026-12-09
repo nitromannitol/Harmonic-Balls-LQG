@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementEvent
-import HarmonicBalls.FirstPass.S11at
-import HarmonicBalls.FirstPass.S11r.RootedTriangle
-import HarmonicBalls.FirstPass.S11r.RootedPhysical
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedLocalAgreementEvent
+public import HarmonicBalls.FirstPass.S11at
+public import HarmonicBalls.FirstPass.S11r.RootedTriangle
+public import HarmonicBalls.FirstPass.S11r.RootedPhysical
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+
+@[expose] public section
 
 /-!
 # Deterministic ingredients of the unrooted membership in the local-agreement event (step 5)

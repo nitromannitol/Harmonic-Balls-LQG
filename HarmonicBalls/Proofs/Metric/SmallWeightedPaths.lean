@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Metric.SummablePathWeightedLength
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.Steps.Sec11.WeylPathReverse
-import HarmonicBalls.Steps.Sec11.PathCrossings
-import HarmonicBalls.Steps.Sec11.CurveLengthReparam
-import HarmonicBalls.Steps.Sec11.LocalPathLength
+module
+
+public import HarmonicBalls.Proofs.Metric.SummablePathWeightedLength
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.Steps.Sec11.WeylPathReverse
+public import HarmonicBalls.Steps.Sec11.PathCrossings
+public import HarmonicBalls.Steps.Sec11.CurveLengthReparam
+public import HarmonicBalls.Steps.Sec11.LocalPathLength
+
+@[expose] public section
 
 /-!
 # Small weighted paths
@@ -585,7 +589,5 @@ theorem IsEuclideanLengthMetric.uniform_weylScaling_small_closedBall
   intro i hi x hx
   exact (hD.weylScaling_le_smallPathCost_tail hr hanti hrlim hL hsL hsU hdiam i hx).trans
     (ENNReal.ofReal_le_ofReal (hN i hi).le)
-
-
 
 end HarmonicBalls

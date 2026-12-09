@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11j
-import HarmonicBalls.FirstPass.Phase2.AxiomsUnivDerived
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11j
+public import HarmonicBalls.FirstPass.Phase2.AxiomsUnivDerived
+
+@[expose] public section
 
 /-!
 # Axiom I (Euclidean length metric) of the LQG metric, universe-lifted and derived

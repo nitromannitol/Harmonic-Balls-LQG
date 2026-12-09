@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Frozen.S8d
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S8d
+
+@[expose] public section
 
 /-! # helper: uniqueness of the vague limit defining the LQG measure
 
@@ -15,6 +19,5 @@ theorem s8d_isLQGLimit_unique (hU : RadonIntegralUniqueFrozen) {γ : ℝ} {h : �
     (H : IsLQGLimit γ h m) (H' : IsLQGLimit γ h m') : m = m' := by
   refine hU m m' H.isLocallyFiniteMeasure H'.isLocallyFiniteMeasure fun f hf hc => ?_
   exact tendsto_nhds_unique (H.tendsto_integral f hf hc) (H'.tendsto_integral f hf hc)
-
 
 end HarmonicBalls

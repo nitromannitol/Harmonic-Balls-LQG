@@ -1,8 +1,12 @@
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
-import HarmonicBalls.FirstPass.LPBridge.M1
-import HarmonicBalls.FirstPass.LPBridge.M4
-import LatticeProb.LQG.RadialSplicesAndMarkedRooting.MarkedRootingCircle
-import LatticeProb.Gauss.GFFAffineInvariance
+module
+
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import HarmonicBalls.FirstPass.LPBridge.M4
+public import LatticeProb.LQG.RadialSplicesAndMarkedRooting.MarkedRootingCircle
+public import LatticeProb.Gauss.GFFAffineInvariance
+
+@[expose] public section
 
 /-!
 # Duplantier-Miller-Sheffield, Lemma A.10, whole-plane clause: the unnormalized form

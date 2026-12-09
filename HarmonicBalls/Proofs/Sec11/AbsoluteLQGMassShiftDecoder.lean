@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.RadialCirclePairingApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec11.RadialCirclePairingApproximation
+
+@[expose] public section
 
 /-! # Absolute LQG mass under pinned smooth shifts
 
@@ -41,7 +45,6 @@ theorem IsWholePlaneGFF.exists_global_shifted_lqgApprox_mass_decoders
     filter_upwards [ae_restrict_mem hA] with z hz
     rw [heq n g hg hpin z (hbuffer n z hz)]
     rfl
-
 
 /-- The absolute LQG mass of a bounded continuity set is decoded from the
 global modulo-constant field, with one exceptional set for every continuous

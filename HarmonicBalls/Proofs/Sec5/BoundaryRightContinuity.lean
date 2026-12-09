@@ -1,21 +1,25 @@
-import HarmonicBalls.Proofs.Sec5.SmallAuxiliaryClusterEvent
-import HarmonicBalls.Proofs.Sec5.BoundaryTouchingBarrier
-import HarmonicBalls.Steps.Sec2.GreenFunctionBall
-import HarmonicBalls.Steps.Sec3.LeastSupersolutionMem
-import HarmonicBalls.Proofs.Sec3.Basic
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
-import HarmonicBalls.Steps.Sec4.Basic
-import HarmonicBalls.Proofs.Sec6.TruncatedOdometerLaplacian
-import HarmonicBalls.Proofs.Sec6.TruncatedSubharmonic
-import HarmonicBalls.Proofs.Sec6.DiscPotentialComparison
-import HarmonicBalls.Proofs.Sec5.AccumulationSubharmonicMaximum
-import HarmonicBalls.Steps.Sec5.ContinuityAssembly
-import HarmonicBalls.Proofs.SecA.ObstacleLeastSuperharmonicMajorant
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Proofs.Sec2.SingularWeight
-import HarmonicBalls.Proofs.Sec2.BallMassReduction
-import HarmonicBalls.Proofs.Sec2.Assembly
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
+module
+
+public import HarmonicBalls.Proofs.Sec5.SmallAuxiliaryClusterEvent
+public import HarmonicBalls.Proofs.Sec5.BoundaryTouchingBarrier
+public import HarmonicBalls.Steps.Sec2.GreenFunctionBall
+public import HarmonicBalls.Steps.Sec3.LeastSupersolutionMem
+public import HarmonicBalls.Proofs.Sec3.Basic
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+public import HarmonicBalls.Steps.Sec4.Basic
+public import HarmonicBalls.Proofs.Sec6.TruncatedOdometerLaplacian
+public import HarmonicBalls.Proofs.Sec6.TruncatedSubharmonic
+public import HarmonicBalls.Proofs.Sec6.DiscPotentialComparison
+public import HarmonicBalls.Proofs.Sec5.AccumulationSubharmonicMaximum
+public import HarmonicBalls.Steps.Sec5.ContinuityAssembly
+public import HarmonicBalls.Proofs.SecA.ObstacleLeastSuperharmonicMajorant
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Proofs.Sec2.SingularWeight
+public import HarmonicBalls.Proofs.Sec2.BallMassReduction
+public import HarmonicBalls.Proofs.Sec2.Assembly
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+
+@[expose] public section
 
 /-!
 # Local persistence and the boundary-touching right-continuity step (Proposition 5.2)

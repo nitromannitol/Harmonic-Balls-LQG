@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnulusCoverScaling
-import HarmonicBalls.Proofs.Sec6.HarnackIteration
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnulusCoverScaling
+public import HarmonicBalls.Proofs.Sec6.HarnackIteration
+
+@[expose] public section
 
 /-! # Connected finite covers of annuli
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11c.GridK0Connect
-import HarmonicBalls.FirstPass.S11c.ProbAssembly
+module
+
+public import HarmonicBalls.FirstPass.S11c.GridK0Connect
+public import HarmonicBalls.FirstPass.S11c.ProbAssembly
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the quantitative class choice

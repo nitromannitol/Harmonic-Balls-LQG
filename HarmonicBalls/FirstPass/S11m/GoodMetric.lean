@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11m.Finiteness
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.S11h.Faithful
+module
+
+public import HarmonicBalls.FirstPass.S11m.Finiteness
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.S11h.Faithful
+
+@[expose] public section
 
 /-!
 # Positivity and finiteness of the local quantities of the first event

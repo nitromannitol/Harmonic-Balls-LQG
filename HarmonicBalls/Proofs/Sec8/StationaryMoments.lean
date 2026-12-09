@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.StationaryGoodScales
-import Mathlib.Probability.IdentDistrib
+module
+
+public import HarmonicBalls.Proofs.Sec8.StationaryGoodScales
+public import Mathlib.Probability.IdentDistrib
+
+@[expose] public section
 
 /-!
 # One-scale means of stationary processes

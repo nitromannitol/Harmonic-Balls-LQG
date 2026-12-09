@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.QuantitativeUniqueness
-import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
+module
+
+public import HarmonicBalls.Proofs.Sec9.QuantitativeUniqueness
+public import HarmonicBalls.Proofs.Sec10.ComplementaryHolePacking
+
+@[expose] public section
 
 /-! # Boundary mass controls complementary components
 

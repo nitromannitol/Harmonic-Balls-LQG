@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.ContinuityUnderMassScaling
-import HarmonicBalls.Proofs.Sec5.RightDiscontinuityMeasurability
-import HarmonicBalls.Proofs.Sec5.GeneralDomainMeasureLocality
+module
+
+public import HarmonicBalls.Proofs.Sec5.ContinuityUnderMassScaling
+public import HarmonicBalls.Proofs.Sec5.RightDiscontinuityMeasurability
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainMeasureLocality
+
+@[expose] public section
 
 /-! # Local mass scaling and fixed-time continuity -/
 

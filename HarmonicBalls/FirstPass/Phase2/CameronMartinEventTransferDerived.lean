@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11c
-import HarmonicBalls.FirstPass.Phase2.GFFJointLaw
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11c
+public import HarmonicBalls.FirstPass.Phase2.GFFJointLaw
+
+@[expose] public section
 
 /-!
 # Cameron-Martin transfer of the shifted closed event

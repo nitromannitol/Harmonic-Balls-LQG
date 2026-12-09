@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstLawTransfer
-import HarmonicBalls.Steps.Sec11.PinchProofAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFirstLawTransfer
+public import HarmonicBalls.Steps.Sec11.PinchProofAssembly
+
+@[expose] public section
 
 /-! # Assembly from the open-corridor pinch certificate -/
 

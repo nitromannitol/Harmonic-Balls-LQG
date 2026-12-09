@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WeylInverse
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpZero
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylInverse
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpZero
+
+@[expose] public section
 
 /-! # Inverse Weyl scaling for singular-field metrics
 
@@ -36,6 +40,5 @@ theorem ae_singularField_weylBump_identities_of_metricFieldAxioms
   obtain ⟨c, hc⟩ := exists_lower_bound_of_continuous_compactSupport f hf hc
   obtain ⟨hE, hzero⟩ := hshift f hf ‹HasCompactSupport f› hu
   exact ⟨hE, hzero, fun x y => hmetric.inverse_weylScaling hξ f hf hc hu hE x y⟩
-
 
 end HarmonicBalls

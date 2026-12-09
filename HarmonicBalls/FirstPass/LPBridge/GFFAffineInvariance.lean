@@ -1,10 +1,13 @@
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.FirstPass.LPBridge.M1
-import LatticeProb.Gauss.GFFAffineInvariance
+module
+
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.FirstPass.LPBridge.M1
+public import LatticeProb.Gauss.GFFAffineInvariance
+
+@[expose] public section
 
 /-!
 # Bridge: the LP affine invariance of the whole-plane GFF to the HB statement `WholePlaneGFFAffineInvariance`
-
 
 `LatticeProb.LQG.AffineDerived.WholePlaneGFFAffineInvarianceLP` (`LatticeProb/Gauss/GFFAffineInvariance.lean`) is the
 LP form of `HarmonicBalls.WholePlaneGFFAffineInvariance` (`HarmonicBalls/Proposed/LQG.lean:56`). The hypothesis and the

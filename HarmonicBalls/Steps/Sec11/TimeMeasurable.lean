@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.TimeEntry
+module
+
+public import HarmonicBalls.Steps.Sec11.TimeEntry
+
+@[expose] public section
 
 /-! # Measurability of positive first-entry times -/
 

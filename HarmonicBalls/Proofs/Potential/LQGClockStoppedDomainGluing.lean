@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Potential.LQGClockBoundedAnnulusTests
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitUniformIntegrability
-import HarmonicBalls.Proofs.Potential.LQGClockDyadicCellMomentUniform
-import HarmonicBalls.Defs.LBM
-import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockBoundedAnnulusTests
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularExitUniformIntegrability
+public import HarmonicBalls.Proofs.Potential.LQGClockDyadicCellMomentUniform
+public import HarmonicBalls.Defs.LBM
+public import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
+
+@[expose] public section
 
 /-! # Exterior stopped clock occupations
 
@@ -154,7 +158,6 @@ theorem ae_brownian_field_tendsto_countable_bounded_exterior_clocks
         ((continuous_const.max continuous_norm).log (fun _ => (lt_max_of_lt_left he).ne')))
     exact (continuous_const.mul (Real.continuous_exp.comp (continuous_const.mul hi))).measurable
 
-
 /-- The actual exterior density has dyadic limits at any countable family of
 unit-time horizons, including horizons stopped at the exit of a domain. -/
 theorem ae_brownian_field_tendsto_countable_stopped_exterior_clocks
@@ -216,7 +219,6 @@ theorem stopped_clock_halfDisc_exterior_split (f : ℂ → ℝ) (hf : Continuous
   change (∫ s in (0 : ℝ)..min (t : ℝ) (ContinuousPath.exitTime D b).toReal, u s) =
     ∫ s in (0 : ℝ)..min (t : ℝ) (ContinuousPath.exitTime D b).toReal, (v+w) s
   rw [hsum]
-
 
 /-- A bounded spatial cutoff does not change the exterior occupation before exit. -/
 theorem stopped_exterior_clock_eq_bounded (f : ℂ → ℝ) (b : ContinuousPath ℂ)

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11ag.Metric
-import HarmonicBalls.FirstPass.S11m.LocalRule
-import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+module
+
+public import HarmonicBalls.FirstPass.S11ag.Metric
+public import HarmonicBalls.FirstPass.S11m.LocalRule
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+
+@[expose] public section
 
 /-!
 # Decoded local rule: countable form and identification with the true rule

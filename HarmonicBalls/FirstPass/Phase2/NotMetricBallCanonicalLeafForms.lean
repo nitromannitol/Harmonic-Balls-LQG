@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
+
+@[expose] public section
 
 /-!
 # Proposition 11.11 (canonical exponent) from Lemma 11.13 and the field axioms

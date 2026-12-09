@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
-import HarmonicBalls.Proofs.Sec5.GeneralDomainClusterOpen
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+module
+
+public import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
+public import HarmonicBalls.Proofs.Sec5.GeneralDomainClusterOpen
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+
+@[expose] public section
 
 /-! # LQG compatibility on Green-regular pole components
 

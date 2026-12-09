@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11i.Step8CorrectedMarked
-import HarmonicBalls.FirstPass.S11ai
-import HarmonicBalls.FirstPass.S11ai.RootedCertSpecialized
-import HarmonicBalls.FirstPass.S11ah.FailureSet
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11i.Step8CorrectedMarked
+public import HarmonicBalls.FirstPass.S11ai
+public import HarmonicBalls.FirstPass.S11ai.RootedCertSpecialized
+public import HarmonicBalls.FirstPass.S11ah.FailureSet
+
+@[expose] public section
 
 /-!
 # Local failure set of the Step 8 window frequency, and the reference hypothesis `href`

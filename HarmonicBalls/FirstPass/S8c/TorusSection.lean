@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S8c.TorusGood
-import HarmonicBalls.FirstPass.S8c.PhaseTailProb
+module
+
+public import HarmonicBalls.FirstPass.S8c.TorusGood
+public import HarmonicBalls.FirstPass.S8c.PhaseTailProb
+
+@[expose] public section
 
 /-! # Phase sections of the level-0 torus good event
 
@@ -35,6 +39,5 @@ theorem torusGoodLevel_section_failure_le {Ω : Type*} [MeasurableSpace Ω] (P :
   simp only [torusGoodLevel, Set.mem_compl_iff, Set.mem_preimage, Set.mem_ofPred_eq] at hmem
   simp only [dyadicScale_zero_eq_one, hfp, not_and] at hmem ⊢
   exact hmem
-
 
 end HarmonicBalls

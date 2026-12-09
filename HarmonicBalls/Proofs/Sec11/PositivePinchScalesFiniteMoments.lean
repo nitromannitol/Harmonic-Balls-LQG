@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.DyadicLocalityFiniteMoments
-import HarmonicBalls.Steps.Sec11.PinchClearanceProbability
-import HarmonicBalls.Steps.Sec11.PositiveBlockDensity
+module
+
+public import HarmonicBalls.Proofs.Sec11.DyadicLocalityFiniteMoments
+public import HarmonicBalls.Steps.Sec11.PinchClearanceProbability
+public import HarmonicBalls.Steps.Sec11.PositiveBlockDensity
+
+@[expose] public section
 
 /-! # Arbitrarily small pinch scales at Liouville charge
 
@@ -66,6 +70,5 @@ theorem IsWholePlaneGFF.exists_small_pinch_scales_of_finite_moments_and_clearanc
   filter_upwards [hfreq hmom, hm] with ω hf hmetric r hr
   obtain ⟨n, hn, hevent⟩ := exists_small_dyadic_scale_of_positive_block_density hδpos hf r hr
   exact ⟨n, hn, hevent, pinchPointEvent_of_internalBounds hmetric hevent⟩
-
 
 end HarmonicBalls

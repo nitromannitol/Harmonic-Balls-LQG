@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.PinchNormalizedUnitFrequency
-import HarmonicBalls.Proofs.Sec11.PinchStationarityLQG
-import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
-import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchNormalizedUnitFrequency
+public import HarmonicBalls.Proofs.Sec11.PinchStationarityLQG
+public import HarmonicBalls.Proofs.Sec6.SimultaneousSingularMeasure
+public import HarmonicBalls.Proofs.Sec9.LQGExistenceConsequences
+
+@[expose] public section
 
 /-! # Unit-scale pinch frequency from LQG inputs
 
@@ -74,6 +78,5 @@ theorem IsWholePlaneGFF.ae_positive_internal_pinch_frequency_of_lqg_inputs
     𝔇 h𝔇 hD haxioms hconfig M
   exact h.ae_positive_internal_pinch_frequency_of_normalized_metric P hμ hfull hm
     hconfig M hmetric hs hpos
-
 
 end HarmonicBalls

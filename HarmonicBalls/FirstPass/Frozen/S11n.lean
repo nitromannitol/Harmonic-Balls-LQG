@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11n
+module
+
+public import HarmonicBalls.FirstPass.S11n
+
+@[expose] public section
 
 /-!
 # Frozen existence of common canonical LQG decoders

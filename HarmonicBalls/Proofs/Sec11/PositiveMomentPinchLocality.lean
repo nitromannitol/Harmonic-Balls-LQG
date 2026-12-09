@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.CorrectedPinchFrequency
-import HarmonicBalls.Proofs.Sec11.DyadicLocalityPositiveMoments
+module
+
+public import HarmonicBalls.Proofs.Sec11.CorrectedPinchFrequency
+public import HarmonicBalls.Proofs.Sec11.DyadicLocalityPositiveMoments
+
+@[expose] public section
 
 /-! # Local pinch witnesses from positive diameter moments
 
@@ -63,6 +67,5 @@ theorem exists_local_internal_pinch_liouvilleCharge_of_positive_moments
   obtain ⟨c, G, hc, hG, hGeq⟩ := hlocal
   exact exists_local_internal_pinch_of_metric_locality P hC hcirc μ D hconfig M
     hgff hμ hfull c G hc hmetric hG hGeq hpos
-
 
 end HarmonicBalls

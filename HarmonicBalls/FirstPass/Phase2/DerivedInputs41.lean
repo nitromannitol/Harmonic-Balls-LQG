@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs39
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs40
+module
+
+public import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs39
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs40
+
+@[expose] public section
 
 /-!
 # Derived-input forms, round 41: unused hypotheses removed

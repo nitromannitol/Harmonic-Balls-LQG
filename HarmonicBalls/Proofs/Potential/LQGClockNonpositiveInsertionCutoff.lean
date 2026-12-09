@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockInnerProduct
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockInnerProduct
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularAnnealedIncrement
+
+@[expose] public section
 
 /-! # Fine-scale comparison for nonpositive insertions
 
@@ -143,8 +147,6 @@ private theorem field_increment_le_rate
 
 open ProbabilityTheory MarkovProcess
 
-
-
 /-- A single Brownian event controls field increments for every bounded measurable
 weight supported in the closed half-ball and every unit-time occupation submeasure. -/
 theorem ae_brownian_field_submeasure_weighted_increment_le_riesz_energy
@@ -202,7 +204,6 @@ theorem ae_brownian_field_submeasure_weighted_increment_le_riesz_energy
     convert hI' using 1; ring
   exact field_increment_le_rate hh hε μ hg hgi (fun z hz => by linarith [hgs z hz])
     hγθ.le hθ.le hA hI
-
 
 /-- The field increment estimate holds on one Brownian event for every inner ball
 of radius at most one half and every unit-time occupation submeasure. -/

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+module
+
+public import HarmonicBalls.Proofs.Sec3.ClusterCompatibility
+
+@[expose] public section
 
 /-!
 # Lemma A.5: Step 1 (the odometer is subharmonic off the pole)

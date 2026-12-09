@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.TranslatedPairingLaw
-import LatticeProb.LQG.Metric.Field.MarkovGerm
-import LatticeProb.LQG.Metric.Field.RandomDistVersion
+module
+
+public import HarmonicBalls.Proofs.Sec8.TranslatedPairingLaw
+public import LatticeProb.LQG.Metric.Field.MarkovGerm
+public import LatticeProb.LQG.Metric.Field.RandomDistVersion
+
+@[expose] public section
 
 /-! # Distribution-valued version modulo constants
 

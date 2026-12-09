@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Closure
-import HarmonicBalls.FirstPass.Closure.Faithful12
-import HarmonicBalls.FirstPass.Closure.Sec78910
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+module
+
+public import HarmonicBalls.FirstPass.Closure
+public import HarmonicBalls.FirstPass.Closure.Faithful12
+public import HarmonicBalls.FirstPass.Closure.Sec78910
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+
+@[expose] public section
 
 /-! # Closures without the Weyl binder
 

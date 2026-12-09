@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.InteriorClusterBoundary
-import HarmonicBalls.Proofs.Sec7.ClusterIncrementMass
+module
+
+public import HarmonicBalls.Proofs.Sec5.InteriorClusterBoundary
+public import HarmonicBalls.Proofs.Sec7.ClusterIncrementMass
+
+@[expose] public section
 
 /-!
 # Cluster mass at first boundary contact

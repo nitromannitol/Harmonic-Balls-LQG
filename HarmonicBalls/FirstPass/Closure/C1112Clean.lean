@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.FirstPass.S11ap
-import HarmonicBalls.FirstPass.Closure.Sec11
+module
+
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.FirstPass.S11ap
+public import HarmonicBalls.FirstPass.Closure.Sec11
+
+@[expose] public section
 
 /-!
 # Lemma 11.12 (corrected) without the redundant component clause

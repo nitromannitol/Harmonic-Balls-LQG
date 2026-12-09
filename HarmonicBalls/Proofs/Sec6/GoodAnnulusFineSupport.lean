@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AvoidanceIntegral
-import HarmonicBalls.Proofs.Sec6.GoodAnnulusThreshold
+module
+
+public import HarmonicBalls.Proofs.Sec6.AvoidanceIntegral
+public import HarmonicBalls.Proofs.Sec6.GoodAnnulusThreshold
+
+@[expose] public section
 
 /-! # Good annuli from fine support and a mean-value bound
 

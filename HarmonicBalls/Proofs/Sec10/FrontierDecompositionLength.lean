@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.FrontierDecompositionDimension
+module
+
+public import HarmonicBalls.Proofs.Sec10.FrontierDecompositionDimension
+
+@[expose] public section
 
 /-! # Length of essential pieces of a complementary frontier
 

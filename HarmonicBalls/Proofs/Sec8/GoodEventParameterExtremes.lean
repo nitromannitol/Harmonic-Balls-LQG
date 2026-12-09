@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.GoodEventMeasurable
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodEventMeasurable
+
+@[expose] public section
 
 /-! # Good-annulus measurability for extreme parameters -/
 

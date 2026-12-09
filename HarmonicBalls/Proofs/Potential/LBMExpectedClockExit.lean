@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LBMClockExit
+module
+
+public import HarmonicBalls.Proofs.Potential.LBMClockExit
+
+@[expose] public section
 
 /-! # Expected exit time under a time-change clock
 

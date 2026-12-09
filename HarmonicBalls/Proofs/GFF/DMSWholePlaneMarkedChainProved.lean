@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.GFF.DMSWholePlaneConsumers
-import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedL1
-import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmStepMDMS
+module
+
+public import HarmonicBalls.Proofs.GFF.DMSWholePlaneConsumers
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.MarkedL1
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.PalmStepMDMS
+
+@[expose] public section
 
 /-!
 # The marked whole-plane chain heads for actual whole-plane fields

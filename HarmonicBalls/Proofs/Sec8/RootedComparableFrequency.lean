@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.ComparableScaleFrequency
-import HarmonicBalls.Proofs.Sec8.ObservedRootReferenceTypicalPoint
-import HarmonicBalls.Proofs.Sec8.ObservedBallRootTransfer
+module
+
+public import HarmonicBalls.Proofs.Sec8.ComparableScaleFrequency
+public import HarmonicBalls.Proofs.Sec8.ObservedRootReferenceTypicalPoint
+public import HarmonicBalls.Proofs.Sec8.ObservedBallRootTransfer
+
+@[expose] public section
 
 /-! # Rooted and singular good-scale frequencies
 

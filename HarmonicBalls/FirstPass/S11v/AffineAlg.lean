@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11v.AffineKernel
+module
+
+public import HarmonicBalls.FirstPass.S11v.AffineKernel
+
+@[expose] public section
 
 open scoped ContDiff
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.Draft.Section2
-import HarmonicBalls.Draft.Section3
-import HarmonicBalls.Proofs.Sec7.ScaleConfinement
-import HarmonicBalls.Proofs.Sec7.ProbabilityScaling
+module
+
+public import HarmonicBalls.Draft.Section2
+public import HarmonicBalls.Draft.Section3
+public import HarmonicBalls.Proofs.Sec7.ScaleConfinement
+public import HarmonicBalls.Proofs.Sec7.ProbabilityScaling
+
+@[expose] public section
 
 /-!
 # Small-mass cluster confinement

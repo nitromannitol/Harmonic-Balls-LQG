@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs39
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs39
+
+@[expose] public section
 
 -- Axiom audit of the derived-input forms of round 39 (checks/ is not a lean_lib: compile with lc).
 

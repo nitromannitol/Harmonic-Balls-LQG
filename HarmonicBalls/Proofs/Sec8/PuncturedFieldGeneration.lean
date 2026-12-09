@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.ExteriorLaplacianGerm
-import HarmonicBalls.Proofs.Sec8.CirclePairingCovariance
+module
+
+public import HarmonicBalls.Proofs.Sec8.ExteriorLaplacianGerm
+public import HarmonicBalls.Proofs.Sec8.CirclePairingCovariance
+
+@[expose] public section
 
 /-! # Generating the punctured field from Laplacian pairings
 

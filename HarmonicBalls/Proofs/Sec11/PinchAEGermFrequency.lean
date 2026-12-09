@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.PinchModConstGerm
-import HarmonicBalls.Proofs.Sec8.AEIndicatorFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchModConstGerm
+public import HarmonicBalls.Proofs.Sec8.AEIndicatorFrequency
+
+@[expose] public section
 
 /-! # Pinch frequency from almost-sure local versions
 
@@ -120,6 +124,5 @@ theorem ae_internal_pinch_block_density_of_ae_local_versions
       ((2 : ℝ)⁻¹ ^ n) z) hlim' hδq
   filter_upwards [hf] with N hN
   simpa only [Set.mem_Icc, and_assoc] using hN
-
 
 end HarmonicBalls

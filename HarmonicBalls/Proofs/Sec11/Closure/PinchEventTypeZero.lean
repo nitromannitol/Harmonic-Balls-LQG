@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchInnerPositivity
-import HarmonicBalls.Proofs.Sec11.Closure.MetricMeasurableZero
-import HarmonicBalls.Proofs.Sec11.Closure.FixedGeometry
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchInnerPositivity
+public import HarmonicBalls.Proofs.Sec11.Closure.MetricMeasurableZero
+public import HarmonicBalls.Proofs.Sec11.Closure.FixedGeometry
+
+@[expose] public section
 
 /-!
 # Lemma 11.12 at zero log-charge for probability spaces in `Type` (Section 11)
@@ -90,6 +94,5 @@ theorem exists_pinchEvent_typeZero_fixed_of_raw
           MeasurableSet A ∧ 0 < P A := by
   refine ⟨fixedU, fixedT, fixedQ', fixedQ, isPinchPointConfiguration_fixed, ?_⟩
   exact pinchEventPositive_typeZero_of_raw isPinchPointConfiguration_fixed hraw haem
-
 
 end HarmonicBalls

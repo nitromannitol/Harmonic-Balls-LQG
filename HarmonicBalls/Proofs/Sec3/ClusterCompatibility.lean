@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec3.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec3.Basic
+
+@[expose] public section
 
 /-!
 # Lemma A.6 with a general pole, and Lemma 3.5

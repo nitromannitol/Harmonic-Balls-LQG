@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.SecA.Basic
-import HarmonicBalls.FirstPass.Phase2.CameronMartinMutualDerived
-import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
+module
+
+public import HarmonicBalls.Proofs.SecA.Basic
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinMutualDerived
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
+
+@[expose] public section
 
 /-!
 # Derived inputs, batch 9

@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec5.Existence
-import HarmonicBalls.Steps.Sec5.StrongCompatibility
-import HarmonicBalls.Proofs.Sec5.RegularizedSubharmonic
-import HarmonicBalls.Proofs.Sec5.AllScaleCompatibility
+module
+
+public import HarmonicBalls.Steps.Sec5.Existence
+public import HarmonicBalls.Steps.Sec5.StrongCompatibility
+public import HarmonicBalls.Proofs.Sec5.RegularizedSubharmonic
+public import HarmonicBalls.Proofs.Sec5.AllScaleCompatibility
+
+@[expose] public section
 
 /-!
 # Construction from cofinal local regularized clusters

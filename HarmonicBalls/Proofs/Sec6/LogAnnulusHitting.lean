@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.LogAnnulusExit
+module
+
+public import HarmonicBalls.Proofs.Sec6.LogAnnulusExit
+
+@[expose] public section
 
 /-! # A logarithmic bound for Brownian annulus crossings -/
 

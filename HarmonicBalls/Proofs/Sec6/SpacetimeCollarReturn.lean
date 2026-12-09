@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CollarReturnTransport
-import HarmonicBalls.Proofs.Sec8.ExitTimeScaling
+module
+
+public import HarmonicBalls.Proofs.Sec6.CollarReturnTransport
+public import HarmonicBalls.Proofs.Sec8.ExitTimeScaling
+
+@[expose] public section
 
 /-! # Space-time transport of Brownian collar returns
 

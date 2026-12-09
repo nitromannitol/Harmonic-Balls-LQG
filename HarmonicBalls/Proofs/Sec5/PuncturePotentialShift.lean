@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscRemovalReduction
-import HarmonicBalls.Proofs.Sec3.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscRemovalReduction
+public import HarmonicBalls.Proofs.Sec3.Basic
+
+@[expose] public section
 
 /-! # Point removal after the Green-potential shift
 

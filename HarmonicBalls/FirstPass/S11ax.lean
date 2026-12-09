@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11am
-import HarmonicBalls.FirstPass.S11m.IntRule
-import HarmonicBalls.FirstPass.S11m.DenseInf
-import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+module
+
+public import HarmonicBalls.FirstPass.S11am
+public import HarmonicBalls.FirstPass.S11m.IntRule
+public import HarmonicBalls.FirstPass.S11m.DenseInf
+public import HarmonicBalls.Steps.Sec11.InternalMetricContinuity
+
+@[expose] public section
 
 /-!
 # Decoded local rule on bounded domains

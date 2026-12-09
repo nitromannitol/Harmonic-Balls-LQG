@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec6.ReverseAnnulusWitnessMass
-import HarmonicBalls.Proofs.Sec6.ReverseCollarReturn
-import HarmonicBalls.Proofs.Sec6.UniformTranslatedCircleCrossing
+module
+
+public import HarmonicBalls.Proofs.Sec6.ReverseAnnulusWitnessMass
+public import HarmonicBalls.Proofs.Sec6.ReverseCollarReturn
+public import HarmonicBalls.Proofs.Sec6.UniformTranslatedCircleCrossing
+
+@[expose] public section
 
 /-! # Reverse stability of good annuli -/
 

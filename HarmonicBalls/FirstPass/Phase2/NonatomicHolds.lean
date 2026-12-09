@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.LPBridge.LQGMeasureNonatomicAll
-import LatticeProb.LQG.MeasureConstruction.LQGMeasureNonatomicUpper
+module
+
+public import HarmonicBalls.FirstPass.LPBridge.LQGMeasureNonatomicAll
+public import LatticeProb.LQG.MeasureConstruction.LQGMeasureNonatomicUpper
+
+@[expose] public section
 
 /-!
 # Rows 4 and 41: the γ-LQG measure of a whole-plane GFF has no atoms, at every insertion `α₀`

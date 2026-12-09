@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.RegularizedComparison
+module
+
+public import HarmonicBalls.Steps.Sec11.RegularizedComparison
+
+@[expose] public section
 
 /-!
 # Large finite-radius representatives of regularized clusters

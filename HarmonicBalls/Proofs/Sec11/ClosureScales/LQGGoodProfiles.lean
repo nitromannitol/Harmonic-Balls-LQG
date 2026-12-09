@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileApprox
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CompactTestDensity
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CountableTestCauchy
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileApprox
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CompactTestDensity
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CountableTestCauchy
+
+@[expose] public section
 
 /-!
 # The good set of canonical profiles

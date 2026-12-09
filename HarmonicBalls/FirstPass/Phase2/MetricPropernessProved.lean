@@ -1,10 +1,14 @@
-import HarmonicBalls.FirstPass.S11.MetricBall
-import HarmonicBalls.Proposed.MetricProperness
-import HarmonicBalls.FirstPass.Phase2.MetricPropernessCrossing
-import HarmonicBalls.FirstPass.S11aa
-import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
-import HarmonicBalls.Proofs.GFF.LQGMetricUniquenessDerived
-import LatticeProb.LQG.Metric.Papers.GM.S1.Eq115
+module
+
+public import HarmonicBalls.FirstPass.S11.MetricBall
+public import HarmonicBalls.Proposed.MetricProperness
+public import HarmonicBalls.FirstPass.Phase2.MetricPropernessCrossing
+public import HarmonicBalls.FirstPass.S11aa
+public import HarmonicBalls.FirstPass.Phase2.WeylExponentOfDG20
+public import HarmonicBalls.Proofs.GFF.LQGMetricUniquenessDerived
+public import LatticeProb.LQG.Metric.Papers.GM.S1.Eq115
+
+@[expose] public section
 
 /-!
 # Compactness from large-scale metric crossings

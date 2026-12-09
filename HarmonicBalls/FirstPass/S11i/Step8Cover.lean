@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Notation
+module
+
+public import HarmonicBalls.Defs.Notation
+
+@[expose] public section
 
 /-!
 # Step 8 of the corrected proof of `lemma:mu_h-pinch-bad`: countable disk cover

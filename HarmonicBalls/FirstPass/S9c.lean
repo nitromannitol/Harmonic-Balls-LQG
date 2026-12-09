@@ -1,9 +1,13 @@
-import HarmonicBalls.Proofs.Sec9.NumberedResultsAssembly
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
-import HarmonicBalls.Proofs.Sec9.DyadicGlobalUniqueness
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
-import HarmonicBalls.Steps.Sec2.VolumeGrowth
-import HarmonicBalls.Draft.Section9
+module
+
+public import HarmonicBalls.Proofs.Sec9.NumberedResultsAssembly
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+public import HarmonicBalls.Proofs.Sec9.DyadicGlobalUniqueness
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthConsequences
+public import HarmonicBalls.Steps.Sec2.VolumeGrowth
+public import HarmonicBalls.Draft.Section9
+
+@[expose] public section
 
 /-! # Result 9.2, corrected form [C51]: `firstPass_9_2_corrected`
 
@@ -141,6 +145,5 @@ theorem firstPass_9_2_corrected
     hbd γ α₀ hγ hγ2 hα Ω P hC hcirc μ hGFF hμ] with ω hf hw hb
   intro A z t R ht hR hz hA hsub hmass
   exact c51_of_weak_boundary_fullSupport (μ ω) hf hw hb A z t R ht hR hz hA hsub hmass
-
 
 end HarmonicBalls.S9c

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.LocalizedNormalizedMeasurePath
+module
+
+public import HarmonicBalls.Proofs.Sec8.LocalizedNormalizedMeasurePath
+
+@[expose] public section
 
 /-! # Buffered locality for normalized dyadic paths
 

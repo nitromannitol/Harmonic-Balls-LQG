@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec5.FinitePunctureAdmissibility
-import HarmonicBalls.Proofs.Sec5.UniformPunctureInadmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureAdmissibility
+public import HarmonicBalls.Proofs.Sec5.UniformPunctureInadmissibility
+
+@[expose] public section
 
 /-! # Uniform inadmissibility after finite point removal -/
 
@@ -94,6 +98,5 @@ theorem ae_uniform_finset_punctured_disc_infimum_not_admissible
     ⟨ball_subset_ball (by norm_num : (1 : ℝ) / 2 ≤ 1) hz, hzn⟩
   exact finite_puncture_inadmissible_of_singleton hV.1 zero_lt_one
     (hV.2 1 zero_lt_one) K hK ha hzK ht.1 (hsmall t ht z hz a (hK ha) hdist)
-
 
 end HarmonicBalls

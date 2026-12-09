@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs3
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs43
+
+@[expose] public section
 
 /-!
 # Proposition 11.11 and Lemma 11.15 with the field axioms as the frozen input

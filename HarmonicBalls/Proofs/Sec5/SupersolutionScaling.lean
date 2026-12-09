@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec5.LaplacianScaling
-import HarmonicBalls.Proofs.Sec5.GreenScaling
-import HarmonicBalls.Defs.Obstacle
-import HarmonicBalls.Steps.Sec5.ScaleInvariance
+module
+
+public import HarmonicBalls.Proofs.Sec5.LaplacianScaling
+public import HarmonicBalls.Proofs.Sec5.GreenScaling
+public import HarmonicBalls.Defs.Obstacle
+public import HarmonicBalls.Steps.Sec5.ScaleInvariance
+
+@[expose] public section
 
 /-! # Scaling the obstacle problem -/
 

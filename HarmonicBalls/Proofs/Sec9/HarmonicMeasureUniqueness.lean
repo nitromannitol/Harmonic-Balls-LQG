@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.TypicalScaleUniqueness
-import HarmonicBalls.Proofs.Sec9.UnitDiscWeakUniqueness
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec9.TypicalScaleUniqueness
+public import HarmonicBalls.Proofs.Sec9.UnitDiscWeakUniqueness
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthAssembly
+
+@[expose] public section
 
 /-! # Weak uniqueness from the Brownian odometer comparison
 

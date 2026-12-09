@@ -1,8 +1,12 @@
-import HarmonicBalls.Proofs.Potential.ReflectedNeumannMixing
-import HarmonicBalls.Proofs.Potential.ReflectedOptionalTimeStrongMarkov
-import HarmonicBalls.Proofs.Potential.ReflectedRevuzFormula
-import HarmonicBalls.Proofs.Potential.ReflectedTimeChangeSemigroup
-import HarmonicBalls.Proofs.Potential.ReflectedClockIdentification
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedNeumannMixing
+public import HarmonicBalls.Proofs.Potential.ReflectedOptionalTimeStrongMarkov
+public import HarmonicBalls.Proofs.Potential.ReflectedRevuzFormula
+public import HarmonicBalls.Proofs.Potential.ReflectedTimeChangeSemigroup
+public import HarmonicBalls.Proofs.Potential.ReflectedClockIdentification
+
+@[expose] public section
 
 /-!
 # A clock with nonzero Revuz measure is unbounded from every start

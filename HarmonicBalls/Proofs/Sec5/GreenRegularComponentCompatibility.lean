@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.ComponentAdmissibility
-import HarmonicBalls.Proofs.Sec5.ComponentMeasureLocality
-import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
+module
+
+public import HarmonicBalls.Proofs.Sec5.ComponentAdmissibility
+public import HarmonicBalls.Proofs.Sec5.ComponentMeasureLocality
+public import HarmonicBalls.Proofs.Sec5.GreenRegularDomainAdmissibility
+
+@[expose] public section
 
 /-! # Compatibility for a disc pole component
 

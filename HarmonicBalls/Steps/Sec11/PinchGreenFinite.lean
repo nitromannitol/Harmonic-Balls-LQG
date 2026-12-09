@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.PinchAuxiliaryThresholds
-import HarmonicBalls.Proofs.Sec6.GreenPotentialBound
-import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
-import HarmonicBalls.Steps.Sec3.Basic
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchAuxiliaryThresholds
+public import HarmonicBalls.Proofs.Sec6.GreenPotentialBound
+public import HarmonicBalls.Proofs.SecA.ObstacleNonCoincidenceHarmonic
+public import HarmonicBalls.Steps.Sec3.Basic
+
+@[expose] public section
 
 /-! # Finiteness of annular Green potentials under volume growth -/
 

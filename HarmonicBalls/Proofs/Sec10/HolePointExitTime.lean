@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.HoleCompactPersistence
-import HarmonicBalls.Proofs.Sec10.HolePointTimeInterval
+module
+
+public import HarmonicBalls.Proofs.Sec10.HoleCompactPersistence
+public import HarmonicBalls.Proofs.Sec10.HolePointTimeInterval
+
+@[expose] public section
 
 /-! # Pointwise exit from holes
 

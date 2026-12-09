@@ -1,6 +1,10 @@
-import HarmonicBalls.Draft.Section1
-import HarmonicBalls.Draft.Section11
-import HarmonicBalls.FirstPass.S11i.Faithful
+module
+
+public import HarmonicBalls.Draft.Section1
+public import HarmonicBalls.Draft.Section11
+public import HarmonicBalls.FirstPass.S11i.Faithful
+
+@[expose] public section
 
 /-!
 # Canonical-exponent statements of Theorem 1.2 and Proposition 11.11

@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.JointSingularMeasureMeasurability
+module
+
+public import HarmonicBalls.Proofs.Sec6.JointSingularMeasureMeasurability
+
+@[expose] public section
 
 /-! # Vague continuity in the logarithmic singularity strength
 

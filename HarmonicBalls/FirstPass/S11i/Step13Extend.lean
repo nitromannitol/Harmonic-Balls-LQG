@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11i.DilatePinch
+module
+
+public import HarmonicBalls.FirstPass.S11i.DilatePinch
+
+@[expose] public section
 
 /-!
 # Step 13 of the proof of Lemma 11.13: from the B_1 window limit to the whole plane

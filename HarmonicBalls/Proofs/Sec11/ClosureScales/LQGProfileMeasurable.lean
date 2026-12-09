@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasure
-import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.LQGProfileMeasure
+public import HarmonicBalls.Proofs.Sec5.OpenMeasureLaw
+
+@[expose] public section
 
 /-!
 # Measurability of the LQG measure of a canonical profile

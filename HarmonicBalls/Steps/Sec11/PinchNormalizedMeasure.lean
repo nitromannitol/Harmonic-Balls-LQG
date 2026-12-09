@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
-import HarmonicBalls.Steps.Sec11.PinchLocalMeasure
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+public import HarmonicBalls.Steps.Sec11.PinchLocalMeasure
+
+@[expose] public section
 
 /-! # Local Green-potential representatives from normalized measure data -/
 
@@ -87,6 +91,5 @@ theorem exists_local_pinchEvent_representative_of_normalized_borel_mass
     (fun ω => a ω • μ ω) z (3 * r) (6 * r) hmass
   exact @exists_local_pinchEvent_representative_of_normalized_data Ω mΩ P m D μ G U T Q' Q
     hconfig M z r hr c a hscale hD hG hGeq hgreen (hmass _ hUm hU6)
-
 
 end HarmonicBalls

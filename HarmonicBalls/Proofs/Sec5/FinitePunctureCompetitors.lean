@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.FinitePunctureGreen
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscCompetitors
-import HarmonicBalls.Proofs.Sec5.PuncturedDiscRemovalReduction
+module
+
+public import HarmonicBalls.Proofs.Sec5.FinitePunctureGreen
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscCompetitors
+public import HarmonicBalls.Proofs.Sec5.PuncturedDiscRemovalReduction
+
+@[expose] public section
 
 /-! # Competitors for finitely punctured discs -/
 
@@ -124,6 +128,5 @@ theorem clusterOn_finset_punctured_disc_eq_sdiff
           leastSupersolutionOn_finset_punctured_disc_eq hμ hR hV K hK hz ht hx hxz] at h
         exact h
   · exact disc_cluster_sdiff_subset_finite_punctured hμ hR hV ht.le K hK hz
-
 
 end HarmonicBalls

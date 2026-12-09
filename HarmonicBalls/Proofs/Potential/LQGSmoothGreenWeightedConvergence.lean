@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.LQGSmoothGreenIntegralConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGSmoothGreenIntegralConvergence
+
+@[expose] public section
 
 /-!
 # Weighted Green integrals of smooth bounded domains against the approximating measures

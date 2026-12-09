@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11c.Connect
-import HarmonicBalls.FirstPass.S11c.Grid
-import HarmonicBalls.FirstPass.S11c.Exterior
+module
+
+public import HarmonicBalls.FirstPass.S11c.Connect
+public import HarmonicBalls.FirstPass.S11c.Grid
+public import HarmonicBalls.FirstPass.S11c.Exterior
+
+@[expose] public section
 
 /-!
 # Proposition 11.10, the core `gridK0` is preconnected for the class index sets

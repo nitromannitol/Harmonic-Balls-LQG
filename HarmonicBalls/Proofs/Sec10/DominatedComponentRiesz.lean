@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.ComponentLaplacianUpper
-import HarmonicBalls.Proofs.Sec6.DominatedDiscPotential
+module
+
+public import HarmonicBalls.Proofs.Sec10.ComponentLaplacianUpper
+public import HarmonicBalls.Proofs.Sec6.DominatedDiscPotential
+
+@[expose] public section
 
 /-! # Dominated Riesz measures for pole-avoiding component unions -/
 

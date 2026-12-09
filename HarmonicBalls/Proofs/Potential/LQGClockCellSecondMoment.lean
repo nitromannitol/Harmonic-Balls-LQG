@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularPairKernel
-import HarmonicBalls.Proofs.Potential.BrownianTimeRieszEnergy
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularPairKernel
+public import HarmonicBalls.Proofs.Potential.BrownianTimeRieszEnergy
+
+@[expose] public section
 
 /-! # Second moments of time-integrated densities
 
@@ -126,7 +130,6 @@ theorem lintegral_annular_inserted_mass_sq_le_riesz
           intro z
           exact lintegral_const_mul C (hk1 z)
     _ = _ := lintegral_const_mul C hk.lintegral_prod_right'
-
 
 /-- Pulling the annular density back along a measurable path preserves the
 second-moment bound, with the path's pair energy on the right. -/

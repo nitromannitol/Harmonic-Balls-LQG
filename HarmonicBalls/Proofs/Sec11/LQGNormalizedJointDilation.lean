@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.LQGNormalizedJointLaw
-import HarmonicBalls.Proofs.Sec11.NormalizedSingularMetric
+module
+
+public import HarmonicBalls.Proofs.Sec11.LQGNormalizedJointLaw
+public import HarmonicBalls.Proofs.Sec11.NormalizedSingularMetric
+
+@[expose] public section
 
 /-! # Joint law under normalized dilation of the singular metric -/
 
@@ -44,6 +48,5 @@ theorem IsWholePlaneGFF.identDistrib_normalizedDilation_singularMetric
 
   exact h.identDistrib_normalizedPullback_singularMetric hAff hCC hγ hγ₂ hα hμ hk
     𝔇 h𝔇 hD hD' haxioms
-
 
 end HarmonicBalls

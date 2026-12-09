@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec5.ExitHorizon
+module
+
+public import HarmonicBalls.Proofs.Sec5.ExitHorizon
+
+@[expose] public section
 
 /-! # Scale laws from countably many cluster evaluations -/
 

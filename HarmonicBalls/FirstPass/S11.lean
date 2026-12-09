@@ -1,11 +1,15 @@
-import HarmonicBalls.FirstPass.S11.MetricBall
-import HarmonicBalls.FirstPass.S11.Geometry
-import HarmonicBalls.Proposed.LQG
-import HarmonicBalls.Proofs.Sec11.NotLipschitz
-import HarmonicBalls.Proofs.Sec11.ConeStatement
-import HarmonicBalls.Proofs.Sec11.ComparisonConsequences
-import HarmonicBalls.Proofs.Sec11.NotMetricBallGrowth
-import HarmonicBalls.Steps.Sec11.ConeProbabilityFromLiterature
+module
+
+public import HarmonicBalls.FirstPass.S11.MetricBall
+public import HarmonicBalls.FirstPass.S11.Geometry
+public import HarmonicBalls.Proposed.LQG
+public import HarmonicBalls.Proofs.Sec11.NotLipschitz
+public import HarmonicBalls.Proofs.Sec11.ConeStatement
+public import HarmonicBalls.Proofs.Sec11.ComparisonConsequences
+public import HarmonicBalls.Proofs.Sec11.NotMetricBallGrowth
+public import HarmonicBalls.Steps.Sec11.ConeProbabilityFromLiterature
+
+@[expose] public section
 
 /-!
 # Section 11
@@ -49,7 +53,6 @@ theorem firstPass_11_14.{u} (hAx : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : M
   intro M _ z r hr h0 u hu hev hfr
   obtain ⟨hev1, hev2, -⟩ := hev
   exact metricBall_of_pinch_event hDlen hc hr h0 hu hev1 hev2 hfr
-
 
 /-- Proposition 11.2 (prop:not-balls, paper line 2816), for `HarmonicBallNotLipschitzStmt`
 (`Draft/Section11.lean:136`). The printed proof (lines 2991-3012) uses Lemma 11.5 only; the transfer from typical
@@ -114,6 +117,5 @@ theorem firstPass_11_11.{u} (h6 : AnnulusMassBoundByHarmonicChainStmt.{u})
         IsWholePlaneGFF P hC hcirc → LQGMetricFieldAxioms P γ ξ α₀ hC hcirc) :
     HarmonicBallNotMetricBallStmt.{u} :=
   harmonicBallNotMetricBallStmt_of_comparison_pinch_and_volumeGrowth h6 h13 hI2 hmetricAxioms
-
 
 end HarmonicBalls

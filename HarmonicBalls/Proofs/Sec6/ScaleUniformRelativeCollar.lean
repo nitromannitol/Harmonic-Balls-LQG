@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ScaleUniformGoodAnnulus
-import HarmonicBalls.Proofs.Sec6.SingularRelativeCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaleUniformGoodAnnulus
+public import HarmonicBalls.Proofs.Sec6.SingularRelativeCollar
+
+@[expose] public section
 
 /-! # Scale-uniform transfer from relative collar mass
 

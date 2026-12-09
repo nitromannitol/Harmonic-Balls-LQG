@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.MetricArcLength
+module
+
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+
+@[expose] public section
 
 /-! # Curve lengths under increasing reparametrization -/
 
@@ -133,6 +137,5 @@ theorem IsEuclideanLengthMetric.cumulative_length_comp_of_tracking
   rw [hcurve] at hunit
   have hreal := congrArg ENNReal.toReal hunit
   simpa only [ENNReal.toReal_ofReal ht.1, sub_zero, A] using hreal
-
 
 end HarmonicBalls

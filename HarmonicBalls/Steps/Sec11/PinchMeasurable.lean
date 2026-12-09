@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
-import HarmonicBalls.Steps.Sec11.PinchLocalSetDist
-import Mathlib.MeasureTheory.Measure.NullMeasurable
+module
+
+public import HarmonicBalls.Steps.Sec11.InternalMetricMeasurable
+public import HarmonicBalls.Steps.Sec11.PinchLocalSetDist
+public import Mathlib.MeasureTheory.Measure.NullMeasurable
+
+@[expose] public section
 
 /-! # Measurability of the strengthened pinch event -/
 

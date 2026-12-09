@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11an
-import HarmonicBalls.FirstPass.S11ay
-import HarmonicBalls.FirstPass.S11bb.Stmt
+module
+
+public import HarmonicBalls.FirstPass.S11an
+public import HarmonicBalls.FirstPass.S11ay
+public import HarmonicBalls.FirstPass.S11bb.Stmt
+
+@[expose] public section
 
 /-!
 # The local certificate from the decoded identification

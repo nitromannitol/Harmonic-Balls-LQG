@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Frozen.S11g
-import HarmonicBalls.Steps.Sec11.MetricArcLength
-import HarmonicBalls.Steps.Sec11.CurveLengthReparam
-import HarmonicBalls.FirstPass.Phase2.WeylInternalClosedDerived
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11g
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+public import HarmonicBalls.Steps.Sec11.CurveLengthReparam
+public import HarmonicBalls.FirstPass.Phase2.WeylInternalClosedDerived
+
+@[expose] public section
 
 /-! # The closed-set internal metric is derived
 

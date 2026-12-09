@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.SingularMetricConstantShift
-import HarmonicBalls.Steps.Sec11.CountableCoordinateObservables
-import HarmonicBalls.Steps.Sec11.ContinuousMetricVersions
-import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+module
+
+public import HarmonicBalls.Proofs.Sec11.SingularMetricConstantShift
+public import HarmonicBalls.Steps.Sec11.CountableCoordinateObservables
+public import HarmonicBalls.Steps.Sec11.ContinuousMetricVersions
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+
+@[expose] public section
 
 /-! # Shifted singular metric locality
 
@@ -117,7 +121,5 @@ theorem IsWholePlaneGFF.exists_modConst_dyadic_internalMetrics_of_shifted_locali
     ball_subset_ball (le_of_lt (hK n hn))
   exact h.exists_modConst_internalMetric_of_shifted_locality 𝔇 h𝔇 hD hmetric isOpen_ball
     ⟨0, mem_ball_self hr⟩ ψ hψ hψint (hlocalψ _ isOpen_ball hsub)
-
-
 
 end HarmonicBalls

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.TimeDistribution
+module
+
+public import HarmonicBalls.Steps.Sec11.TimeDistribution
+
+@[expose] public section
 
 /-! # The first-entry-time pushforward law -/
 

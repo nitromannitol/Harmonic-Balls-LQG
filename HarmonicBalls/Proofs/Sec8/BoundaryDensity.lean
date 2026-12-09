@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.GoodScaleBoundary
-import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+module
+
+public import HarmonicBalls.Proofs.Sec8.GoodScaleBoundary
+public import HarmonicBalls.Proofs.Sec8.OpenBallDensity
+
+@[expose] public section
 
 /-!
 # Boundary measure from good scales and Harnack exclusion

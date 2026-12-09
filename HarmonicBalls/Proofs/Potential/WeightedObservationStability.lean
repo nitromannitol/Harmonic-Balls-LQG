@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import HarmonicBalls.Proofs.Potential.FiniteSourceObservationIntegrability
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! # Weighted Green potentials at typical observers
 
@@ -89,6 +93,5 @@ theorem weighted_transposedGreen_observation_stability
       nlinarith)
     (hpoint.mono fun x hx => by simpa using (hx.sub tendsto_const_nhds).norm)
   simpa using hlim
-
 
 end HarmonicBalls

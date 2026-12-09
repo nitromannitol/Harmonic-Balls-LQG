@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.WholePlaneCenterSignedFiniteness
-import HarmonicBalls.Proofs.Potential.FiniteSourceDiscCorrection
-import HarmonicBalls.Audit.GreenSubharmonicTestClass
+module
+
+public import HarmonicBalls.Proofs.Sec9.WholePlaneCenterSignedFiniteness
+public import HarmonicBalls.Proofs.Potential.FiniteSourceDiscCorrection
+public import HarmonicBalls.Audit.GreenSubharmonicTestClass
+
+@[expose] public section
 
 /-! # Whole-plane signed tests and bounded representatives
 

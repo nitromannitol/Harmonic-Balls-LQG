@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.InternalDiameterLaw
-import HarmonicBalls.Steps.Sec11.MetricField
-import HarmonicBalls.Steps.Sec11.MetricArcLength
+module
+
+public import HarmonicBalls.Proofs.Sec11.InternalDiameterLaw
+public import HarmonicBalls.Steps.Sec11.MetricField
+public import HarmonicBalls.Steps.Sec11.MetricArcLength
+
+@[expose] public section
 
 /-! # Metric hypotheses for puncture removal
 
@@ -144,6 +148,5 @@ theorem IsWholePlaneGFF.exists_puncture_criterion_at_liouville_charge
             internalMetric (E ω) (V \ {0}) x y = internalMetric (E ω) V x y) :=
   h.exists_puncture_criterion_of_metricOfField hAff E s γ haxioms hγ hγ₂
     hs hξ hγ.le (gamma_lt_lqgQ hγ hγ₂) hE V hball
-
 
 end HarmonicBalls

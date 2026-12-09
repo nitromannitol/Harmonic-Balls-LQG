@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec9.ExistenceResultsAssembly
+
+@[expose] public section
 
 /-! # Volume growth and full support from staged LQG inputs
 

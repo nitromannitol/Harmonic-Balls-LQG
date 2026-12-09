@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs26
-import HarmonicBalls.FirstPass.Phase2.GFFExistsConstructed
+module
+
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs26
+public import HarmonicBalls.FirstPass.Phase2.GFFExistsConstructed
+
+@[expose] public section
 
 /-!
 # Round-25 wrappers of the DerivedInputs26 counted forms, with the row-29 existence binder discharged

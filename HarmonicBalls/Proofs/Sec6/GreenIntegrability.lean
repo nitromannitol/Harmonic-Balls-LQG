@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.GreenMono
-import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
-import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
-import HarmonicBalls.Proofs.Sec6.PotentialRatioPositive
+module
+
+public import HarmonicBalls.Proofs.Sec6.GreenMono
+public import HarmonicBalls.Proofs.Sec4.GreenAwayFromPole
+public import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+public import HarmonicBalls.Proofs.Sec6.PotentialRatioPositive
+
+@[expose] public section
 
 /-!
 # Integrability of Green kernels on subdomains

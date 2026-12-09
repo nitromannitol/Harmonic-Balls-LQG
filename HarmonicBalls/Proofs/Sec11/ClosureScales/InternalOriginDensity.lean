@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CertificateBlockDensity
-import HarmonicBalls.Steps.Sec11.PinchStationaryMean
-import HarmonicBalls.Proposed.Birkhoff
+module
+
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CertificateBlockDensity
+public import HarmonicBalls.Steps.Sec11.PinchStationaryMean
+public import HarmonicBalls.Proposed.Birkhoff
+
+@[expose] public section
 
 /-!
 # Internal pinch block density at the origin under a stationary, germ-trivial law

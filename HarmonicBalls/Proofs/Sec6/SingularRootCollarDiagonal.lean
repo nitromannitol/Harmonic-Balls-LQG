@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.SingularRootRelativeCollar
-import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+module
+
+public import HarmonicBalls.Proofs.Sec6.SingularRootRelativeCollar
+public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+
+@[expose] public section
 
 /-! # Deterministic collar widths at singular LQG roots
 

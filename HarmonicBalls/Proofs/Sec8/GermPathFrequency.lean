@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.GermPathErgodic
-import HarmonicBalls.Proofs.Sec8.PhaseErgodicFactor
-import HarmonicBalls.Proofs.Sec8.BlockFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec8.GermPathErgodic
+public import HarmonicBalls.Proofs.Sec8.PhaseErgodicFactor
+public import HarmonicBalls.Proofs.Sec8.BlockFrequency
+
+@[expose] public section
 
 /-! # Frequencies from stationary local paths
 

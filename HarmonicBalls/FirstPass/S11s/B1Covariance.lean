@@ -1,9 +1,13 @@
-import HarmonicBalls.FirstPass.S11s.Covariance
-import HarmonicBalls.FirstPass.S11s.Event
-import HarmonicBalls.FirstPass.S11s.Uniqueness
-import HarmonicBalls.FirstPass.S11s.Inverse
-import HarmonicBalls.FirstPass.S11n
-import HarmonicBalls.FirstPass.S11v.CovarianceDec
+module
+
+public import HarmonicBalls.FirstPass.S11s.Covariance
+public import HarmonicBalls.FirstPass.S11s.Event
+public import HarmonicBalls.FirstPass.S11s.Uniqueness
+public import HarmonicBalls.FirstPass.S11s.Inverse
+public import HarmonicBalls.FirstPass.S11n
+public import HarmonicBalls.FirstPass.S11v.CovarianceDec
+
+@[expose] public section
 
 /-!
 # B1: covariance of the canonical decoders under `dilOp` on a conull invariant set

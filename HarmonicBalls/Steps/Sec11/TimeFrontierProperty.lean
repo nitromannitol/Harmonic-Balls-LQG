@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.TimeFamily
-import HarmonicBalls.Steps.Sec11.TimeTransferAE
+module
+
+public import HarmonicBalls.Steps.Sec11.TimeFamily
+public import HarmonicBalls.Steps.Sec11.TimeTransferAE
+
+@[expose] public section
 
 /-! # Transfer of boundary-point properties to almost every time -/
 

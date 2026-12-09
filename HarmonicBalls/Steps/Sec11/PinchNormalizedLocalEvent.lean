@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.PinchLocalEvent
-import HarmonicBalls.Steps.Sec11.PinchConstantScaling
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchLocalEvent
+public import HarmonicBalls.Steps.Sec11.PinchConstantScaling
+
+@[expose] public section
 
 /-! # Local pinch events from normalized metric and measure data -/
 
@@ -69,6 +73,5 @@ theorem exists_local_pinchEvent_representative_of_normalized_data
   filter_upwards [hscale, heq] with ω hscale heq
   exact (pinchPointEventWithInternalBounds_const_mul (μ ω) (D ω) U T Q' Q M r z
     hscale.1 hscale.2.1 hscale.2.2).symm.trans heq
-
 
 end HarmonicBalls

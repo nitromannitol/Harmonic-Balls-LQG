@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.InteriorTimeContinuity
-import HarmonicBalls.Proofs.Sec5.ClusterMassLeftContinuity
-import HarmonicBalls.Proofs.Sec5.NullBoundaryContact
+module
+
+public import HarmonicBalls.Proofs.Sec5.InteriorTimeContinuity
+public import HarmonicBalls.Proofs.Sec5.ClusterMassLeftContinuity
+public import HarmonicBalls.Proofs.Sec5.NullBoundaryContact
+
+@[expose] public section
 
 /-! # Continuity of mass and interior clusters
 

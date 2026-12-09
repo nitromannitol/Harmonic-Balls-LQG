@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec3.OpenLaplacian
-import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep3
+module
+
+public import HarmonicBalls.Proofs.Sec3.OpenLaplacian
+public import HarmonicBalls.Proofs.Sec3.ConservationOfMassStep3
+
+@[expose] public section
 
 /-!
 # Lemma A.5 and Lemma 3.4 (conservation of mass)

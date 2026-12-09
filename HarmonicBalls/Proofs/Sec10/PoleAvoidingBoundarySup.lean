@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingTruncation
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingTruncation
+
+@[expose] public section
 
 /-! # Boundary suprema for pole-avoiding components -/
 
@@ -82,7 +86,6 @@ theorem odometerExt_le_iSup_component_of_mem_closure_of_pole_not_mem
   have hyz : y ≠ z := fun e => hzD (e ▸ hSD hy)
   exact le_iSup₂_of_le y hy (by simp [hyz])
 
-
 /-- Closure values of an annular subset of a pole-avoiding component are
 controlled by the odometer supremum on that component inside the annulus. -/
 theorem odometerExt_iSup_closure_le_iSup_inter_of_pole_not_mem
@@ -98,7 +101,6 @@ theorem odometerExt_iSup_closure_le_iSup_inter_of_pole_not_mem
   exact (odometerExt_le_iSup_component_of_mem_closure_of_pole_not_mem
     hμ hV hz ht hU hUsub hD hzD (hS.trans inter_subset_left) hx.1 hx.2).trans
       (biSup_mono fun y hy => hS hy)
-
 
 /-- A pointwise odometer bound on a circle propagates to the disc for a
 pole-avoiding local component, even when the disc contains the pole. -/

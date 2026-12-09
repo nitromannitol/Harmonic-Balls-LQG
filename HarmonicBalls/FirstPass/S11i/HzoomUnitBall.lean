@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11i.Step8Exhaustion
-import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
-import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
+module
+
+public import HarmonicBalls.FirstPass.S11i.Step8Exhaustion
+public import HarmonicBalls.FirstPass.S8c.WeylOffOriginDerived
+public import HarmonicBalls.Proofs.GFF.BackgroundChargeParameter
+
+@[expose] public section
 
 /-!
 # Unit-ball frequency of every normalized LQG model (Step 8)

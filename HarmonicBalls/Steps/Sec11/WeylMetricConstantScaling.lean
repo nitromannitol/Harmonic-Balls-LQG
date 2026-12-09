@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.CurveLengthReparam
-import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+module
+
+public import HarmonicBalls.Steps.Sec11.CurveLengthReparam
+public import HarmonicBalls.Steps.Sec11.PinchNormalizedLocalEvent
+
+@[expose] public section
 
 /-! # Constant rescaling of a metric in the Weyl path formula -/
 
@@ -106,6 +110,5 @@ theorem IsEuclideanLengthMetric.weylScaling_const_mul
     _ = weylScaling (fun x y => c * D x y) ξ f u v := by
       rw [← mul_assoc, ← ENNReal.ofReal_mul hc.le, mul_inv_cancel₀ hc.ne',
         ENNReal.ofReal_one, one_mul]
-
 
 end HarmonicBalls

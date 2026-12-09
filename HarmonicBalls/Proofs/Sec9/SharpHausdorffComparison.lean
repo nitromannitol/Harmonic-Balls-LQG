@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.HausdorffFrontierComparison
-import Mathlib.Topology.MetricSpace.HausdorffDimension
+module
+
+public import HarmonicBalls.Proofs.Sec9.HausdorffFrontierComparison
+public import Mathlib.Topology.MetricSpace.HausdorffDimension
+
+@[expose] public section
 
 /-! # Hausdorff-size criteria in the full volume-growth exponent range -/
 

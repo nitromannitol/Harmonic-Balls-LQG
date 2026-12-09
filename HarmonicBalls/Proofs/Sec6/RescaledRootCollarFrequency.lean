@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.RootedCollarRescaling
-import HarmonicBalls.Proofs.Sec6.RootedRelativeCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.RootedCollarRescaling
+public import HarmonicBalls.Proofs.Sec6.RootedRelativeCollar
+
+@[expose] public section
 
 /-! # Collar frequency from rescaled rooted measure laws
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
+module
+
+public import HarmonicBalls.FirstPass.Phase2.RootedDominationJointPos
+
+@[expose] public section
 
 /-! # Derivation route of the positive-radius joint identity
 

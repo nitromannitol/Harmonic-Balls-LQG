@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Frozen.S11aj
-import HarmonicBalls.Steps.Sec11.GaussianProcessLaw
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Frozen.S11aj
+public import HarmonicBalls.Steps.Sec11.GaussianProcessLaw
+
+@[expose] public section
 
 /-! # Mutual absolute continuity of the shifted whole-plane GFF
 

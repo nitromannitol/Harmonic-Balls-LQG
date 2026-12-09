@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec4.ClusterSubharmonicBall
+module
+
+public import HarmonicBalls.Steps.Sec4.ClusterSubharmonicBall
+
+@[expose] public section
 
 /-!
 # Lemma 4.3, auxiliary step: the Green function of an open set is bounded away from its pole

@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11m.DecodedDomain
-import HarmonicBalls.FirstPass.S11n
-import HarmonicBalls.Steps.Sec11.PinchLocalData
+module
+
+public import HarmonicBalls.FirstPass.S11m.DecodedDomain
+public import HarmonicBalls.FirstPass.S11n
+public import HarmonicBalls.Steps.Sec11.PinchLocalData
+
+@[expose] public section
 
 /-!
 # Real form of the decoded metric identity

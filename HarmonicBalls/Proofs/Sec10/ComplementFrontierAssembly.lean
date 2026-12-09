@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.UniqueComplementFrontier
-import HarmonicBalls.Proofs.Sec6.VolumeGrowthAssembly
+module
+
+public import HarmonicBalls.Proofs.Sec10.UniqueComplementFrontier
+public import HarmonicBalls.Proofs.Sec6.VolumeGrowthAssembly
+
+@[expose] public section
 
 /-! # Complementary frontiers from the annulus estimates
 

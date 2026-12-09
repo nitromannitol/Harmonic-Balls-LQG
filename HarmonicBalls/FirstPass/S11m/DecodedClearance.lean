@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11m.ClearanceEq
-import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+module
+
+public import HarmonicBalls.FirstPass.S11m.ClearanceEq
+public import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+
+@[expose] public section
 
 /-!
 # Decoded localized clearance is a positive multiple of the internal metric

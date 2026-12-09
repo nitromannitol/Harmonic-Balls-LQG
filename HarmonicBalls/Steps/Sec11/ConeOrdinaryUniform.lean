@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.ConeOrdinaryLaw
-import HarmonicBalls.Steps.Sec11.ConeUnitPositive
-import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeOrdinaryLaw
+public import HarmonicBalls.Steps.Sec11.ConeUnitPositive
+public import HarmonicBalls.Proofs.Sec9.AffineInvarianceAssembly
+
+@[expose] public section
 
 /-! # Uniform probabilities for ordinary whole-plane cone events -/
 
@@ -31,7 +35,6 @@ theorem cone_ordinary_event_probability_eq_reference
     cone_event_probability_dyadic hγ hG hμ
       (wholePlaneGFFAffineInvariance_proved P hC hcirc) Q hQ M n]
   exact cone_event_probability_eq_across_spaces hG hG' hμ hμ' Q hQ M 1 0
-
 
 universe u
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.FiniteSourceTransposedSourceFreeHarmonicity
-import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
+module
+
+public import HarmonicBalls.Proofs.Potential.FiniteSourceTransposedSourceFreeHarmonicity
+public import HarmonicBalls.Proofs.Potential.IntegrableDensityTransposedLaplacian
+
+@[expose] public section
 
 /-! # Source-free potentials of sigma-finite integrable densities
 

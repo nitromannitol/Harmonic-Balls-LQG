@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.IntegrableDensityObserverBound
+module
+
+public import HarmonicBalls.Proofs.Potential.IntegrableDensityObserverBound
+
+@[expose] public section
 
 /-! # Sigma-finite sources with integrable densities
 

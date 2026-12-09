@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.LQGGraphDistance
+module
+
+public import HarmonicBalls.Defs.LQGGraphDistance
+
+@[expose] public section
 
 /-!
 # Concatenation and symmetry of Liouville graph distance
@@ -82,6 +86,5 @@ theorem liouvilleGraphDistance_symm (μ : Measure ℂ) (ε : ℝ) (z w : ℂ) :
   congr 1
   ext k
   constructor <;> rintro ⟨n, rfl, hc⟩ <;> exact ⟨n, rfl, hc.symm⟩
-
 
 end HarmonicBalls

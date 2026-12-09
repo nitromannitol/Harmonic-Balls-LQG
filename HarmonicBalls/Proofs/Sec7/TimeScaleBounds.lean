@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec7.DyadicInterpolation
+module
+
+public import HarmonicBalls.Proofs.Sec7.DyadicInterpolation
+
+@[expose] public section
 
 /-!
 # Converting a dyadic spatial scale into a time increment

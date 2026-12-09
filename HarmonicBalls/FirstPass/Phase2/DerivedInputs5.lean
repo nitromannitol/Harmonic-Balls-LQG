@@ -1,13 +1,17 @@
-import HarmonicBalls.FirstPass.Closure.NoWeylMain
-import HarmonicBalls.FirstPass.Closure.Sec8Weyl
-import HarmonicBalls.FirstPass.Closure.Sec11NoWeyl
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs4
-import HarmonicBalls.FirstPass.Closure.Main12CanonicalOf13
-import HarmonicBalls.FirstPass.Closure.PaperExponentOf13
-import HarmonicBalls.FirstPass.Closure.Sec11CanonicalOf13
-import HarmonicBalls.FirstPass.Phase2.CameronMartinMutualDerived
-import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
-import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+module
+
+public import HarmonicBalls.FirstPass.Closure.NoWeylMain
+public import HarmonicBalls.FirstPass.Closure.Sec8Weyl
+public import HarmonicBalls.FirstPass.Closure.Sec11NoWeyl
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs4
+public import HarmonicBalls.FirstPass.Closure.Main12CanonicalOf13
+public import HarmonicBalls.FirstPass.Closure.PaperExponentOf13
+public import HarmonicBalls.FirstPass.Closure.Sec11CanonicalOf13
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinMutualDerived
+public import HarmonicBalls.FirstPass.Phase2.MassFunctionalDerived
+public import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+
+@[expose] public section
 
 /-! # Closure statements with derived inputs removed
 
@@ -15,7 +19,6 @@ Each `*_derivedInputs5` declaration is a wrapper of a `*_noWeyl` or `*_derivedIn
 -/
 
 universe u
-
 
 namespace HarmonicBalls.Closure
 open MeasureTheory

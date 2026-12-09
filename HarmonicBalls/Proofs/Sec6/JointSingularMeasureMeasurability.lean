@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec6.CanonicalSingularMeasures
-import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
-import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
-import Mathlib.Probability.Kernel.WithDensity
+module
+
+public import HarmonicBalls.Proofs.Sec6.CanonicalSingularMeasures
+public import HarmonicBalls.Proofs.Sec8.MeasurableStartingAtoms
+public import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
+public import Mathlib.Probability.Kernel.WithDensity
+
+@[expose] public section
 
 /-! # Joint measurability of singular LQG measures
 

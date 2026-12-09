@@ -1,19 +1,23 @@
-import HarmonicBalls.FirstPass.S11an
-import HarmonicBalls.FirstPass.S11c.MassPositive
-import HarmonicBalls.FirstPass.S11c.ProbAssembly
-import HarmonicBalls.FirstPass.S11d.Dyadic
-import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
-import HarmonicBalls.FirstPass.Phase2.DomainMarkovConditionalPositiveHolds
-import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
-import HarmonicBalls.Proofs.Sec11.PinchSecondAnnulusVersionProved
-import HarmonicBalls.FirstPass.S11ap
-import HarmonicBalls.FirstPass.S11ad.ExteriorE1
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
-import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
-import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
-import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
-import HarmonicBalls.Proofs.Sec11.StrictMassDiameter
+module
+
+public import HarmonicBalls.FirstPass.S11an
+public import HarmonicBalls.FirstPass.S11c.MassPositive
+public import HarmonicBalls.FirstPass.S11c.ProbAssembly
+public import HarmonicBalls.FirstPass.S11d.Dyadic
+public import HarmonicBalls.FirstPass.Phase2.SquarePositiveHolds
+public import HarmonicBalls.FirstPass.Phase2.DomainMarkovConditionalPositiveHolds
+public import HarmonicBalls.FirstPass.Phase2.CircleAverageLocalityLinkDerived
+public import HarmonicBalls.Proofs.Sec11.PinchSecondAnnulusVersionProved
+public import HarmonicBalls.FirstPass.S11ap
+public import HarmonicBalls.FirstPass.S11ad.ExteriorE1
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
+public import HarmonicBalls.FirstPass.Phase2.CameronMartinReweightingDerived2
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs9
+public import HarmonicBalls.FirstPass.Phase2.WeylScalingCompositionDerived
+public import HarmonicBalls.FirstPass.Phase2.LQGMetricXiPos
+public import HarmonicBalls.Proofs.Sec11.StrictMassDiameter
+
+@[expose] public section
 
 /-! # Positivity of the first two local pinch events -/
 

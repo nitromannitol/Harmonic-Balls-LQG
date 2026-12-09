@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.ScaledDenseCentreCounts
+module
+
+public import HarmonicBalls.Proofs.Sec6.ScaledDenseCentreCounts
+
+@[expose] public section
 
 /-! The countable-centre iteration uses Leonardo Bonanno's proof in
 `LatticeProb.LQG.Metric.Papers.LM.L3_4M6`. -/

@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchDiameterFiniteness
+
+@[expose] public section
 
 /-!
 # Internal distances on connected open sets
@@ -46,6 +50,5 @@ theorem IsEuclideanLengthMetric.internalDistance_compact_uniform_lt_top
     (hK : IsCompact K) (hKU : K ⊆ U) :
     (⨆ x ∈ K, ⨆ y ∈ K, internalMetric D U x y) < ∞ :=
   hD.iSup_pair_internalMetric_lt_top_of_isCompact hD.distance_nonneg hU hconn hK hKU
-
 
 end HarmonicBalls

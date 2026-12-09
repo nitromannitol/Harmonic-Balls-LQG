@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.ClosedCrossingContinuum
+module
+
+public import HarmonicBalls.Proofs.Sec10.ClosedCrossingContinuum
+
+@[expose] public section
 
 /-!
 # Separating components of compact Hausdorff spaces

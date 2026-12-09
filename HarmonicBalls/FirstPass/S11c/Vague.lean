@@ -1,4 +1,8 @@
-import HarmonicBalls.FirstPass.S11c.Dilation
+module
+
+public import HarmonicBalls.FirstPass.S11c.Dilation
+
+@[expose] public section
 
 /-!
 # Proposition 11.7, the LQG measure under the normalized dilation

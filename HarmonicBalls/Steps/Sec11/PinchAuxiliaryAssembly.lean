@@ -1,6 +1,10 @@
-import HarmonicBalls.Steps.Sec11.PinchConstrainedPaths
-import HarmonicBalls.Steps.Sec11.PinchInternalDiam
-import HarmonicBalls.Steps.Sec11.PinchRadialCrossing
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchConstrainedPaths
+public import HarmonicBalls.Steps.Sec11.PinchInternalDiam
+public import HarmonicBalls.Steps.Sec11.PinchRadialCrossing
+
+@[expose] public section
 
 /-! # Auxiliary-event assembly for a local pinch point
 

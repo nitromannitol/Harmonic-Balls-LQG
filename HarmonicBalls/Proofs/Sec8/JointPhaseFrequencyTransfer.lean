@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec8.JointNormalizedMassLaw
-import HarmonicBalls.Proofs.Sec8.PhaseLocalLawTransfer
-import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
+module
+
+public import HarmonicBalls.Proofs.Sec8.JointNormalizedMassLaw
+public import HarmonicBalls.Proofs.Sec8.PhaseLocalLawTransfer
+public import HarmonicBalls.Proofs.Sec5.MeasureLawRegularity
+
+@[expose] public section
 
 /-! # Phase frequency from joint local laws
 

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.ContinuousShiftCircleBridge
-import LatticeProb.LQG.Metric.Statement.Metric
+module
+
+public import HarmonicBalls.Proofs.GFF.ContinuousShiftCircleBridge
+public import LatticeProb.LQG.Metric.Statement.Metric
+
+@[expose] public section
 
 /-! # Metrics of distributions as metrics of pairing functionals
 

@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Notation
+module
+
+public import HarmonicBalls.Defs.Notation
+
+@[expose] public section
 
 /-! # Background charge parameter
 
@@ -62,6 +66,5 @@ theorem gamma_eq_and_xi_eq_div_of_lqgQ_eq_of_mul_lqgQ_eq
     γ = γ₀ ∧ ξ = γ₀ / d :=
   ⟨gamma_eq_of_lqgQ_eq hγ hγ₀ hQ,
     xi_eq_of_lqgQ_eq_of_mul_lqgQ_eq hγ.1 hQ hξQ⟩
-
 
 end HarmonicBalls

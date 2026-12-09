@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Potential.ReflectedClockResolventSymmetry
+module
+
+public import HarmonicBalls.Proofs.Potential.ReflectedClockResolventSymmetry
+
+@[expose] public section
 
 /-!
 # A bound for the potential of the clock

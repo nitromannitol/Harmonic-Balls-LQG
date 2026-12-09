@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.Phase2.LQGGraphDimensionUnique
-import HarmonicBalls.FirstPass.Phase2.HModelAtGammaDerived
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.Proofs.GFF.LQGMetricExistence
+module
+
+public import HarmonicBalls.FirstPass.Phase2.LQGGraphDimensionUnique
+public import HarmonicBalls.FirstPass.Phase2.HModelAtGammaDerived
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.Proofs.GFF.LQGMetricExistence
+
+@[expose] public section
 
 /-!
 # The canonical Weyl exponent `ξ = γ / d_γ`

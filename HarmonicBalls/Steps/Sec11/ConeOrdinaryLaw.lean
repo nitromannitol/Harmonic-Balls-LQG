@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.ConeTranslation
-import HarmonicBalls.Proofs.GFF.ConeMassLocalRepresentation
-import HarmonicBalls.Proofs.Sec6.DyadicMeasureScalingLaw
-import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
+module
+
+public import HarmonicBalls.Steps.Sec11.ConeTranslation
+public import HarmonicBalls.Proofs.GFF.ConeMassLocalRepresentation
+public import HarmonicBalls.Proofs.Sec6.DyadicMeasureScalingLaw
+public import HarmonicBalls.Proofs.Sec6.LQGTranslationCovariance
+
+@[expose] public section
 
 /-! # Translation and dyadic-scale laws for ordinary cone events -/
 

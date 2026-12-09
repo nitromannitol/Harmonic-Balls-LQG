@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.S11h.Faithful
-import HarmonicBalls.FirstPass.S11m.SmoothBumps
+module
+
+public import HarmonicBalls.FirstPass.S11h.Faithful
+public import HarmonicBalls.FirstPass.S11m.SmoothBumps
+
+@[expose] public section
 
 /-!
 # The bump of the third shift and its geometry (Lemma 11.12, E3)

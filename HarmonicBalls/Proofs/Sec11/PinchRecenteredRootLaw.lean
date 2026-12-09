@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.PinchDominatingLaw
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchDominatingLaw
+
+@[expose] public section
 
 /-! # Rooted comparison after recentering
 
@@ -87,7 +91,5 @@ theorem ae_ae_pinch_block_density_of_recentered_rooted_law
   filter_upwards [hrec n, hcomp n, heq n] with z hr hc he
   exact ae_internal_pinch_block_density_of_recentered_comparison (R n z) Q
     U T Q' Qset M q (fun k => (2 : ℝ)⁻¹ ^ k) z (recenter z) hr hc he hfixed
-
-
 
 end HarmonicBalls

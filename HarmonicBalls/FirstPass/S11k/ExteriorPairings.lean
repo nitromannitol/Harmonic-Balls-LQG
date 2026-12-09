@@ -1,12 +1,16 @@
-import HarmonicBalls.FirstPass.S11p.ModConstComposition
-import HarmonicBalls.FirstPass.Frozen.S11p
-import HarmonicBalls.FirstPass.S11k.ExteriorVersions
-import HarmonicBalls.FirstPass.S11k.ExitLocality
-import HarmonicBalls.Proofs.Sec6.AnnulusIteration
-import HarmonicBalls.Proofs.Sec1.Locality
-import HarmonicBalls.Steps.Sec11.LocalPairingLaw
-import HarmonicBalls.Steps.Sec11.LocalExtremaRepresentatives
-import HarmonicBalls.FirstPass.S11u
+module
+
+public import HarmonicBalls.FirstPass.S11p.ModConstComposition
+public import HarmonicBalls.FirstPass.Frozen.S11p
+public import HarmonicBalls.FirstPass.S11k.ExteriorVersions
+public import HarmonicBalls.FirstPass.S11k.ExitLocality
+public import HarmonicBalls.Proofs.Sec6.AnnulusIteration
+public import HarmonicBalls.Proofs.Sec1.Locality
+public import HarmonicBalls.Steps.Sec11.LocalPairingLaw
+public import HarmonicBalls.Steps.Sec11.LocalExtremaRepresentatives
+public import HarmonicBalls.FirstPass.S11u
+
+@[expose] public section
 
 /-!
 # Section 11: exterior versions of the field observables

@@ -1,8 +1,12 @@
-import HarmonicBalls.FirstPass.S11i.CylinderFactor
-import HarmonicBalls.FirstPass.S11i.Faithful
-import HarmonicBalls.Proofs.MeasureTheory.CylinderMixingExtension
-import Mathlib.MeasureTheory.Constructions.Cylinders
-import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
+module
+
+public import HarmonicBalls.FirstPass.S11i.CylinderFactor
+public import HarmonicBalls.FirstPass.S11i.Faithful
+public import HarmonicBalls.Proofs.MeasureTheory.CylinderMixingExtension
+public import Mathlib.MeasureTheory.Constructions.Cylinders
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
+
+@[expose] public section
 
 /-!
 # Step 8 helper: the canonical dilation is measure preserving

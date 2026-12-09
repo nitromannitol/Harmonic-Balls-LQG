@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.PinchLocalSetDist
+module
+
+public import HarmonicBalls.Steps.Sec11.PinchLocalSetDist
+
+@[expose] public section
 
 /-!
 # Local data for the strengthened pinch event

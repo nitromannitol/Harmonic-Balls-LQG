@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.HeatKernelL2Operator
-import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelChapmanKolmogorov
-import HarmonicBalls.FirstPass.Cited.Section2PositivityImproving
+module
+
+public import HarmonicBalls.Proofs.Potential.HeatKernelL2Operator
+public import HarmonicBalls.Proofs.Potential.ReflectedHeatKernelChapmanKolmogorov
+public import HarmonicBalls.FirstPass.Cited.Section2PositivityImproving
+
+@[expose] public section
 
 /-!
 # The transition semigroup of the time change on `L²(ν)`

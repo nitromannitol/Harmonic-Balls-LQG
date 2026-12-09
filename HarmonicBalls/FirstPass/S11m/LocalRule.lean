@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S11h.LocalEvents
-import HarmonicBalls.FirstPass.S11n
-import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+module
+
+public import HarmonicBalls.FirstPass.S11h.LocalEvents
+public import HarmonicBalls.FirstPass.S11n
+public import HarmonicBalls.Steps.Sec11.MetricConstantScaling
+
+@[expose] public section
 
 /-!
 # Homogeneity of the local certificate rule

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.CommonRootedContinuitySets
-import HarmonicBalls.Proofs.Sec8.LocalNormalizedMassApproximation
+module
+
+public import HarmonicBalls.Proofs.Sec8.CommonRootedContinuitySets
+public import HarmonicBalls.Proofs.Sec8.LocalNormalizedMassApproximation
+
+@[expose] public section
 
 /-! # Reference approximations on common continuity sets
 

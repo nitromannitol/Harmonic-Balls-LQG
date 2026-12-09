@@ -1,6 +1,10 @@
-import HarmonicBalls.FirstPass.S8c.RootCount
-import HarmonicBalls.FirstPass.S8c.UnitGood
-import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
+module
+
+public import HarmonicBalls.FirstPass.S8c.RootCount
+public import HarmonicBalls.FirstPass.S8c.UnitGood
+public import HarmonicBalls.Proofs.Sec8.LocalMeasureRatios
+
+@[expose] public section
 
 /-! # Covering the unit ball off the origin by the local domains (step iv, pure part)
 
@@ -131,7 +135,6 @@ theorem localRoot_ae_ae_eventually_count (hL1 : LocalRootedFieldMeasureDominatio
   exact ae_restrict_of_normalized P lam (localRootKernel P lam hlamA) hκ hposlam
     (fun ω z => z ∈ ball (0 : ℂ) 1 → z ≠ 0 → Q (ω, z)) hpair
 
-
 /-- The almost-sure statement for the measure `μ(ω)` on the unit ball, from the comparison `hW` of `μ(ω)|_{B_1}` with
 `λ(ω)|_{B_1}` (NEW input; Weyl relation off the origin) and the non-atomicity `hN0` of `μ(ω)` at `0`. -/
 theorem localRoot_ae_eventually_count_of_weyl (hL1 : LocalRootedFieldMeasureDomination.{u})
@@ -159,6 +162,5 @@ theorem localRoot_ae_eventually_count_of_weyl (hL1 : LocalRootedFieldMeasureDomi
   filter_upwards [h1, ae_restrict_mem measurableSet_ball, ae_restrict_of_ae hae0]
     with z hz1 hz2 hz3
   exact hz1 hz2 hz3
-
 
 end HarmonicBalls

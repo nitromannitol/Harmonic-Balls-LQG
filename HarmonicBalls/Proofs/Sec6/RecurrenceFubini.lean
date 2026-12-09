@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.MeasureEvaluation
+module
+
+public import HarmonicBalls.Proofs.Sec6.MeasureEvaluation
+
+@[expose] public section
 
 /-! # Almost-everywhere joint measurability in the fine-support recurrence argument -/
 

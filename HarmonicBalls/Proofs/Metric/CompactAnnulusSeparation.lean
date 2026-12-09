@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Metric.AnnulusAcrossPositiveFinite
-import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+module
+
+public import HarmonicBalls.Proofs.Metric.AnnulusAcrossPositiveFinite
+public import HarmonicBalls.Steps.Sec11.ProperMetricDyadic
+
+@[expose] public section
 
 /-!
 # Uniform separation for compact families of annuli
@@ -74,6 +78,5 @@ theorem IsEuclideanLengthMetric.compact_family_pfefferAcross_pos
     rw [dist_comm y x] at ht
     linarith
   exact ENNReal.ofReal_le_ofReal (hcK x hxK y hyK hxy)
-
 
 end HarmonicBalls

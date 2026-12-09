@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.SingularFieldInternalPinchWeyl
-import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
+module
+
+public import HarmonicBalls.Proofs.Sec11.SingularFieldInternalPinchWeyl
+public import HarmonicBalls.Steps.Sec11.SingularWeylBumpInverse
+
+@[expose] public section
 
 /-! # Singular-field pinch assembly with derived Weyl identities
 
@@ -41,6 +45,5 @@ theorem IsPinchPointProofConfiguration.exists_positive_measure_singularField_int
   filter_upwards [ae_singularField_weylBump_identities_of_metricFieldAxioms
     P γ ξ α₀ hC hcirc D haxioms hgff hγ hγ₂ hα hD hξ.le] with ω hω
   exact hω f htest.1.continuous htest.2.1 hfneg
-
 
 end HarmonicBalls

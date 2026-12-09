@@ -1,21 +1,25 @@
-import HarmonicBalls.FirstPass.Phase2.ForallXiCanonicalReduction
-import HarmonicBalls.FirstPass.Phase2.Step8WholePlaneFromSeed
-import HarmonicBalls.FirstPass.S11i.Step8CalibrationClose
-import HarmonicBalls.FirstPass.Phase2.DerivedInputs37
-import HarmonicBalls.FirstPass.Phase2.Step8IdentityUniv
-import HarmonicBalls.FirstPass.S11ak.BaseComparison
-import HarmonicBalls.FirstPass.Phase2.CampbellMarkedExt
-import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
-import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
-import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
-import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
-import HarmonicBalls.FirstPass.Phase2.RootedInsertionContinuityDerived
-import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived2
-import HarmonicBalls.FirstPass.Phase2.BallMassBoundsHolds
-import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
-import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
-import HarmonicBalls.FirstPass.Closure.C1112Clean
-import HarmonicBalls.FirstPass.Phase2.Step8PerModelUniv
+module
+
+public import HarmonicBalls.FirstPass.Phase2.ForallXiCanonicalReduction
+public import HarmonicBalls.FirstPass.Phase2.Step8WholePlaneFromSeed
+public import HarmonicBalls.FirstPass.S11i.Step8CalibrationClose
+public import HarmonicBalls.FirstPass.Phase2.DerivedInputs37
+public import HarmonicBalls.FirstPass.Phase2.Step8IdentityUniv
+public import HarmonicBalls.FirstPass.S11ak.BaseComparison
+public import HarmonicBalls.FirstPass.Phase2.CampbellMarkedExt
+public import HarmonicBalls.FirstPass.Phase2.CoordChangeHolds
+public import HarmonicBalls.FirstPass.S8c.BirkhoffDerived
+public import HarmonicBalls.FirstPass.Phase2.ProfileDecoderDerived
+public import HarmonicBalls.FirstPass.Phase2.WeylCompositionOuterDerived
+public import HarmonicBalls.FirstPass.Phase2.RootedInsertionContinuityDerived
+public import HarmonicBalls.FirstPass.Phase2.GFFExistsDerived2
+public import HarmonicBalls.FirstPass.Phase2.BallMassBoundsHolds
+public import HarmonicBalls.FirstPass.Phase2.FieldAxiomsConsequencesDerived
+public import HarmonicBalls.FirstPass.Phase2.LocalDecoderCommonDerived
+public import HarmonicBalls.FirstPass.Closure.C1112Clean
+public import HarmonicBalls.FirstPass.Phase2.Step8PerModelUniv
+
+@[expose] public section
 
 /-!
 # The canonical Step 8 identification on sample spaces in `Type`, from the local metric replacement and the decoders

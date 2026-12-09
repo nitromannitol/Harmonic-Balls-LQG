@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingHarnackInduction
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingHarnackInduction
+
+@[expose] public section
 
 /-! # Component mass-or-avoidance from good-annulus decay -/
 

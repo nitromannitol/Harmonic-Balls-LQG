@@ -1,5 +1,9 @@
-import HarmonicBalls.Draft.Section6
-import HarmonicBalls.Draft.Section10
+module
+
+public import HarmonicBalls.Draft.Section6
+public import HarmonicBalls.Draft.Section10
+
+@[expose] public section
 
 /-!
 # A shared Harnack and crossing constant

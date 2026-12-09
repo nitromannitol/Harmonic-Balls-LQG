@@ -1,6 +1,10 @@
-import Mathlib
-import HarmonicBalls.Defs.Brownian
-import HarmonicBalls.Proofs.Brownian.PlanarHeatSemigroup
+module
+
+public import Mathlib
+public import HarmonicBalls.Defs.Brownian
+public import HarmonicBalls.Proofs.Brownian.PlanarHeatSemigroup
+
+@[expose] public section
 
 /-! # Planar Brownian motion is the continuous-path process of the planar heat semigroup
 

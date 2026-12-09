@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.SingularWeylExhaustion
-import HarmonicBalls.Proofs.Sec11.ContinuousBaseMetricShiftDecoder
+module
+
+public import HarmonicBalls.Proofs.Sec11.SingularWeylExhaustion
+public import HarmonicBalls.Proofs.Sec11.ContinuousBaseMetricShiftDecoder
+
+@[expose] public section
 
 /-! # Common normalization for exhaustion decoders
 
@@ -74,8 +78,5 @@ theorem cutoff_normalization_factor_pairing (ξ t : ℝ) (ψ g f₀ f : ℂ → 
   rw [hsplit f hf, hsplit f₀ hf₀, ← add_assoc, ← add_assoc]
   exact cutoff_normalization_factor ξ (t + ∫ z, g z * ψ z)
     (∫ z, f₀ z * ψ z) (∫ z, f z * ψ z)
-
-
-
 
 end HarmonicBalls

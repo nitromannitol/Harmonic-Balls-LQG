@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.MassTypicalDyadicPrevalence
-import HarmonicBalls.Proofs.Sec6.RootedGoodAnnulusContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec6.MassTypicalDyadicPrevalence
+public import HarmonicBalls.Proofs.Sec6.RootedGoodAnnulusContinuity
+
+@[expose] public section
 
 /-! # Nearby-centre counts at weighted LQG roots
 

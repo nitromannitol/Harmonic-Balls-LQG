@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PuncturedMetricOriginExtension
-import HarmonicBalls.Steps.Sec11.GeometricPuncturedShells
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import HarmonicBalls.Proofs.Sec11.PuncturedMetricOriginExtension
+public import HarmonicBalls.Steps.Sec11.GeometricPuncturedShells
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 /-! # Singular-metric locality from geometric annulus estimates
 
@@ -57,6 +61,5 @@ theorem IsWholePlaneGFF.exists_modConst_internal_singularMetric_of_geometric_dec
   have hx0 : x ≠ 0 := by simpa only [mem_singleton_iff] using hx.2
   have hy0 : y ≠ 0 := by simpa only [mem_singleton_iff] using hy.2
   exact hω.internalMetric_sdiff_zero_eq_of_geometric_decay V hR hq hq1 hC hb hdiam hx0 hy0
-
 
 end HarmonicBalls

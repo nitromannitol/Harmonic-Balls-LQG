@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec9.TypicalScaleUniqueness
-import HarmonicBalls.Proofs.Sec9.BoundaryRadii
+module
+
+public import HarmonicBalls.Proofs.Sec9.TypicalScaleUniqueness
+public import HarmonicBalls.Proofs.Sec9.BoundaryRadii
+
+@[expose] public section
 
 /-!
 # Weak uniqueness for balls inside the unit disc

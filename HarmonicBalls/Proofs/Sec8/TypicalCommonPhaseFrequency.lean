@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.RootedCommonPhaseFrequency
+module
+
+public import HarmonicBalls.Proofs.Sec8.RootedCommonPhaseFrequency
+
+@[expose] public section
 
 /-! # Typical-point frequency from common local approximations
 

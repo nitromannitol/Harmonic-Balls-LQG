@@ -1,6 +1,10 @@
-import HarmonicBalls.Defs.LQGMetric
-import HarmonicBalls.Defs.LQGGraphDistance
-import Mathlib.Analysis.Distribution.Distribution
+module
+
+public import HarmonicBalls.Defs.LQGMetric
+public import HarmonicBalls.Defs.LQGGraphDistance
+public import Mathlib.Analysis.Distribution.Distribution
+
+@[expose] public section
 
 /-!
 # Spaces for strong LQG metrics

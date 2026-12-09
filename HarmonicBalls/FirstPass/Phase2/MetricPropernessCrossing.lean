@@ -1,5 +1,9 @@
-import LatticeProb.LQG.Metric.Papers.DFGPS.L3_8
-import LatticeProb.LQG.Metric.Papers.LM.L3_4M6
+module
+
+public import LatticeProb.LQG.Metric.Papers.DFGPS.L3_8
+public import LatticeProb.LQG.Metric.Papers.LM.L3_4M6
+
+@[expose] public section
 
 /-!
 # Large-scale crossings for natural LQG scaling

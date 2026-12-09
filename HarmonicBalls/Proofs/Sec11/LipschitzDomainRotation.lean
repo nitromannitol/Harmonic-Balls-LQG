@@ -1,5 +1,9 @@
-import HarmonicBalls.Defs.Geometry
-import Mathlib.Analysis.Complex.Isometry
+module
+
+public import HarmonicBalls.Defs.Geometry
+public import Mathlib.Analysis.Complex.Isometry
+
+@[expose] public section
 
 /-!
 # Lipschitz domains: reorienting the axes by rotations suffices

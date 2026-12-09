@@ -1,8 +1,12 @@
-import Mathlib
-import HarmonicBalls.Proofs.Potential.Fundamental
-import HarmonicBalls.Proofs.Sec11.ClosureScales.CirclePotential
-import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
-import HarmonicBalls.Proposed.DuplantierMillerSheffield
+module
+
+public import Mathlib
+public import HarmonicBalls.Proofs.Potential.Fundamental
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.CirclePotential
+public import HarmonicBalls.Proofs.Sec11.ClosureScales.RootedShiftProfile
+public import HarmonicBalls.Proposed.DuplantierMillerSheffield
+
+@[expose] public section
 
 /-!
 # Deterministic logarithmic-insertion limit of mollified circle averages

@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.CircleInstantCrossing
-import HarmonicBalls.Proofs.Sec6.CollarReturnTransport
+module
+
+public import HarmonicBalls.Proofs.Sec6.CircleInstantCrossing
+public import HarmonicBalls.Proofs.Sec6.CollarReturnTransport
+
+@[expose] public section
 
 /-! # Stability of circle crossings under spatial translation -/
 

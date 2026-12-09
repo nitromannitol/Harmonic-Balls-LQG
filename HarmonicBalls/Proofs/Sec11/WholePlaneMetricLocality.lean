@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.MeasurableCenteredBaseLocality
+module
+
+public import HarmonicBalls.Proofs.Sec11.MeasurableCenteredBaseLocality
+
+@[expose] public section
 
 /-! # Normalized whole-plane LQG metric locality
 
@@ -95,6 +99,5 @@ theorem IsWholePlaneGFF.exists_modConst_dyadic_internalMetrics_zeroCharge
   filter_upwards [hbase, hGeq] with ω hb hg x hx y hy
   rw [hb]
   exact hg x hx y hy
-
 
 end HarmonicBalls

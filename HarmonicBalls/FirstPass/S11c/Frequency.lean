@@ -1,6 +1,10 @@
-import HarmonicBalls.Proposed.Birkhoff
-import Mathlib.Dynamics.Ergodic.Function
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import HarmonicBalls.Proposed.Birkhoff
+public import Mathlib.Dynamics.Ergodic.Function
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-!
 # Proposition 11.7, the ergodic frequency of visits

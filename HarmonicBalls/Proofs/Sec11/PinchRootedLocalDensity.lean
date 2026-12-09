@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec11.PinchDominatingLaw
-import HarmonicBalls.Steps.Sec11.PinchLocalDensityTransfer
-import HarmonicBalls.Steps.Sec11.PinchCommonLocalIndicator
+module
+
+public import HarmonicBalls.Proofs.Sec11.PinchDominatingLaw
+public import HarmonicBalls.Steps.Sec11.PinchLocalDensityTransfer
+public import HarmonicBalls.Steps.Sec11.PinchCommonLocalIndicator
+
+@[expose] public section
 
 /-! # Rooted transfer from local comparisons
 
@@ -60,6 +64,5 @@ theorem ae_ae_pinch_block_density_of_rooted_local_comparison
   exact @ae_eventually_block_density_of_local_absolutelyContinuous Ω mΩ (R n z) (L n z) m hm K X
     (fun k ω => pinchPointEventWithInternalBounds (μ ω) (D ω) U T Q' Q M ((2 : ℝ)⁻¹ ^ k) z)
     q hX hR hL hRL hf
-
 
 end HarmonicBalls

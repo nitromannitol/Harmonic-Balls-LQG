@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec9.LQGSpatialDilation
-import HarmonicBalls.Proofs.Sec9.GlobalBallUniqueness
-import HarmonicBalls.Proofs.Sec9.MassSymmetricDifference
+module
+
+public import HarmonicBalls.Proofs.Sec9.LQGSpatialDilation
+public import HarmonicBalls.Proofs.Sec9.GlobalBallUniqueness
+public import HarmonicBalls.Proofs.Sec9.MassSymmetricDifference
+
+@[expose] public section
 
 /-!
 # Global subharmonic-ball comparison using dyadic scaling

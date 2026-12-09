@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockAnnularGlobalMeasurableLimit
-import HarmonicBalls.Proofs.Potential.LQGFineScaleGrid
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockAnnularGlobalMeasurableLimit
+public import HarmonicBalls.Proofs.Potential.LQGFineScaleGrid
+
+@[expose] public section
 
 /-! # Fine radial regularity on an annulus
 

@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.ObstaclePotentialStability
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
-import HarmonicBalls.Proofs.Sec5.CofinalFromCountableTests
+module
+
+public import HarmonicBalls.Proofs.Sec5.ObstaclePotentialStability
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
+public import HarmonicBalls.Proofs.Sec5.CofinalFromCountableTests
+
+@[expose] public section
 
 /-! # A measurable decoder for Green potentials of good measures -/
 
@@ -335,6 +339,5 @@ theorem jointRegularizedClusterScaleInvariance_of_volumeGrowth
   have hreg := identDistrib_regularized_family hd hX hY
   simpa only [regularizedCluster, closure_smul₀' (inv_ne_zero hk.ne'),
     interior_smul₀ (inv_ne_zero hk.ne')] using hreg
-
 
 end HarmonicBalls

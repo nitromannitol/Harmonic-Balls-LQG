@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec8.AEIndicatorFrequency
-import HarmonicBalls.Proofs.Sec8.VeryGoodStationarityAE
+module
+
+public import HarmonicBalls.Proofs.Sec8.AEIndicatorFrequency
+public import HarmonicBalls.Proofs.Sec8.VeryGoodStationarityAE
+
+@[expose] public section
 
 /-! # Measurable stationary versions of good-scale indicators
 

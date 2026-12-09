@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
-import HarmonicBalls.Steps.Sec11.PinchThirdThresholds
+module
+
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+public import HarmonicBalls.Steps.Sec11.PinchThirdThresholds
+
+@[expose] public section
 
 /-! # Smooth Weyl shift for the whole-plane third event
 

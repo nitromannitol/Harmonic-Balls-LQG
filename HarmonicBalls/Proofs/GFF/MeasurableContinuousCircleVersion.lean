@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.GFF.ContinuousCircleVersion
-import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+module
+
+public import HarmonicBalls.Proofs.GFF.ContinuousCircleVersion
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+
+@[expose] public section
 
 /-! # Measurable continuous circle-average versions
 

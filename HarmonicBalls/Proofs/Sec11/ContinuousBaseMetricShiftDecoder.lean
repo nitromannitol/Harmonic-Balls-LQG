@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec11.JointInternalBaseMetricShift
-import HarmonicBalls.Steps.Sec11.WeylLocality
+module
+
+public import HarmonicBalls.Proofs.Sec11.JointInternalBaseMetricShift
+public import HarmonicBalls.Steps.Sec11.WeylLocality
+
+@[expose] public section
 
 /-! # Continuous shifted base-metric decoder
 
@@ -220,8 +224,5 @@ theorem IsWholePlaneGFF.exists_internal_singularMetric_cutoff_shift_decoder
       linarith
     rw [← hb.2.2.2.1 x y, ENNReal.toReal_ofReal hn]
   rw [hz n, heq, ← hcompare]
-
-
-
 
 end HarmonicBalls

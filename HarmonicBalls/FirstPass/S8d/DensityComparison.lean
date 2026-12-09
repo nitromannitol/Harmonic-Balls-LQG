@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Annuli
+module
+
+public import HarmonicBalls.Defs.Annuli
+
+@[expose] public section
 
 /-! # helper: two-sided density comparison of measures on a region
 
@@ -40,6 +44,5 @@ theorem smul_le_restrict_of_density (lam μ : Measure ℂ) (D : Set ℂ) (hD : M
   rw [ae_restrict_iff' hs]
   filter_upwards [ae_restrict_mem hD] with y hyD _
   exact hgc y hyD
-
 
 end HarmonicBalls

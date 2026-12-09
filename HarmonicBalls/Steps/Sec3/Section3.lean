@@ -1,8 +1,12 @@
-import HarmonicBalls.Steps.Sec3.LeastSupersolutionMem
-import HarmonicBalls.Steps.Sec3.ClusterOpenLaplacian
-import HarmonicBalls.Steps.Sec3.ClusterMonotone
-import HarmonicBalls.Steps.Sec3.ClusterConservationOfMass
-import HarmonicBalls.Steps.Sec3.ClusterCompatibility
+module
+
+public import HarmonicBalls.Steps.Sec3.LeastSupersolutionMem
+public import HarmonicBalls.Steps.Sec3.ClusterOpenLaplacian
+public import HarmonicBalls.Steps.Sec3.ClusterMonotone
+public import HarmonicBalls.Steps.Sec3.ClusterConservationOfMass
+public import HarmonicBalls.Steps.Sec3.ClusterCompatibility
+
+@[expose] public section
 
 /-!
 # Section 3.2 from its steps

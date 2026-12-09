@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec2.SingularAtomAtZero
+module
+
+public import HarmonicBalls.Proofs.Sec2.SingularAtomAtZero
+
+@[expose] public section
 
 /-! # Four-input Section 2 consumption checks
 

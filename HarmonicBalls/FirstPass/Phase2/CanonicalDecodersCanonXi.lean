@@ -1,5 +1,9 @@
-import HarmonicBalls.FirstPass.Frozen.S11n
-import HarmonicBalls.FirstPass.S11i.Faithful
+module
+
+public import HarmonicBalls.FirstPass.Frozen.S11n
+public import HarmonicBalls.FirstPass.S11i.Faithful
+
+@[expose] public section
 
 /-!
 # Canonical-exponent form of the frozen canonical decoder existence

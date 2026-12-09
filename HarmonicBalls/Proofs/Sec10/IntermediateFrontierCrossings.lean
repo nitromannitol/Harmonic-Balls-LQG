@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.CrossingIntermediateCircle
-import HarmonicBalls.Proofs.Sec10.FrontierCrossingObstruction
+module
+
+public import HarmonicBalls.Proofs.Sec10.CrossingIntermediateCircle
+public import HarmonicBalls.Proofs.Sec10.FrontierCrossingObstruction
+
+@[expose] public section
 
 /-!
 # Frontier contacts at intermediate radii

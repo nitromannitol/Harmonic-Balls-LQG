@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenPotentialHolder
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 /-!
 # Diagonal exceptional set for logarithmic potentials
@@ -313,6 +317,5 @@ theorem ae_logPotential_of_volumeGrowth {μ ν : Measure ℂ}
   intro R hR
   obtain ⟨βminus, βplus, _, hβ, r₀, hr₀, hg⟩ := hμ R hR
   exact ⟨r₀, βplus, hr₀, hβ, fun r hr hr₀' z hz => (hg r hr hr₀' z hz).2⟩
-
 
 end HarmonicBalls

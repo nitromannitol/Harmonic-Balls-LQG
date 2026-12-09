@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec5.FieldLocalExactHorizon
-import HarmonicBalls.Proofs.Sec5.CenteredDiscLocality
-import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+module
+
+public import HarmonicBalls.Proofs.Sec5.FieldLocalExactHorizon
+public import HarmonicBalls.Proofs.Sec5.CenteredDiscLocality
+public import HarmonicBalls.Proofs.Sec5.RestrictedContainmentTest
+
+@[expose] public section
 
 /-! # A positive field-local time for the cluster family -/
 

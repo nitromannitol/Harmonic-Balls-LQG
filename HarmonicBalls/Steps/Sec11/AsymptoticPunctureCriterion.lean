@@ -1,4 +1,8 @@
-import HarmonicBalls.Steps.Sec11.ScaleExponentAsymptotic
+module
+
+public import HarmonicBalls.Steps.Sec11.ScaleExponentAsymptotic
+
+@[expose] public section
 
 /-! # Puncture removal with an asymptotic scaling exponent
 
@@ -57,6 +61,5 @@ theorem exists_scaled_ball_criterion_of_exponent_and_compact_moments
   · exact eventually_exponential_scale_bound_of_exponent_error a s (ξ * lqgQ γ) θ e C
       hθQ he ha
   · exact hmom
-
 
 end HarmonicBalls

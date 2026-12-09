@@ -1,7 +1,11 @@
-import HarmonicBalls.Proofs.Sec11.MassDiamPositive
-import HarmonicBalls.Proofs.Sec11.RadialCirclePairingApproximation
-import HarmonicBalls.Proofs.Sec8.PuncturedFieldGeneration
-import HarmonicBalls.Proofs.Sec1.Locality
+module
+
+public import HarmonicBalls.Proofs.Sec11.MassDiamPositive
+public import HarmonicBalls.Proofs.Sec11.RadialCirclePairingApproximation
+public import HarmonicBalls.Proofs.Sec8.PuncturedFieldGeneration
+public import HarmonicBalls.Proofs.Sec1.Locality
+
+@[expose] public section
 
 /-!
 # Lemma 11.18 with the conditioning on the field outside `W₀`

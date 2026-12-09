@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
-import HarmonicBalls.Proofs.Potential.LQGUniformGreenTail
-import HarmonicBalls.Defs.Brownian
+module
+
+public import HarmonicBalls.Proofs.Potential.GreenOccupationCharacterization
+public import HarmonicBalls.Proofs.Potential.LQGUniformGreenTail
+public import HarmonicBalls.Defs.Brownian
+
+@[expose] public section
 
 /-!
 # The approximate LQG clocks are small at small times, uniformly in the scale

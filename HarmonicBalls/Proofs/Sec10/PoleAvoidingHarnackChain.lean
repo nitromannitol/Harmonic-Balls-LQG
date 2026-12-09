@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec10.PoleAvoidingHarmonicCorrection
-import HarmonicBalls.Proofs.Sec6.HarnackChain
+module
+
+public import HarmonicBalls.Proofs.Sec10.PoleAvoidingHarmonicCorrection
+public import HarmonicBalls.Proofs.Sec6.HarnackChain
+
+@[expose] public section
 
 /-! # Harnack chains for pole-avoiding components
 

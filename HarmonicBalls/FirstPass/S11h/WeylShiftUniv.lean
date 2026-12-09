@@ -1,5 +1,9 @@
-import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
-import HarmonicBalls.FirstPass.Frozen.S11g
+module
+
+public import HarmonicBalls.Steps.Sec11.WholePlaneWeylShift
+public import HarmonicBalls.FirstPass.Frozen.S11g
+
+@[expose] public section
 
 /-! # Universe-polymorphic Weyl identities for a shifted whole-plane field
 

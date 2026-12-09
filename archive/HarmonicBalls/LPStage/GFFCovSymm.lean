@@ -1,5 +1,9 @@
-import Mathlib
-import HarmonicBalls.LPStage.GFFExistence
+module
+
+public import Mathlib
+public import HarmonicBalls.LPStage.GFFExistence
+
+@[expose] public section
 
 /-!
 # Symmetry of the whole-plane GFF covariance (`LatticeProb.Gauss.WholePlaneCovSymmStmt`)

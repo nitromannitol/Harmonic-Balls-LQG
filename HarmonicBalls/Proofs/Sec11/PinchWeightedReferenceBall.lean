@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureBetween
+module
+
+public import HarmonicBalls.Proofs.Sec11.ShiftedNormalizedMeasureBetween
+
+@[expose] public section
 
 /-! # Reference-ball masses after a smooth Weyl shift
 

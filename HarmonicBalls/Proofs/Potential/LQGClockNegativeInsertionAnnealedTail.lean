@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInsertionCutoff
-import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInsertionInnerMoment
+module
+
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInsertionCutoff
+public import HarmonicBalls.Proofs.Potential.LQGClockNonpositiveInsertionInnerMoment
+
+@[expose] public section
 
 /-! # Negative insertion density increments
 

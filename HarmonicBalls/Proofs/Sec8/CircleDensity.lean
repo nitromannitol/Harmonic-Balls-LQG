@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec8.CirclePairingCovariance
+module
+
+public import HarmonicBalls.Proofs.Sec8.CirclePairingCovariance
+
+@[expose] public section
 
 /-! # Smooth annular approximations
 

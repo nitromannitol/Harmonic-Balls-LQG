@@ -1,4 +1,8 @@
-import HarmonicBalls.Proofs.Sec6.NearbyAnnulusCollar
+module
+
+public import HarmonicBalls.Proofs.Sec6.NearbyAnnulusCollar
+
+@[expose] public section
 
 /-! # Reverse transfer of annular witness mass -/
 

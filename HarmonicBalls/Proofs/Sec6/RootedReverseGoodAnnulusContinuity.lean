@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.ReverseNearbyGoodAnnulusCounts
-import HarmonicBalls.Proofs.Sec6.RootedGoodAnnulusContinuity
+module
+
+public import HarmonicBalls.Proofs.Sec6.ReverseNearbyGoodAnnulusCounts
+public import HarmonicBalls.Proofs.Sec6.RootedGoodAnnulusContinuity
+
+@[expose] public section
 
 /-! # Reverse good-annulus count stability at mass-typical centres -/
 

@@ -1,7 +1,11 @@
-import HarmonicBalls.FirstPass.S11h.CoordDistDiam11_17
-import HarmonicBalls.FirstPass.S11h.SphereSup11_17
-import HarmonicBalls.FirstPass.Frozen.S11d
-import HarmonicBalls.FirstPass.Frozen.S11g
+module
+
+public import HarmonicBalls.FirstPass.S11h.CoordDistDiam11_17
+public import HarmonicBalls.FirstPass.S11h.SphereSup11_17
+public import HarmonicBalls.FirstPass.Frozen.S11d
+public import HarmonicBalls.FirstPass.Frozen.S11g
+
+@[expose] public section
 
 /-!
 # Lemma 11.17, coordinate 0 of `pinchScalars`: the closed-corridor internal supremum

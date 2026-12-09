@@ -1,4 +1,8 @@
-import HarmonicBalls.Defs.Annuli
+module
+
+public import HarmonicBalls.Defs.Annuli
+
+@[expose] public section
 
 /-! # helper: the annulus-ball comparison fails with small probability for small `m`
 
@@ -79,6 +83,5 @@ theorem annulus_ball_comparison_small {Ω : Type*} [MeasurableSpace Ω] (P : Mea
   refine ⟨1 / ((k : ℝ) + 1), by positivity, ?_⟩
   rw [hEset k]
   exact hk.le
-
 
 end HarmonicBalls

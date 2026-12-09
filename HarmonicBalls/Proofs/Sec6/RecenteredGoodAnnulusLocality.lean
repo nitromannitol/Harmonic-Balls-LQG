@@ -1,5 +1,9 @@
-import HarmonicBalls.Proofs.Sec6.AnnularCenteredExhaustion
-import HarmonicBalls.Proofs.Sec6.GoodPrevalenceAffine
+module
+
+public import HarmonicBalls.Proofs.Sec6.AnnularCenteredExhaustion
+public import HarmonicBalls.Proofs.Sec6.GoodPrevalenceAffine
+
+@[expose] public section
 
 /-! # Recentered good-annulus locality
 

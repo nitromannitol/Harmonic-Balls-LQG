@@ -1,9 +1,13 @@
-import Mathlib
-import HarmonicBalls.FirstPass.S11ai
-import HarmonicBalls.FirstPass.S11ai.RootedCertSpecialized
-import HarmonicBalls.FirstPass.S11at
-import HarmonicBalls.FirstPass.S11i.Step8Frequency
-import HarmonicBalls.FirstPass.S11ah.LQGDecoder
+module
+
+public import Mathlib
+public import HarmonicBalls.FirstPass.S11ai
+public import HarmonicBalls.FirstPass.S11ai.RootedCertSpecialized
+public import HarmonicBalls.FirstPass.S11at
+public import HarmonicBalls.FirstPass.S11i.Step8Frequency
+public import HarmonicBalls.FirstPass.S11ah.LQGDecoder
+
+@[expose] public section
 
 /-!
 # Step 8: the reference window limit at a.e. root (input `href`)

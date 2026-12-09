@@ -1,7 +1,11 @@
-import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
-import HarmonicBalls.Steps.Sec11.SingularWeylDilation
-import HarmonicBalls.Steps.Sec11.InternalMetricPullback
-import HarmonicBalls.Steps.Sec11.CurveConstantFiber
+module
+
+public import HarmonicBalls.Steps.Sec11.WeylMetricConstantScaling
+public import HarmonicBalls.Steps.Sec11.SingularWeylDilation
+public import HarmonicBalls.Steps.Sec11.InternalMetricPullback
+public import HarmonicBalls.Steps.Sec11.CurveConstantFiber
+
+@[expose] public section
 
 /-! # Dilation and constant rescaling of a singular Weyl metric -/
 
@@ -28,6 +32,5 @@ theorem IsEuclideanLengthMetric.weylScaling_log_const_mul_comp_real_smul
     weylScaling_log_comp_real_smul_of_base_zero_occupation D ξ α hk
       (fun _ _ hp => hD.ae_ne_of_lengthParametrized hp 0),
     mul_assoc]
-
 
 end HarmonicBalls

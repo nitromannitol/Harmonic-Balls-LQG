@@ -1,6 +1,10 @@
-import HarmonicBalls.Proofs.Sec10.HarmonicBallNoHoles
-import HarmonicBalls.Proofs.Sec9.AffinePairingCovariance
-import HarmonicBalls.Proofs.Sec9.LQGSpatialDilation
+module
+
+public import HarmonicBalls.Proofs.Sec10.HarmonicBallNoHoles
+public import HarmonicBalls.Proofs.Sec9.AffinePairingCovariance
+public import HarmonicBalls.Proofs.Sec9.LQGSpatialDilation
+
+@[expose] public section
 
 /-! # Connected complements and dyadic scaling -/
 
