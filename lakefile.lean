@@ -15,7 +15,7 @@ require elliptic_regularity from git
 
 -- The lean-v4.35 line of Lattice-Probability: LQG, GFF and mated-CRT library adapted from Leonardo Bonanno's lean-formalizations.
 require «lattice-probability» from git
-  "https://github.com/nitromannitol/Lattice-Probability.git" @ "87af3683f48cd7d83bb2685bad49d22f8745dce7"
+  "https://github.com/nitromannitol/Lattice-Probability.git" @ "0b1a0e62b55d566151dbef3fe9e99c594930e967"
 
 @[default_target]
 lean_lib «HarmonicBalls» where
