@@ -17,7 +17,7 @@ namespace HarmonicBalls
 /-- The parameter space of positive radii and complex centers. -/
 abbrev CircleParameter := Set.Ioi (0 : ℝ) × ℂ
 
-private instance : LocallyCompactSpace (Set.Ioi (0 : ℝ)) :=
+instance : LocallyCompactSpace (Set.Ioi (0 : ℝ)) :=
   isOpen_Ioi.locallyCompactSpace
 
 /-- Coordinatewise almost-everywhere measurability gives an almost-everywhere
