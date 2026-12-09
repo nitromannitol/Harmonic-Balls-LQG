@@ -312,4 +312,5 @@ theorem ae_internal_pinchBlockDensity_of_shifted_gff_realization
   exact ae_internal_pinchBlockDensity_of_trivial_reference P Q α hr hP hQmap hz hAC
     μ D U T Q' V M X hXm hbound hX hXgerm hstat δ hδ
 
+
 end HarmonicBalls

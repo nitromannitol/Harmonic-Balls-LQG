@@ -45,6 +45,7 @@ private theorem exists_exterior_weight_bound' (γ α ρ : ℝ) :
   · rw [Set.indicator_of_notMem hz, abs_zero]
     exact le_max_right K 0
 
+
 variable {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
   {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
 

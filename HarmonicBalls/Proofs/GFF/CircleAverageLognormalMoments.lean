@@ -124,4 +124,5 @@ theorem IsWholePlaneGFF.measure_circleAverage_lognormal_gt_le
   gcongr
   exact hgff.lintegral_circleAverage_lognormal_rpow_le hL hL1 hR ξ q hz
 
+
 end HarmonicBalls

@@ -135,6 +135,7 @@ theorem ae_prod_summable_inserted_closedBall_increments
   exact (Measure.measurePreserving_swap (μ := P)
     (ν := planarBrownianMotion x)).quasiMeasurePreserving.ae hactual
 
+
 /-- For each fixed cutoff and start, the actual inserted dyadic closed-cutoff
 increments are summable for almost every field and then almost every path. -/
 theorem ae_field_ae_brownian_summable_inserted_closedBall_increments
@@ -155,5 +156,6 @@ theorem ae_field_ae_brownian_summable_inserted_closedBall_increments
             LatticeProb.Gauss.fieldCircleAverage α (hcirc ω) ε z)) z ∂μ|) := by
   exact Measure.ae_ae_of_ae_prod
     (ae_prod_summable_inserted_closedBall_increments hh x hq0 hq2 hγ hsub δ)
+
 
 end HarmonicBalls

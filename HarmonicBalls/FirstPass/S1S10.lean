@@ -128,4 +128,5 @@ theorem firstPass_10_6
   exact (firstPass_10_5_corrected (G := cluster (μ ω) 1 z t) hconn.nonempty hGb hopen hconn
     ⟨{0}, Set.finite_singleton 0, hcross⟩ hTor).2.2
 
+
 end HarmonicBalls

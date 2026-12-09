@@ -198,4 +198,5 @@ theorem pinchLocalCertificate_seed_of_inputs
     obtain ⟨𝔇, h𝔇, -⟩ := hD
     exact (hex ⟨𝔇, h𝔇⟩).elim
 
+
 end HarmonicBalls.S11i.Step8Calibration

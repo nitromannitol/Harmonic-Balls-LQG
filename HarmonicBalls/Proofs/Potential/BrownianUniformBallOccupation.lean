@@ -118,6 +118,7 @@ theorem planarBrownianMotion_increment_smallBall_rpow_le_uniform_center (x z : �
     simpa only [a, u, coe_nndist, Real.dist_eq, ENNReal.ofReal_pow ha] using hsmall
   exact hsmall'.trans (by simpa [hpower, u] using hmin)
 
+
 /-- Successive increments at ordered times of planar Brownian motion are independent. -/
 theorem planarBrownianMotion_hasIndepIncrements (x : ℂ) :
     ProbabilityTheory.HasIndepIncrements (fun t (b : ContinuousPath ℂ) => b t) (planarBrownianMotion x) := by
@@ -131,6 +132,7 @@ theorem planarBrownianMotion_hasIndepIncrements (x : ℂ) :
       · exact Or.inr (ht (Fin.succ_le_castSucc_iff.mpr hji)))
   have heval := h.comp (fun _ f => f ()) (fun _ => measurable_pi_apply ())
   exact heval
+
 
 /-- Simultaneous visits at ordered times are controlled by independent increments. -/
 theorem planarBrownianMotion_joint_ball_le (x z : ℂ) {n : ℕ}
@@ -326,6 +328,7 @@ theorem planarBrownianMotion_occupation_moment_le_kernel (x z : ℂ) {n : ℕ} {
   filter_upwards [ae_injective_pi_of_atomless (n + 1) ν] with t ht
   exact planarBrownianMotion_joint_ball_le_sum_permutations x z t ht hr hq0 hq1
 
+
 /-- The subcritical time kernel has uniformly bounded unit-interval integrals. -/
 theorem exists_uniform_unit_interval_rpow_bound {q : ℝ} (hq0 : 0 < q) (hq1 : q < 1) :
     ∃ K : ℝ≥0∞, K < ∞ ∧ ∀ y ∈ Icc (0 : ℝ) 1,
@@ -358,6 +361,7 @@ theorem exists_uniform_unit_interval_rpow_bound {q : ℝ} (hq0 : 0 < q) (hq1 : q
       rw [LatticeProb.PegdenSmart.lintegral_ball_enorm_sub_rpow volume y (by norm_num)]
       simp [K, Module.finrank_self, sub_eq_add_neg]
 
+
 /-- The unit-time measure has uniformly bounded subcritical kernel integrals. -/
 theorem exists_uniform_unit_time_rpow_bound {q : ℝ} (hq0 : 0 < q) (hq1 : q < 1) :
     ∃ K : ℝ≥0∞, K < ∞ ∧ ∀ y : ℝ≥0, (y : ℝ) ≤ 1 →
@@ -377,6 +381,7 @@ theorem exists_uniform_unit_time_rpow_bound {q : ℝ} (hq0 : 0 < q) (hq1 : q < 1
     simp [Real.toNNReal_of_nonneg ht.1]
   rw [heq]
   exact hbound (y : ℝ) ⟨y.2, hy⟩
+
 
 /-- Iterated integration of a nonnegative kernel along a chain. -/
 noncomputable def kernelChainIntegral {α : Type*} [MeasurableSpace α]
@@ -501,6 +506,7 @@ theorem exists_unit_time_chain_kernel_bound {q : ℝ} (hq0 : 0 < q) (hq1 : q < 1
     exact hbound x (by exact_mod_cast hx)
   exact kernelChainIntegral_le ν k (Iic 1) K hksec hs hKS n y (by exact_mod_cast hy)
 
+
 /-- A chain product is the product over consecutive coordinates. -/
 theorem kernelChainProduct_eq_prod {α : Type*} (k : α → α → ℝ≥0∞) :
     ∀ (n : ℕ) (t : Fin (n + 1) → α),
@@ -550,6 +556,7 @@ theorem lintegral_chain_prod_le {α : Type*} [MeasurableSpace α] (μ : Measure 
       exact kernelChainIntegral_le μ k S K hksec hS hK n y hy
     _ = K ^ n := by simp
 
+
 /-- The chain bound is invariant under permutation of the coordinates. -/
 theorem lintegral_chain_perm_prod_le {α : Type*} [MeasurableSpace α] (μ : Measure α)
     [IsProbabilityMeasure μ] (k : α → α → ℝ≥0∞) (S : Set α) (K : ℝ≥0∞)
@@ -592,6 +599,7 @@ theorem lintegral_sum_chain_perm_prod_le {α : Type*} [MeasurableSpace α] (μ :
       intro σ hσ
       exact lintegral_chain_perm_prod_le μ k S K hk hS hK n σ
     _ = _ := by simp
+
 
 /-- All unit-time occupation moments have bounds uniform in the start and centre. -/
 theorem planarBrownianMotion_occupation_moment_bound {q : ℝ} (hq0 : 0 < q) (hq1 : q < 1) :
@@ -647,6 +655,7 @@ theorem planarBrownianMotion_occupation_moment_bound {q : ℝ} (hq0 : 0 < q) (hq
   have hh := lintegral_sum_chain_perm_prod_le ν k (Iic 1) (ENNReal.ofReal A * K) hk hs hK' n
   exact h.trans hh
 
+
 /-- Occupation moments bound the probability of a large ball occupation. -/
 theorem planarBrownianMotion_occupation_tail_bound {q : ℝ} (hq0 : 0 < q) (hq1 : q < 1) :
     let ν := Measure.map Real.toNNReal (volume.restrict (Icc (0 : ℝ) 1))
@@ -672,6 +681,7 @@ theorem planarBrownianMotion_occupation_tail_bound {q : ℝ} (hq0 : 0 < q) (hq1 
       meas_ge_le_lintegral_div hm.aemeasurable (pow_ne_zero _ hε0) (ENNReal.pow_ne_top hεtop)
     _ ≤ _ := by gcongr; exact hmoment x z n r hr
 
+
 /-- A finite family of balls satisfies a uniform occupation tail bound. -/
 theorem planarBrownianMotion_occupation_finite_union_bound {q : ℝ} (hq0 : 0 < q) (hq1 : q < 1) :
     let ν := Measure.map Real.toNNReal (volume.restrict (Icc (0 : ℝ) 1))
@@ -696,6 +706,7 @@ theorem planarBrownianMotion_occupation_finite_union_bound {q : ℝ} (hq0 : 0 < 
       intro z hz
       exact htail x z n r hr ε hε0 hεtop
     _ = _ := by simp [R]
+
 
 /-- Summable occupation tails give eventual bounds simultaneously on each finite set. -/
 theorem planarBrownianMotion_occupation_eventually_lt_of_summable {q : ℝ}
@@ -724,6 +735,7 @@ theorem planarBrownianMotion_occupation_eventually_lt_of_summable {q : ℝ}
   filter_upwards [ae_eventually_notMem hsum'] with b hb
   filter_upwards [hb] with j hj z hz
   exact lt_of_not_ge (fun h => hj ⟨z, hz, h⟩)
+
 
 /-- A finite square grid of mesh size `1 / m` on a bounded region. -/
 noncomputable def squareGrid (N m : ℕ) : Finset ℂ :=
@@ -778,6 +790,7 @@ theorem squareGrid_covers (N m : ℕ) (hm : 0 < m) (z : ℂ) (hz : ‖z‖ ≤ N
     rw [show (2 : ℝ) / m = 1 / m + 1 / m by ring]
     linarith
 
+
 /-- Dyadic square grids have quadratic growth in the inverse mesh. -/
 theorem squareGrid_dyadic_card_le (N k : ℕ) :
     (squareGrid N (2 ^ (k + 1))).card ≤ (4 * N + 1) ^ 2 * (2 ^ k) ^ 2 := by
@@ -802,6 +815,7 @@ theorem squareGrid_dyadic_covers (N k : ℕ) (z : ℂ) (hz : ‖z‖ ≤ N) :
   field_simp
   rw [show (1 / 2 : ℝ) ^ k = ((2 : ℝ) ^ k)⁻¹ by rw [one_div, inv_pow], inv_mul_cancel₀ h]
 
+
 /-- Bounds on enlarged grid-centred balls extend to every centre in the region. -/
 theorem occupation_le_of_squareGrid (ν : Measure ℝ≥0) (b : ContinuousPath ℂ)
     (N k : ℕ) (M : ℝ≥0∞)
@@ -820,6 +834,7 @@ theorem occupation_le_of_squareGrid (ν : Measure ℝ≥0) (b : ContinuousPath �
       rw [← dist_eq_norm]
       linarith
     _ ≤ M := h w hw
+
 
 /-- Summable dyadic tails imply bounds at all centres in each bounded region. -/
 theorem planarBrownianMotion_dyadic_occupation_of_summable {q : ℝ}
@@ -852,6 +867,7 @@ theorem planarBrownianMotion_dyadic_occupation_of_summable {q : ℝ}
   intro w hw
   exact (hk w hw).le
 
+
 /-- Positive powers of the dyadic radii form a summable sequence. -/
 theorem tsum_dyadic_rpow_lt_top {p : ℝ} (hp : 0 < p) :
     (∑' k : ℕ, ENNReal.ofReal (((2 : ℝ)⁻¹ ^ k) ^ p)) < ∞ := by
@@ -865,6 +881,7 @@ theorem tsum_dyadic_rpow_lt_top {p : ℝ} (hp : 0 < p) :
       show (k : ℝ) * p = p * k by ring, Real.rpow_mul_natCast (by norm_num), ENNReal.ofReal_pow h0]
   simp_rw [heq]
   exact tsum_geometric_lt_top.mpr hb
+
 
 /-- The radius-dependent part of a dyadic tail bound is a single power. -/
 theorem dyadic_tail_real_factor (δ C q d : ℝ) (hδ : 0 < δ) (n : ℕ) :
@@ -883,6 +900,7 @@ theorem dyadic_tail_real_factor (δ C q d : ℝ) (hδ : 0 < δ) (n : ℕ) :
     _ = _ := by
       rw [← Real.rpow_sub hδ, ← Real.rpow_add hδ]
       congr 1
+
 
 /-- The dyadic grid cardinality is bounded by the inverse mesh squared. -/
 theorem dyadic_grid_card_bound_real (N k : ℕ) :
@@ -908,6 +926,7 @@ theorem ofReal_tail_factor (δ C q d : ℝ) (hδ : 0 < δ) (hC : 0 ≤ C) (n : �
   rw [← ENNReal.ofReal_pow hCd, ← ENNReal.ofReal_pow hd.le,
     ← ENNReal.ofReal_div_of_pos (pow_pos hd _), ← ENNReal.ofReal_mul (sq_nonneg _),
     dyadic_tail_real_factor δ C q d hδ n, ENNReal.ofReal_mul hconst]
+
 
 /-- The dyadic finite-grid occupation tail bounds are summable when the power is positive. -/
 theorem dyadic_occupation_tail_summable (N n : ℕ) (q d : ℝ) (K : ℝ≥0∞)
@@ -965,6 +984,7 @@ theorem dyadic_occupation_tail_summable (N n : ℕ) (q d : ℝ) (K : ℝ≥0∞)
       dsimp [D, p]
       ac_rfl
 
+
 /-- Almost surely, fine dyadic occupation bounds hold at every centre in a bounded region. -/
 theorem planarBrownianMotion_dyadic_occupation {q d : ℝ}
     (hq0 : 0 < q) (hq1 : q < 1) (hdq : d < 2 * q) (x : ℂ) (N : ℕ) :
@@ -977,6 +997,7 @@ theorem planarBrownianMotion_dyadic_occupation {q d : ℝ}
   have hp : 0 < (2 * q) * n - d * (n + 1) - 2 := by nlinarith
   obtain ⟨K, hK, hdy⟩ := planarBrownianMotion_dyadic_occupation_of_summable hq0 hq1
   exact hdy x N n d (dyadic_occupation_tail_summable N n q d K hK hp).ne
+
 
 /-- The unit-time range of a continuous path is bounded. -/
 theorem continuousPath_bounded_unit_time (b : ContinuousPath ℂ) :
@@ -1026,6 +1047,7 @@ theorem planarBrownianMotion_dyadic_occupation_global {d : ℝ}
       linarith [hN t ht]
     rw [hnil]
     exact zero_le
+
 
 /-- An eventual dyadic bound extends to all radii with a finite positive constant. -/
 theorem occupation_bound_of_dyadic (ν : Measure ℝ≥0) [IsProbabilityMeasure ν]
@@ -1111,6 +1133,7 @@ theorem planarBrownianMotion_uniform_ball_occupation (x : ℂ) :
   intro z r hr hr1
   exact (hbound z r hr hr1).trans (ENNReal.ofReal_le_ofReal
     (mul_le_mul_of_nonneg_left (Real.rpow_le_rpow_of_exponent_ge hr hr1 hdq.le) hC.le))
+
 
 /-- The uniform ball bound in terms of Lebesgue measure on the closed unit interval. -/
 theorem planarBrownianMotion_uniform_ball_occupation_real_time (x : ℂ) :

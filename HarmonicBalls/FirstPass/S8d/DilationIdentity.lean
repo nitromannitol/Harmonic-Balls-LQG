@@ -92,4 +92,5 @@ theorem s8d_dilation_identity_ae {Ω : Type u} [MeasurableSpace Ω] (P : Measure
   have heq := s8d_isLQGLimit_unique hU hω4 h5
   rw [heq, hων]
 
+
 end HarmonicBalls

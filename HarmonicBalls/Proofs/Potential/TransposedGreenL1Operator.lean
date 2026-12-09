@@ -58,6 +58,7 @@ theorem integrable_density_transposedGreen_bound {R : ℝ} (hR : 0 < R) :
     _ = ∫ x in V, ∫ y, greenFunction V y x ∂μ := by simp only [heq]
     _ ≤ C * ∫ y, |f y| ∂ν := by simpa only [hmass_eq] using hm.2.2.2.2
 
+
 /-- The Green potential defines a bounded linear operator on every L¹ source class. -/
 theorem existsUnique_transposedGreen_L1_operator {R : ℝ} (hR : 0 < R) :
     ∃ C : ℝ, 0 ≤ C ∧ ∀ {V : Set ℂ}, IsOpen V → V ⊆ ball 0 R →
@@ -127,5 +128,6 @@ theorem existsUnique_transposedGreen_L1_operator {R : ℝ} (hR : 0 < R) :
   intro f
   apply Lp.ext
   exact (hS.1 f).trans (hF f).symm
+
 
 end HarmonicBalls

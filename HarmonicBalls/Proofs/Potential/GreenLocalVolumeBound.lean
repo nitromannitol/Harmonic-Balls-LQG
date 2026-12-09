@@ -263,4 +263,5 @@ theorem tendsto_greenFunction_local_volume_bound {R : ℝ} (hR : 0 < R) :
       (Real.pi * (r ^ 2 * log⁺ (2 * R / r)) +
         r ^ 2 * ∫ z : ℂ, log⁺ (1 / ‖z‖))) (𝓝[>] 0) (𝓝 ((2 * Real.pi)⁻¹ * 0)))
 
+
 end HarmonicBalls

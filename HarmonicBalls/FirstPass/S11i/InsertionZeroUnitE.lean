@@ -82,6 +82,7 @@ theorem insertionZeroUnit_of_href {γ δ M : ℝ} {U V W T Q' Q : Set ℂ} {E : 
   have hmod := unitBallFrequencyModels_of_inputs2 hγ0 hγ2 inp
   exact hmod hC hcirc μ D hG hμ hD
 
+
 /-- **Insertion-zero unit frequency of the Lemma 11.12 coding set, with `hFdef` on `G`.** For
 `E := decodedPinchRuleBall I (decodedFamily Ψc) (decGreen Φμ) (decMassU Φμ U) M`, the href field of
 `insertionZeroUnit_of_href` is `ae_href_of_covariance_G` (`S11i/HFdefOnG.lean`) with `hFdef` on `G` from

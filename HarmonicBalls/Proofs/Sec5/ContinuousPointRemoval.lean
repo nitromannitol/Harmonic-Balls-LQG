@@ -110,4 +110,5 @@ theorem clusterOn_punctured_disc_eq_sdiff {μ : Measure ℂ} (hμ : IsLocallyFin
   exact clusterOn_punctured_disc_eq_sdiff_of_zero_point_removal hμ hR hV ha hz ht
     (fun _ hv hvΔ => laplacianLE_zero_of_punctured isOpen_ball ha hv hvΔ)
 
+
 end HarmonicBalls

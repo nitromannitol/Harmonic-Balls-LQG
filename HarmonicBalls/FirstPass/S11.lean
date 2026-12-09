@@ -54,6 +54,7 @@ theorem firstPass_11_14.{u} (hAx : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : M
   obtain ⟨hev1, hev2, -⟩ := hev
   exact metricBall_of_pinch_event hDlen hc hr h0 hu hev1 hev2 hfr
 
+
 /-- Proposition 11.2 (prop:not-balls, paper line 2816), for `HarmonicBallNotLipschitzStmt`
 (`Draft/Section11.lean:136`). The printed proof (lines 2991-3012) uses Lemma 11.5 only; the transfer from typical
 boundary points to Lebesgue-a.e. time is `ae_time_property_of_ae_frontier` (Steps/Sec11/TimeFrontierProperty.lean),
@@ -117,5 +118,6 @@ theorem firstPass_11_11.{u} (h6 : AnnulusMassBoundByHarmonicChainStmt.{u})
         IsWholePlaneGFF P hC hcirc → LQGMetricFieldAxioms P γ ξ α₀ hC hcirc) :
     HarmonicBallNotMetricBallStmt.{u} :=
   harmonicBallNotMetricBallStmt_of_comparison_pinch_and_volumeGrowth h6 h13 hI2 hmetricAxioms
+
 
 end HarmonicBalls

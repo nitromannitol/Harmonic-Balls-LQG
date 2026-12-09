@@ -217,4 +217,5 @@ theorem IsEuclideanLengthMetric.lintegral_summablePath_of_norm_le
   hD.lintegral_summablePath hp hjoin hsum
     (tendsto_piece_endpoints_of_norm_le (fun n => (hp n).1) hr hball) F
 
+
 end HarmonicBalls

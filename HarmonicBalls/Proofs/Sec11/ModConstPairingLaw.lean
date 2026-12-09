@@ -166,4 +166,5 @@ theorem ae_internal_pinchBlockDensity_of_modConst_pairing_law
     (origin_modConst_germ_trivial_of_modConst_pairing_law P Q hQ α hr hAC)
     hXm hbound hX (pointwiseBirkhoff_of_latticeProb _ _ _) hstat δ hδ
 
+
 end HarmonicBalls

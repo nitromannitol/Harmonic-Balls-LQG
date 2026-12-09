@@ -86,4 +86,5 @@ theorem ae_ae_of_shiftedRootReferenceLaw
   exact ae_shiftedRootReferenceLaw_of_ae_comparison (ρ n) P (shift n)
     (hshift n) (Q n) hp (hac n) (hfixed n)
 
+
 end HarmonicBalls

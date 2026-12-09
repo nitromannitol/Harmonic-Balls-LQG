@@ -79,4 +79,5 @@ theorem IsWholePlaneGFF.circleAverage_gaussian_tail {Ω : Type*} [MeasurableSpac
         dsimp [T]
         ring
 
+
 end HarmonicBalls

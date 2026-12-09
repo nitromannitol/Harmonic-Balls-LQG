@@ -75,6 +75,7 @@ theorem exists_all_middleAnnulus_singular_goodAnnulus_counts
     obtain ⟨n, hn⟩ := hr.2.1
     exact ⟨hr.1.1, n, by simpa using hn⟩
 
+
 /-- Projection along a measure-preserving map preserves polynomially high
 probability, including events for which measurability has not been shown. -/
 theorem polyHighProb_preimage_of_measurePreserving
@@ -126,6 +127,7 @@ theorem exists_rooted_middleAnnulus_singular_goodAnnulus_counts
   exact polyHighProb_preimage_of_measurePreserving Prod.fst
     (measurePreserving_fst_singular_lqg_middle_annulus hgrowth hγ hγ2 hα h hμ 0
       (show 0 < (1 : ℝ) by norm_num)) _ (hcounts s hs)
+
 
 /-- A root sampled from normalized singular mass on the middle annulus
 inherits the singular good-annulus count with polynomially high probability. -/

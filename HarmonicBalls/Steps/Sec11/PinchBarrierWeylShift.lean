@@ -160,4 +160,5 @@ theorem IsPinchPointProofConfiguration.exists_smooth_third_weyl_weight_with_lowe
     have hxsmall : dist x (0 : ℂ) ≤ 3 * δ := hx
     linarith [h.δ₀_mem.2]
 
+
 end HarmonicBalls

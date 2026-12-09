@@ -89,6 +89,7 @@ theorem ae_prod_exists_uniform_limit_halfDiscClock
       (le_iSup (fun i : ℕ => ⨆ t : Icc (0 : ℝ) 1, ∫⁻ s in Ioc (0 : ℝ) t.1,
         ENNReal.ofReal ({z : ℂ | ‖z‖ < δ n ∧ ‖z‖ ≤ 1/2}.indicator (D i) (q.2 s.toNNReal))) i)
 
+
 /-- For each fixed start, the half-disc convergence also holds for almost every
 field and then almost every Brownian path. -/
 theorem ae_field_ae_exists_uniform_limit_halfDiscClock
@@ -105,6 +106,7 @@ theorem ae_field_ae_exists_uniform_limit_halfDiscClock
               (fun _ => t.1.toNNReal) b) F atTop :=
   Measure.ae_ae_of_ae_prod
     (ae_prod_exists_uniform_limit_halfDiscClock hh x hq0 hq2 hγ hγ2 hsub)
+
 
 /-- The half-disc limit has continuous, nonnegative and nondecreasing paths. -/
 theorem ae_prod_exists_regular_uniform_limit_halfDiscClock

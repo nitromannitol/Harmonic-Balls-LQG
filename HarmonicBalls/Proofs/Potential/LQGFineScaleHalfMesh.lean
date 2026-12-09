@@ -73,6 +73,9 @@ theorem ae_fine_scale_affine_gff_increment_on_half_mesh_grid
   have hi0 := hj n hn i hi
   simpa [s, hzi, hki, HarmonicBalls.dyadicScale, LatticeProb.LQG.dyadicScale] using hi0
 
+
+
+
 theorem ae_fine_scale_affine_ball_le_half_mesh_band
     {γ R : ℝ} (hγ : 0 < γ) (hγ2 : γ < 2) (hR : 0 < R) :
     ∃ m : ℕ, ∃ S : ℕ → Finset ℂ,
@@ -126,6 +129,7 @@ theorem ae_fine_scale_affine_ball_le_half_mesh_band
   have h := lqgApprox_ball_le_of_band_grid hγ hcont ht1 ht2 hs.1 hs.2 hη (hj n hn x hx i hi)
   simpa only [mul_one] using h
 
+
 /-- The affine band comparison, expressed for the original field and balls
 at the spatial grid scale. -/
 theorem ae_fine_scale_ball_le_half_mesh_band
@@ -177,6 +181,8 @@ theorem ae_fine_scale_ball_le_half_mesh_band
       rw [hscale']
       simp only [mul_add]
       ac_rfl
+
+
 
 /-- Fine-band masses have positive power bounds at half-mesh grid centers. -/
 theorem IsWholePlaneGFF.ae_fine_scale_half_mesh_ball_power
@@ -257,6 +263,9 @@ theorem IsWholePlaneGFF.ae_fine_scale_half_mesh_ball_power
       congr 1
       ring
 
+
+
+
 /-- Fine-scale ordinary masses obey a positive power bound uniformly over
 all centers in a bounded disk. -/
 theorem IsWholePlaneGFF.ae_fine_scale_ball_power
@@ -285,6 +294,7 @@ theorem IsWholePlaneGFF.ae_fine_scale_ball_power
     have htri := dist_triangle w z x
     linarith
   exact (measure_mono hsub).trans (hj n hn x hx t ht1 ht2)
+
 
 /-- The fine-band estimate controls every positive smoothing radius below
 the scale-dependent threshold. -/
@@ -325,6 +335,7 @@ theorem IsWholePlaneGFF.ae_fine_smoothing_ball_power
   have he : LatticeProb.LQG.dyadicScale j * (s / LatticeProb.LQG.dyadicScale j) = s := by
     field_simp
   simpa only [he] using hband
+
 
 /-- On bounded disks, ordinary masses of arbitrary sufficiently small balls
 have a positive power bound when the smoothing scale is sufficiently fine. -/

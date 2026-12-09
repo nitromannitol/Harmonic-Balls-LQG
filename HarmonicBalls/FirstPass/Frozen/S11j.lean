@@ -14,6 +14,7 @@ namespace HarmonicBalls
 
 open MeasureTheory
 
+
 /-- The Weyl exponent
 of an LQG metric is positive: `ξ > 0` for `IsLQGMetric γ ξ 𝔇`, `0 < γ < 2`, the only range used. The statement is TRUE.
 Its source is the positivity argument, not Ding-Gwynne Theorem 1.9 (which assumes `ξ > 0`): normalized whole-plane GFF

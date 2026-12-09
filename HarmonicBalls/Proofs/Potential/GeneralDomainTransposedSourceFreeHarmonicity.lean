@@ -141,4 +141,5 @@ theorem continuousOn_transposed_greenIntegral_of_source_free_open
     ContinuousOn (fun x => ∫ y, greenFunction V y x ∂ν) U :=
   (harmonicOnNhd_transposed_greenIntegral_of_source_free_open hV hVb hK hKV hν hU hUV hνU).continuousOn
 
+
 end HarmonicBalls

@@ -178,4 +178,5 @@ theorem IsCorrectedPinchConfiguration.corridor_internalMetric_lt_top
   exact iSup_le fun y => iSup_le fun hy =>
     le_iSup_of_le y (le_iSup_of_le hy (internalMetric_anti D hsub 0 y))
 
+
 end HarmonicBalls

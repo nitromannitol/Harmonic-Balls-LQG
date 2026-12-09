@@ -131,4 +131,6 @@ theorem no_transposed_changed_source_for_large_observation
   rw [hsplit, integral_add_measure hd hi, integral_dirac] at hx
   linarith
 
+
+
 end HarmonicBalls

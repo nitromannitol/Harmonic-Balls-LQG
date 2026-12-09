@@ -137,4 +137,6 @@ theorem closure_clusterOn_locallyFiniteRankOn_punctured_eq_of_green_eq
       (show K ∩ clusterOn μ U z t ⊆ K ∩ U from
         fun _ hx => ⟨hx.1, hx.2.1⟩)
 
+
+
 end HarmonicBalls

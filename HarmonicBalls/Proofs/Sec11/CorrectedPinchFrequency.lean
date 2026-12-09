@@ -339,4 +339,5 @@ theorem correctedManyPinchScales_of_internalBlockDensity
   filter_upwards [h] with N hN
   exact (mul_le_mul_of_nonneg_right hδq (Nat.cast_nonneg N)).trans hN
 
+
 end HarmonicBalls

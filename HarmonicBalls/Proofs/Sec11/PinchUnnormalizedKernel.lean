@@ -106,4 +106,5 @@ theorem ae_ae_of_unnormalized_shiftedRootReferenceLaw
   · exact hac
   · exact hfixed
 
+
 end HarmonicBalls

@@ -74,4 +74,5 @@ theorem exists_local_pinchEvent_representative_of_normalized_data
   exact (pinchPointEventWithInternalBounds_const_mul (μ ω) (D ω) U T Q' Q M r z
     hscale.1 hscale.2.1 hscale.2.2).symm.trans heq
 
+
 end HarmonicBalls

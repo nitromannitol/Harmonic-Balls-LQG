@@ -65,6 +65,7 @@ theorem exists_universal_wholePlane_size_windows_fixed_scale
     (measurableSet_Icc.compl : MeasurableSet (Icc (ENNReal.ofReal C₂m) (ENNReal.ofReal C₂p))ᶜ)
   exact ⟨heq₁ ▸ hM, heq₂ ▸ hG⟩
 
+
 /-- Fixed-radius size windows also hold for singular fields on annuli separated
 from the origin, under the existence and affine field inputs. -/
 theorem exists_universal_lqg_size_windows_fixed_scale

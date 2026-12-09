@@ -340,6 +340,7 @@ theorem tendsto_lintegral_prod_closedBall_nonpositive_inserted_density
   simpa only [Function.comp_apply, ev] using
     (lintegral_prod _ (hw.comp hev).aemeasurable)
 
+
 /-- The closed half-disc clocks at all positive smoothing radii have jointly
 measurable field, path and time versions with continuous, nonnegative and
 monotone time paths, which agree with the clocks off one field-null set. -/

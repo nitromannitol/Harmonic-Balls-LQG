@@ -85,6 +85,8 @@ theorem veryGoodAnnulusProbabilityStmt_of_volumeGrowth
     (fun _Ω _ P γ hC hcirc => lqgMeasureNonatomic_of_volumeGrowth hgrowth P γ 0 hC hcirc)
     hAff hCC hex hW
 
+
+
 /-- Very-good-annulus subrange prevalence from the explicit regularity and
 affine-law hypotheses. -/
 theorem veryGoodAnnuliSubRangeStep_of_volumeGrowth
@@ -170,5 +172,7 @@ theorem harnackTypeEstimateStmt_of_volumeGrowth_and_affine
       LQGMeasureWeylScaling P γ 0 hC hcirc) : HarnackTypeEstimateStmt.{u} :=
   harnackTypeEstimateStmt_of_volumeGrowth_and_prevalence hgrowth
     (veryGoodAnnuliSubRangeStep_of_volumeGrowth hgrowth hAff hCC) hex hW
+
+
 
 end HarmonicBalls.Section6

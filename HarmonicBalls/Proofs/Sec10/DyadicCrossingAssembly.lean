@@ -105,6 +105,9 @@ theorem ae_crossings_no_margins_all_poles_of_dyadic_scaling
   · rw [cluster_eq_empty_of_pole_not_mem hz ht.le]
     simp [crossingComponents, connectedComponentsIn]
 
+
+
+
 /-- Lemma 10.1 from I2, Lemmas 6.6 and 6.9, with no additional field-scaling inputs. -/
 theorem clusterBoundedCrossings_of_prevalence_and_comparison_dyadic
     (hI2 : LQGVolumeGrowthAllScalesStmt.{u}) (h69 : OdometerHarmonicMeasureBoundStmt.{u})

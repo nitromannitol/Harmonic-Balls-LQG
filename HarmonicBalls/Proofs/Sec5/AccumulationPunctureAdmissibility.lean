@@ -229,4 +229,6 @@ theorem not_mem_supersolutionsOn_accumulating_punctured_of_compact_containment
     heq.symm ▸ subset_closure hac
   exact (hcl hboundary).2 ha
 
+
+
 end HarmonicBalls

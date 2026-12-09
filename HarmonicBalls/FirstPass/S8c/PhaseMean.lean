@@ -52,4 +52,5 @@ theorem integral_indicator_prod_ge {Θ Ω : Type*} [MeasurableSpace Θ] [Measura
   calc 1 - ε = ((1 : ℝ≥0∞) - ENNReal.ofReal ε).toReal := hreal.symm
     _ ≤ ((μΘ.prod P) G).toReal := ENNReal.toReal_mono (measure_ne_top _ _) hle
 
+
 end HarmonicBalls

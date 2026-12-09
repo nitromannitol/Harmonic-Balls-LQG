@@ -54,6 +54,7 @@ theorem sUnion_descendant_components_subset_sdiff
   obtain ⟨y, hy, rfl⟩ := hV
   exact ⟨hVU hxV, connectedComponentIn_subset _ _ hxV⟩
 
+
 /-- A complementary component of a smaller set, minus a larger set, is
 exactly the union of its descendant complementary components. -/
 theorem sUnion_descendant_components_eq_sdiff
@@ -129,5 +130,6 @@ theorem ae_cluster_hole_remaining_mass_le_lifetime
     (hmono s L 1 hs hsL.le zero_lt_one z hz) heq
     (hmass 1 L zero_lt_one hL z hz).1 (hnull L hL z hz) hUL hUdisc
   exact ⟨hbound, (measure_mono sUnion_descendant_components_subset_sdiff).trans hbound⟩
+
 
 end HarmonicBalls

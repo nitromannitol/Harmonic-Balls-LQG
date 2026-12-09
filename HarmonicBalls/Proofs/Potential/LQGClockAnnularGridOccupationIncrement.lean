@@ -104,6 +104,7 @@ theorem ae_eventually_annular_stopped_occupation_radial_difference_le
   · exact fun z hz hz' => hk z hz hz' s r hs1 hs2 hr1 hr2 hsr
   · exact le_min t.coe_nonneg ENNReal.toReal_nonneg
 
+
 private theorem radius_exp_bound_algebra {u p d a q B C M I A : ℝ}
     (hB : 0 ≤ B)
     (hI : I ≤ C * Real.exp (u*d)) (hA : A ≤ M) :
@@ -134,6 +135,7 @@ private theorem radius_exp_bound_algebra {u p d a q B C M I A : ℝ}
         congr 1
         ring
       linear_combination (B*C/2)*h1 + (1/2)*h2 + (2*M)*h3
+
 
 /-- A same-shell field increment obeys a rate controlled by the weighted
 pair integral and the total mass of the weight. -/
@@ -189,6 +191,7 @@ theorem field_radius_increment_le_rate
   refine le_trans ?_ halg
   dsimp only [p, q] at *
   gcongr
+
 
 /-- The same-shell field increment estimate holds uniformly over submeasures
 of unit Brownian occupation. -/
@@ -247,6 +250,7 @@ theorem ae_brownian_field_submeasure_radius_increment_le_rate
   exact field_radius_increment_le_rate hh hs hsε hs2 μ hg hgi (fun z hz => by linarith [hgs z hz])
     hγθ.le hθ.le hA hI
 
+
 private theorem radius_annular_weight_bound {δ γ α : ℝ} (hδ : 0 < δ) :
     ∃ M : ℝ, 0 ≤ M ∧ ∀ z : ℂ,
       |({z : ℂ | δ ≤ ‖z‖ ∧ ‖z‖ ≤ 1/2}.indicator
@@ -266,6 +270,9 @@ private theorem radius_annular_weight_bound {δ γ α : ℝ} (hδ : 0 < δ) :
     exact hle.trans (le_max_left K 0)
   · rw [Set.indicator_of_notMem hz, abs_zero]
     exact le_max_right K 0
+
+
+
 
 /-- Same-shell estimates have constants uniform over Brownian starting points. -/
 theorem ae_brownian_stopped_annular_inserted_radius_increment_le_riesz_energy_uniform_start
@@ -394,6 +401,7 @@ theorem measurable_stopped_annular_inserted_radius_field_expectation
   filter_upwards [hHae] with ω hω z
   simp [F, A, hω]
 
+
 /-- Shifted Brownian blocks satisfy the same-shell field increment estimate. -/
 theorem ae_shift_stopped_annular_inserted_radius_increment_le_riesz_energy
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
@@ -440,6 +448,7 @@ theorem ae_shift_stopped_annular_inserted_radius_increment_le_riesz_energy
   intro y
   filter_upwards [hb y] with b hb1
   exact hb1 (τ b) ε s hε hεhalf hεδ hs hsε hs2
+
 
 /-- Field-averaged absolute same-shell increment for stopped unit occupation. -/
 noncomputable def stoppedAnnularRadiusIncrement {Ω : Type*} [MeasurableSpace Ω]
@@ -516,6 +525,7 @@ theorem brownian_shift_stopped_annular_radius_increment_annealed_le {Ω : Type*}
   ring_nf
   exact le_rfl
 
+
 private theorem radius_stopped_occupation_integral_eq_time (b : ContinuousPath ℂ) (T : ℝ≥0)
     (f : ℂ → ℝ) (hf : Measurable f) :
     (∫ z, f z ∂(Measure.map (fun t => b t) ((Measure.map Real.toNNReal
@@ -586,6 +596,9 @@ theorem ae_annular_inserted_radius_occupation_eq_time_integral
   rw [← heq]
   exact radius_stopped_occupation_integral_eq_time b T F hF
 
+
+
+
 /-- The general-radius occupation increment equals its time integral. -/
 theorem stoppedAnnularRadiusIncrement_eq_time_integral
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
@@ -621,6 +634,7 @@ theorem stoppedAnnularRadiusIncrement_eq_time_integral
         (volume.restrict (Icc (0 : ℝ) 1))).restrict (Iic (τ b))))| = _
   rw [hfun, htime b (τ b)]
 
+
 /-- Shifted annular increments stopped at the actual exit satisfy a uniform annealed rate. -/
 theorem brownian_shift_exit_annular_radius_increment_annealed_le {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
@@ -655,6 +669,8 @@ theorem brownian_shift_exit_annular_radius_increment_annealed_le {Ω : Type*} [M
   have h := hb x u τ hτ ε r hε hεhalf hεδ hr hrε hr2
   convert h using 1 <;>
     simp only [stoppedAnnularRadiusIncrement_eq_time_integral hh hε hr γ α δ τ, τ]
+
+
 
 /-- The field-averaged absolute annular increment on a stopped unit block. -/
 noncomputable def annularExitRadiusBlockIncrement {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
@@ -717,6 +733,9 @@ theorem brownian_annular_exit_radius_block_increment_annealed_le {Ω : Type*} [M
     apply integral_nonneg
     intro ω
     exact abs_nonneg _
+
+
+
 
 /-- At every positive smoothing radius, the annular clock is nondecreasing
 and its increments are integrals of the nonnegative density. -/
@@ -991,6 +1010,7 @@ theorem integrable_stopped_annular_radius_increment_field
     ring
   · rw [show A.indicator _ z = _ from Set.indicator_of_notMem hz _,
       show g z = _ from Set.indicator_of_notMem hz _, zero_mul]
+
 
 /-- A same-shell annular increment on an exit-stopped block is integrable
 with respect to the field law. -/
@@ -1333,6 +1353,7 @@ theorem integrable_annular_exit_radius_horizon_sample_field {Ω : Type*} [Measur
   have hF : Integrable F P := hsumint.congr hsum.symm
   exact hF
 
+
 /-- The product-law expectation of a stopped same-shell horizon increment
 agrees with its iterated field and Brownian expectation. -/
 theorem lintegral_prod_annular_exit_radius_horizon_increment_eq
@@ -1504,6 +1525,7 @@ private theorem radius_integrable_annular_density (f : ℂ → ℝ) (hf : Contin
   · rw [show A.indicator f z = 0 from Set.indicator_of_notMem hz _, norm_zero]
     exact le_max_right K 0
 
+
 /-- For almost every field, the difference of two positive-radius annular
 clocks is their occupation increment at every path and horizon. -/
 theorem ae_stoppedAnnularClock_sub_eq_annularRadiusIncrementSample
@@ -1547,6 +1569,7 @@ theorem ae_stoppedAnnularClock_sub_eq_annularRadiusIncrementSample
   · dsimp [D, annularRadiusIncrementSample]
     rw [← hrec r z hr, ← hrec ε z hε]
   · ring
+
 
 /-- Same-shell annular clock differences satisfy a product-law rate bound
 uniformly over measurable unit horizons. -/
@@ -2439,6 +2462,7 @@ private theorem rate_to_ofReal (N m : ℕ) (hm : 0 < m) (A B D e p q β : ℝ)
     ← ENNReal.ofReal_rpow_of_pos hm0, ENNReal.ofReal_natCast]
   rw [ENNReal.ofReal_add (by positivity : 0 ≤ (m : ℝ)) (by positivity : (0 : ℝ) ≤ 1),
     ENNReal.ofReal_natCast, ENNReal.ofReal_one]
+
 
 /-- On a geometric grid of smoothing radii, finite-horizon stopped annular
 clock increments have summable product expectations. -/

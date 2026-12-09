@@ -120,4 +120,5 @@ theorem disc_cluster_sdiff_subset_finite_punctured
   disc_cluster_sdiff_subset_finite_punctured_of_green_eq hμ hR hV ht K
     (fun _ hx hxz => greenFunction_finset_punctured_ball K hK hz hx hxz)
 
+
 end HarmonicBalls

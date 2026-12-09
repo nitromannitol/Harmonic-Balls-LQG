@@ -69,4 +69,5 @@ theorem ae_frequency_of_torus_dilation (hB : BirkhoffPointwiseErgodic.{u}) {Ω :
   simp only [hsum]
   exact hp
 
+
 end HarmonicBalls

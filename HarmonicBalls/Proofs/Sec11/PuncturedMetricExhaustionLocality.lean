@@ -149,4 +149,5 @@ theorem IsWholePlaneGFF.exists_modConst_internal_singularMetric_punctured
   filter_upwards [hGeq] with ω hω x hx y hy
   exact hω x y
 
+
 end HarmonicBalls

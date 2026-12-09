@@ -144,4 +144,5 @@ theorem no_changed_source_translatedDisc_for_large_observation
     (h₁c.continuousAt (isOpen_ball.mem_nhds h0))
     (h₂c.continuousAt (isOpen_ball.mem_nhds h0)) hΔ heq
 
+
 end HarmonicBalls

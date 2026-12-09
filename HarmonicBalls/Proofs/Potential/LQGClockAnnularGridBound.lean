@@ -123,6 +123,7 @@ theorem brownian_stopped_annular_inserted_increment_annealed_le_uniform_horizon
   ring_nf
   exact le_rfl
 
+
 /-- The product-law increment estimate is uniform over measurable horizons. -/
 theorem lintegral_prod_annular_increment_le_uniform_horizon
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
@@ -402,6 +403,7 @@ theorem monotoneOn_stoppedAnnularClock (f : ℂ → ℝ) (hf : Continuous f)
   intro u hu v hv huv
   exact sub_nonneg.mp (stoppedAnnularClock_sub_nonneg_and_ofReal_eq_lintegral
     f hf hf0 δ b hu.1 huv hv.2).1
+
 
 /-- On one full-measure field event, each actual dyadic annular clock is
 nondecreasing and its increments are the corresponding density-cell integrals. -/

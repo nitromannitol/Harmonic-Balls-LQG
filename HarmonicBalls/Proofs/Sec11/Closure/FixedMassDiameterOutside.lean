@@ -70,4 +70,5 @@ theorem fixed_outside_hinside_of_square_dyadic_tail {Ω : Type} [MeasurableSpace
     hfront fixedDelta_pos fixed_sphere_subset_outside 𝔇 h𝔇 fixed_closure_V_compact fixed_V_connected
     fixed_closure_outside_disjoint fixed_square_subset_interior_closure hfull hdata
 
+
 end HarmonicBalls

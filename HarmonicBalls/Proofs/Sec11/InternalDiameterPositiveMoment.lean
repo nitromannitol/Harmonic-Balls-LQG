@@ -143,4 +143,5 @@ theorem IsWholePlaneGFF.exists_puncture_criterion_of_fixed_diameter_positive_mom
             (ξ * lqgQ γ))) n i ω hle) hp.le
     _ ≤ C := hbound n i hi
 
+
 end HarmonicBalls

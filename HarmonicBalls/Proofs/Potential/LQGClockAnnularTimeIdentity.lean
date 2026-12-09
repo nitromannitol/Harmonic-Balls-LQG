@@ -86,6 +86,7 @@ theorem ae_annular_inserted_occupation_eq_time_integral
   rw [← heq]
   exact stopped_occupation_integral_eq_time b T F hF
 
+
 /-- The annular occupation increment is the integral of the actual inserted
 clock density difference over the same bounded path-dependent horizon. -/
 theorem stoppedAnnularIncrement_eq_time_integral

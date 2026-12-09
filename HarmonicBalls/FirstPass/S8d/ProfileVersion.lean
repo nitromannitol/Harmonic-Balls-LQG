@@ -84,4 +84,5 @@ theorem IsWholePlaneGFF.exists_measurable_continuous_circle_version_univ
     change L ω p - L ω q = hcirc ω p.1 p.2
     rw [hp, hq, sub_zero]
 
+
 end HarmonicBalls

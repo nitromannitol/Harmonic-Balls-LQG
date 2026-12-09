@@ -53,4 +53,5 @@ theorem squareDyadicTailInput_iff_normalized {hC : Ω → (ℂ → ℝ) → ℝ}
   unfold SquareDyadicTailInput NormalizedSquareDyadicTailInput
   simp only [key]
 
+
 end HarmonicBalls

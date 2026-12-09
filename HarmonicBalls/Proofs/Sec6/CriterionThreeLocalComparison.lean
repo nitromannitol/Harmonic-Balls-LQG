@@ -75,6 +75,7 @@ theorem veryGoodCriterionThree_of_singular_weight
   exact veryGoodCriterionThree_of_comparableWith hc hρ
     (sq_pos_of_pos (Real.rpow_pos_of_pos (by norm_num) _)) hN₀ hv
 
+
 /-- The failure probability of criterion three under a singular weight is at
 most the corresponding whole-plane failure probability. -/
 theorem measure_not_criterionThree_le_of_singular_weight

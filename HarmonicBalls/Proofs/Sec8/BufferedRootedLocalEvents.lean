@@ -101,6 +101,7 @@ theorem IsWholePlaneGFF.ae_ae_buffered_local_events
   filter_upwards [hω] with z hz hzA n hzn
   exact (hz hzA n hzn).1
 
+
 /-- When the reference root measure is dominated by area, every sampled root
 outside a null set admits a buffer on which the corresponding origin-inserted
 field event holds. -/

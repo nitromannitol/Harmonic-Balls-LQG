@@ -79,4 +79,5 @@ theorem exists_canonicalWeylShiftObservable_of_shiftMap
     hgff hγ hγ₂ hα hμ hf X hX hdecode τ hτ hc hd
   exact ⟨X, Y, hX, hY, hac, hdecode, hYdecode⟩
 
+
 end HarmonicBalls

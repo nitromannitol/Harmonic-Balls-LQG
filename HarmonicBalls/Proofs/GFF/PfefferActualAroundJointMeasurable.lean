@@ -810,6 +810,7 @@ theorem IsWholePlaneGFF.exists_measurable_singular_weyl_inf_coordinates
       rw [hω p.1 p.2]
     rw [he]
 
+
 private theorem weylScaling_eq_one_mul (D : ℂ → ℂ → ℝ) (ξ : ℝ) (g : ℂ → ℝ) (x y : ℂ) :
     weylScaling D ξ g x y = weylScaling D 1 (fun z => ξ * g z) x y := by
   simp only [weylScaling, one_mul]
@@ -905,6 +906,8 @@ theorem IsWholePlaneGFF.exists_measurable_shifted_inserted_inf_coordinates
       funext p
       rw [hi p.1 p.2]
     rw [hefun]
+
+
 
 /-- The around distance obtained by logarithmic insertion after a
 continuous random field shift is jointly almost everywhere measurable. -/

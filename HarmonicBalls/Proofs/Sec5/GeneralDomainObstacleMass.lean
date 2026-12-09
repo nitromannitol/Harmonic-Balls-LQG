@@ -67,6 +67,7 @@ theorem hasLaplacian_general_green {U : Set ℂ} (hU : IsOpen U)
     (integrable_mul_laplacian_of_test hhL.1 hφ), hhφ, add_zero]
   exact hdφ
 
+
 /-- The actual infimum lies above its Green obstacle away from the pole. -/
 theorem green_obstacle_le_leastSupersolutionOn
     {μ : Measure ℂ} {R : ℝ} {U : Set ℂ} (hsub : U ⊆ ball (0 : ℂ) R)
@@ -285,5 +286,9 @@ theorem general_clusterOn_mass_le_of_compact_containment
     μ (clusterOn μ U z t) ≤ ENNReal.ofReal t := by
   obtain ⟨ν, -, -, hm⟩ := general_odometer_mass_of_compact_containment hμ hR hV hU hsub hz ht hcl
   exact le_trans (le_add_right le_rfl) (le_of_eq hm)
+
+
+
+
 
 end HarmonicBalls

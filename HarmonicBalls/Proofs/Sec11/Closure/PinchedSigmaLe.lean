@@ -68,4 +68,5 @@ theorem fixed_raw_positive_staged_no_hm
   fixed_raw_positive_of_staged_volume_growth hDG hCC hE hγ hγ₂ hξ P 𝔇 h𝔇 hgff hμ M hfront hdata hmeasIns
     (fixedPinnedSigma_le hgff) A hA hArep ha hb
 
+
 end HarmonicBalls

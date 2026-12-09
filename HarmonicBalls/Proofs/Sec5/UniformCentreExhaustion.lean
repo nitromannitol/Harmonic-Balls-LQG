@@ -118,4 +118,5 @@ theorem ae_uniform_centre_large_time_exhaustion
   intro R hR K hK ε hε
   exact uniform_centre_large_time_exhaustion_of_volumeGrowth hω.1 hR (hω.2 R hR) hK hε
 
+
 end HarmonicBalls

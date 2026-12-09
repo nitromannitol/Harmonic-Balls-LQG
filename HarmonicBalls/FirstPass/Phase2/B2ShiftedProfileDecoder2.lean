@@ -8,6 +8,7 @@ public import HarmonicBalls.FirstPass.S11at.Producers
 
 /-! # B2 shifted-profile decoder, part 2
 
+
 * `ae_canonicalSel_posPart_eq_field`: the canonical selector (`canonicalProfileSelector`, step 3) returns the field's own
   continuous profile on the positive part of the field, almost surely (from `IsWholePlaneGFF.ae_continuousOn_circle`).
 * `shifted_profile_decoder_limit_ae_root`: step 4 for the true shifted profile. For Lebesgue-a.e. root `z`, almost surely,

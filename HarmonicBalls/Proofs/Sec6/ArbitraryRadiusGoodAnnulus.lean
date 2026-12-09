@@ -79,6 +79,7 @@ theorem ball_submean_of_circle_submean_radius (c : ℂ) {ρ : ℝ} (hρ : 0 < ρ
       exact ⟨by linarith [hr.1], hr.2⟩
     _ = ∫⁻ z in ball c (ρ : ℝ), f z := (lintegral_ball_polar c _ hf).symm
 
+
 /-- The half-radius disc about the middle circle is contained in the annulus. -/
 theorem middleCircle_half_disc_subset_annulus {z v : ℂ} {r : ℝ}
     (hr : 0 < r) (hv : v ∈ sphere z (4 * r)) :

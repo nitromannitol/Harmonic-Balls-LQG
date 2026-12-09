@@ -133,4 +133,5 @@ theorem SatisfiesLQGMetricAxioms.exists_local_internalDiameter_representative
   exact iSup_congr fun n => iSup_congr fun m =>
     heq (u n) (hKU (u n).property) (u m) (hKU (u m).property)
 
+
 end HarmonicBalls

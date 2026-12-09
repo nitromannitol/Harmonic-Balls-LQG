@@ -71,6 +71,7 @@ theorem lqgMeasureNonatomicAll_of_inputs
 
 end HarmonicBalls
 
+
 namespace HarmonicBalls.Closure
 open MeasureTheory Filter Topology Set Metric
 open scoped ENNReal

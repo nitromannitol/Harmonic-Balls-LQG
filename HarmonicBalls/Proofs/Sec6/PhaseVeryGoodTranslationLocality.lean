@@ -81,4 +81,5 @@ theorem isFieldMeasurableModConst_veryGoodAnnulus_recentered_of_translation
   filter_upwards [hAe] with ω hω
   simpa only [η, mem_ofPred_eq, phaseVeryGoodAnnulus_affineMeasure_translate] using hω
 
+
 end HarmonicBalls.Section6

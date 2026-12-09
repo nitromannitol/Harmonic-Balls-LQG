@@ -87,4 +87,5 @@ theorem IsWholePlaneGFF.ae_internal_singularMetric_weylShift_eq_cutoff
   rw [hcomp] at heq
   rwa [hsumcomp]
 
+
 end HarmonicBalls

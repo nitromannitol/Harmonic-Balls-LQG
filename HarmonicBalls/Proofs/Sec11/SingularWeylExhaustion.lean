@@ -111,4 +111,7 @@ theorem IsWholePlaneGFF.ae_internal_singularMetric_weylShift_punctured_eq_iInf
   filter_upwards [hres] with ω hω n x y
   simpa only [V, punctured_open_exhaustion] using hω n x y
 
+
+
+
 end HarmonicBalls

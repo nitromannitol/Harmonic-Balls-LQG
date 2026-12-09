@@ -36,4 +36,5 @@ theorem IsBufferedPinchGeometry.toIsCorrectedPinchConfiguration
   buffer_Q := h.buffer_Q
   corridor_contains := h.corridor_contains
 
+
 end HarmonicBalls

@@ -33,4 +33,5 @@ theorem setDist_zero_sphere_pos_of_isEuclideanLengthMetric {D : ℂ → ℂ → 
   rw [disjoint_singleton_left, mem_sphere, dist_self]
   exact fun h0 => hr.ne' h0.symm
 
+
 end HarmonicBalls

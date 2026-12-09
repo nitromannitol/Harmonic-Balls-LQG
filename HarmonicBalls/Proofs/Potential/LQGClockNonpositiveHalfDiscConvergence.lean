@@ -78,6 +78,7 @@ theorem ae_prod_tendsto_iSup_time_inner_nonpositive_zero
         (mul_le_mul_of_nonneg_left hcomp hγ.le)) (Real.rpow_nonneg hε.le _)
     · exact le_rfl
 
+
 /-- The actual dyadic half-disc clocks converge uniformly on the unit time
 interval for each fixed Brownian start, in the stated parameter range. -/
 theorem ae_prod_exists_uniform_limit_nonpositive_halfDiscClock
@@ -152,6 +153,7 @@ theorem ae_prod_exists_uniform_limit_nonpositive_halfDiscClock
       (le_iSup (fun i : ℕ => ⨆ t : Icc (0 : ℝ) 1, ∫⁻ s in Ioc (0 : ℝ) t.1,
         ENNReal.ofReal ({z : ℂ | ‖z‖ < δ n ∧ ‖z‖ ≤ 1/2}.indicator (D i) (q.2 s.toNNReal))) i)
 
+
 /-- For each fixed start, the half-disc convergence also holds for almost every
 field and then almost every Brownian path. -/
 theorem ae_field_ae_exists_uniform_limit_nonpositive_halfDiscClock
@@ -167,6 +169,7 @@ theorem ae_field_ae_exists_uniform_limit_nonpositive_halfDiscClock
               (fun _ => t.1.toNNReal) b) F atTop :=
   Measure.ae_ae_of_ae_prod
     (ae_prod_exists_uniform_limit_nonpositive_halfDiscClock hh x hγ hγ2 hα)
+
 
 /-- The half-disc limit has continuous, nonnegative and nondecreasing paths. -/
 theorem ae_prod_exists_regular_uniform_limit_nonpositive_halfDiscClock

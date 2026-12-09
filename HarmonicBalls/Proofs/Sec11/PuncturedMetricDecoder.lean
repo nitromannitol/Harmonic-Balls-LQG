@@ -219,4 +219,6 @@ theorem IsWholePlaneGFF.exists_punctured_singularMetric_shift_decoder
     filter_upwards [hs g hg hc hu hm] with ω hω n
     simpa only [hunion] using hω n
 
+
+
 end HarmonicBalls

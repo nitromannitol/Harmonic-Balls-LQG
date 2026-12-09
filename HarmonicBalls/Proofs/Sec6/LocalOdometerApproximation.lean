@@ -114,6 +114,7 @@ theorem odometer_le_harmonicMeasure_of_local_generator_approximation
     hopen hmono hA hAb hDA hqc hqmeas hqnonneg hM' hzero' hbound' hxD happrox
   simpa only [hunion] using hresult
 
+
 /-- Compact-local nonnegative-generator approximations suffice for the
 odometer harmonic-measure comparison on a pole-avoiding domain. -/
 theorem odometer_le_harmonicMeasure_of_compact_local_generator_approximation

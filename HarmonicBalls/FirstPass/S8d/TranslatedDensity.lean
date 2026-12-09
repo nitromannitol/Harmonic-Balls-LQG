@@ -147,4 +147,5 @@ theorem translated_density_bounds (ν lam : Measure ℂ) (γ : ℝ) (q : ℂ)
       _ ≤ ENNReal.ofReal ((c1)⁻¹) • (lam.map (fun w : ℂ => w - q)).restrict (annulus (-q) (1 / 4) (2 * 1)) :=
           measure_smul_mono _ hB
 
+
 end HarmonicBalls

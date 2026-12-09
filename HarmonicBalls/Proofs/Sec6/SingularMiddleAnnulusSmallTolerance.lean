@@ -76,6 +76,8 @@ theorem exists_all_middleAnnulus_singular_goodAnnulus_counts_smallTolerance
     obtain ⟨n, hn⟩ := hr.2.1
     exact ⟨hr.1.1, n, by simpa using hn⟩
 
+
+
 /-- The simultaneous singular count also holds under the actual normalized
 singular-mass root law on the middle annulus. It applies to every centre,
 including the sampled root, without a rooted-field recentering identity. -/
@@ -110,6 +112,7 @@ theorem exists_rooted_middleAnnulus_singular_goodAnnulus_counts_smallTolerance
     (measurePreserving_fst_singular_lqg_middle_annulus hgrowth hγ hγ2 hα h hμ 0
       (show 0 < (1 : ℝ) by norm_num)) _ (hcounts s hs)
 
+
 /-- A root sampled from normalized singular mass on the middle annulus
 inherits the singular good-annulus count with polynomially high probability. -/
 theorem exists_middleAnnulus_singular_root_goodAnnulus_counts_smallTolerance
@@ -143,5 +146,6 @@ theorem exists_middleAnnulus_singular_root_goodAnnulus_counts_smallTolerance
     (annulus (0 : ℂ) ((1 : ℝ)/2) 1) (measurableSet_ball.diff measurableSet_closedBall)
     (fun _ => 1) measurable_const
   exact ((hcounts s hs).inter_ae hroot).mono fun ε p hp => hp.1 p.2 hp.2
+
 
 end HarmonicBalls.Section6

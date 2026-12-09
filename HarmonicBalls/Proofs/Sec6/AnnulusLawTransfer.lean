@@ -77,6 +77,7 @@ theorem wholePlaneGFFCov_pairing_eq_logCov (φ ψ : LQGMetric.TestC0) :
     ring
   · rw [integral_mul_const, φ.2, zero_mul]
 
+
 /-- The mean-zero pairings of the frozen GFF, indexed by Bonanno's test-function type. -/
 def pairingProc {Ω : Type*} (hC : Ω → (ℂ → ℝ) → ℝ) (ω : Ω) : LQGMetric.TestC0 → ℝ :=
   fun φ => hC ω φ.1
@@ -125,6 +126,7 @@ theorem map_pairingProc_eq {Ω Ω' : Type*} [MeasurableSpace Ω] [MeasurableSpac
   exact IsProjectiveLimit.unique (P := fun I => (P'.map (LQGMetric.GFFLaw.pairProc h)).map I.restrict)
     hfin (fun _ => rfl)
 
+
 /-- Mean-zero test functions supported in a given open set. -/
 def LocalTest (U : Set ℂ) : Type :=
   {φ : LQGMetric.TestC0 // tsupport (φ.1 : ℂ → ℝ) ⊆ U}
@@ -160,6 +162,7 @@ theorem fieldSigmaAlgebraModConst_eq_comap {Ω : Type*} [MeasurableSpace Ω] (hC
       exact le_iSup_of_le (φ.1.1 : ℂ → ℝ) (le_iSup_of_le
         ⟨⟨φ.1.1.contDiff, φ.1.1.hasCompactSupport, φ.2⟩, φ.1.2⟩ le_rfl)
     simpa only [localPairingProc, fieldPairing, zero_mul, sub_zero] using hm
+
 
 /-- Restriction of a global mean-zero pairing process to the tests supported in `U`. -/
 def localProjection (U : Set ℂ) (v : LQGMetric.TestC0 → ℝ) : LocalTest U → ℝ := fun φ => v φ.1
@@ -198,6 +201,7 @@ theorem measurable_localProjection_recentered {Ω : Type} [MeasurableSpace Ω]
     (fun ω => LQGMetric.restrictTo O (LQGMetric.addConst (h ω) (c ω)) ψ) at hm
   rw [heq] at hm
   exact hm
+
 
 universe u
 

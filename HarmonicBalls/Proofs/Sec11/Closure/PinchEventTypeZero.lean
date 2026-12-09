@@ -95,4 +95,5 @@ theorem exists_pinchEvent_typeZero_fixed_of_raw
   refine ⟨fixedU, fixedT, fixedQ', fixedQ, isPinchPointConfiguration_fixed, ?_⟩
   exact pinchEventPositive_typeZero_of_raw isPinchPointConfiguration_fixed hraw haem
 
+
 end HarmonicBalls

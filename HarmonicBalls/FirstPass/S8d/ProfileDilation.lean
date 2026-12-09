@@ -98,4 +98,5 @@ theorem s8d_isLQGLimit_congr_pos (γ : ℝ) {h h' : ℝ → ℂ → ℝ}
     exact ⟨H.isLocallyFiniteMeasure, fun f hf hc => by
       simpa only [← hA] using H.tendsto_integral f hf hc⟩
 
+
 end HarmonicBalls

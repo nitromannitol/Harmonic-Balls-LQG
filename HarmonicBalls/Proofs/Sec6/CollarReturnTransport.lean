@@ -61,6 +61,7 @@ theorem planarBrownian_core_return_add (x v : ℂ) (A B C : Set ℂ) :
     (planarBrownianMotion x) (planarBrownianMotion (x + v))
     (planarBrownianMotion_map_add_from x v)
 
+
 /-- A shifted starting point is controlled by a return event at the original
 point whenever the translated inner domain is smaller and the translated
 outer domain and core are larger. -/

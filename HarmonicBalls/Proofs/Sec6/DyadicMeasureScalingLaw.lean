@@ -42,6 +42,7 @@ theorem identDistrib_normalizedPullback_dyadic
     exact hμ'
   exact identDistrib_lqgMeasure_of_gff hG hG' hμ hμ''
 
+
 /-- Ball-mass ratios at radii differing by a power of two have the same law. -/
 theorem identDistrib_lqg_ballMassSizeRatio_dyadic
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} {γ : ℝ} (hγ : 0 < γ)
@@ -86,6 +87,7 @@ theorem identDistrib_lqg_greenSizeRatio_dyadic
   rw [annulusGreenPotentialSup_smul, Measure.smul_apply, smul_eq_mul,
     ENNReal.mul_div_mul_left _ _ (by positivity) ENNReal.ofReal_ne_top,
     annulusGreenPotentialRatio_map_inv_smul _ hk]
+
 
 universe u
 

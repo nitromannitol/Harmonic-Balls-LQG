@@ -106,4 +106,5 @@ def PinchThirdEventFaithfulStmt : Prop :=
     ∃ A ⊆ {ω | pinchFirstEvent (D ω) W T Q' Q δ ∧ pinchSecondEvent (μ ω) (D ω) U V δ M ∧
       pinchThirdEvent (D ω) V W δ}, MeasurableSet A ∧ 0 < P A
 
+
 end HarmonicBalls

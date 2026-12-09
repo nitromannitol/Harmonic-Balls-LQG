@@ -23,6 +23,8 @@ public import HarmonicBalls.FirstPass.S11h.Faithful
 /-!
 # Insertion transfer: all-model zero-insertion physical frequency implies the insertion-`α` one
 
+
+
 `PhysicalAt` and `AllModelsAt` are the interfaces of that note; they are declared here locally, with the same bodies
 as in `S11i/Step8PhysExists.lean`.
 

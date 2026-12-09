@@ -46,6 +46,7 @@ theorem IsWholePlaneGFF.exists_global_shifted_lqgApprox_mass_decoders
     rw [heq n g hg hpin z (hbuffer n z hz)]
     rfl
 
+
 /-- The absolute LQG mass of a bounded continuity set is decoded from the
 global modulo-constant field, with one exceptional set for every continuous
 shift that preserves the unit-circle normalization. -/

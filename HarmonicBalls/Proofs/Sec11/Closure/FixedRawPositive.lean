@@ -72,4 +72,5 @@ theorem fixed_raw_positive_outside (hgrowth : LQGVolumeGrowthAllScalesStmt.{0})
     isCorrectedPinchConfiguration_fixed hξ hγ hγ₂ hα P hC hcirc 𝔇 μ h𝔇 hgff hμ M
     (fixedPinnedSigma hC) hm A hA hArep ha hb hinside
 
+
 end HarmonicBalls

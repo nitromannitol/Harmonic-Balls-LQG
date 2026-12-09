@@ -11,6 +11,7 @@ public import HarmonicBalls.FirstPass.Phase2.InnerMeasurableDerived
 /-!
 # Derived circle-average locality link and the locality of the LQG measure (Fact 2.1 II)
 
+
 * `lqgCircleAverageLocalityLink_derived`: `LQGCircleAverageLocalityLink` (the link hypothesis of
   `lqgMeasureLocality_of_circleLink`) under the whole-plane GFF premise `IsWholePlaneGFF P hC hcirc`.
   The link is a predicate of the model (`LQGMeasureLocalityDerived.lean:28`); it is proved here for whole-plane GFF

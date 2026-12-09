@@ -69,4 +69,5 @@ theorem localPhaseTail_failure_le (hgrowth : LQGVolumeGrowthAllScalesStmt.{u})
     ring
   exact hbound.trans hsum.le
 
+
 end HarmonicBalls

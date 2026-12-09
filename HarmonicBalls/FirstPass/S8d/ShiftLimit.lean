@@ -56,4 +56,5 @@ theorem isLQGLimit_add_const (γ : ℝ) (hε : ℝ → ℂ → ℝ) (m : Measure
     simp only [lqgApprox_add_const, integral_smul_measure, smul_eq_mul]
     exact hlim.const_mul _
 
+
 end HarmonicBalls

@@ -139,6 +139,7 @@ theorem polyHighProb_cluster_confinement_at_scale_of_margin
   have hρ1 : ρ < 1 := lt_of_le_of_lt hρ.2 (by linarith)
   exact hharnack ω ρ ⟨lt_of_lt_of_le hε hρ.1, hρ1⟩ w hE z hz1 t ht.1 hdomain hmass
 
+
 /-- The polynomial-probability small-mass confinement estimate for poles
 in any fixed subdisc with positive distance from the boundary. -/
 theorem cluster_confinement_polyHighProb_of_margin
@@ -198,6 +199,7 @@ theorem cluster_confinement_polyHighProb_of_margin
     _ = α * ((8 * T ^ a) / 8) ^ β := by
       have haβ : a * β = (1 / 2 : ℝ) := by dsimp [a]; field_simp
       rw [show (8 * T ^ a) / 8 = T ^ a by ring, ← Real.rpow_mul hTpos.le, haβ]
+
 
 /-- Almost surely, small mass prevents crossings at any fixed positive scale,
 uniformly for poles in a prescribed compact subdisc. -/

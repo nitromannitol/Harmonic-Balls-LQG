@@ -74,4 +74,5 @@ theorem one_lt_four_mul_dimension_div_gamma_sq {γ d : ℝ}
   apply (lt_div_iff₀ (sq_pos_of_pos hγ)).2
   nlinarith
 
+
 end HarmonicBalls

@@ -106,4 +106,5 @@ theorem step8EventCalibration
   exact insertionZeroUnit_of_href hγ0 hγ2 hgeo (hK γ) hR hRootFr hPos hNon
     (fun Ω _ P hC hcirc μ => hA10 Ω P γ hC hcirc μ) hHref
 
+
 end HarmonicBalls.S11i.Step8CalibrationClose

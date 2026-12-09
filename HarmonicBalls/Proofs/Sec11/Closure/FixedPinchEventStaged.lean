@@ -65,4 +65,5 @@ theorem exists_pinchEvent_typeZero_fixed_of_staged_inputs
   exists_pinchEvent_typeZero_fixed_of_raw_gff
     (rawCanonicalPositiveStmt_fixed_of_staged_inputs hDG hCC hE hdata)
 
+
 end HarmonicBalls

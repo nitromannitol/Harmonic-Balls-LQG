@@ -129,4 +129,5 @@ theorem IsWholePlaneGFF.identDistrib_lqgMeasure_baseMetric
     rw [hF_eq _ _ hc]
     exact ContinuousMap.ext (fun p => (hω p).symm)
 
+
 end HarmonicBalls

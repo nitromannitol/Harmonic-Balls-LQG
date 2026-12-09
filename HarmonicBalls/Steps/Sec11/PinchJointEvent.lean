@@ -87,4 +87,5 @@ theorem measurableSet_kernel_pinchPointEventWithInternalBounds
   ext p
   exact (pinchPointEventWithInternalBounds_translate (κ p.1) (D p.1) U T Q' Q M r p.2).symm
 
+
 end HarmonicBalls

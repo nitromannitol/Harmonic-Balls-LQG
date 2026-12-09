@@ -144,4 +144,5 @@ theorem veryGoodComparableScaleCount_eventually_iff_recentredGood (μ : Measure 
 
 end Locality
 
+
 end HarmonicBalls

@@ -338,4 +338,5 @@ theorem ae_rootedLocalIdent_assembled {Ω : Type u} [MeasurableSpace Ω] {P : Me
     hEuc hwin hLenC
   exact ⟨uc, dc, ur, dr, κ, m, hbuf, hWin, hκm, hmm, hwin, hRLI, hRLIm⟩
 
+
 end HarmonicBalls

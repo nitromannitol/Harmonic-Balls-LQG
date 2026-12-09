@@ -95,4 +95,5 @@ theorem exists_capped_barrier_of_locallyFiniteRank
         exact ⟨hy.1, hy.2, hyW⟩
       linarith [hb₂cover y hyJ, hb₁n y]
 
+
 end HarmonicBalls

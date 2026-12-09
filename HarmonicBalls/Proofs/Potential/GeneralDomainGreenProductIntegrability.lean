@@ -50,4 +50,5 @@ theorem locallyIntegrableOn_generalDomain_transposedGreenPotential {V : Set ℂ}
     LocallyIntegrableOn (fun x => ∫ y, greenFunction V y x ∂ν) V :=
   (integrableOn_generalDomain_transposedGreenPotential hV hVb hν).locallyIntegrableOn
 
+
 end HarmonicBalls

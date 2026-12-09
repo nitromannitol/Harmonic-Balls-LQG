@@ -96,4 +96,5 @@ theorem ae_lqg_finiteSource_transposedGreen_observation_integrability
   let : IsFiniteMeasure ν := hf
   exact finiteSource_transposedGreen_observation_integrability hup hV hVb hν
 
+
 end HarmonicBalls

@@ -90,6 +90,7 @@ theorem cut_point_yields_nonseparating_frontier_decomposition
     hsep.2 B hBc hBs hBproper, ?_⟩
   simpa only [hAB] using hsep.1
 
+
 /-- Almost surely, a cut point on a complementary cluster frontier would
 produce two closed nonseparating pieces whose union does separate. -/
 theorem ae_cluster_cut_point_separation_obstruction

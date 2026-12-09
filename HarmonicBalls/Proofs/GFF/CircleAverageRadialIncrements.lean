@@ -128,4 +128,5 @@ theorem IsWholePlaneGFF.geometric_circle_increment_hasLaw
   rw [hg.map_eq_gaussianReal, h.integral_circle_increment (pow_pos hq (n + 1))
     (pow_pos hq n), h.variance_geometric_circle_increment hq hq1 n]
 
+
 end HarmonicBalls

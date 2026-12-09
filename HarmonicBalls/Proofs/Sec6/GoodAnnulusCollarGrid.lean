@@ -101,6 +101,7 @@ theorem exists_goodAnnulus_relativeCollar_count_polynomial_tail
     rw [heq'] at hsum
     exact hbound.trans hsum
 
+
 /-- The joint count holds at every centre of the prescribed prevalence grid
 with polynomially high probability, uniformly over the physical scale. -/
 theorem exists_goodAnnulus_relativeCollar_prevalenceGrid

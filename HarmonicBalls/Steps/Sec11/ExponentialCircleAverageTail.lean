@@ -133,4 +133,6 @@ theorem exists_scaled_ball_criterion_of_circleAverage_tail
   intro n i hi
   exact le_rfl
 
+
+
 end HarmonicBalls

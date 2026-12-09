@@ -118,6 +118,7 @@ theorem harnackTypeEstimateStmt_of_disc_volumeGrowth
   harnackTypeEstimateStmt_of_volumeGrowth_and_prevalence hgrowth
     (veryGoodAnnuliSubRangeStep_of_disc_volumeGrowth hgrowth hatom hAff hCC) hex hW
 
+
 /-- All frozen numbered statements in Section 6 follow from the explicitly
 whole-plane LQG inputs.
 Volume growth and full support are supplied by the Section 2 assembly. -/
@@ -163,5 +164,6 @@ theorem section6_of_literature
     odometerBoundByAnnulusMass_of_volumeGrowth hgrowth,
     veryGoodAnnulusHarnackTypeStmt_of_volumeGrowth_only hgrowth,
     shellDecompositionStmt_proved, lowMassSmallOdometerStmt_of_volumeGrowth hgrowth⟩
+
 
 end HarmonicBalls.Section6

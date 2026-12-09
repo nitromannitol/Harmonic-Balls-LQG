@@ -142,4 +142,6 @@ theorem leastSupersolutionOn_mem_sdiff_iff_continuousOn
       (show a ∉ U \ K from fun ha => ha.2 haK) haz
     exact (heqV haV).symm.trans hzero
 
+
+
 end HarmonicBalls

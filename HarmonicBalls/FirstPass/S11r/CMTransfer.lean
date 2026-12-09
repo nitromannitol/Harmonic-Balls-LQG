@@ -10,6 +10,7 @@ public import HarmonicBalls.FirstPass.S11s.Event
 /-!
 # Cameron-Martin transfer of measurable events to the translated and shifted field
 
+
 * `ae_addFunPairing_of_ae`: the generic transfer. If a measurable set `B` of distributions contains `hCz ω` almost surely,
   then `addFunPairing (hCz ω) g ∈ B` almost surely. The only input is the frozen Cameron-Martin quasi-invariance
   `CameronMartinGFFMutualAbsCont` (`FirstPass/Frozen/S11d.lean`), applied to the complement of `B`.

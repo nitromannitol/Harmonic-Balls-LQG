@@ -81,6 +81,7 @@ theorem exists_nearby_goodAnnulus_fineGrid
   simp only [T, Set.mem_ofPred_eq, and_assoc] at hcount
   exact_mod_cast hcount
 
+
 /-- A point in the middle annulus is close to a point of the fine
 prevalence grid, once the grid scale is sufficiently small. -/
 theorem exists_prevalenceGrid_dist_lt {t : ℝ} (ht : 0 < t) (htsmall : t ≤ 1/10000)

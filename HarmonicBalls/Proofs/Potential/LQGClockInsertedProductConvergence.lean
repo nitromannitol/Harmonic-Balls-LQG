@@ -98,6 +98,7 @@ theorem ae_prod_tendsto_inserted_closedBall_occupation
     rw [integral_sub (hint (n+1)) (hint n), Real.dist_eq, abs_sub_comm]
   exact cauchySeq_tendsto_of_complete (cauchySeq_of_summable_dist hsum)
 
+
 /-- The fixed-cutoff occupations converge for almost every field and then
 almost every Brownian path. -/
 theorem ae_field_ae_brownian_tendsto_inserted_closedBall_occupation

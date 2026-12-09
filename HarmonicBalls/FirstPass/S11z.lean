@@ -9,6 +9,7 @@ public import HarmonicBalls.FirstPass.Frozen.S11n
 /-!
 # Canonical certificate event with a Euclidean length decoder metric for every field
 
+
 The canonical decoders `d L` of `LQGCanonicalDecodersMeasurableExistStmt` (`FirstPass/Frozen/S11n.lean`) are Euclidean
 length metrics only for `L` in a measurable conull set `G`. The canonical metric `canonMetric G d` agrees with `d` on `G`
 and is the Euclidean metric `dist` off `G` (`modifiedMetric`, `FirstPass/S11i/CertCanonMeasurable.lean`). Every hypothesis

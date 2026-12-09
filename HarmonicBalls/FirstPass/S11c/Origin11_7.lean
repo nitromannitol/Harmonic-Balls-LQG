@@ -258,4 +258,5 @@ theorem origin_window_visits {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} 
   rw [hfilt N] at hN
   exact hN
 
+
 end HarmonicBalls.S11c

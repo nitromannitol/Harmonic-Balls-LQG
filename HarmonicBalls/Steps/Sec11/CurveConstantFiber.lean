@@ -166,4 +166,8 @@ theorem IsEuclideanLengthMetric.ae_ne_of_lengthParametrized
   intro t ht
   exact ⟨ht.2, not_ne_iff.mp ht.1⟩
 
+
+
+
+
 end HarmonicBalls

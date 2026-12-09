@@ -168,4 +168,5 @@ theorem weighted_transposed_green_L1_local_uniform
   rw [heq]
   exact lt_of_le_of_lt (hb (fun y => f n y - g y) ((hf n).sub hg) x hx) hn
 
+
 end HarmonicBalls

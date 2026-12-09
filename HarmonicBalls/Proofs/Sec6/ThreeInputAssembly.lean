@@ -146,6 +146,7 @@ theorem harnackTypeComponentStmt_of_three_inputs_steps
 
 end Section6ThreeInput
 
+
 -- Guard: standard axioms only; each export takes exactly hDG, hCC, hE and its open leaves (no affine, Weyl or Lemma 3.2
 -- binder); the hE binder quantifies over every insertion α and equals the premise of the staged I2 export; the closure
 -- reaches no non-definitional Proposed or External constant and no theorem concluding Lemma 8.2.

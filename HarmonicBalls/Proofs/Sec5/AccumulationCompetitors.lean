@@ -116,4 +116,5 @@ theorem leastSupersolutionOn_accumulating_punctured_disc_eq_of_green_eq
     (leastSupersolution_le_accumulating_punctured_disc hμ hR hV ht.le hLclosed hL hK
       (ball_subset_closedBall hx.1) hxz)
 
+
 end HarmonicBalls

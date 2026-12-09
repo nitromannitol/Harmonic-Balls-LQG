@@ -33,6 +33,7 @@ theorem exists_finite_annulus_cover (K : Set ℂ) (hK : IsCompact K)
     constructor <;> linarith
   exact hK.elim_finite_subcover (fun x : ℂ => annulus x (ρ / 2) ρ) hopen hcover
 
+
 /-- One finite family of fixed-centre annuli covers all annuli whose centres
 lie in the indicated neighbourhood. -/
 theorem exists_finite_cover_nearby_annuli (x : ℂ) {ρ : ℝ} (hρ : 0 < ρ) :
@@ -87,6 +88,7 @@ theorem nearby_centre_counts_of_annulus_cover
   convert h using 1
   abel
 
+
 /-- A bound uniform over all sample-dependent choices also bounds the event
 that some index fails. Neither the index set nor the choice needs to be
 measurable. -/
@@ -102,6 +104,7 @@ theorem measure_exists_event_le_of_selected {Ω ι : Type*}
   change ∃ i, ω ∈ E i at hω
   change ω ∈ E (choice ω)
   simpa only [choice, dite_eq_left hω] using Classical.choose_spec hω
+
 
 /-- Uniform bounds for sample-dependent representative sequences control the
 simultaneous event over all representative sequences. -/
@@ -124,6 +127,9 @@ theorem measure_exists_bad_representative_phase_le
   apply (measure_mono ?_).trans h
   rintro ω ⟨phase, hphase, hbad⟩
   exact ⟨⟨phase, hphase⟩, hbad⟩
+
+
+
 
 /-- Simultaneous criterion three for representative sequences gives the
 one-scale count for every representative at every scale. -/

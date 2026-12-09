@@ -127,4 +127,5 @@ theorem regularizedFamily_strongCompatibility_of_component_boundary
     exact regularizedFamily_closure_eq_clusterOn_of_compact_containment
       hU.connectedComponentIn hVb hzV ht hΛ hopen hv hsmall
 
+
 end HarmonicBalls

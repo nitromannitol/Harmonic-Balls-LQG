@@ -155,4 +155,5 @@ theorem ae_uniform_compact_entry_time
   exact exists_uniform_compact_entry_time_of_volumeGrowth hω.1 hR (hω.2 R hR)
     hK hL hKsub hLsub
 
+
 end HarmonicBalls

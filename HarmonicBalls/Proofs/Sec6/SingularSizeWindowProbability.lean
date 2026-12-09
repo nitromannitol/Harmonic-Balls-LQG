@@ -55,6 +55,7 @@ theorem size_window_failure_le_of_singular_weight
     exact ratio_mem_of_comparableWith hc.scale_ne_zero hc.scale_ne_top hc.distortion_ne_zero
       hc.distortion_ne_top hs.1 hs.2 (hc.le_apply Subset.rfl) (hc.apply_le Subset.rfl) hgood
 
+
 /-- Volume growth and the staged affine laws give uniform size-window bounds for
 an LQG measure with a singularity, given its Weyl identity with the whole-plane measure. -/
 theorem exists_singular_veryGood_size_windows_uniform
@@ -87,6 +88,7 @@ theorem exists_singular_veryGood_size_windows_uniform
   have htransfer := size_window_failure_le_of_singular_weight P
     (β := β) (C₁m := C₁m) (C₁p := C₁p) (C₂m := C₂m) (C₂p := C₂p) hρ hd hweight
   exact ⟨htransfer.1.trans (h ρ hρ z).1, htransfer.2.trans (h ρ hρ z).2⟩
+
 
 /-- Uniform singular-field size windows from volume growth and the staged LQG inputs. -/
 theorem exists_lqg_veryGood_size_windows_uniform

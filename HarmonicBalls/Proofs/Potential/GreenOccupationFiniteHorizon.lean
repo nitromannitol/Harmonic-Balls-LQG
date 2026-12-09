@@ -76,6 +76,7 @@ theorem tendsto_finite_horizon_occupation {D : Set ℂ} (hD : IsSmoothBoundedOpe
     exact lintegral_withDensity_eq_lintegral_mul₀' hmeas hf.aemeasurable
   simpa only [g, hidentity] using houter
 
+
 /-- The expected killed occupation is increasing in the real time horizon and
 converges to twice the Green potential as that horizon tends to infinity. -/
 theorem monotone_tendsto_occupation {D : Set ℂ} (hD : IsSmoothBoundedOpen D)

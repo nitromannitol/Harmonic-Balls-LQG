@@ -57,4 +57,5 @@ theorem fixed_raw_positive_of_staged_volume_growth
   fixed_raw_positive_outside (lqgVolumeGrowthAllScalesStmt_of_staged_inputs.{0} hDG hCC hE)
     hγ hγ₂ hξ P 𝔇 h𝔇 hgff hμ M hfront hdata hmeasIns hm A hA hArep ha hb
 
+
 end HarmonicBalls

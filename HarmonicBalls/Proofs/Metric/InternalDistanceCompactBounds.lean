@@ -51,4 +51,5 @@ theorem IsEuclideanLengthMetric.internalDistance_compact_uniform_lt_top
     (⨆ x ∈ K, ⨆ y ∈ K, internalMetric D U x y) < ∞ :=
   hD.iSup_pair_internalMetric_lt_top_of_isCompact hD.distance_nonneg hU hconn hK hKU
 
+
 end HarmonicBalls

@@ -321,4 +321,5 @@ theorem IsWholePlaneGFF.tendsto_integral_dyadic_observables_product
   exact tendsto_cylinder_product_of_tendstoInDistribution
     (h.tendstoInDistribution_dyadic_observables o q) f g
 
+
 end HarmonicBalls

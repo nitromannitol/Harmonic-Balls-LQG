@@ -54,6 +54,7 @@ theorem exists_cone_mass_green_thresholds_of_growth
   intro ω hω
   exact ⟨hω.2.1, hω.2.2⟩
 
+
 /-- A fixed cone event has positive probability under volume growth. -/
 theorem cone_unit_event_positive_of_growth
     (hgrowth : LQGVolumeGrowthAllScalesStmt.{u})
@@ -131,6 +132,7 @@ theorem cone_ordinary_event_uniform_positive_of_growth
   · intro Ω _ P hC hcirc μ hG hμ n z
     exact le_of_eq (cone_ordinary_event_probability_eq_reference hγ hG hG' hμ hμ' Q hQ M n z).symm
 
+
 /-- A common positive bound for singular cone events, assuming cofinal
 measure existence in each singular realization. -/
 theorem cone_singular_universal_measurable_witness_of_growth
@@ -165,6 +167,7 @@ theorem cone_singular_universal_measurable_witness_of_growth
     refine ⟨A, hA, hAm, ?_⟩
     rw [← cone_ordinary_event_probability_eq_reference hγ hG hG' hν hμ' Q hQ (M * K) n z]
     exact hAbound
+
 
 /-- The frozen Lemma 11.8 follows from volume growth and measure existence. -/
 theorem coneBadEventProbability_of_growth_and_existence

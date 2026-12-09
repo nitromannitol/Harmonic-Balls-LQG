@@ -127,6 +127,7 @@ theorem exists_frontier_subpath {x y : ℂ} (D : ℂ → ℂ → ℝ) (p : Path 
   · simpa only [Path.cast_coe] using hq
   · simpa only [pathLength, Path.extend_cast] using hlen
 
+
 /-- The distance from an interior set to the boundary is determined by the
 internal metric of any set containing the closure. -/
 theorem iInf_boundary_internalMetric_eq_global

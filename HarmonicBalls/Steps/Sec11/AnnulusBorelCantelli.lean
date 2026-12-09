@@ -124,4 +124,5 @@ theorem ae_internalMetric_sdiff_zero_eq_of_summable_annulus_exceedance
   exact hDω.internalMetric_sdiff_zero_eq_of_exponential_annuli hEω hEωnonneg hξ hα
     hgap V hball hzeroω hscaleω hC hbase hx hy
 
+
 end HarmonicBalls

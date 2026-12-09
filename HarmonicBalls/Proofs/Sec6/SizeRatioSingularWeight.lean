@@ -100,6 +100,7 @@ theorem isComparableOnWith_size_annulus_of_weight {μ ν : Measure ℂ} {ρ e : 
     change ‖x‖ ^ e ≤ t * ‖p‖ ^ e at hxp
     simpa only [hId] using hxp
 
+
 /-- Both size windows transfer across the Weyl density with a uniform distortion. -/
 theorem size_windows_of_singular_weight {μ ν : Measure ℂ} {ρ e β : ℝ} {x₀ : ℂ}
     {lo₁ hi₁ lo₂ hi₂ : ℝ≥0∞}

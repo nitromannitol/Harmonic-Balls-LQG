@@ -55,4 +55,5 @@ theorem hasLaplacian_transposedGreen_unrestricted_source {V : Set ℂ}
   have h := hasLaplacian_generalDomain_transposedGreenPotential hV hVb hν
   simpa only [transposedGreen_integral_restrict_source] using h
 
+
 end HarmonicBalls

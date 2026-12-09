@@ -69,4 +69,5 @@ theorem exists_jointlyMeasurable_internal_pinch_block_density
     simp only [mem_ofPred_eq, hω n z]
   simp only [hsets]
 
+
 end HarmonicBalls

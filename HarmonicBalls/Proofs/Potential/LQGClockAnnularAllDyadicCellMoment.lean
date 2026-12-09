@@ -61,6 +61,7 @@ private theorem exists_uniform_brownian_annular_inserted_cell_sq_le
       rw [lintegral_planarBrownianMotion_interval_pair_enorm_rpow_neg x u h _ hu hhpos, heq]
       ac_rfl
 
+
 private theorem exists_uniform_prod_brownian_annular_inserted_cell_sq_le
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
@@ -129,6 +130,7 @@ private theorem exists_uniform_prod_brownian_annular_inserted_cell_sq_le
   filter_upwards [heq b] with ω hω
   rw [hω]
 
+
 private theorem exists_uniform_small_annular_mesh_cell_sq_le
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
@@ -159,6 +161,7 @@ private theorem exists_uniform_small_annular_mesh_cell_sq_le
     (div_nonneg hj0 hm0.le) (one_div_pos.mpr hm0)
   rw [hend, hrpow] at hmain
   simpa only [ENNReal.rpow_ofNat] using hmain
+
 
 /-- For squared coupling below two, one finite constant controls the second
 moment of every annular dyadic mesh cell, uniformly in the starting point. -/

@@ -203,4 +203,5 @@ theorem IsWholePlaneGFF.ae_centeredTestPairing_eq_countable
       hC ω (φ i) - (∫ x, φ i x) * hC ω ψ := by
   exact ae_all_iff.mpr (fun i => h.ae_centeredTestPairing_eq (hφ i) hψ)
 
+
 end HarmonicBalls

@@ -83,4 +83,5 @@ theorem not_exists_ae_simultaneous_representation
   obtain ⟨_, contradiction⟩ := hfalse.exists
   exact contradiction
 
+
 end HarmonicBalls

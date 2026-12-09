@@ -397,6 +397,7 @@ theorem isLQGLimit_decoder (T : TestFamily) (γ α : ℝ) {y : C(CircleParameter
     decoderFunctional_of_mem hy]
   exact tendsto_nhds_limUnder (conv_of_mem T γ α hy ⟨⟨f, hf⟩, hfc⟩)
 
+
 end ProfileDecoderDerived
 
 /-- Derivation of `LQGMeasureOfProfileMeasurableFrozen`. The decoder

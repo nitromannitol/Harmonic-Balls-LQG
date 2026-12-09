@@ -124,4 +124,5 @@ theorem IsWholePlaneGFF.identDistrib_continuousCircleAffine_family
   exact (h.identDistrib_continuousCircleAffine hF hversion ha b).comp
     (Measurable.of_eval fun i => ContinuousMap.measurable_eval (p i))
 
+
 end HarmonicBalls

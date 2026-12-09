@@ -92,4 +92,5 @@ theorem IsPinchPointProofConfiguration.positive_singularField_internal_pinch_of_
   have hp' : 0 < P (τ ⁻¹' A) := by rw [measure_congr heq]; exact hp
   exact measure_pos_of_preimage_pos_of_quasiMeasurePreserving P τ hτ A hp'
 
+
 end HarmonicBalls

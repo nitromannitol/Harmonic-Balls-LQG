@@ -161,4 +161,5 @@ theorem exists_scaled_finite_ball_cover :
     rw [← hcorr]
     exact ⟨y, hball hy, rfl⟩
 
+
 end HarmonicBalls

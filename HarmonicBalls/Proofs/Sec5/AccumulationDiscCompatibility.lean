@@ -129,4 +129,5 @@ theorem regularizedFamily_strongCompatibility_accumulating_punctured_disc
     exact regularizedFamily_closure_eq_discCluster_of_compact_containment
       hR hz.1 ht hΛ hopen hv hdisc
 
+
 end HarmonicBalls

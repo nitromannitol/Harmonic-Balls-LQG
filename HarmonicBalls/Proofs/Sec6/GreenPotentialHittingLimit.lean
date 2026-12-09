@@ -54,6 +54,7 @@ theorem greenPotential_hitting_union_of_compact_hitting
     (inter_subset_left.trans (subset_iUnion K n))
   exact (ContinuousPath.exitTime_mono (compl_subset_compl.mpr hsubset) ω).trans hω
 
+
 /-- The extrema ratio is bounded by the potential at any point of the test set,
 normalized by the real value of the domain supremum. -/
 theorem greenPotentialExtremaRatio_le_potential_div_sup
@@ -71,6 +72,7 @@ theorem greenPotentialExtremaRatio_le_potential_div_sup
   rw [ENNReal.toReal_div]
   apply ENNReal.ofReal_le_ofReal
   exact div_le_div_of_nonneg_right hmin ENNReal.toReal_nonneg
+
 
 /-- The compact-set hitting estimate implies the full extrema-ratio bound for
 all starting points in the compact test set. -/
@@ -96,6 +98,7 @@ theorem greenPotentialExtremaRatio_hitting_union_of_compact_hitting
   exact (greenPotentialExtremaRatio_le_potential_div_sup hbounded hz).trans
     (greenPotential_hitting_union_of_compact_hitting hopen hbounded hS hSO hK hKmono
       hfull hholder hcompact z hz)
+
 
 /-- For a fine-support annulus, local full mass and the compact-set hitting
 estimate give the extrema-ratio bound from every point of the interior circle. -/
@@ -132,6 +135,7 @@ theorem fineSupport_circle_hitting_union_of_compact_hitting
   apply greenPotentialExtremaRatio_hitting_union_of_compact_hitting
     hopen hO.1 hS (hSO.trans subset_closure) hK hKmono ?_ (hholder _ hO) hcompact
   exact measure_mono_null (sdiff_subset_sdiff_left hsub) hfull
+
 
 /-- Hitting before leaving the fine-support annulus entails hitting before
 leaving its outer ball. -/

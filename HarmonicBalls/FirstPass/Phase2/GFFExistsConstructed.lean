@@ -191,6 +191,7 @@ theorem wholePlaneGFFExistsFrozen_derived (hB2 : LatticeProb.Gauss.WholePlaneCov
     (hsymm : LatticeProb.Gauss.WholePlaneCovSymmStmt) : WholePlaneGFFExistsFrozen.{u} :=
   wholePlaneGFFExists_ulift (wholePlaneGFFExistsFrozen_zero_derived hB2 hsymm)
 
+
 /-- Row 29, universe `0`, with the symmetry input discharged by `LatticeProb.Gauss.wholePlaneCovSymm_proved`
 (`LatticeProb/Gauss/GFFCovSymm.lean`): conditional on the single named input `WholePlaneCovPSDStmt` (B2). The earlier
 `wholePlaneGFFExistsFrozen_zero_derived` (with the named symmetry input) is kept. -/

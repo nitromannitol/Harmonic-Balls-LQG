@@ -89,4 +89,5 @@ theorem exists_inverse_geometric_scales_in_three_quarter_window
   rw [← hlog] at ht ⊢
   exact exists_geometric_scales_in_three_quarter_window hq0 hq1 hε stride hstride ht
 
+
 end HarmonicBalls.Section6

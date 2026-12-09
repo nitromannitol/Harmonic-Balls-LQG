@@ -100,4 +100,5 @@ theorem IsWholePlaneGFF.exists_modConst_dyadic_internalMetrics_zeroCharge
   rw [hb]
   exact hg x hx y hy
 
+
 end HarmonicBalls

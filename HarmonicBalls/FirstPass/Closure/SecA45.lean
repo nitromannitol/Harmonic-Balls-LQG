@@ -244,4 +244,5 @@ theorem closure_5_5
 
 /-! ## Axiom check (repo convention, as `FirstPass/S5S7S8.lean`) -/
 
+
 end HarmonicBalls.Closure

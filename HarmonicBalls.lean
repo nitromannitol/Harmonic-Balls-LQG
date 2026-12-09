@@ -19,4 +19,3 @@ public import HarmonicBalls.Proofs.Sec11.Closure.RandomMeasureMeasurable
 public import HarmonicBalls.Proofs.Sec11.Closure.TailNormalization
 
 @[expose] public section
-

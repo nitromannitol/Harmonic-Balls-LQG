@@ -151,4 +151,5 @@ theorem exists_scaled_ball_criterion_of_explicit_positive_moments
   · intro n i _
     exact (hnorm n i).2
 
+
 end HarmonicBalls

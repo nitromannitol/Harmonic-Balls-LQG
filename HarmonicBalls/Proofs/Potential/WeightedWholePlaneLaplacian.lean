@@ -153,4 +153,5 @@ theorem hasLaplacian_weighted_wholePlane {ν : Measure ℂ} [IsFiniteMeasure ν]
   filter_upwards [hae] with x hx
   exact hx.2.symm
 
+
 end HarmonicBalls

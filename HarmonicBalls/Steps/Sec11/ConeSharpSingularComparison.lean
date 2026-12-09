@@ -239,4 +239,5 @@ theorem coneBadEventProbability_of_literature_sharp
       (fun Ω _ P γ hC hcirc => hE Ω P γ 0 hC hcirc) hN
   exact coneBadEventProbability_of_existence_sharp hS hgrowth hE
 
+
 end HarmonicBalls

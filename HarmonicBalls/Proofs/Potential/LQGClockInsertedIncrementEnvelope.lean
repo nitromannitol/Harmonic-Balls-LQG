@@ -86,6 +86,8 @@ theorem ae_inserted_moving_annulus_integrable_envelope
   · rw [show S.indicator _ w = _ from Set.indicator_of_notMem hw _,
       show g w = _ from Set.indicator_of_notMem hw _, zero_mul]
 
+
+
 /-- The right-hand side of the moving-annulus bound is Brownian integrable. -/
 theorem integrable_inserted_increment_envelope (x : ℂ)
     {γ α q₂ β d θ : ℝ} (hq : 0 < γ*α) (hqq : γ*α < q₂) (hq₂ : q₂ < 1)

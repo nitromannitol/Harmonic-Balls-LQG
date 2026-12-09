@@ -87,6 +87,7 @@ theorem summable_inner_integral_of_lintegral_sum_lt_top
     exact hf0 n z
   · simp [hz]
 
+
 /-- Along a deterministic smoothing sequence, the real inner occupations
 are summable for almost every path and then almost every field. -/
 theorem planarBrownianMotion_ae_field_ae_summable_inner_inserted_sequence
@@ -138,5 +139,6 @@ theorem planarBrownianMotion_ae_field_ae_summable_inner_inserted_sequence
     have h : (2 : ℝ)⁻¹ ^ n ≤ 1 := pow_le_one₀ (by norm_num) (by norm_num)
     nlinarith
   exact summable_inner_integral_of_lintegral_sum_lt_top b F hF hF0 _ hδ hsum
+
 
 end HarmonicBalls

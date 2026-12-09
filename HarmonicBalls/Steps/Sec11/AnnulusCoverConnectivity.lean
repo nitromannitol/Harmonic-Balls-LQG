@@ -100,6 +100,7 @@ theorem exists_connected_scaled_finite_ball_cover :
   simpa only [Nat.cast_zero, add_zero, neg_zero, Real.exp_zero, one_smul, one_mul] using
     (hcover 0 0).1
 
+
 /-- In a preconnected graph, one closed walk visits any specified finite set
 of vertices. Repeated vertices are allowed. -/
 theorem SimpleGraph.exists_closed_walk_visiting_finset
@@ -151,6 +152,7 @@ theorem exists_scaled_ball_cover_with_visiting_walk :
     hgraph ⟨z, hz⟩
   exact ⟨ε, centers, hε, hfinite, hcenters, ⟨⟨z, hz⟩, w, hw⟩, hcover⟩
 
+
 /-- The scaled shell covers may be enumerated as one finite overlapping
 chain, with the same number of balls at every scale. -/
 theorem exists_scaled_annulus_ball_chain :
@@ -191,6 +193,7 @@ theorem exists_scaled_annulus_ball_chain :
     · intro i
       exact (hcover s n).2 (c i) (w.getVert i).2
 
+
 /-- A fixed sequence of scaled balls and overlap points satisfies the cover,
 chain, and corridor hypotheses used in the annular probability estimate. -/
 theorem exists_scaled_annulus_cover_chains :
@@ -228,5 +231,6 @@ theorem exists_scaled_annulus_cover_chains :
     exact ⟨i, by have := Finset.mem_range.mp hi; omega, hxi⟩
   · intro i _
     exact (hcover s n).2 i
+
 
 end HarmonicBalls

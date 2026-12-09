@@ -126,4 +126,5 @@ theorem ae_summable_infDist_cluster_future_points
   · exact fun _ _ => ⟨z, self_mem_cluster hz⟩
   · exact fun t ht' => hinter t ht' z hz
 
+
 end HarmonicBalls

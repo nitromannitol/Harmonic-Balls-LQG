@@ -76,4 +76,5 @@ theorem cofinalRegularizedClusterIntervals_of_goodScales
     (boundaryMeasureZeroOfCompactClusterStmt_of_steps (clusterOpenLaplacian_proved hI2) h611 h82)
     hAff hCC
 
+
 end HarmonicBalls

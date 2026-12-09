@@ -90,4 +90,5 @@ theorem exists_greenRegular_exhaustion_with_kernel_limit
   exact ⟨V, hopen, hmono, hcover, hcompact, hpole, hregular,
     fun x hx hzx => tendsto_greenFunction_of_exhaustion V hopen hmono hU hUb hcover hz hx hzx⟩
 
+
 end HarmonicBalls

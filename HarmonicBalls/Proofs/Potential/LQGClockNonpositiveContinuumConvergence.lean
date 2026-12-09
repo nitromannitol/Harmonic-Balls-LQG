@@ -443,6 +443,8 @@ theorem exists_uniform_exponents_brownian_weighted_radius_increment_le_riesz_ene
   exact field_radius_increment_le_rate hh hr hrε hεr μ hg hgi (fun z hz => by linarith [hgs z hz])
     hγθ.le hθ.le hA hI
 
+
+
 /-- The zero-insertion annular time-cell second moment has a constant
 independent of the smoothing radius and the Brownian starting point. -/
 theorem exists_uniform_brownian_zero_insertion_annular_cell_sq_le
@@ -492,6 +494,7 @@ theorem exists_uniform_brownian_zero_insertion_annular_cell_sq_le
       rw [lintegral_planarBrownianMotion_interval_pair_enorm_rpow_neg 0 u h _ hu hhpos] at heq
       rw [lintegral_planarBrownianMotion_interval_pair_enorm_rpow_neg x u h _ hu hhpos, heq]
       exact le_of_eq (by ac_rfl)
+
 
 /-- The zero-insertion annular cell moment bound on the field-path product. -/
 theorem exists_uniform_prod_brownian_zero_insertion_annular_cell_sq_le
@@ -562,6 +565,7 @@ theorem exists_uniform_prod_brownian_zero_insertion_annular_cell_sq_le
   filter_upwards [heq b] with ω hω
   rw [hω]
 
+
 /-- The expected maximum zero-insertion annular mesh cell decays uniformly
 in the smoothing radius and Brownian starting point. -/
 theorem exists_uniform_prod_zero_insertion_annular_mesh_max_le
@@ -612,6 +616,7 @@ theorem exists_uniform_prod_zero_insertion_annular_mesh_max_le
   exact lintegral_iSup_le_mesh_rpow_of_aemeasurable (P.prod (planarBrownianMotion x)) hm X hX
     (by norm_num : (1 : ℝ) ≤ 2) C hcell
 
+
 /-- A nonpositive insertion reduces the normalized density in the half-disc. -/
 theorem nonpositive_halfDisc_density_le_zero_insertion
     (h : ℝ → ℂ → ℝ) {γ α ε : ℝ} (z : ℂ)
@@ -640,6 +645,7 @@ theorem nonpositive_halfDisc_density_le_zero_insertion
     ring_nf
   rw [hfactor]
   exact mul_le_of_le_one_left (mul_nonneg (Real.rpow_nonneg hε.le _) (Real.exp_pos _).le) hweight
+
 
 /-- Nonpositive-insertion annular mesh cells have the same uniform maximum
 bound as zero-insertion cells. -/
@@ -684,6 +690,7 @@ theorem exists_uniform_prod_nonpositive_annular_mesh_max_le
           ε ^ (γ ^ 2 / 2) * Real.exp (γ *
             LatticeProb.Gauss.fieldCircleAverage 0 (hcirc p.1) ε z)) (p.2 s.toNNReal))) j
 
+
 /-- The expected maximum inner-ball mesh cell is bounded by the entire
 zero-insertion inner occupation, uniformly over the mesh. -/
 theorem exists_uniform_prod_nonpositive_inner_mesh_max_le
@@ -725,6 +732,7 @@ theorem exists_uniform_prod_nonpositive_inner_mesh_max_le
       dsimp only
       apply lintegral_mono_set
       exact Ioc_subset_Ioc (by positivity) ((div_le_one hm0).2 hjm)
+
 
 /-- The full half-disc mesh maximum has a uniform bound obtained by splitting
 the annulus from the inner ball. -/
@@ -826,6 +834,7 @@ theorem exists_uniform_prod_nonpositive_halfDisc_mesh_max_le
         (∫⁻ p, ⨆ j, I j p ∂(P.prod (planarBrownianMotion x))) := lintegral_add_left' hO _
     _ ≤ _ := add_le_add (houter x α hα hε hεhalf m hm) (hinner x α hα hε hεhalf m hm)
 
+
 /-- The uniform time difference of two half-disc clocks is controlled by
 its time-grid values and the full-disc mesh bound. -/
 theorem exists_uniform_prod_nonpositive_halfDisc_clock_iSup_le_grid
@@ -854,6 +863,7 @@ theorem exists_uniform_prod_nonpositive_halfDisc_clock_iSup_le_grid
     hh x γ α 0 hr hε m hm
   simp only [norm_nonneg, true_and] at hbase
   exact hbase.trans (add_le_add le_rfl (hmesh x α hα hε hεhalf m hm))
+
 
 /-- The nonpositive insertion weight in a same-shell field increment is
 bounded by one uniformly over all occupation submeasures. -/
@@ -918,6 +928,7 @@ theorem exists_uniform_nonpositive_weighted_radius_increment_le_riesz_energy
         show g z = _ from Set.indicator_of_notMem hz _, zero_mul]
   · simp
 
+
 /-- The nonnegative insertion correction is controlled uniformly in time
 by its entire unit-interval occupation. -/
 theorem exists_uniform_annealed_nonpositive_radius_correction_iSup_le
@@ -944,6 +955,7 @@ theorem exists_uniform_annealed_nonpositive_radius_correction_iSup_le
   apply iSup_le
   intro t
   exact lintegral_mono_set (Ioc_subset_Ioc le_rfl t.2.2)
+
 
 /-- A bounded weighted same-shell increment is integrable over the field
 for every submeasure of a unit Brownian occupation measure. -/
@@ -975,6 +987,7 @@ theorem integrable_brownian_weighted_radius_increment_field
     intro z hz
     linarith [hgs z hz]
   exact hh.integrable_integral_increment_scales hr hε zero_lt_one μ hg hgi hgr hgε γ
+
 
 /-- A stopped, weighted radius increment has a jointly measurable
 path-field representative. -/
@@ -1021,6 +1034,7 @@ theorem exists_measurable_brownian_weighted_radius_increment
   refine ⟨F, hF, ?_⟩
   filter_upwards [hHae] with ω hω b
   simp only [F, G, hω, ν]
+
 
 /-- A summable annealed bound controls every bounded weighted same-shell
 increment stopped at a deterministic unit-time horizon. -/
@@ -1140,6 +1154,7 @@ theorem exists_uniform_summable_annealed_weighted_radius_increments
     _ ≤ ∫ b, R n b ∂(planarBrownianMotion x) := integral_mono_ae hsec hRi hbound'
     _ = A n := (hA x n).2
 
+
 /-- The nonpositive insertion weight on the half-disc is measurable,
 bounded by one, and supported in the half-disc. -/
 theorem nonpositive_halfDisc_insertion_weight_properties
@@ -1171,6 +1186,7 @@ theorem nonpositive_halfDisc_insertion_weight_properties
     by_contra hn
     have hnA : z ∉ A := hn
     exact hz (show g z = 0 from Set.indicator_of_notMem hnA _)
+
 
 /-- The half-disc density increment splits into a weighted field increment
 and a correction supported in the smoothing ball. -/
@@ -1206,6 +1222,7 @@ theorem nonpositive_halfDisc_radius_density_increment_split
       Set.indicator_of_notMem (show z ∉ {w : ℂ | ‖w‖ ≤ 1/2} from hz),
       Set.indicator_of_notMem (show z ∉ {w : ℂ | ‖w‖ < ε} from hzε), sub_zero]
 
+
 /-- A continuous density restricted to a measurable subset of the half-disc
 is integrable against any finite spatial measure. -/
 theorem integrable_indicator_continuous_of_halfDisc
@@ -1222,6 +1239,7 @@ theorem integrable_indicator_continuous_of_halfDisc
     exact (hK ⟨z, hzball, rfl⟩).trans (le_max_left K 0)
   · rw [Set.indicator_of_notMem hz, norm_zero]
     exact le_max_right K 0
+
 
 private theorem continuous_fieldCircleAverage_of_continuous
     (h : ℝ → ℂ → ℝ) (α : ℝ) {r : ℝ} (hr : 0 < r) (hc : Continuous (h r)) :
@@ -1292,6 +1310,7 @@ theorem integral_nonpositive_halfDisc_radius_increment_split
   change D.indicator (fun z => Y r z - Y ε z) z = D.indicator U z - B.indicator V z at hs
   simpa only [Set.indicator_sub, Pi.sub_apply] using hs
 
+
 /-- On one field event, every stopped half-disc clock increment splits
 into its weighted field increment and its inner-ball correction. -/
 theorem ae_stopped_halfDisc_radius_increment_split
@@ -1338,6 +1357,7 @@ theorem ae_stopped_halfDisc_radius_increment_split
   change (∫ z, {z : ℂ | (0 : ℝ) ≤ ‖z‖ ∧ ‖z‖ ≤ 1/2}.indicator _ z ∂μ) -
     (∫ z, {z : ℂ | (0 : ℝ) ≤ ‖z‖ ∧ ‖z‖ ≤ 1/2}.indicator _ z ∂μ) = _
   simpa only [norm_nonneg, true_and, hzero'] using hsplit
+
 
 /-- The stopped spatial insertion correction is nonnegative and bounded by
 the nonnegative occupation of the entire unit interval. -/
@@ -1395,6 +1415,7 @@ theorem ae_stopped_nonpositive_radius_correction_le_unit_occupation
   rw [hfull.2]
   apply ENNReal.ofReal_le_ofReal
   exact integral_mono_measure hμ (Filter.Eventually.of_forall hnonneg) hfull.1
+
 
 /-- Same-shell nonpositive half-disc clock differences satisfy an annealed
 geometric field bound plus a small-ball correction, uniformly in the start
@@ -1519,6 +1540,7 @@ theorem exists_uniform_annealed_nonpositive_halfDisc_radius_increment_le
         ∂(P.prod (planarBrownianMotion x))) := lintegral_add_left hFmeas _
     _ ≤ _ := add_le_add hFbound' (hcor x hε hεhalf hεhalf hr hrε)
 
+
 /-- A same-shell half-disc clock supremum has a time-mesh bound with
 explicit geometric field and small-ball terms. -/
 theorem exists_uniform_annealed_nonpositive_halfDisc_radius_iSup_le
@@ -1578,6 +1600,7 @@ theorem exists_uniform_annealed_nonpositive_halfDisc_radius_iSup_le
   have h := hmesh x α hα hr hε hεhalf m hm
   exact h.trans (add_le_add hsum le_rfl)
 
+
 /-- Positive time and radius grid exponents can be chosen below the field,
 small-ball, and mesh decay rates. -/
 theorem exists_nonpositive_halfDisc_grid_exponents {u v β : ℝ}
@@ -1601,6 +1624,7 @@ theorem exists_nonpositive_halfDisc_grid_exponents {u v β : ℝ}
     dsimp [b, c] at *
     linarith
 
+
 /-- The combined time and radius grid rate is summable after shifting the
 dyadic index. -/
 theorem summable_nonpositive_halfDisc_grid_mesh {p β b c A D : ℝ}
@@ -1616,6 +1640,7 @@ theorem summable_nonpositive_halfDisc_grid_mesh {p β b c A D : ℝ}
     hβ hb hc hcp hcp hcβ hA le_rfl hD
   have hs' := (summable_nat_add_iff 1).2 hs
   simpa only [zero_mul, add_zero] using hs'
+
 
 /-- A common positive power absorbs the field, correction, and inner mesh
 rates in the uniform-time estimate. -/
@@ -1664,6 +1689,7 @@ theorem nonpositive_halfDisc_mesh_rate_le
         (C * (m : ℝ≥0∞)^(-β) + (m + 1 : ℝ≥0∞) * (D*W)) := by gcongr
     _ = _ := by ring
 
+
 /-- Finite mesh coefficients convert the nonnegative extended-real rate
 to its real-valued expression. -/
 theorem nonpositive_halfDisc_grid_rate_to_ofReal
@@ -1686,6 +1712,7 @@ theorem nonpositive_halfDisc_grid_rate_to_ofReal
     ← ENNReal.ofReal_rpow_of_pos hm0, ENNReal.ofReal_natCast]
   rw [ENNReal.ofReal_add (by positivity : 0 ≤ (m : ℝ)) (by positivity : (0 : ℝ) ≤ 1),
     ENNReal.ofReal_natCast, ENNReal.ofReal_one]
+
 
 /-- Unit-time same-shell nonpositive clock increments have summable
 expectations over a geometric radius grid. -/
@@ -1764,6 +1791,7 @@ theorem exists_tsum_nonpositive_halfDisc_radius_grid_clock_lt_top
       _ = _ := by dsimp [N, m, e, k]; push_cast; rfl
   · exact hseries.tsum_ofReal_lt_top
 
+
 /-- At every Brownian start, the unit-time radius-grid errors are summable
 on a product-full event. -/
 theorem exists_ae_tsum_nonpositive_halfDisc_radius_grid_clock_lt_top
@@ -1811,6 +1839,7 @@ theorem exists_ae_tsum_nonpositive_halfDisc_radius_grid_clock_lt_top
     simp_rw [lintegral_finsetSum' _ (fun i hi => hS _ i hi)]
     exact hbound x
   exact ae_lt_top' (AEMeasurable.tsum hm) hint.ne
+
 
 private def nonpositiveUnitRationalTime (q : ℚ) : Icc (0 : ℝ) 1 :=
   ⟨min 1 (max (q : ℝ) 0), ⟨le_min (by norm_num) (le_max_right _ _), min_le_left _ _⟩⟩
@@ -1948,6 +1977,7 @@ theorem exists_ae_tsum_nonpositive_halfDisc_shifted_radius_grid_clock_lt_top
   intro i hi
   exact (hω (ContinuousPath.shift j p.2) n i (Nat.lt_succ_iff.mp (Finset.mem_range.mp hi))).symm
 
+
 private theorem nonpositive_ofReal_abs_le_sum_unit_bounds (D : ℝ → ℝ) (hD : D 0 = 0) (B : ℕ → ℝ≥0∞)
     (hB : ∀ (n : ℕ) (t : ℝ), 0 ≤ t → t ≤ 1 →
       ENNReal.ofReal |D ((n : ℝ) + t) - D n| ≤ B n) :
@@ -2061,6 +2091,7 @@ theorem exists_ae_tsum_nonpositive_halfDisc_radius_grid_clock_all_horizons_lt_to
     _ = ∑ j ∈ Finset.range N, ∑' n : ℕ, ∑ i ∈ Finset.range (gridCount c (n+1)+1), B j n i :=
       Summable.tsum_finsetSum (fun _ _ => ENNReal.summable)
     _ < ⊤ := ENNReal.sum_lt_top.mpr (fun j _ => hq j)
+
 
 /-- The jointly measurable dyadic half-disc limit also controls every
 positive radius in each sufficiently small dyadic shell. -/
@@ -2179,6 +2210,7 @@ theorem exists_measurable_nonpositive_halfDisc_clock_shell_limit
   have hhJ := hJ (k-1) hkJ
   rw [Nat.sub_add_cancel hk1] at hhJ
   exact hhJ s hs1 hs2 t ht
+
 
 /-- At each Brownian start, the actual nonpositive half-disc clocks converge
 locally uniformly as the positive smoothing radius tends to zero, to the

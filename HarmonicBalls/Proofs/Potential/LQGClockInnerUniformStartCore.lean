@@ -108,6 +108,7 @@ theorem exists_uniform_inner_inserted_density_le {Ω : Type*} [MeasurableSpace �
       simp only [sub_zero]
     _ ≤ _ := hbound x 0 δ hδ
 
+
 /-- Occupation of a small disc, uniformly over the start and the centre. -/
 theorem exists_planarBrownianMotion_unit_ball_occupation_le_uniform {p : ℝ}
     (hp0 : 0 < p) (hp : p < 2) :

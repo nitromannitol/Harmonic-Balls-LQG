@@ -154,6 +154,7 @@ theorem closure_11_15
   firstPass_11_15_corrected hCM hMet hWSC
     (lqgMetricExponentPositive_of_inputs hExists affineInvariance_proved_input) hAx
 
+
 /-- **Closure of Lemma 11.6** (`AnnulusMassBoundByHarmonicChainStmt`, `firstPass_11_6`). Paper-owned hypotheses:
 `AnnulusMassBoundByOdometerStmt` (Lemma 6.8) and `OdometerBoundByAnnulusMassStmt` (Lemma 6.10), discharged by the
 `closure_6_8`, `closure_6_10` (`FirstPass/Closure/Sec6.lean`); `BoundaryMeasureZeroOfCompactClusterStmt`
@@ -346,6 +347,7 @@ theorem closure_11_17
     (closure_11_16 hAx hK1 hholder hEx hWeyl hNa0 hNa hCM hWSC hMet hExists hMass hShift hFD
       hDC hCMT hPos10 hMassM hSupM hFin hW hM1 hM2 hM hDiam hMk)
     hAx hCM hWSC hMet hMass hK1 hN2
+
 
 /-- **Closure of Lemma 11.12, corrected form** (`CorrectedLemma11_12Stmt`, `HarmonicBalls.S11m.Final11_12.firstPass_11_12_final`). The paper-owned hypothesis `SmallMetricDiameterLargeMassStmt` (Proposition 11.9) is discharged by
 `closure_11_9`. Remaining: the FROZEN inputs of the theorem (hAx, hLen, hN2, hLoc, hCanon, hNonat, hExists, hfr, hmass,

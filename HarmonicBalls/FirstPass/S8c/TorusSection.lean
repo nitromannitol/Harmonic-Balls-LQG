@@ -40,4 +40,5 @@ theorem torusGoodLevel_section_failure_le {Ω : Type*} [MeasurableSpace Ω] (P :
   simp only [dyadicScale_zero_eq_one, hfp, not_and] at hmem ⊢
   exact hmem
 
+
 end HarmonicBalls

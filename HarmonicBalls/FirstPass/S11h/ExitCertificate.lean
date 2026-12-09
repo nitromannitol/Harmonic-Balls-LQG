@@ -81,6 +81,7 @@ theorem first_conjunct_of_certificate {D : ℂ → ℂ → ℝ} (hD : IsEuclidea
   refine lt_of_le_of_lt ?_ (lt_of_lt_of_le hcert (iInf_internalMetric_le_ofReal_setDist hD hQ hclO hQ' hQ'ne hfr))
   exact iSup₂_mono fun x _ => internalMetric_mono_set hO' 0 x
 
+
 /-- The second conjunct of `Ẽ₁` (`pinchFirstEvent`), from a certificate: the internal diameter of the set is below the
 internal distances from `0` to the circle `∂B_δ` inside `O ⊇ closure B_δ`; the set distance from `0` to `∂B_δ` is
 its exit lower bound (`frontier (ball 0 δ) = sphere 0 δ`). -/
@@ -94,5 +95,6 @@ theorem second_conjunct_of_certificate {D : ℂ → ℂ → ℝ} (hD : IsEuclide
   rw [frontier_ball (0 : ℂ) hδ.ne'] at hL
   simp only [iInf_singleton] at hL
   exact lt_of_lt_of_le hcert hL
+
 
 end HarmonicBalls

@@ -76,4 +76,5 @@ theorem ae_eventually_frequency_of_birkhoff (hB : BirkhoffPointwiseErgodic.{u}) 
   filter_upwards [hB Y ν T f hT herg hf hbd] with y hy
   exact eventually_block_sum_ge_of_average_tendsto (fun n => f (T^[n] y)) _ ζ hmean hy
 
+
 end HarmonicBalls

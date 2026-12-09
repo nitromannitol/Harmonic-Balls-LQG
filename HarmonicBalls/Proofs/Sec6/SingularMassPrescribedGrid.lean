@@ -66,6 +66,7 @@ theorem scaled_common_criterionThree_count_of_sqrt
       _ ≤ U.ncard := Set.ncard_le_ncard hsub hfin
   exact h.trans (by exact_mod_cast hcard)
 
+
 /-- For a countable family of physical scales, singular-mass-typical centres
 and a nearby prescribed-grid centre share many good radii eventually along dyadic
 windows. The displacement constant may depend on the physical scale. -/

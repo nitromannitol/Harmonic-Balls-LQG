@@ -88,4 +88,5 @@ theorem exists_common_goodAnnulus_fineGrid_smallTolerance
   simp only [T, Set.mem_ofPred_eq, and_assoc] at hcount
   exact_mod_cast hcount
 
+
 end HarmonicBalls.Section6

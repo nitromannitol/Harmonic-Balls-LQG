@@ -8,6 +8,7 @@ public import HarmonicBalls.Proofs.Sec11.ClosureScales.MollifiedLogCircleLimit
 /-!
 # Deterministic continuous-addition limit of mollified circle averages
 
+
 Let `rho : ℂ → ℝ` be even, nonnegative and smooth, with `tsupport rho ⊆ closedBall 0 1` and `∫ rho = 1`.
 For `e > 0` the literal kernel `(e ^ 2) ^ (-1) * rho (e ^ (-1) • (x - v))` is the mollifier
 `mollifierAt rho e (x - v)`, an approximate identity at scale `e`. For a continuous `u : ℂ → ℝ`, `r > 0`

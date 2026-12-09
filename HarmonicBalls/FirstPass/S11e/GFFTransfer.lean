@@ -4,6 +4,7 @@ public import HarmonicBalls.Defs.GFF
 
 @[expose] public section
 
+
 /-!
 # Transfer of the whole-plane GFF to a Type-0 carrier
 
@@ -154,5 +155,6 @@ theorem isWholePlaneGFF_carrierMap {Ω : Type*} [MeasurableSpace Ω] {P : Measur
     rw [← hG.covariance_eq o o' ho ho']
     exact covariance_congr_ae P (hae o).symm (hae o').symm
   · exact Filter.Eventually.of_forall fun y => y.circ_cont
+
 
 end HarmonicBalls

@@ -131,6 +131,7 @@ theorem lintegral_annular_inserted_mass_sq_le_riesz
           exact lintegral_const_mul C (hk1 z)
     _ = _ := lintegral_const_mul C hk.lintegral_prod_right'
 
+
 /-- Pulling the annular density back along a measurable path preserves the
 second-moment bound, with the path's pair energy on the right. -/
 theorem lintegral_annular_inserted_path_sq_le_riesz

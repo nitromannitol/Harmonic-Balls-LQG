@@ -69,6 +69,7 @@ theorem IsEuclideanLengthMetric.continuous_dist_fix_left {D : ℂ → ℂ → �
   rw [Real.dist_eq, abs_lt]
   constructor <;> linarith
 
+
 theorem two_point_le_curveLength {D : ℂ → ℂ → ℝ} (p : ℝ → ℂ) {a b : ℝ} (hab : a ≤ b) :
     ENNReal.ofReal (D (p b) (p a)) ≤ curveLength D p a b := by
   have hmono : Monotone (fun i : ℕ => if i = 0 then a else b) := by
@@ -1217,6 +1218,7 @@ theorem IsEuclideanLengthMetric.weylScaling_innerDist_le_direct {D : ℂ → ℂ
     exact hC
   rw [← hcongr]
   exact le_of_forall_ofReal_mul_le hCfin hρ
+
 
 /-- Derivation of `WeylMetricCompositionContinuousOuterFrozen` (FirstPass/Frozen/S11j.lean:117). -/
 theorem weylMetricCompositionContinuousOuter_derived : WeylMetricCompositionContinuousOuterFrozen := by

@@ -137,4 +137,5 @@ theorem exists_scaled_ball_criterion_of_compact_diameter_moments
   intro n
   exact (scaledBallDiameterWithScale_lintegral_le_compact P D hcirc s ξ ε c a n i).trans (hbound n)
 
+
 end HarmonicBalls

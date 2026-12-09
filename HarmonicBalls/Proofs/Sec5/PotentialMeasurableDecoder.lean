@@ -340,4 +340,5 @@ theorem jointRegularizedClusterScaleInvariance_of_volumeGrowth
   simpa only [regularizedCluster, closure_smul₀' (inv_ne_zero hk.ne'),
     interior_smul₀ (inv_ne_zero hk.ne')] using hreg
 
+
 end HarmonicBalls

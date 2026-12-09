@@ -199,4 +199,5 @@ theorem IsEuclideanLengthMetric.cumulative_curveLength_lipschitzOn
       abs_of_nonneg (sub_nonneg.mpr hba)]
     exact hbound
 
+
 end HarmonicBalls

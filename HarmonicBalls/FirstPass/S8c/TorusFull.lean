@@ -51,4 +51,5 @@ theorem torusPhaseTail_of_dilation (hB : BirkhoffPointwiseErgodic.{u}) {Ω : Typ
       (ENNReal.ofReal (ζ / 2)) hbound θ)
     (fun n => torusGoodLevel β N₀ a b C₁m C₁p C₂m C₂p C₃ m n ν) hid
 
+
 end HarmonicBalls

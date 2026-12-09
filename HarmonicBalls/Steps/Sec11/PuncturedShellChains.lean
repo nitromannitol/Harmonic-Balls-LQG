@@ -105,4 +105,5 @@ theorem IsEuclideanLengthMetric.internalMetric_sdiff_zero_eq_of_summable_shells
   hD.internalMetric_sdiff_zero_eq_of_small_detours hx hy
     (hD.small_detours_of_summable_shells V A z c hz hdiam hsum hcover)
 
+
 end HarmonicBalls

@@ -43,4 +43,5 @@ theorem harmonicBallLocalSet_of_harnack_and_compactBoundary
       (harmonicBallBoundarySubset_of_volumeGrowth hI2)
       (regularOpenEqOfAEEq_of_volumeGrowth hI2)) hmeasure
 
+
 end HarmonicBalls

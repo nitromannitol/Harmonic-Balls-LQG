@@ -69,4 +69,5 @@ theorem ae_isEuclideanLengthMetric_of_isLQGMetricOfField_zero {Ω : Type} [Measu
   rw [hω1]
   exact hω2
 
+
 end HarmonicBalls

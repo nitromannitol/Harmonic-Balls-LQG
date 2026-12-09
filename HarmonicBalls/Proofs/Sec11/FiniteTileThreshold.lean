@@ -49,6 +49,7 @@ theorem exists_positive_measure_finite_tiles_internal_distance_bound
       · exact (hω.2 x hx y hy).trans_le (by exact_mod_cast le_max_right m n)
       · exact (hω.1.2 j hj x hx y hy).trans_le (by exact_mod_cast le_max_left m n)
 
+
 /-- If a measurable mass event has positive conditional probability, then
 every positive outside event contains a positive-probability seed with that
 mass event and one finite bound for all tiles. The bound may depend on the

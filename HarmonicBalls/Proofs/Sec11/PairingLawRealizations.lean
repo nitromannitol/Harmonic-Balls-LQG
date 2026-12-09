@@ -86,4 +86,5 @@ theorem localFieldPairings_shifted_ac_of_dominated_gff
   rw [← wholePlaneGFF_localFieldPairings_map_eq hS hQ α U]
   exact hPS.map hp
 
+
 end HarmonicBalls

@@ -122,6 +122,7 @@ lemma measurable_rootShiftOutput {Ω : Type u} [MeasurableSpace Ω] {P : Measure
   rw [hfun]
   exact (measurable_rootOutputOfProfile T γ hSelM r z).comp hpp
 
+
 /-- `extPos` of a joint-sample circle component is the rooted profile of its underlying function. -/
 lemma rootOutputOfProfile_extPos (T : ProfileDecoderDerived.TestFamily) (γ : ℝ)
     (Sel : (ℝ → ℂ → ℝ) → C(CircleParameter, ℝ)) (r : ℝ) (z : ℂ) (c : ℝ → ℂ → ℝ) :

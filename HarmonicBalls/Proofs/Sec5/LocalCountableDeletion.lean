@@ -289,6 +289,7 @@ theorem leastSupersolutionOn_le_local_countable_punctured
     exact leastSupersolutionOn_le_of_mem
       (local_countable_punctured_supersolution_mem_domain hμ hU hUb hKc hK hqc hq ht hw) hx hxz
 
+
 /-- A full-domain supersolution has arbitrarily close competitors after
 removing a locally countable closed set. -/
 theorem leastSupersolutionOn_sdiff_le_supersolution_of_local_countable
@@ -432,6 +433,7 @@ theorem closure_clusterOn_sdiff_of_local_countable
   intro x hx
   exact ⟨hx.1, hx.2.1⟩
 
+
 /-- Green functions are unchanged by relatively closed, locally countable
 deletions at points remaining in the domain. -/
 theorem greenFunction_sdiff_of_relative_countable
@@ -486,6 +488,7 @@ theorem closure_clusterOn_sdiff_of_relative_countable
   have hc := closure_clusterOn_sdiff_of_local_countable hμ hU hUb hUR isClosed_closure
     (by simpa only [closure_inter_eq_inter_of_isOpen_sdiff hD] using hK) hqc hq ht (heq ▸ hz) hw hopenU
   simpa only [heq] using hc
+
 
 /-- A compactly contained punctured-domain cluster determines the regularized
 family, without requiring admissibility of the punctured-domain infimum. -/
@@ -697,6 +700,7 @@ theorem IsLQGLimit.regularizedFamily_eq_of_sdiff_local_countable_or
     hKc hK (hμlim.restrict_eq hνlim (hU.sdiff hKc) hloc)
     hqc hq ht hz hw hopenU hΛ hΛ' hcl
 
+
 /-- Compact containment of the cluster after a relatively closed deletion
 gives its closure as the closure of the regularized family. -/
 theorem regularizedFamily_closure_eq_clusterOn_sdiff_of_relative_countable
@@ -794,5 +798,6 @@ theorem IsLQGLimit.regularizedFamily_eq_of_relative_countable
       closure (clusterOn μ (U \ K) z t) ⊆ U \ K) : Λ t = Λ' t :=
   regularizedFamily_eq_of_restrict_eq_of_relative_countable hμ hν hVμ hVν hU hUb hUR
     hD hK (hμlim.restrict_eq hνlim hD hloc) hqc hq ht hz hw hopenU hΛ hΛ' hcl
+
 
 end HarmonicBalls

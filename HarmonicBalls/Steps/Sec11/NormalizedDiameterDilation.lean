@@ -96,4 +96,5 @@ theorem IsWholePlaneGFF.scaledCompactInternalDiameter_lintegral_le_of_affine
         hAff 𝔇 h𝔇 K U (Real.exp_pos _))
     _ ≤ B := hmom n
 
+
 end HarmonicBalls

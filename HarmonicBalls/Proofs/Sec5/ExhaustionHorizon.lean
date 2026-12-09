@@ -160,4 +160,5 @@ theorem exists_fieldLocal_horizons_diverging_of_open_exhaustion
   exact ⟨(hKω z).1, (hKω z).2.1, (hKω z).2.2.2.1,
     (hKω z).2.2.2.2.1.trans htop, by simpa only [htop] using (hKω z).2.2.2.2.2⟩
 
+
 end HarmonicBalls

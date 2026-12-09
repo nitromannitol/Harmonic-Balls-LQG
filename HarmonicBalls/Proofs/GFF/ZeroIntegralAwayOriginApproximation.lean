@@ -297,4 +297,5 @@ theorem zeroIntegralAwayOriginApproximation {φ : ℂ → ℝ}
     (fun n => h.integral_pairing_sub_sq_le_schur hφ (hψ n) hφzero (hψzero n) hS
       (hsupp n)) hbound
 
+
 end HarmonicBalls

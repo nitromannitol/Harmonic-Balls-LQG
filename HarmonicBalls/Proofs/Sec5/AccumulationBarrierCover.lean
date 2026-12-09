@@ -124,4 +124,5 @@ theorem exists_cappedGreenBarrier_cover_of_locally_finite_accumulation
       exact ⟨hy.1, hy.2, hyW⟩
     linarith [hcover₂ y (hJ₂W hyJ)]
 
+
 end HarmonicBalls

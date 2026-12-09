@@ -70,4 +70,5 @@ theorem canonicalMetricMeasureObservable_map_eq
   · apply Subtype.ext
     exact hω.2.trans hω'.2.symm
 
+
 end HarmonicBalls

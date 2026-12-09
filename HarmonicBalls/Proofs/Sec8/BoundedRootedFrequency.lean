@@ -218,6 +218,7 @@ theorem IsWholePlaneGFF.exists_ball_frequency_certificate
     ε hε.1 S hcount hgen hpi hsets f hf hlim N₀ a b C₁m C₁p C₂m C₂p C₃ m ζ ha
   exact ⟨ε, hε, E, hE, hEae⟩
 
+
 /-- A single measurable field/root event represents the frequency at almost
 every point of the regular LQG measure over the entire plane. Positive mass
 in the unit ball supplies positive mass in each ball of the covering. -/

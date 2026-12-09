@@ -81,4 +81,5 @@ theorem IsEuclideanLengthMetric.pinchConstrainedPaths_of_radial_gaps
   intro w hw
   exact hD.center_to_complement_lower_bound hnonneg (by norm_num) (by norm_num) hw
 
+
 end HarmonicBalls

@@ -79,6 +79,7 @@ theorem pinch_outer_strict_metricDistance
   dsimp [ε] at hpath'
   linarith
 
+
 /-- The pinch event gives the strict outer metric obstruction. -/
 theorem pinchPointEvent_outer_strict_metricDistance
     (μ : Measure ℂ) (D : ℂ → ℂ → ℝ) (U T Q' Q : Set ℂ)

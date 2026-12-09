@@ -126,6 +126,7 @@ theorem lscRegularization_shifted_infimum_eq_of_contact
   filter_upwards [hfc.eventually (Ioi_mem_nhds (show f x - ε < f x by linarith))] with y hy _
   exact hy.le
 
+
 /-- Away from the pole, the regularized shifted infimum still dominates the
 shifted Green obstacle. -/
 theorem shifted_obstacle_le_lscRegularization_shifted_infimum
@@ -165,6 +166,7 @@ theorem shifted_obstacle_le_lscRegularization_shifted_infimum
   dsimp [β, f] at *
   linarith
 
+
 /-- The pointwise minimum of two general-domain competitors is again a
 competitor. -/
 theorem min_mem_supersolutionsOn
@@ -180,6 +182,7 @@ theorem min_mem_supersolutionsOn
       (h₂.1.mono subset_closure) (hq.1.mono subset_closure) hq.2 h₂.2.1
   · intro x hx hxz
     exact le_min (h₁.2.2 x hx hxz) (h₂.2.2 x hx hxz)
+
 
 /-- The Poisson kernel admits the classical lower Harnack bound in a disc. -/
 theorem poissonKernel_ge_harnack_factor {c x ζ : ℂ} {ρ : ℝ}
@@ -207,6 +210,7 @@ theorem poissonKernel_ge_harnack_factor {c x ζ : ℂ} {ρ : ℝ}
   apply (div_le_div_iff₀ hsum hden).2
   have hh := mul_le_mul_of_nonneg_left hsq hfac
   nlinarith [sq_nonneg (ρ + ‖x - c‖)]
+
 
 /-- Harnack's lower estimate for a Poisson integral whose boundary values
 are bounded below by a constant. -/
@@ -248,6 +252,7 @@ theorem discPoissonIntegral_sub_lower_bound {φ : ℂ → ℝ} {c x : ℂ} {ρ L
     simp only [smul_eq_mul, mul_one, discPoissonIntegral]
   rw [havg, hdiff c (mem_ball_self hρ), hdiff x hx] at hle
   exact hle
+
 
 /-- A Poisson modification of a shifted competitor remains admissible when
 a constant majorizes the obstacle in the disc and is below its boundary data. -/
@@ -333,6 +338,7 @@ theorem exists_poisson_modified_supersolutionOn
   rw [poissonModification_of_mem hy]
   ring
 
+
 /-- On a disc with a constant barrier, the shifted frozen infimum is the
 greatest lower bound of the Poisson integrals of shifted competitors. -/
 theorem isGLB_poissonIntegrals_shifted_supersolutionsOn
@@ -386,6 +392,7 @@ theorem isGLB_poissonIntegrals_shifted_supersolutionsOn
         linarith
     change a ≤ leastSupersolutionOn μ U z t x + q x
     linarith
+
 
 /-- The lower semicontinuous regularization of the shifted frozen infimum is
 superharmonic, even when the domain boundary is irregular. -/
@@ -455,6 +462,8 @@ theorem isSuperharmonicOn_shifted_infimum_of_lowerSemicontinuous
     exact hy.le
   exact (isSuperharmonicOn_lscRegularization_shifted_infimum hμ hR hV hU hsub hz ht).congr heq
 
+
+
 /-- Strict separation of the regularized envelope from the obstacle gives a
 constant barrier on a sufficiently small disc. -/
 theorem exists_constant_barrier_of_strict_regularized_noncontact
@@ -507,6 +516,7 @@ theorem exists_constant_barrier_of_strict_regularized_noncontact
   · intro y hy _
     exact (hδsub (hcb (ball_subset_closedBall hy))).2.1.le
 
+
 /-- The shifted obstacle tends to minus infinity at the pole, so a constant
 barrier exists there without assuming regularity of the infimum. -/
 theorem exists_constant_barrier_at_pole
@@ -535,6 +545,7 @@ theorem exists_constant_barrier_at_pole
   · intro y hy hyz
     exact ((hδsub (hcb (ball_subset_closedBall hy))).2 hyz).le
 
+
 /-- The shifted frozen infimum has a Poisson-integral representation on a
 small disc about the pole. -/
 theorem exists_poisson_infimum_disc_at_pole
@@ -549,6 +560,7 @@ theorem exists_poisson_infimum_disc_at_pole
   obtain ⟨ρ, L, hρ, hdisc, hb, ho⟩ := exists_constant_barrier_at_pole hμ hR hV hU hsub hz ht
   exact ⟨ρ, hρ, hdisc, fun x hx =>
     isGLB_poissonIntegrals_shifted_supersolutionsOn hμ hR hV hU hsub hz ht.le hρ hdisc hb ho hx⟩
+
 
 /-- Superharmonicity of the shifted frozen infimum is sufficient for both
 interior conclusions. This isolates the local envelope step. -/
@@ -644,6 +656,7 @@ theorem continuousAt_shifted_infimum_of_constant_barrier
         (hU.mem_nhds hcU)).upperSemicontinuousAt
   exact continuousAt_iff_lower_upperSemicontinuousAt.2 ⟨hl, hu⟩
 
+
 /-- At every off-pole point the shifted obstacle admits an arbitrarily small
 constant barrier error against the shifted infimum. -/
 theorem exists_approximate_constant_barrier_off_pole
@@ -698,6 +711,7 @@ theorem exists_approximate_constant_barrier_off_pole
   · intro y hy _
     exact (hδsub (hcb (ball_subset_closedBall hy))).2.1.le
 
+
 /-- The shifted infimum is continuous at the pole. -/
 theorem continuousAt_shifted_infimum_at_pole
     {μ : Measure ℂ} (hμ : IsLocallyFiniteMeasure μ) {R βm βp : ℝ}
@@ -707,6 +721,7 @@ theorem continuousAt_shifted_infimum_at_pole
     ContinuousAt (fun y => leastSupersolutionOn μ U z t y + greenPotentialBall μ R y) z := by
   obtain ⟨ρ, L, hρ, hd, hb, ho⟩ := exists_constant_barrier_at_pole hμ hR hV hU hsub hz ht
   exact continuousAt_shifted_infimum_of_constant_barrier hμ hR hV hU hsub hz ht.le hρ hd hb ho
+
 
 /-- A nonnegative constant may be added to a supersolution. -/
 theorem supersolutionsOn_add_nonneg_const {μ : Measure ℂ} {U : Set ℂ}
@@ -777,6 +792,7 @@ theorem shifted_infimum_lower_bound_of_approximate_barrier
   dsimp [f, q, k] at *
   linarith
 
+
 /-- The shifted general-domain infimum is lower semicontinuous in the interior. -/
 theorem lowerSemicontinuousOn_shifted_infimum
     {μ : Measure ℂ} (hμ : IsLocallyFiniteMeasure μ) {R βm βp : ℝ}
@@ -819,5 +835,9 @@ theorem general_domain_interior_infimum_regularity
   apply interior_regularity_of_shifted_superharmonic hμ hR hV hU hsub hz ht.le
   exact isSuperharmonicOn_shifted_infimum_of_lowerSemicontinuous hμ hR hV hU hsub hz ht.le
     (lowerSemicontinuousOn_shifted_infimum hμ hR hV hU hsub hz ht)
+
+
+
+
 
 end HarmonicBalls

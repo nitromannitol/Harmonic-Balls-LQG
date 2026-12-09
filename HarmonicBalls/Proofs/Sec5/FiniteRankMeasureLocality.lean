@@ -63,4 +63,5 @@ theorem IsLQGLimit.regularizedFamily_eq_of_finiteRank_deletion
   regularizedFamily_eq_of_restrict_sdiff_finiteRank hμ hν hVμ hVν hU hK
     (hμlim.restrict_eq hνlim (hU.sdiff hKc) hloc) ht hΛ hΛ' hcl
 
+
 end HarmonicBalls

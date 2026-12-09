@@ -117,4 +117,5 @@ theorem continuousOn_transposed_greenIntegral_of_finite_source
     ContinuousOn (fun x => ∫ y, greenFunction V y x ∂ν) U :=
   (harmonicOnNhd_transposed_greenIntegral_of_finite_source hV hVb hνV hU hUV hνU).continuousOn
 
+
 end HarmonicBalls

@@ -86,4 +86,5 @@ theorem continuousOn_greenPotential_translatedDisc_on_source_free_open
   (harmonicOnNhd_greenPotential_translatedDisc_of_source_free_open
     hK hKB hν hU hUB hνU).continuousOn
 
+
 end HarmonicBalls

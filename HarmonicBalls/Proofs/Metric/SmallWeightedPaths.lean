@@ -590,4 +590,6 @@ theorem IsEuclideanLengthMetric.uniform_weylScaling_small_closedBall
   exact (hD.weylScaling_le_smallPathCost_tail hr hanti hrlim hL hsL hsU hdiam i hx).trans
     (ENNReal.ofReal_le_ofReal (hN i hi).le)
 
+
+
 end HarmonicBalls

@@ -14,6 +14,7 @@ smooth bounded domain inside a ball and every nonempty compact subset of the dom
 This supplies the positivity part of the fine-support argument.
 -/
 
+
 namespace HarmonicBalls.Section6
 
 open MeasureTheory Metric Set Filter

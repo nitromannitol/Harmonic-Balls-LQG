@@ -50,4 +50,5 @@ theorem lintegral_normalized_diameter_le_of_scale_ratio
     _ = A * (∫⁻ ω, F ω / (c * B ω) ∂P) := lintegral_const_mul' A _ hAtop
     _ ≤ A * C := by gcongr
 
+
 end HarmonicBalls

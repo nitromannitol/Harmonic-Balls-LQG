@@ -71,4 +71,5 @@ theorem IsWholePlaneGFF.identDistrib_lqgMeasure_metric_of_common_observable
   exact ((IdentDistrib.of_ae_eq hd.aemeasurable_fst heq).symm.trans hd).trans
     (IdentDistrib.of_ae_eq hd.aemeasurable_snd heq')
 
+
 end HarmonicBalls

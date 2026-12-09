@@ -65,4 +65,5 @@ theorem IsCorrectedPinchConfiguration.exists_outside_internal_baseMetric_on_comp
     rw [hz]
     simp [B]
 
+
 end HarmonicBalls

@@ -84,6 +84,7 @@ theorem general_clusterOn_harmonic_quadrature_of_hasLaplacian
     smul_eq_mul, hφK (subset_closure hzΛ), integral_congr_ae hae] at heq
   linarith
 
+
 /-- Harmonic quadrature for the actual cluster and frontier obstacle mass. -/
 theorem general_clusterOn_harmonic_quadrature
     {μ : Measure ℂ} (hμ : IsLocallyFiniteMeasure μ) {R βm βp : ℝ}
@@ -177,6 +178,7 @@ theorem general_clusterOn_smooth_laplacian_quadrature_of_hasLaplacian
   rw [integral_smul_measure, integral_dirac, ENNReal.toReal_ofReal ht.le,
     smul_eq_mul, hφK (subset_closure hzΛ), integral_congr_ae hae] at heq
   linarith
+
 
 /-- Smooth Laplacian-positive tests satisfy quadrature inequality for the obstacle mass. -/
 theorem general_clusterOn_smooth_laplacian_quadrature

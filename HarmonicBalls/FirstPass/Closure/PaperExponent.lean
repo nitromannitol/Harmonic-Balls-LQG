@@ -183,4 +183,5 @@ theorem closure_1_2_paperExponent
     hN2 hμW hCanon hNonat hExists hfr hmass hCMAbs hCMRew hComp hMf hDiam hMk hholder hShift hFD hDC hCMT
     hPos10 hMassM hSupM hFin hWIC hM1 hM2 hId hTor
 
+
 end HarmonicBalls.Closure

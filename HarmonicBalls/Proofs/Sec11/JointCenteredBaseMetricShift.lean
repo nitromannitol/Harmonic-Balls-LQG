@@ -93,4 +93,5 @@ theorem IsWholePlaneGFF.exists_joint_measure_centered_baseMetric_shift_decoder
   · funext n
     exact hg' n
 
+
 end HarmonicBalls

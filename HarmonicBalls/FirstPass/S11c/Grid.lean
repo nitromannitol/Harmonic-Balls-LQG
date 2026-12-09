@@ -96,6 +96,7 @@ lemma exists_cell_in_box {h : ℝ} (hh : 0 < h) {A₁ A₂ : ℤ} (hA : A₁ + 1
       rw [this]
       nlinarith
 
+
 /-- A point of `[A₁h, A₂h]` outside `gridXs J h` lies in a unit cell `[Xh, (X+1)h] ⊆ [A₁h, A₂h]` that is not
 `gridAint`. -/
 lemma exists_cell_of_not_mem_gridXs {J : Set ℤ} {h : ℝ} (hh : 0 < h) {A₁ A₂ : ℤ} (hA : A₁ + 1 ≤ A₂)

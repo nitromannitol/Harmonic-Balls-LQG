@@ -57,4 +57,5 @@ theorem exists_measurable_metric_ae_eq_of_isLQGMetricOfField_zero {Ω : Type} [M
     rw [← h2]
     exact h1
 
+
 end HarmonicBalls

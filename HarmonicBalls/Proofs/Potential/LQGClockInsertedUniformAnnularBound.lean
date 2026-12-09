@@ -63,4 +63,5 @@ theorem exists_summable_uniform_inserted_annular_increment_bound
         B b * Real.exp (Real.log ((2 : ℝ)⁻¹ ^ (n+1))*e) ∂(planarBrownianMotion x) := hb
     _ = _ := by rw [integral_add (hAi.mul_const _) (hBi.mul_const _), integral_mul_const, integral_mul_const]
 
+
 end HarmonicBalls

@@ -92,4 +92,5 @@ theorem continuousOn_greenPotential_univ_of_source_free_open
     ContinuousOn (greenPotential univ ν) U :=
   (harmonicOnNhd_greenPotential_univ_of_source_free_open hK hν hU hνU).continuousOn
 
+
 end HarmonicBalls

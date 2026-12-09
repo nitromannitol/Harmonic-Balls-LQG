@@ -167,4 +167,7 @@ theorem local_decoder_weyl_eq_of_constOn
   exact (normalized_localMetricMeasure_weyl_eq_of_constOn hD ξ γ g hV hVU hg
     hE hscale x y b μ hB hR hBU hRU).symm
 
+
+
+
 end HarmonicBalls

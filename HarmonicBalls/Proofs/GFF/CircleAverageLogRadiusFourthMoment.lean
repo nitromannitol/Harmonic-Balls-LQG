@@ -76,4 +76,5 @@ theorem IsWholePlaneGFF.integral_logRadius_circle_increment_fourth_le
   simpa only [(show Even 4 by decide).pow_abs] using
     (h.integral_logRadius_circle_increment_fourth s t).le
 
+
 end HarmonicBalls

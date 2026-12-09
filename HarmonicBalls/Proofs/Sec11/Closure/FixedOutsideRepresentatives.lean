@@ -144,4 +144,5 @@ theorem fixed_outside_green_rep {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω
       (ae_lqgMeasure_annulus_ne_top hgff hμ) hpos M
   exact ⟨b, hb.mono (comap_localModConstPairings_outside_le_fixedPinnedSigma hC) le_rfl, hbe⟩
 
+
 end HarmonicBalls

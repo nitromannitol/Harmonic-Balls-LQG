@@ -336,6 +336,7 @@ theorem IsWholePlaneGFF.ae_isCompact_closedBall_inserted_univ
   rw [heq]
   exact hcompact
 
+
 /-- All positive spatial rescalings and positive multiples of the inserted
 metric have compact closed balls on one event, in any universe. -/
 theorem IsWholePlaneGFF.ae_isCompact_closedBall_inserted_rescale_univ

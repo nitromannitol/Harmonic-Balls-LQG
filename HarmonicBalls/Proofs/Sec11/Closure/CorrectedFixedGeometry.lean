@@ -20,6 +20,7 @@ form a connected subset of `B₇ \ (cl B_{2δ}(Q) ∪ cl B_{2δ}(W))` that conta
 
 namespace HarmonicBalls
 
+
 open Metric Set
 
 /-- `V = B_{.02}(1.5)`. -/
@@ -451,5 +452,6 @@ theorem isCorrectedPinchConfiguration_fixed :
 theorem exists_isCorrectedPinchConfiguration :
     ∃ (U V W T Q' Q : Set ℂ) (δ : ℝ), IsCorrectedPinchConfiguration U V W T Q' Q δ :=
   ⟨fixedU, fixedV, fixedW, fixedT, fixedQ', fixedQ, fixedDelta, isCorrectedPinchConfiguration_fixed⟩
+
 
 end HarmonicBalls

@@ -56,6 +56,7 @@ theorem summable_pow_mul_exp_neg_sq {A c : ℝ} (hA : 0 < A) (hc : 0 < c) :
       dsimp [M, q]
       rw [Real.exp_add, mul_comm (-c / 2) (n : ℝ), Real.exp_nat_mul]
 
+
 /-- Gaussian radial tails give simultaneous eventual control at all points of
 any spatial grids whose cardinalities have at most exponential growth. -/
 theorem ae_eventually_grid_radial_oscillation

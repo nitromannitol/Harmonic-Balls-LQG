@@ -129,4 +129,5 @@ theorem hasLaplacian_weighted_transposedGreen {V : Set ℂ}
   filter_upwards [hae] with x hx
   exact hx.2.symm
 
+
 end HarmonicBalls

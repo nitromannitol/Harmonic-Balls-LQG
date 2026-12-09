@@ -277,4 +277,5 @@ theorem exists_isPinchPointConfiguration :
     ∃ U T Q' Q : Set ℂ, IsPinchPointConfiguration U T Q' Q :=
   ⟨fixedU, fixedT, fixedQ', fixedQ, isPinchPointConfiguration_fixed⟩
 
+
 end HarmonicBalls

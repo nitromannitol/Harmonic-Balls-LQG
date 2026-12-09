@@ -232,4 +232,5 @@ theorem isLipschitzDomain_satisfiesConeCondition {A : Set ℂ} (hA : IsLipschitz
 
 end FirstPassS11
 
+
 end HarmonicBalls

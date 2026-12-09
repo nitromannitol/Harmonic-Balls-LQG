@@ -158,4 +158,7 @@ theorem IsEuclideanLengthMetric.internalMetric_weylScaling_twice_eq_of_eqOn
   apply hE.weylScaling_internalMetric_eq_of_local_eq hF hξ k hk hl hu hEk hFk hU
   exact fun z hz => hD.weylScaling_locally_eq_of_eqOn hE hF ξ f g hEscale hFscale hU hfg z hz
 
+
+
+
 end HarmonicBalls

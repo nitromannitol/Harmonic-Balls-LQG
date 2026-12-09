@@ -69,4 +69,5 @@ theorem singular_translated_failure_le {Ω : Type u} [MeasurableSpace Ω] (P : M
       (translated_density_bounds (ν ω) (lam ω) γ q hωW).2 hr)
   exact (measure_mono_ae hae).trans hreg
 
+
 end HarmonicBalls

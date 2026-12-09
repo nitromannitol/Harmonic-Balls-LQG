@@ -867,4 +867,5 @@ theorem IsLQGMetric.pureGFF_pfefferAxiomVScale {Ω : Type} [MeasurableSpace Ω] 
       le_mul_of_one_le_left (Real.rpow_pos_of_pos hδ0 _).le hΛ1
     linarith
 
+
 end HarmonicBalls

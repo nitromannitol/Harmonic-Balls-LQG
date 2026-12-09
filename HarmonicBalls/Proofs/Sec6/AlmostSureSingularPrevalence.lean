@@ -65,6 +65,7 @@ theorem goodAnnuli_prevalence_uniform_constants_bounded_singularities
     obtain ⟨n, hn⟩ := hr.2.1
     exact ⟨n, by rw [hn, one_mul]⟩
 
+
 /-- On a common probability-one event, every subcritical singularity has
 7-adic good-annulus prevalence at all sufficiently small inverse dyadic
 scales. The threshold scale may depend on the singularity strength. -/
@@ -149,6 +150,7 @@ theorem veryGoodAnnuli_prevalence_uniform_constants_bounded_singularities
       fun ρ hρ => ⟨hρ.1.1, ?_⟩
     obtain ⟨n, hn⟩ := hρ.2.1
     exact ⟨n, by rw [hn, one_mul]⟩
+
 
 /-- The very-good annulus estimate holds almost surely at sufficiently small
 inverse dyadic scales for every subcritical strength and every admissible

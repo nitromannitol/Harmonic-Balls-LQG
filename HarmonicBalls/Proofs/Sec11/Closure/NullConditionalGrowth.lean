@@ -59,6 +59,7 @@ theorem IsCorrectedPinchConfiguration.positive_wholePlane_first_second_of_growth
     hArep ha hb (ae_annulusGreenPotentialSup_ne_top_of_lqgVolumeGrowth
       hgrowth hγ hγ₂ hα hgff hμ 3 (b := 6) (by norm_num)) hinside
 
+
 /-- Top-level pinch positivity with the null-measurable inside clause. Same as
 `IsCorrectedPinchConfiguration.positive_internal_pinch_of_conditional_growth`
 (`Proofs/Sec11/CorrectedPinchConditionalPositive.lean:13`), with `hinside` in `NullMeasurableSet`. -/
@@ -94,5 +95,6 @@ theorem IsCorrectedPinchConfiguration.positive_internal_pinch_of_conditional_gro
     hμ hfull ψ hψ hψint
     (h.positive_wholePlane_first_second_of_growth_null hgrowth hξ hγ hγ₂ hα P hC hcirc
       𝔇 μ h𝔇 hgff hμ M m hm A hA hArep ha hb hinside)
+
 
 end HarmonicBalls

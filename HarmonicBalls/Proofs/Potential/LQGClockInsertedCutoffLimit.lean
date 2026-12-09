@@ -158,6 +158,7 @@ theorem ae_prod_tendsto_inserted_closedBall_limits_zero
   apply tendsto_limUnder_zero_of_le_liminf A B hA hconv hAB
   exact hsmall
 
+
 /-- The closed-cutoff smoothing limits tend to zero for almost every field
 and then almost every Brownian path. -/
 theorem ae_field_ae_tendsto_inserted_closedBall_limits_zero
@@ -177,5 +178,6 @@ theorem ae_field_ae_tendsto_inserted_closedBall_limits_zero
         atTop (𝓝 0) :=
   Measure.ae_ae_of_ae_prod
     (ae_prod_tendsto_inserted_closedBall_limits_zero hh x hq0 hq2 hγ hsub)
+
 
 end HarmonicBalls

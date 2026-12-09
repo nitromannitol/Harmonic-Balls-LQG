@@ -89,4 +89,5 @@ theorem firstPass_6_12 : ShellDecompositionStmt :=
 theorem firstPass_6_13 : LowMassSmallOdometerStmt.{u} :=
   lowMassSmallOdometerStmt_of_three_inputs hDG hCC hE
 
+
 end HarmonicBalls.FirstPass.S6

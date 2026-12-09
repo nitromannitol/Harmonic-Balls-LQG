@@ -8,6 +8,7 @@ public import HarmonicBalls.FirstPass.Phase2.WeylShiftedMassDerived
 
 /-! # Counted results 11.9, 11.10, 11.13, 11.16, 11.17 without the derived mass-measurability input
 
+
 For each counted declaration that takes `WeylShiftedMassMeasurableFrozen` as a binder (uses 11.9, 11.10, 11.13, 11.16, 11.17), this file gives the theorem
 `<countedName>_derivedInputs2`: the same statement with that binder removed, proved by applying the counted
 declaration to `HarmonicBalls.weylShiftedMassMeasurable_derived` (FirstPass/Phase2/WeylShiftedMassDerived.lean).

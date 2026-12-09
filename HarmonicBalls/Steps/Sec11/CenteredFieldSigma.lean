@@ -149,4 +149,5 @@ theorem fieldSigmaAlgebra_sub_reference_eq_modConst
   funext ω
   simp only [fieldPairing, centeredTestPairing_eq_of_linearOnTests (hC ω) (hlin ω) hψ hφ]
 
+
 end HarmonicBalls

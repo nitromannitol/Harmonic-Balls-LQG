@@ -198,4 +198,5 @@ theorem encard_crossingComponents_of_nearby_harnack_away_from_pole_sharp
       apply mem_ball.mpr
       linarith) hcomponent
 
+
 end HarmonicBalls

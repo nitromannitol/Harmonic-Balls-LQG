@@ -100,6 +100,7 @@ theorem exists_universal_growing_phaseCriterion_probability
       exact Classical.not_not.mp hnot z hz hlat
     _ ≤ δ := htail N hN Ω P G hG
 
+
 /-- The growing-range estimate also holds for separated singular LQG
 annuli, by the pathwise Weyl-weight comparison. -/
 theorem exists_universal_singular_growing_phaseCriterion_probability

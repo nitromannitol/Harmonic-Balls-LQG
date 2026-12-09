@@ -10,6 +10,7 @@ public import HarmonicBalls.FirstPass.S11ap
 
 @[expose] public section
 
+
 /-!
 # The global agreement set `G` for the rooted `href` (step 3)
 

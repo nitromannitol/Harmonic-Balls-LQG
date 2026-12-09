@@ -52,4 +52,5 @@ theorem exists_first_pinch_weyl_heights {ξ : ℝ} (hξ : 0 < ξ)
       ENNReal.ofReal_natCast, ENNReal.ofReal_natCast] at hh'
     exact hh'
 
+
 end HarmonicBalls

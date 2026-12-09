@@ -21,6 +21,7 @@ namespace HarmonicBalls
 open MeasureTheory ProbabilityTheory MarkovProcess
 open scoped ENNReal NNReal
 
+
 /-- The planar Gaussian law with mean `z` and covariance `t · I₂`: the image on `ℂ` of the product
 of the real Gaussians `𝒩(Re z, t)` and `𝒩(Im z, t)`. -/
 noncomputable def planarGaussian (z : ℂ) (t : ℝ≥0) : Measure ℂ :=

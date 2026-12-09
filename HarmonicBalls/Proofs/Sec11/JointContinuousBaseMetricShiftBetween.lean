@@ -85,6 +85,7 @@ theorem IsWholePlaneGFF.exists_joint_measure_centered_baseMetric_shift_decoder_b
   · funext n
     exact hg' n
 
+
 theorem IsWholePlaneGFF.exists_joint_measure_continuous_baseMetric_shift_decoder_between
     {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {γ ξ α a ε : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
@@ -180,5 +181,6 @@ theorem IsWholePlaneGFF.exists_joint_measure_continuous_baseMetric_shift_decoder
   · have h := hb.map hK
     rw [Measure.map_map hK (hG.comp hX), Measure.map_map hK (hG.comp hY)] at h
     exact h
+
 
 end HarmonicBalls

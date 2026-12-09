@@ -61,4 +61,5 @@ theorem localRoot_ae_mem_of_localDomination (hL1 : LocalRootedFieldMeasureDomina
   have hV := aemeasurable_localReferenceObservation P ν hνA j (localDomain j)
   exact ae_mem_of_map_absolutelyContinuous _ _ P _ _ hO hV hLD hG hL3
 
+
 end HarmonicBalls

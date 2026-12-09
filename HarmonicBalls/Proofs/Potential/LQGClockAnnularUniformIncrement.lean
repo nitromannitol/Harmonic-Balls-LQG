@@ -94,6 +94,7 @@ theorem lintegral_iSup_le_rpow_sum_lintegral_rpow {Ω : Type*} [MeasurableSpace 
       congr 1
       exact lintegral_finsetSum _ (fun j _ => (hX j).pow_const p)
 
+
 /-- A power bound on each cell moment controls the expected maximum by the
 corresponding mesh power. -/
 theorem lintegral_iSup_le_mesh_rpow {Ω : Type*} [MeasurableSpace Ω]

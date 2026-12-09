@@ -168,4 +168,5 @@ theorem isVeryGoodAnnulus_of_density (lam μ : Measure ℂ) (x₀ : ℂ) (ρ βm
   exact ⟨hm1, hm2, fun n hn z hz hlat => (h3 n hn z hz hlat).trans
     (criterion3_count_transfer lam μ x₀ z ρ hρ N₀ hN₀ a b k₁ k₂ ha hk₁ hk₁₂ hlow hup hz n hn)⟩
 
+
 end HarmonicBalls

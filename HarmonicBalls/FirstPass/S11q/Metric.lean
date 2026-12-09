@@ -111,6 +111,7 @@ lemma ae_isEuclideanLengthMetric_background
   filter_upwards [h0.ae_isEuclideanLengthMetric] with ω hω
   simpa only [addFunPairing_zero] using hω
 
+
 /-- Section 7.3 (value at `0`): a length-parametrized path spends zero Lebesgue time at the point `0`, so the
 Lean value `ℝ`-log at `0` (`Real.log 0 = 0`) never matters in the Weyl integrals. -/
 lemma ae_time_ne_zero_of_lengthParametrized {D : ℂ → ℂ → ℝ} (hD : IsEuclideanLengthMetric D)

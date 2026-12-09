@@ -141,4 +141,5 @@ theorem greenFunction_eq_zero_iff_not_mem_component_or_eq
   classical
   tauto
 
+
 end HarmonicBalls

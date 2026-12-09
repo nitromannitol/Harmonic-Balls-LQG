@@ -68,4 +68,5 @@ theorem exists_continuousAt_fixedPole_correction_iff
       simp [greenPotential, greenFunction_self, H, hzero]
     · exact hoff x hx hxz
 
+
 end HarmonicBalls

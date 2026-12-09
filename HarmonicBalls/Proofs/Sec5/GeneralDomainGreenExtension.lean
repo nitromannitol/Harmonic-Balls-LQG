@@ -156,6 +156,7 @@ theorem supersolution_mem_sdiff_of_locallyFiniteRankOn_interior_zero
       rw [greenFunction_of_notMem_right hyU, mul_zero] at h
       rwa [greenFunction_of_notMem_right hynot, mul_zero]
 
+
 /-- With an admissible full-domain least supersolution, deleting a closed
 locally finite-rank set deletes exactly its points from the cluster. -/
 theorem clusterOn_sdiff_of_locallyFiniteRankOn
@@ -309,5 +310,11 @@ theorem leastSupersolutionOn_mem_sdiff_iff_interior_zero
       hμ hU hUb hUR hKc hK hz hqc hq ht hw hadm haK haU
   · exact leastSupersolutionOn_mem_sdiff_of_interior_zero
       hμ hU hUb (subset_closure.trans hUR) hKc hK hz hqc hq ht hw
+
+
+
+
+
+
 
 end HarmonicBalls

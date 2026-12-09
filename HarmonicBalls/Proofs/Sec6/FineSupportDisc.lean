@@ -213,6 +213,7 @@ theorem aemeasurable_fineSupportDisc_ratio_joint
   rw [fineSupportDisc_affine p.2 hr, fineSupportSphere_affine p.2 hr] at hcov
   exact hcov.symm
 
+
 /-- Disc potential ratios recur above a positive threshold at almost every centre. -/
 theorem ae_ae_fineSupportDisc_ratio_recurs_of_gff_joint
     (hholder : GreenPotentialHolderStmt.{u}) (hfull : LQGMeasureFullSupportStmt.{u})

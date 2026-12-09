@@ -92,4 +92,5 @@ theorem isLiouvilleGraphDimension_iff_of_comparable
     exact isLiouvilleGraphDimension_of_measure_sandwich (h.smul hc) (h.smul hC)
       hlower hupper
 
+
 end HarmonicBalls

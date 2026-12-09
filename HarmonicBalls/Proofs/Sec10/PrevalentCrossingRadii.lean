@@ -102,4 +102,5 @@ theorem ae_eventually_pole_avoiding_crossings_at_good_radius
   have hcount := hgood ω ρ ⟨hρpos, hρlt⟩ x₀ hE z hz t ht hdomain w hnear6
   exact hcount.trans (by exact_mod_cast Nat.ceil_mono (one_div_le_one_div_of_le ha haα))
 
+
 end HarmonicBalls

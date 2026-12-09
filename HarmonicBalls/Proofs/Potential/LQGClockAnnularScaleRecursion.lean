@@ -1855,6 +1855,7 @@ theorem exists_halfDisc_cell_rpow_le
           (2 * N * (N * (C * ENNReal.ofReal (h ^ a)))) := by gcongr
         _ = _ := by ring
 
+
 /-- **Smoothing-uniform moments of inserted annular clock cells.** For `γ² < 4`, any
 insertion `α` and any inner radius `δ ∈ (0, 1/2]`, there are `p ∈ (1, 2]`, `a > 1` and
 a finite constant such that, for every smoothing radius `ε ∈ (0, δ]`, every Brownian

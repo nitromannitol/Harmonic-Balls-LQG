@@ -164,6 +164,7 @@ theorem continuousAt_greenHarmonicCorrection_uncurry_of_exists
   change Tendsto (fun p : ℂ × ℂ => H p.1 p.2) (𝓝 (z, y)) (𝓝 (H z y))
   simpa only [zero_add, sub_add_cancel] using hsum
 
+
 /-- The greatest minorant is continuous jointly on the product of the domain
 with itself. -/
 theorem continuousOn_greenHarmonicCorrection_uncurry_of_exists

@@ -114,4 +114,5 @@ theorem exists_nonzero_plane_testFunction :
   change bump 0 = 0 at hz
   linarith
 
+
 end HarmonicBalls

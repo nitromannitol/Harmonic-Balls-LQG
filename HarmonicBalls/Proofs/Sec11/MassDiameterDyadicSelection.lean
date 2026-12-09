@@ -25,6 +25,7 @@ theorem eventually_dyadic_scale_lt (s : ℝ) (hs : 0 < s)
       atTop (𝓝 0) := by simpa using ht
   exact (tendsto_order.1 ht').2 d hd
 
+
 /-- A uniform dyadic power estimate with exponent greater than two makes
 all comparison-scale tile failures simultaneously unlikely. -/
 theorem IsWholePlaneGFF.tendsto_dyadic_square_diameters_of_power_error

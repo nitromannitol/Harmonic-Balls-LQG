@@ -84,6 +84,7 @@ theorem countable_limit_law_absolutelyContinuous
   rw [hQ, hP, ← Measure.map_map hF hY, ← Measure.map_map hF hX]
   exact hdom.map hF
 
+
 /-- If a countable family of observables measurably embeds the object space,
 common approximations transfer the law of the whole object. -/
 theorem law_absolutelyContinuous_of_countable_approximations

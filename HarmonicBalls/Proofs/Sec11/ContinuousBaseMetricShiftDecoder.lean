@@ -225,4 +225,7 @@ theorem IsWholePlaneGFF.exists_internal_singularMetric_cutoff_shift_decoder
     rw [← hb.2.2.2.1 x y, ENNReal.toReal_ofReal hn]
   rw [hz n, heq, ← hcompare]
 
+
+
+
 end HarmonicBalls

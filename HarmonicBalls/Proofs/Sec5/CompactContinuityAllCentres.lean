@@ -21,6 +21,7 @@ def ClusterCompactRightContinuityAllCentresStmt : Prop :=
       ∀ ε : ℝ, 0 < ε → ∃ δ : ℝ, 0 < δ ∧ ∀ t' ∈ Icc t (t + δ),
         closure (cluster (μ ω) 1 z t') ⊆ cluster (μ ω) 1 z t + ball (0 : ℂ) ε
 
+
 /-- Proposition 7.2 gives compact right continuity for all centres. -/
 theorem clusterCompactRightContinuityAllCentres_of_steps (h33 : ClusterMonotoneStmt.{u})
     (h72 : ClusterTimeContinuityStmt.{u}) : ClusterCompactRightContinuityAllCentresStmt.{u} := by
@@ -53,5 +54,6 @@ theorem clusterCompactRightContinuityAllCentres_of_steps (h33 : ClusterMonotoneS
     hmono t' (t + δ) 1 (lt_of_lt_of_le ht ht'.1) ht'.2 (by norm_num) z hz
   exact (closure_mono hsub).trans ((hsmall δ hδ hδr).trans
     (add_subset_add Subset.rfl (ball_subset_ball hrad)))
+
 
 end HarmonicBalls

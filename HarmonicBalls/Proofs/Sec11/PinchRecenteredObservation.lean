@@ -136,4 +136,7 @@ theorem ae_internal_pinch_block_density_observation_law
   filter_upwards [hFae, hmap] with p hp hpF
   exact (hp 0).1 hpF
 
+
+
+
 end HarmonicBalls

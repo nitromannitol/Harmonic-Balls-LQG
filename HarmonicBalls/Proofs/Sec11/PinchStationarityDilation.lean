@@ -72,4 +72,5 @@ theorem identDistrib_pinchIndicators_of_normalized_dilation
   rw [hdil]
   simp [pow_succ, mul_comm]
 
+
 end HarmonicBalls

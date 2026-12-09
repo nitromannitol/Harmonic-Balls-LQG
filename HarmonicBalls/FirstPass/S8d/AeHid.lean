@@ -105,4 +105,5 @@ theorem localPhaseTail_ae_of_dilation_ae (hB : BirkhoffPointwiseErgodic.{u}) {Ω
   refine Eq.trans ?_ (ncard_block_eq_sum _ N).symm
   exact Finset.sum_congr rfl fun n _ => hind n
 
+
 end HarmonicBalls

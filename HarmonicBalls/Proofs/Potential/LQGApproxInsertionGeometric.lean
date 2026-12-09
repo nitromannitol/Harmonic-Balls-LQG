@@ -75,6 +75,7 @@ theorem ae_singular_approximant_contained_ball_geometric
       (pow_le_pow_left₀ hq.le (le_max_right u q) m) (pow_nonneg hq.le _) hA.le
     convert hmul using 1; ring
 
+
 /-- The geometric bound can be written as a positive power of each enclosing
 radius in the same sequence. -/
 theorem ae_singular_approximant_contained_ball_power
@@ -112,6 +113,7 @@ theorem ae_singular_approximant_contained_ball_power
     nlinarith [hcancel]
   rw [heq]
   exact hbound m k z s hzs hr hm
+
 
 /-- Near the insertion, the mass is bounded by a positive power of the ball
 radius, uniformly over all dyadic regularization scales. -/

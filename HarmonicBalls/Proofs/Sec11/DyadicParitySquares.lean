@@ -54,6 +54,7 @@ theorem gridSquare_union_subset_classes {N : ℕ} (r : ℝ) :
   change x ∈ ⋃ k : Fin N × Fin N, if squareParity k = squareParity i then gridSquare r k else ∅
   exact mem_iUnion.mpr ⟨i, by simpa using hi⟩
 
+
 /-- Equal parity and distinct natural indices put the enlarged intervals
 strictly apart. -/
 theorem enlarged_grid_intervals_disjoint (r : ℝ) (hr : 0 < r)

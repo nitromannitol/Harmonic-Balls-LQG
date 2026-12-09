@@ -148,4 +148,5 @@ theorem IsWholePlaneGFF.ae_ae_of_rooted_logarithmicWeight
     (logarithmicRootWeight a) (measurable_logarithmicRootWeight a)
     (logarithmicRootWeight_ne_zero a) (logarithmicRootWeight_ne_top a) ν hac hp
 
+
 end HarmonicBalls

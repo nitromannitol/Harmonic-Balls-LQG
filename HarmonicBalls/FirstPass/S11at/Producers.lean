@@ -1249,6 +1249,7 @@ theorem exists_pairing_good {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} 
     obtain ⟨ν, hν⟩ := hACsub hyA
     exact ⟨y, rfl, ν, hν⟩
 
+
 /-- The explicit annular widths `c * approxEta c j` tend to zero. -/
 theorem approxWidth_small {c : ℝ} (hc : 0 < c) :
     ∀ η : ℝ, 0 < η → ∃ N : ℕ, ∀ j, N ≤ j → c * approxEta c j ≤ c * η := by

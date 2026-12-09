@@ -51,6 +51,7 @@ theorem lintegral_iSup_abs_sub_le_grid_and_mesh {Ω : Type*} [MeasurableSpace Ω
   have hbase := lintegral_iSup_abs_sub_le_grid_of_ae μ f g (T := 1) (by norm_num) hm hmono (by simpa using hgrid) K hk
   simpa only [mul_one, lintegral_congr_ae hmax] using hbase
 
+
 /-- Actual dyadic annular clock differences are controlled by their grid
 values and the maximum mass of a mesh cell at the coarser scale. -/
 theorem lintegral_prod_stoppedAnnularClock_iSup_le_grid_and_mesh
@@ -109,6 +110,7 @@ theorem lintegral_prod_stoppedAnnularClock_iSup_le_grid_and_mesh
     (F (k+1)) (F k) hm hmono hgrid
   rw [lintegral_congr_ae hcell] at h
   exact h
+
 
 /-- In the second-moment range, the uniform dyadic clock difference is
 bounded by the sum of the fixed-horizon rate and a mesh oscillation rate. -/

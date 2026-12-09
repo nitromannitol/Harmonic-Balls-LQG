@@ -72,6 +72,7 @@ theorem harmonicOnNhd_ball_sdiff_le_of_tendsto_atBot
   have : x ∈ W := ⟨hx, not_le.mp h⟩
   simp [hWe] at this
 
+
 /-- A harmonic barrier that tends to negative infinity at every deleted point
 controls a Newtonian harmonic minorant on a punctured disc. -/
 theorem IsHarmonicMinorant.add_barrier_sub_le_of_boundary
@@ -209,6 +210,7 @@ theorem IsHarmonicMinorant.le_greatestHarmonicMinorantBall_of_barriers
   have := ge_of_tendsto hB (eventually_of_mem (Ioo_mem_nhdsLT hmR) hgB)
   linarith
 
+
 /-- Closed deletions admitting harmonic barriers on every inner disc preserve
 the greatest harmonic minorant at the remaining points. -/
 theorem greatestHarmonicMinorant_ball_sdiff_of_barriers {R : ℝ} {z x : ℂ}
@@ -245,5 +247,7 @@ theorem greenFunction_ball_sdiff_of_barriers {R : ℝ} {z x : ℂ}
     greatestHarmonicMinorant_ball_sdiff_of_barriers K hK hbarrier hz hx, EReal.toReal_coe,
     greenFunction, ite_eq_left ⟨hz.1, hx.1, Ne.symm hxz⟩,
     greatestHarmonicMinorant_ball hz.1 hx.1, EReal.toReal_coe]
+
+
 
 end HarmonicBalls

@@ -27,6 +27,7 @@ theorem clusterLowerBound_proved (hI2 : LQGVolumeGrowthAllScalesStmt.{u}) : Clus
 
 section FromLiterature
 
+
 variable
   (hDG : ∀ (Ω : Type u) [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (γ : ℝ) (hC : Ω → (ℂ → ℝ) → ℝ)
     (hcirc : Ω → ℝ → ℂ → ℝ), WholePlaneLQGBallMassBounds P γ hC hcirc)

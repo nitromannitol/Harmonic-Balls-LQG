@@ -45,6 +45,7 @@ theorem tendstoUniformlyOn_setIntegral_of_exhaustion
     have h := tendsto_setIntegral_of_monotone hKm hKmono ((hint x hx).mono_set hUnion)
     rwa [Measure.restrict_congr_set hEq] at h
 
+
 /-- The Green-potential Hölder property for bounded measurable densities gives uniform
 approximation by a full-measure increasing exhaustion. -/
 theorem greenPotential_tendstoUniformlyOn_of_exhaustion
@@ -84,6 +85,7 @@ theorem greenPotential_tendstoUniformlyOn_of_exhaustion
     exact (hcn.continuousOn hrn).mono hSO
   · simpa only [mul_one] using (hcont.continuousOn hr).mono hSO
 
+
 /-- A uniform positive lower bound for the limiting potential passes, up to an
 arbitrarily small error, to every sufficiently large restricted potential. -/
 theorem eventually_lower_bound_of_tendstoUniformlyOn
@@ -96,6 +98,7 @@ theorem eventually_lower_bound_of_tendstoUniformlyOn
   rw [Real.dist_eq] at hd
   have := (abs_lt.mp hd).2
   linarith [hmin x hx]
+
 
 /-- Intersecting with a compact exhaustion of an open set turns an increasing
 compact family into an increasing compact family contained in that open set. -/
@@ -123,6 +126,7 @@ theorem exists_compact_exhaustion_inter_open
       obtain ⟨j, hj⟩ := C.exists_mem ⟨x, hx.1⟩
       refine mem_iUnion.mpr ⟨max i j, hmono (le_max_left i j) hi, ?_⟩
       exact ⟨⟨x, hx.1⟩, C.subset (le_max_right i j) hj, rfl⟩
+
 
 /-- A full-mass compact family can be localized inside an open domain while its
 Green potentials converge uniformly on a compact subset of the closure. -/

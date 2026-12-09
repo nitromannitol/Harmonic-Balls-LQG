@@ -55,6 +55,7 @@ lemma eval_translated {Ω : Type*} (hC : Ω → (ℂ → ℝ) → ℝ) (hcirc : 
     have hm : mass (.circle r x) = 1 := smear_mass_circle r x
     simp only [GFFObservable.eval, shiftAdm, shiftObs, unitCircleAdm, translatedCircle, hm, one_mul]
 
+
 variable {Ω : Type*} [MeasurableSpace Ω]
 
 lemma isGaussianProcess_translated {P : Measure Ω} {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}

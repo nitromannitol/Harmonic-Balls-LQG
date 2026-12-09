@@ -66,6 +66,8 @@ theorem IsWholePlaneGFF.ae_affine_dyadic_circle_le
   rw [hωraw (⟨_, hkpos⟩, z)] at hk
   simpa [H, affineRecentredCircle] using hk
 
+
+
 /-- A dyadic dilation transfers the spatial circle bound to original coordinates. -/
 theorem IsWholePlaneGFF.ae_dyadic_circle_le_on_disk
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
@@ -110,6 +112,8 @@ theorem IsWholePlaneGFF.ae_dyadic_circle_le_on_disk
   have := le_max_right (0 : ℝ) (C + hcirc ω d⁻¹ 0 + (2 + δ) * (N : ℝ) * Real.log 2)
   nlinarith
 
+
+
 /-- For every bounded set of centers, dyadic circle averages satisfy the
 upper bound simultaneously on one event. -/
 theorem IsWholePlaneGFF.ae_compact_dyadic_circle_le
@@ -140,6 +144,8 @@ theorem IsWholePlaneGFF.ae_compact_dyadic_circle_le
     linarith
   obtain ⟨C, hC, hbound⟩ := hω N
   exact ⟨C, hC, fun k z hz => hbound k z (hz.trans hR)⟩
+
+
 
 /-- The affine recentering error has a uniform dyadic power bound on
 bounded sets of centers. -/
@@ -188,6 +194,8 @@ theorem IsWholePlaneGFF.ae_compact_affine_circle_error_le
         Real.log_inv]
       congr 1
       ring
+
+
 
 /-- In the subcritical range the affine recentering error has a positive
 dyadic power uniformly on bounded sets of centers. -/

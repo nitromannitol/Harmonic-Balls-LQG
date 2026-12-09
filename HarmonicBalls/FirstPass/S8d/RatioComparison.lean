@@ -83,4 +83,5 @@ theorem s8d_annulusGreenPotentialSup_comparable (lam μ : Measure ℂ) (x₀ : �
     rw [← smul_eq_mul, ← lintegral_smul_measure]
     exact lintegral_mono' hup le_rfl
 
+
 end HarmonicBalls

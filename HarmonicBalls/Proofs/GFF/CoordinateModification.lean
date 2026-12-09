@@ -29,6 +29,7 @@ theorem wholePlaneCov_eq_additive_of_ne {z w : ℂ} (hzw : z ≠ w) :
     Real.log_mul (by positivity) (by positivity)]
   ring
 
+
 /-- Circle smearing removes the diagonal discrepancy between the project
 kernel and Leonardo Bonanno's additive logarithmic covariance kernel. -/
 theorem wholePlaneGFFCov_circle_eq_gffCircleCov {r s : ℝ} (hs : 0 < s) (z w : ℂ) :
@@ -42,6 +43,7 @@ theorem wholePlaneGFFCov_circle_eq_gffCircleCov {r s : ℝ} (hs : 0 < s) (z w : 
   filter_upwards [compl_singleton_mem_codiscreteWithin x] with y hy
   exact (wholePlaneCov_eq_additive_of_ne (by simpa [eq_comm] using hy) :
     wholePlaneCov x y = LQGDimension.gffGreen x y)
+
 
 /-- All pairings of Leonardo Bonanno's normalized distribution-valued GFF
 are jointly Gaussian and centered, including tests with nonzero integral. -/
@@ -61,6 +63,7 @@ theorem normalizedGFF_allPairings_gaussian
     (LQGMetric.MarkovZB.memLp_pair hh.1) (LQGMetric.MarkovNorm.pairVec_mem_gaussSpace hh φ)
   rw [← integral_congr_ae (LQGMetric.MarkovNorm.pairVec_ae hh φ)]
   exact hc.2
+
 
 /-- The covariance of two test pairings of Leonardo Bonanno's normalized GFF
 is the limit of their mean-zero approximations' logarithmic covariances. -/
@@ -94,6 +97,7 @@ theorem normalizedGFF_pairing_covariance_tendsto
     (LQGMetric.centered_pairProc hh.1 _)]
   exact hh.1.covariance_eq _ _
 
+
 /-- The unit-circle mollifier's logarithmic potential converges uniformly,
 with the geometric rate in Leonardo Bonanno's circle-average construction. -/
 theorem abs_logPot_unitCircleBump_add_le (n : ℕ) (x : ℂ) :
@@ -107,6 +111,7 @@ theorem abs_logPot_unitCircleBump_add_le (n : ℕ) (x : ℂ) :
       -((∫ t, LQGMetric.bumpTest n 0 t * LQGMetric.CircleAvg.circLog 0 1 (x - t)) -
         LQGMetric.CircleAvg.circLog 0 1 x) by ring, abs_neg]
   exact h
+
 
 /-- The mean-zero approximation has the normalized logarithmic potential,
 up to a uniform geometric error. -/
@@ -136,6 +141,7 @@ theorem abs_logPot_meanZeroApprox_sub_le (φ : LQGMetric.TestC) (n : ℕ) (x : �
   rw [heq, abs_mul, abs_neg]
   exact mul_le_mul_of_nonneg_left (abs_logPot_unitCircleBump_add_le n x) (abs_nonneg _)
 
+
 /-- Integrating the normalized potential approximation against a fixed test
 function preserves its geometric convergence, in Leonardo Bonanno's construction. -/
 theorem tendsto_integral_test_mul_meanZeroApprox_error (ρ φ : LQGMetric.TestC) :
@@ -162,6 +168,7 @@ theorem tendsto_integral_test_mul_meanZeroApprox_error (ρ φ : LQGMetric.TestC)
   refine (norm_integral_le_of_norm_le hi (Filter.Eventually.of_forall hb)).trans (le_of_eq ?_)
   rw [integral_mul_const]
   ring
+
 
 /-- The potential error also vanishes against the changing mean-zero test
 approximations, whose absolute masses are uniformly bounded. -/
@@ -209,6 +216,7 @@ theorem tendsto_integral_meanZeroApprox_mul_error (ρ φ : LQGMetric.TestC) :
       LQGMetric.CircleAvg.integral_circBump, mul_one]]
   ring
 
+
 /-- A mean-zero approximation integrates a continuous function against the
 original test and subtracts its unit-circle average, as in Leonardo Bonanno's
 normalized GFF construction. -/
@@ -228,6 +236,7 @@ theorem tendsto_integral_meanZeroApprox_mul_continuous
       LQGMetric.CircleAvg.integral_circBump_mul]
   simp_rw [heq]
   exact tendsto_const_nhds.sub ((LQGMetric.CircleAvg.tendsto_mollAvg_ofCont f 1 0).const_mul _)
+
 
 /-- The logarithmic covariances of Leonardo Bonanno's mean-zero approximations
 converge to the normalized potential expression. -/
@@ -268,6 +277,7 @@ theorem tendsto_logCov_meanZeroApprox (ρ φ : LQGMetric.TestC) :
   change D x * f x + D x * (p x - f x) = D x * p x
   ring
 
+
 /-- Test-pairing covariance in Leonardo Bonanno's normalized GFF, expressed
 using a logarithmic potential and the normalizing unit-circle average. -/
 theorem normalizedGFF_pairing_covariance_eq_potential
@@ -281,6 +291,7 @@ theorem normalizedGFF_pairing_covariance_eq_potential
           (∫ y, φ y) * LQGMetric.CircleAvg.circLog 0 1 x) 0 1 :=
   tendsto_nhds_unique (normalizedGFF_pairing_covariance_tendsto hh ρ φ)
     (tendsto_logCov_meanZeroApprox ρ φ)
+
 
 /-- Integrating the project kernel against a test removes its diagonal junk
 value and yields Leonardo Bonanno's logarithmic potential plus both
@@ -315,6 +326,7 @@ theorem integral_test_mul_wholePlaneCov (φ : LQGMetric.TestC) (x : ℂ) :
   dsimp only [f, LQGMetric.CircleAvg.logPot, ContinuousMap.coe_mk]
   ring
 
+
 /-- Test-test covariance of the project kernel in terms of Leonardo Bonanno's
 logarithmic potential and the two unit-circle normalization terms. -/
 theorem wholePlaneGFFCov_pairings_eq_potential (ρ φ : LQGMetric.TestC) :
@@ -335,6 +347,7 @@ theorem wholePlaneGFFCov_pairings_eq_potential (ρ φ : LQGMetric.TestC) :
   change (∫ x, ρ x * (LQGMetric.CircleAvg.logPot φ x + (∫ y, φ y) *
     LQGMetric.CircleAvg.circLog 0 1 x)) + _ = _
   simp_rw [mul_add]
+
 
 /-- The logarithmic kernel times a test is integrable against Lebesgue measure
 and the unit-circle measure; this justifies exchanging these integrals. -/
@@ -368,6 +381,7 @@ theorem integrable_test_log_unitCircle_prod (φ : LQGMetric.TestC) :
     rw [Real.norm_eq_abs, abs_of_nonneg (integral_nonneg fun _ => norm_nonneg _), heq]
     apply mul_le_mul_of_nonneg_left _ (norm_nonneg _)
     simpa only [norm_zero, add_zero, Real.log_one, sub_zero] using hbound
+
 
 /-- The unit-circle average of Leonardo Bonanno's logarithmic potential is
 the negative test integral of the circle logarithmic potential. -/
@@ -405,6 +419,7 @@ theorem circleAverage_logPot_unitCircle (φ : LQGMetric.TestC) :
       change φ y * -LQGMetric.CircleAvg.circLog 0 1 y = _
       ring
 
+
 /-- The logarithmic kernel times a test is integrable against Lebesgue measure
 and the circle measure; this justifies exchanging these integrals. -/
 theorem integrable_test_log_circle_prod (φ : LQGMetric.TestC) (z : ℂ) {r : ℝ} (hr : 0 < r) :
@@ -437,6 +452,7 @@ theorem integrable_test_log_circle_prod (φ : LQGMetric.TestC) (z : ℂ) {r : �
     rw [Real.norm_eq_abs, abs_of_nonneg (integral_nonneg fun _ => norm_nonneg _), heq]
     apply mul_le_mul_of_nonneg_left _ (norm_nonneg _)
     linarith [neg_abs_le (Real.log r)]
+
 
 /-- The circle average of Leonardo Bonanno's logarithmic potential is
 the negative test integral of the circle logarithmic potential. -/
@@ -474,6 +490,7 @@ theorem circleAverage_logPot_circle (φ : LQGMetric.TestC) (z : ℂ) {r : ℝ} (
       change φ y * -LQGMetric.CircleAvg.circLog z r y = _
       ring
 
+
 /-- The mixed project kernel in terms of the normalized logarithmic potential
 of Leonardo Bonanno's test pairing. -/
 theorem wholePlaneGFFCov_circle_pairing_eq_potential (φ : LQGMetric.TestC)
@@ -492,6 +509,7 @@ theorem wholePlaneGFFCov_circle_pairing_eq_potential (φ : LQGMetric.TestC)
     (∫ y, φ y * LQGMetric.CircleAvg.circLog 0 1 y)) z r = _
   rw [Real.circleAverage_fun_add hf.continuousOn.circleIntegrable'
     (continuousOn_const.circleIntegrable'), Real.circleAverage_const]
+
 
 /-- The mixed whole-plane kernel is integrable against a test function and a
 circle measure. The diagonal convention is immaterial for this product. -/
@@ -529,6 +547,7 @@ theorem integrable_test_wholePlaneCov_circle_prod (φ : LQGMetric.TestC)
   dsimp [f]
   ring
 
+
 /-- Exchanging a test pairing and a positive-radius circle average preserves
 the covariance kernel, by Fubini's theorem. -/
 theorem wholePlaneGFFCov_pairing_circle_symm (φ : LQGMetric.TestC)
@@ -564,6 +583,7 @@ theorem wholePlaneGFFCov_pairing_circle_symm (φ : LQGMetric.TestC)
   filter_upwards with y
   unfold wholePlaneCov
   rw [norm_sub_rev, mul_comm (max ‖y‖ 1) (max ‖x‖ 1)]
+
 
 /-- Uniform potential convergence can be integrated against Leonardo Bonanno's
 mollified circle increments. -/
@@ -607,6 +627,7 @@ theorem tendsto_integral_circDiff_mul_meanZeroApprox_error
       (LQGMetric.CircleAvg.integrable_testC _), LQGMetric.CircleAvg.integral_circBump,
       LQGMetric.CircleAvg.integral_circBump]; norm_num]
   ring
+
 
 /-- The mixed logarithmic covariances of Leonardo Bonanno's mollified circle
 increments and normalized test approximations converge to the potential formula. -/
@@ -657,6 +678,7 @@ theorem tendsto_logCov_circDiff_meanZeroApprox (φ : LQGMetric.TestC)
   change D x * f x + D x * (p x - f x) = D x * p x
   ring
 
+
 /-- The unit-circle normalization term averages to zero in Leonardo Bonanno's
 potential formula. -/
 theorem circleAverage_normalized_logPot_unitCircle (φ : LQGMetric.TestC) :
@@ -676,6 +698,7 @@ theorem circleAverage_normalized_logPot_unitCircle (φ : LQGMetric.TestC) :
     LQGMetric.CircleAvg.circLog 0 1 x) 0 1 = _
   rw [Real.circleAverage_fun_smul, hzero, smul_eq_mul, mul_zero, add_zero]
 
+
 /-- Leonardo Bonanno's normalized GFF has exactly the project's test-test
 covariance, including the project's diagonal convention. -/
 theorem normalizedGFF_pairing_covariance_eq_project
@@ -687,6 +710,7 @@ theorem normalizedGFF_pairing_covariance_eq_project
   rw [normalizedGFF_pairing_covariance_eq_potential hh,
     wholePlaneGFFCov_pairings_eq_potential, circleAverage_normalized_logPot_unitCircle]
   ring
+
 
 /-- The L² norm of one successive mollified circle increment has geometric
 rate, using Leonardo Bonanno's variance estimate. -/
@@ -708,6 +732,7 @@ theorem norm_circleAvg_succ_toLp_le
     rw [mul_pow, ← pow_mul, mul_comm n 2, pow_mul,
       Real.sq_sqrt (by positivity : 0 ≤ 4 / r), Real.sq_sqrt (by norm_num : (0 : ℝ) ≤ 2⁻¹)]
   exact (pow_le_pow_iff_left₀ (norm_nonneg _) (by positivity) two_ne_zero).1 hsq
+
 
 /-- The L² representative of a mollified circle-average increment in
 Leonardo Bonanno's GFF construction. -/
@@ -752,6 +777,7 @@ theorem norm_circleIncrementApproxVec_succ_sub_le
         (norm_circleAvg_succ_toLp_le hh w hs n)
     _ = _ := by ring
 
+
 /-- Leonardo Bonanno's mollified circle increments converge in L² to a
 representative of the circle-average increment. -/
 theorem exists_tendsto_circleIncrementApproxVec
@@ -780,6 +806,7 @@ theorem exists_tendsto_circleIncrementApproxVec
       funext n
       exact (LQGMetric.CircleAvg.mollAvg_sub_eq (h ω) n z r n w s).symm
   exact tendstoInMeasure_ae_unique h1 h2
+
 
 /-- Mixed covariance of Leonardo Bonanno's circle increment and test pairing,
 obtained as the L² limit of their mean-zero approximations. -/
@@ -810,6 +837,7 @@ theorem normalizedGFF_circleIncrement_pairing_covariance_tendsto
   rw [LQGMetric.MarkovZB.inner_toLp_eq_cov _ _ (LQGMetric.centered_pairProc hh.1 _)]
   exact hh.1.covariance_eq _ _
 
+
 /-- The mixed covariance of a normalized circle average and a test pairing
 is the project whole-plane covariance kernel. -/
 theorem normalizedGFF_circleIncrement_pairing_covariance_eq_project
@@ -824,6 +852,7 @@ theorem normalizedGFF_circleIncrement_pairing_covariance_eq_project
   rw [circleAverage_normalized_logPot_unitCircle] at heq
   rw [wholePlaneGFFCov_circle_pairing_eq_potential]
   linarith
+
 
 /-- The mollified circle-average increments of Leonardo Bonanno's normalized
 GFF are jointly Gaussian with all of its test-function pairings. -/
@@ -841,6 +870,7 @@ theorem normalizedGFF_pairings_mollifiedIncrements_gaussian
   | inr p =>
     exact Filter.Eventually.of_forall fun ω =>
       (LQGMetric.CircleAvg.mollAvg_sub_eq (h ω) n p.1.2 p.1.1 n p.2.2 p.2.1).symm
+
 
 /-- The pairings and circle-average increments of Leonardo Bonanno's normalized
 GFF form one jointly Gaussian process. -/
@@ -905,6 +935,7 @@ theorem normalizedGFF_pairings_increments_gaussian
     (fun n => (hG n).aemeasurable) (L.continuous.measurable.comp hY).aemeasurable hmap ht
   exact ⟨0, V, hV⟩
 
+
 /-- Leonardo Bonanno's normalized GFF admits a continuous circle-average
 version that is jointly Gaussian with all test-function pairings. -/
 theorem normalizedGFF_exists_joint_circle_version
@@ -936,6 +967,7 @@ theorem normalizedGFF_exists_joint_circle_version
       wholePlaneGFFCov_circle_eq_gffCircleCov hs,
       LQGMetric.CircleAvg.gffCircleCov_eq_incCov hr hs]
     exact LQGMetric.CircleAvg.covariance_cInc hh.1 hr one_pos hs one_pos z 0 w 0
+
 
 /-- Leonardo Bonanno's circle-average construction has a coordinatewise
 measurable jointly Gaussian version which is jointly continuous almost surely. -/
@@ -999,6 +1031,7 @@ theorem normalizedGFF_exists_measurable_joint_circle_version
       wholePlaneGFFCov_circle_eq_gffCircleCov hs,
       LQGMetric.CircleAvg.gffCircleCov_eq_incCov hr hs]
     exact LQGMetric.CircleAvg.covariance_cInc hh.1 hr one_pos hs one_pos z 0 w 0
+
 
 /-- Leonardo Bonanno's normalized distribution-valued GFF supplies all six
 fields of the project whole-plane GFF, with the original test pairings. -/
@@ -1070,6 +1103,7 @@ theorem normalizedGFF_exists_projectGFF
   · intro ω φ
     exact hCeq ω φ ⟨φ.contDiff, φ.hasCompactSupport, Set.subset_univ _⟩
 
+
 /-- Leonardo Bonanno's normalized whole-plane GFF construction yields a
 probability space carrying the project whole-plane GFF. -/
 theorem exists_projectWholePlaneGFF :
@@ -1081,6 +1115,7 @@ theorem exists_projectWholePlaneGFF :
   let : IsProbabilityMeasure P := hP
   obtain ⟨hC, hcirc, hg, _, _⟩ := normalizedGFF_exists_projectGFF hh
   exact ⟨Ω, m, P, hP, hC, hcirc, hg⟩
+
 
 /-- A measurable coordinatewise modification preserves all six fields of the
 whole-plane GFF specification, with circle averages unchanged. -/

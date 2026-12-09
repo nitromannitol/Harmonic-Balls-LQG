@@ -113,4 +113,5 @@ theorem internalMetric_internalMetric_toReal_of_finite {I : ℂ → ℂ → ℝ}
   · unfold internalMetric
     exact le_iInf₂ fun P hP => le_trans (iInf₂_le P hP) (subdomain_pathLength_le_toReal hI hVD hfin P hP)
 
+
 end HarmonicBalls

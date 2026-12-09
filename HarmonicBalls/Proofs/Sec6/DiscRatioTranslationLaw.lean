@@ -68,6 +68,7 @@ theorem identDistrib_fineSupportDisc_ratio_translate_of_volumeGrowth
   rw [hb, hk] at ht
   exact ht.symm
 
+
 /-- The lower-tail probability of the disc ratio is independent of its centre. -/
 theorem fineSupportDisc_ratio_lower_tail_eq_of_volumeGrowth
     (hgrowth : LQGVolumeGrowthAllScalesStmt.{u}) {Ω : Type u} [MeasurableSpace Ω]

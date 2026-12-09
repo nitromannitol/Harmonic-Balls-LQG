@@ -80,6 +80,7 @@ theorem cov_circle_one_zero {P : Measure Ω} {hC : Ω → (ℂ → ℝ) → ℝ}
   apply covariance_eq_zero_of_ae_zero
   exact IsWholePlaneGFF.ae_circleAverage_one_zero hG
 
+
 omit [MeasurableSpace Ω] in
 /-- The transformed observable at `ω`, as a combination of the original ones (pointwise in `ω`). -/
 theorem eval_affine_fun {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ} {a : ℂ} (b : ℂ)

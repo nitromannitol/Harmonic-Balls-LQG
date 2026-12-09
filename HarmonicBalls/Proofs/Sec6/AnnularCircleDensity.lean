@@ -46,6 +46,7 @@ theorem annularCircleDensity_normalized_difference_test {r δ η : ℝ} (hr : 0 
     rw [integral_sub (hzi.const_mul _) (h0i.const_mul _), integral_const_mul,
       integral_const_mul, circleDensity_integral_eq r δ hδ z, circleDensity_integral_eq r δ hδ a, sub_self]
 
+
 /-- The covariance of an annular density difference with a circle converges
 to the difference of circle covariances. -/
 theorem annularCircleDensityDifference_circle_covariance_tendsto {r η s : ℝ}
@@ -72,6 +73,7 @@ theorem annularCircleDensityDifference_circle_covariance_tendsto {r η s : ℝ}
       ∫ x, m * circleDensity r δ hδ a x * f x
   simp_rw [sub_mul]
   exact integral_sub (hi z) (hi a)
+
 
 /-- The self-covariance of the signed annular approximation converges to that
 of the corresponding difference of circle averages. -/
@@ -118,6 +120,7 @@ theorem IsWholePlaneGFF.annularCircleDensityDifference_self_covariance_tendsto
   have hgm (v : ℂ) : ∫ x, g v x = 1 := circleDensity_normalized_integral hr.le hδ v
   exact (wholePlaneGFFCov_pairing_sub_self (hg z) (hgc z) (hgm z)
     (hg a) (hgc a) (hgm a)).symm
+
 
 /-- Once the self-covariance of the annular difference converges, all
 remaining terms in the local circle approximation error cancel. -/
@@ -170,6 +173,7 @@ theorem IsWholePlaneGFF.annularCircleDensityDifference_error_tendsto_of_self
     ring
   simpa only [heq] using hlimit
 
+
 /-- The centered circle-minus-pairing variance is given by its six kernel
 covariances. -/
 theorem IsWholePlaneGFF.variance_pairing_sub_annular_circle_difference
@@ -205,6 +209,7 @@ theorem IsWholePlaneGFF.variance_pairing_sub_annular_circle_difference
   simp only [GFFObservable.eval] at hpp hzz h00 hz0 hpz hp0
   rw [hpp, hzz, h00, hz0, hpz, hp0]
   ring
+
 
 /-- Vanishing covariance-kernel error for local zero-integral tests gives a
 joint local version of the centered circle-average field. -/

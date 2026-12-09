@@ -357,6 +357,7 @@ theorem sigmaFinite_integrable_density_observer_diagonal_cutoff
     simpa [A, G, Set.indicator_apply] using hx
   · simpa [A, G, Set.indicator_apply] using hlim
 
+
 /-- Diagonal-cutoff potentials also converge in observer L¹ when the source
  densities converge in L¹. -/
 theorem tendsto_integral_norm_sigmaFinite_varying_density_diagonal_cutoff

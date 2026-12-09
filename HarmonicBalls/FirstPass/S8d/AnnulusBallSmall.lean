@@ -84,4 +84,5 @@ theorem annulus_ball_comparison_small {Ω : Type*} [MeasurableSpace Ω] (P : Mea
   rw [hEset k]
   exact hk.le
 
+
 end HarmonicBalls

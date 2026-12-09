@@ -101,4 +101,5 @@ theorem ae_internal_pinchBlockDensity_of_randomConstant_pairing_law
   rw [← fieldSigmaAlgebraModConst_add_random_constant α hC c (ball 0 ε)]
   exact hK n hn
 
+
 end HarmonicBalls

@@ -181,4 +181,5 @@ theorem IsLiouvilleGraphDimension.fullScale {μ : Measure ℂ} {z w : ℂ} {dime
     have hb := dyadicIntervalIndex_spec hε.1 hε.2.le
     exact (graphExponent_bracket h (by omega) hε.1 hb.1.le hb.2).2
 
+
 end HarmonicBalls

@@ -96,6 +96,7 @@ theorem IsWholePlaneGFF.log_normalized_affine_baseMetric_div_nat_tendstoInMeasur
     (Real.exp_pos (-(n : ℝ))) 0 1).comp Real.measurable_log
   exact hd
 
+
 /-- A fixed law that converges in probability to zero is concentrated at zero. -/
 theorem ae_eq_zero_of_identDistrib_tendstoInMeasure_zero
     {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} [IsFiniteMeasure P]
@@ -119,6 +120,7 @@ theorem ae_eq_zero_of_identDistrib_tendstoInMeasure_zero
     apply tendstoInMeasure_of_tendsto_ae (fun _ => hg)
     exact Filter.Eventually.of_forall fun _ => tendsto_const_nhds
   exact tendstoInMeasure_ae_unique hGG hG
+
 
 /-- The circle average at radius `exp (-n)` has second moment `n`. -/
 theorem IsWholePlaneGFF.integral_sq_circle_exp_neg_nat
@@ -174,6 +176,7 @@ theorem IsWholePlaneGFF.circle_exp_neg_nat_div_nat_tendstoInMeasure_zero
   apply le_of_eq
   congr 1
   field_simp [hε.ne', hnR.ne']
+
 
 /-- The base metric is strictly positive between distinct points almost surely. -/
 theorem IsWholePlaneGFF.ae_baseMetric_value_pos
@@ -232,6 +235,7 @@ theorem IsWholePlaneGFF.baseMetric_exp_neg_nat_tendstoInMeasure_zero
     exact (h.identDistrib_baseMetric_value h 𝔇 h𝔇 0
       (Real.exp (-(n : ℝ)) : ℂ)).aemeasurable_fst.aestronglyMeasurable
   · exact h.ae_baseMetric_exp_neg_nat_tendsto_zero 𝔇 h𝔇
+
 
 /-- The distance at radius `exp (-n)` in terms of the normalized affine field. -/
 theorem IsWholePlaneGFF.ae_baseMetric_exp_neg_nat_eq
@@ -316,6 +320,7 @@ theorem IsWholePlaneGFF.metric_weylExponent_nonneg
     nlinarith
   exact hall.exists.choose_spec
 
+
 /-- The Weyl exponent of a whole-plane LQG metric cannot vanish. -/
 theorem IsWholePlaneGFF.metric_weylExponent_ne_zero
     {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {γ ξ : ℝ}
@@ -346,6 +351,7 @@ theorem IsWholePlaneGFF.metric_weylExponent_ne_zero
     linarith
   exact this.exists.elim (fun _ hfalse => hfalse)
 
+
 /-- The Weyl exponent in the whole-plane LQG metric axioms is positive when
 `γ` is positive. Leonardo Bonanno's GFF construction supplies the realization. -/
 theorem IsLQGMetric.weylExponent_pos
@@ -356,5 +362,7 @@ theorem IsLQGMetric.weylExponent_pos
   let : IsProbabilityMeasure P := hP
   exact lt_of_le_of_ne (h.metric_weylExponent_nonneg hγ 𝔇 h𝔇)
     (Ne.symm (h.metric_weylExponent_ne_zero 𝔇 h𝔇))
+
+
 
 end HarmonicBalls

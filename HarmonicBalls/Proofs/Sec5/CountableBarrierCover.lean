@@ -189,6 +189,7 @@ theorem greenFunction_ball_sdiff_of_countable
     EReal.toReal_coe, greenFunction, ite_eq_left ⟨hz.1, hx.1, Ne.symm hxz⟩,
     greatestHarmonicMinorant_ball hz.1 hx.1, EReal.toReal_coe]
 
+
 /-- If deletion preserves the Green function, capped barriers turn any
 full-domain supersolution into an arbitrarily close punctured competitor. -/
 theorem leastSupersolutionOn_countable_punctured_le_supersolution
@@ -234,6 +235,7 @@ theorem leastSupersolutionOn_countable_punctured_le_supersolution
   have hle := leastSupersolutionOn_le_of_mem hv (subset_closure hx) hxz
   dsimp [v] at hle
   linarith
+
 
 /-- Harmonic comparison across a thin deletion with boundary-continuous data.
 The harmonicity hypotheses are only needed in the open disc. -/
@@ -398,6 +400,7 @@ theorem exists_local_harmonic_replacement_of_countable
     hr.1 hball hKclosed hK hdis hh' hbound'
   exact ⟨r, hr.1, q, hq, heq⟩
 
+
 /-- A locally bounded harmonic function on the complement of a closed,
 countable set extends harmonically across it. -/
 theorem exists_harmonic_extension_of_countable
@@ -465,6 +468,7 @@ theorem harmonic_extension_unique_of_countable
     closure_sdiff_countable_inter hU (hK.mono inter_subset_left)
   exact heq.of_subset_closure hf.continuousOn hg.continuousOn sdiff_subset
     (by rw [hcl]; exact subset_closure)
+
 
 /-- The Green correction of a punctured bounded domain extends harmonically
 across a closed countable deletion. -/
@@ -608,6 +612,7 @@ theorem supersolution_mem_sdiff_of_countable_interior_zero
       have h := hw.2.2 y (hcl hy) hyz
       rw [greenFunction_of_notMem_right hyU, mul_zero] at h
       rwa [greenFunction_of_notMem_right hynot, mul_zero]
+
 
 /-- Under a closed countable deletion, a full-domain supersolution gives
 an upper bound for the punctured least supersolution at every remaining point. -/
@@ -821,6 +826,7 @@ theorem leastSupersolutionOn_le_countable_punctured
     exact leastSupersolutionOn_le_of_mem
       (countable_punctured_supersolution_mem_domain hμ hU hUb hKc hK hqc hq ht hw) hx hxz
 
+
 /-- The least supersolutions agree away from a closed countable deletion and
 the pole, when the full-domain least supersolution is admissible. -/
 theorem leastSupersolutionOn_countable_sdiff_eq
@@ -873,5 +879,6 @@ theorem closure_clusterOn_countable_sdiff_eq
     closure (clusterOn μ (U \ K) z t) = closure (clusterOn μ U z t) := by
   rw [clusterOn_countable_sdiff_eq hμ hU hUb hUR hKc hK hz hqc hq ht hw]
   exact closure_sdiff_countable_inter hopen (hK.mono inter_subset_left)
+
 
 end HarmonicBalls

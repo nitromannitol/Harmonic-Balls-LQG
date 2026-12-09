@@ -51,6 +51,7 @@ theorem IsWholePlaneGFF.exists_referenceBall_shifted_mass_decoders_between
   filter_upwards [ae_all_iff.mpr hFeq] with ω hω B g hg
   simpa only [hAunion] using hω B g hg
 
+
 theorem IsWholePlaneGFF.exists_shifted_normalized_measure_decoder_between
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} {a ε α γ : ℝ}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
@@ -178,5 +179,6 @@ theorem IsWholePlaneGFF.exists_shifted_normalized_measure_decoder_between
         Measure.restrict_apply (hopen V hV).measurableSet]
       exact ENNReal.div_eq_inv_mul
   · simp
+
 
 end HarmonicBalls

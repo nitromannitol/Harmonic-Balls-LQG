@@ -7,6 +7,8 @@ public import HarmonicBalls.FirstPass.S11r.Frozen
 /-!
 # Continuity of the rooted physical metric at an insertion, through a confined single-insertion estimate
 
+
+
 Target: `RootedPhysicalMetricContinuousAtInsertionFrozen` (FirstPass/S11r/Frozen.lean:115-124).
 
 Proved here, with no new mathematics:

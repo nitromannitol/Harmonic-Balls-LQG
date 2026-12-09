@@ -87,4 +87,5 @@ theorem IsWholePlaneGFF.exists_modConst_internal_baseMetric_of_centering
     rw [← heq]
     exact hg x hx y hy
 
+
 end HarmonicBalls

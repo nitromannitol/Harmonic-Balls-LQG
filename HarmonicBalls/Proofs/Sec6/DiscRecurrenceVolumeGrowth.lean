@@ -155,6 +155,7 @@ theorem aemeasurable_fineSupportDisc_ratio_joint_of_volumeGrowth
   rw [fineSupportDisc_affine p.2 hr, fineSupportSphere_affine p.2 hr] at hcov
   exact hcov.symm
 
+
 /-- Disc potential ratios recur above a positive threshold at almost every
 centre, under volume growth and the affine laws. -/
 theorem ae_ae_fineSupportDisc_ratio_recurs_of_volumeGrowth

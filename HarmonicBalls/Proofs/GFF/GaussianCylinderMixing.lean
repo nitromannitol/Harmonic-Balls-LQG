@@ -250,6 +250,7 @@ theorem tendstoInDistribution_gaussian_independent_blocks
   have ht' := ht.continuous_comp hs
   simpa [split, Y, A, B, Function.comp_def] using ht'
 
+
 /-- Finite-dimensional weak convergence implies convergence of every bounded
 continuous cylinder expectation. -/
 theorem tendsto_integral_gaussian_of_covariance
@@ -324,6 +325,7 @@ theorem tendsto_integral_gaussian_independent_blocks
   tendsto_cylinder_product_of_tendstoInDistribution
     (tendstoInDistribution_gaussian_independent_blocks hX hXm hX0 hAA hBB hAB) f g
 
+
 /-- Finite original pairings and normalized dyadic pairings of a whole-plane
 GFF converge jointly in law to independent copies of the corresponding
 original pairing vectors. The dilated tests have integral zero. -/
@@ -395,6 +397,7 @@ theorem IsWholePlaneGFF.tendstoInDistribution_dyadic_pairings
   have ht := tendstoInDistribution_gaussian_independent_blocks hX hXm hX0 hAA hBB hAB
   simpa [X, a, affinePairing, hψzero] using ht
 
+
 /-- Bounded continuous cylinder functions of original and normalized dyadic
 GFF pairings have asymptotically factorized expectations. -/
 theorem IsWholePlaneGFF.tendsto_integral_dyadic_pairings_product
@@ -414,6 +417,7 @@ theorem IsWholePlaneGFF.tendsto_integral_dyadic_pairings_product
   let _ := h.isProbabilityMeasure
   exact tendsto_cylinder_product_of_tendstoInDistribution
     (h.tendstoInDistribution_dyadic_pairings φ ψ hφ hψ hψzero) f g
+
 
 /-- Every fixed bilinear combination of the mixed covariances of original and
 normalized dyadic GFF pairings tends to zero. Only the dilated tests need have

@@ -217,4 +217,5 @@ theorem IsWholePlaneGFF.exists_mixing_continuous_circle_version
     fun _ _ hA hB => h.tendsto_continuousCircleDilation_inter hF hversion hA hB,
     h.ergodic_continuousCircleDilation hF hversion⟩
 
+
 end HarmonicBalls

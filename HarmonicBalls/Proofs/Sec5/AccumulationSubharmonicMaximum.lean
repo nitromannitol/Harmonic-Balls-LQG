@@ -348,4 +348,5 @@ theorem greenFunction_ball_sdiff_of_locally_finite_accumulation
     EReal.toReal_coe, greenFunction, ite_eq_left ⟨hz.1, hx.1, Ne.symm hxz⟩,
     greatestHarmonicMinorant_ball hz.1 hx.1, EReal.toReal_coe]
 
+
 end HarmonicBalls

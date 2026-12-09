@@ -66,6 +66,8 @@ theorem ae_cluster_right_continuity_of_closure_eq_larger_disc
   exact cluster_right_continuity_of_larger_disc_closure_eq hR
     hz ht.le hclusters hright
 
+
+
 /-- On one full-measure event, equality with any larger-disc closure implies
 right continuity. The larger radius may depend on the field, centre and time. -/
 theorem ae_cluster_right_continuity_of_exists_larger_disc_closure_eq
@@ -100,6 +102,7 @@ theorem ae_cluster_right_continuity_of_exists_larger_disc_closure_eq
     · rw [hEq]
       exact closure_mono (cluster_subset_cluster_larger_disc hqR hzq ht.le)
   exact hω ⟨q, hq1⟩ z hz t ht hEqQ
+
 
 /-- Existence of a larger disc with the same cluster closure implies
 Hausdorff continuity, simultaneously for all centres and positive times. -/

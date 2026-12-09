@@ -99,4 +99,5 @@ theorem ae_lqg_transposedGreen_integrable
   let : IsFiniteMeasure ν := hf
   exact ae_transposedGreen_integrable_of_local_upper_growth_global hup hV hVb hK hν
 
+
 end HarmonicBalls

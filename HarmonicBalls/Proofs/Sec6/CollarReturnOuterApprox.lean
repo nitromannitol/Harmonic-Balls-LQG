@@ -65,6 +65,7 @@ theorem eventually_no_core_return_of_exitTime_tendsto
   rw [dite_eq_left h]
   exact (Classical.choose_spec h).2.2
 
+
 /-- Exit times decrease to the exit time of an intersection along a decreasing
 sequence of arbitrary domains. -/
 theorem tendsto_exitTime_antitone_iInter
@@ -117,6 +118,7 @@ theorem tendsto_core_return_probability_of_outer_exitTime_tendsto
     (μ := planarBrownianMotion x) (As := E) (A := ∅) atTop MeasurableSet.empty hmeas
     (by filter_upwards [hae] with ω hω; filter_upwards [hω] with n hn; simpa using hn)
   simpa [E] using hlim
+
 
 /-- For a decreasing outer approximation of the closure, boundary regularity
 reduces enlarged-domain return decay to equality of the open and closed exit

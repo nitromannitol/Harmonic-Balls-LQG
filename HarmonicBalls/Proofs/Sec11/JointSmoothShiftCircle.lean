@@ -221,4 +221,5 @@ theorem IsWholePlaneGFF.exists_referenceBall_shifted_mass_decoders
   filter_upwards [ae_all_iff.mpr hFeq] with ω hω B g hg
   simpa only [hAunion] using hω B g hg
 
+
 end HarmonicBalls

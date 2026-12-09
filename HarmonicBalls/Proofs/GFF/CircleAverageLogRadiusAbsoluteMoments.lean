@@ -81,4 +81,5 @@ theorem IsWholePlaneGFF.integral_logRadius_circle_increment_abs_rpow_self
   rw [h.integral_logRadius_circle_increment_abs_rpow s s hp]
   simp [Real.zero_rpow (show p / 2 ≠ 0 by positivity)]
 
+
 end HarmonicBalls

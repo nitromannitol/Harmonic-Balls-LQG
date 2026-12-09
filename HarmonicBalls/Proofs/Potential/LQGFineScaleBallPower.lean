@@ -96,6 +96,7 @@ theorem IsWholePlaneGFF.ae_fine_scale_grid_ball_power
       congr 1
       ring
 
+
 /-- A half-mesh cover retains quadratic grid growth at the original scale. -/
 theorem exists_bounded_half_mesh_grids (R : ℝ) (hR : 0 < R) :
     ∃ S : ℕ → Finset ℂ, ∀ j,

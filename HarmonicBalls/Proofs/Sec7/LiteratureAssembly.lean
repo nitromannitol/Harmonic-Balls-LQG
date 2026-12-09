@@ -75,6 +75,7 @@ theorem clusterBoundary_and_timeContinuity_of_literature
   exact ⟨h81, clusterTimeContinuity_of_steps hvolume h32 (clusterMonotone_proved hgrowth)
     (clusterConservationOfMass_proved hgrowth) h61 h81⟩
 
+
 /-- A positive field-local stopping time and stopped family under the same
 inputs, the staged locality input, and an existing regularized family. -/
 theorem exists_positive_fieldLocal_time_and_family_of_literature

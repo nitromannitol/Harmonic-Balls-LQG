@@ -196,4 +196,5 @@ theorem clusterOn_eq_connectedComponentIn_of_volumeGrowth
       (hsub.trans ball_subset_closedBall))
     ((greenPotentialBallLaplacianStep_holds μ hμ R βm βp hR (hgrowth R hR)).mono_domain hsub)
 
+
 end HarmonicBalls

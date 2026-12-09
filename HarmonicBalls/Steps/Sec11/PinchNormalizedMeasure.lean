@@ -92,4 +92,5 @@ theorem exists_local_pinchEvent_representative_of_normalized_borel_mass
   exact @exists_local_pinchEvent_representative_of_normalized_data Ω mΩ P m D μ G U T Q' Q
     hconfig M z r hr c a hscale hD hG hGeq hgreen (hmass _ hUm hU6)
 
+
 end HarmonicBalls

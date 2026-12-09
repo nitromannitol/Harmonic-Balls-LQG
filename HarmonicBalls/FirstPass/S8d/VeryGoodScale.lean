@@ -57,4 +57,5 @@ theorem isVeryGoodAnnulus_smul_iff (μ : Measure ℂ) (hc0 : c ≠ 0) (hcT : c �
     Measure.smul_apply, smul_eq_mul, isGoodAnnulus_smul_iff μ hc0 hcT,
     ENNReal.mul_div_mul_left _ _ hc0 hcT]
 
+
 end HarmonicBalls

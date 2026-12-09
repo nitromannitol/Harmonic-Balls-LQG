@@ -51,4 +51,5 @@ theorem ae_positive_internal_pinchBlockDensity_of_stationary_lqg_event_birkhoff
   · exact hstat
   · exact hpos
 
+
 end HarmonicBalls

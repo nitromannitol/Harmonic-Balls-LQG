@@ -106,4 +106,5 @@ theorem IsEuclideanLengthMetric.pinchPointEventWithInternalBounds_of_radial_gaps
   intro w hw
   exact hD.center_to_complement_lower_bound hnonneg (by positivity) (by linarith) hw
 
+
 end HarmonicBalls

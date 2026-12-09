@@ -144,4 +144,5 @@ theorem IsWholePlaneGFF.ae_metric_background_add_random_constant
     ENNReal.toReal_ofReal (Real.exp_nonneg _), ENNReal.toReal_ofReal horig] at hr
   exact hr
 
+
 end HarmonicBalls

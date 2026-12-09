@@ -89,10 +89,12 @@ theorem complex_closed_square_subset_dyadic_classes
     (L / (2 : ℝ) ^ n) hr
   simpa only [Nat.cast_pow, Nat.cast_ofNat, mul_div_cancel₀ _ (by positivity : (2 : ℝ) ^ n ≠ 0)] using h
 
+
 /-- Distinct complex enlarged squares in one parity class are disjoint. -/
 theorem complex_enlarged_grid_squares_disjoint {N : ℕ} (a : ℂ) (r : ℝ) (hr : 0 < r)
     (i j : Fin N × Fin N) (hpar : squareParity i = squareParity j) (hne : i ≠ j) :
     Disjoint (complexEnlargedGridSquare a r i) (complexEnlargedGridSquare a r j) :=
   (enlarged_grid_squares_disjoint r hr i j hpar hne).preimage (squareCoordinates a)
+
 
 end HarmonicBalls

@@ -74,4 +74,5 @@ theorem IsEuclideanLengthMetric.internalMetric_sdiff_zero_eq_of_geometric_shells
   · exact hx
   · exact hy
 
+
 end HarmonicBalls

@@ -212,6 +212,7 @@ theorem ae_uniformIntegrable_exit_clockApprox_of_unit_increments
     rw [ENNReal.coe_toNNReal hYr.eLpNorm_lt_top.ne]
     exact eLpNorm_mono_ae (hAm k).aestronglyMeasurable (hdomr k)
 
+
 /-- Under summable unit-horizon increment bounds, uniform over starts in a smooth bounded
 domain, for almost every field every LQG clock from a fixed start in the domain that is almost
 surely a time-change clock has finite expected LBM exit time, and this expected exit time is the

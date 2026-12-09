@@ -6,6 +6,7 @@ public import Mathlib
 
 /-! # Comparison of two normalizer families for one random scale observable
 
+
 Let `X r : Ω → ℝ≥0∞` be random observables indexed by the scale `r > 0`, and let `c r`, `c' r > 0` be two deterministic
 normalizers. Assume that the normalized observable `X r / c r` is uniformly tight together with its reciprocal over `r > 0`,
 in the window form of Pfeffer's Axiom V (arXiv:2104.04020v3, Definition 1.6, p. 6): for every `ε ∈ (0,1)` there is `M > 0`

@@ -91,6 +91,7 @@ theorem IsWholePlaneGFF.absolute_mass_diameter_pos_of_shift
     simpa only [h0, hw] using hω
   rwa [measure_congr hz']
 
+
 /-- A positive seed with protected mass and small tile distances gives
 unconditional joint mass and diameter positivity by core contraction. -/
 theorem IsWholePlaneGFF.absolute_mass_diameter_pos_of_core_seed

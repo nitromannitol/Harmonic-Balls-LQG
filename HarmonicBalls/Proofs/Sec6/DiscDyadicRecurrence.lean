@@ -62,6 +62,7 @@ theorem identDistrib_fineSupportDisc_ratio_dyadic
     (by positivity) ENNReal.ofReal_ne_top]
   exact ht.symm
 
+
 /-- Along inverse dyadic scales, disc ratios recur above a positive threshold
 at almost every centre. -/
 theorem ae_ae_fineSupportDisc_ratio_recurs_dyadic

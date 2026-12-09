@@ -799,6 +799,7 @@ theorem occupation_density_eq_green_off_pole {D : Set ℂ} (hD : IsSmoothBounded
   exact (ENNReal.continuous_ofReal.continuousAt.comp
     ((continuousAt_const.mul (hcont.comp (continuousAt_const.prodMk continuousAt_id))))).continuousWithinAt
 
+
 /-- A continuous occupation density can be integrated against any measure with
 no atom at the pole, including measures singular to planar volume. Its potential
 is twice the potential in the Laplacian normalization. -/
@@ -824,5 +825,6 @@ theorem occupation_density_potential_eq_green {D : Set ℂ} (hD : IsSmoothBounde
   · calc
       _ = ∫ y in D, (2 * greenFunction D x y) * f y ∂μ := integral_congr_ae hae
       _ = _ := by simp only [mul_assoc, integral_const_mul]
+
 
 end HarmonicBalls.GreenOccupation

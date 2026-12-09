@@ -117,4 +117,6 @@ theorem exists_scaled_ball_criterion_of_normalized_moments
     _ ≤ C * q ^ n := measure_exp_threshold_le_of_lintegral_le P (X n i) C
       (η - κ) n (hmeas n i hi) (hmoment n i hi)
 
+
+
 end HarmonicBalls

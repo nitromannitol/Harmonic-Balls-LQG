@@ -72,4 +72,5 @@ theorem eventually_exponential_scale_bound_of_exponent_error
   eventually_exponential_scale_power_bound a s θ C
     (eventually_power_bound_of_exponent_error a q θ e C hθ he ha)
 
+
 end HarmonicBalls

@@ -105,4 +105,5 @@ theorem scale_uniform_goodAnnulus_avoidance_near_circle
   intro ω hω
   exact hω.trans (ContinuousPath.exitTime_mono hXK ω)
 
+
 end HarmonicBalls.Section6

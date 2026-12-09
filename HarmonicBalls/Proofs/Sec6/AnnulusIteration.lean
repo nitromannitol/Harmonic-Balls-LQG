@@ -21,6 +21,7 @@ open scoped ENNReal
 
 namespace HarmonicBalls.Section6
 
+
 /-- A deterministic logarithmic shift leaves the local field modulo constants unchanged. -/
 theorem fieldSigmaAlgebraModConst_eq {Ω : Type*} (α₀ : ℝ)
     (hC : Ω → (ℂ → ℝ) → ℝ) (U : Set ℂ) :
@@ -141,6 +142,7 @@ theorem annulus_iteration_range_of_distribution
       exact ⟨⟨by omega, by omega⟩, by simpa only [E'] using hb.2⟩
   have hbound := hiter P h hh r' E' ⟨hr', hanti, hratio', hlocal⟩ hprob' K
   simpa only [hcount] using hbound
+
 
 open Classical in
 /-- The same estimate for events equal almost surely to field-measurable events. -/

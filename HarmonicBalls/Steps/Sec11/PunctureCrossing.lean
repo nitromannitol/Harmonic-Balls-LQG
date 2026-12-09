@@ -182,4 +182,5 @@ theorem IsEuclideanLengthMetric.small_detours_of_internalMetric_sdiff_zero_eq
     b ⟨hb, by simpa only [mem_singleton_iff] using hb0⟩]
   exact hlt
 
+
 end HarmonicBalls

@@ -205,4 +205,6 @@ theorem firstPass_5_8
     ClusterStrongCompatibilityStmt.{u} :=
   section5_8_of_staged_inputs hDG hCC hE
 
+
+
 end HarmonicBalls

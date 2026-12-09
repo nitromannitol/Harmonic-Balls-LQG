@@ -87,4 +87,5 @@ theorem IsWholePlaneGFF.exists_modConst_observable_of_reference_shift
   rw [Function.comp_apply, ← hω, hFeq]
   rfl
 
+
 end HarmonicBalls

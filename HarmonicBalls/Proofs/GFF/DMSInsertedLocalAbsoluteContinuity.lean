@@ -109,6 +109,7 @@ theorem IsWholePlaneGFF.inserted_marked_local_law_equivalence
   rw [hA, hB] at ha hb
   exact ⟨ha, hb⟩
 
+
 /-- The comparison holds at every positive radius whose closed disk avoids the
 origin and the unit circle. -/
 theorem IsWholePlaneGFF.inserted_marked_local_law_equivalence_of_radius

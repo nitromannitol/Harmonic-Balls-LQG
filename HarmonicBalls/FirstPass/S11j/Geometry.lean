@@ -87,4 +87,5 @@ theorem IsBufferedPinchGeometry.toPinchPointProofConfiguration
       thickening_Q' := hbQ'
       thickening_Q := hbQ }
 
+
 end HarmonicBalls

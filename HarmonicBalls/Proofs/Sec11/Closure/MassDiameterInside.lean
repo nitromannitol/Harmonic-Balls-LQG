@@ -82,4 +82,5 @@ theorem hinside_of_square_dyadic_tail {Ω : Type} [MeasurableSpace Ω] {P : Meas
   rw [hσE, hkE] at key
   exact key
 
+
 end HarmonicBalls

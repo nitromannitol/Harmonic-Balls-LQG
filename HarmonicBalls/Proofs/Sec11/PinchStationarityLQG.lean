@@ -115,4 +115,5 @@ theorem IsWholePlaneGFF.identDistrib_pinchIndicators_of_normalizedLQG
   exact identDistrib_pinchIndicators_of_normalized_dilation_of_ae_lengthMetric P μ D D'
     hconfig M a c ha hD' hmetric hscale
 
+
 end HarmonicBalls

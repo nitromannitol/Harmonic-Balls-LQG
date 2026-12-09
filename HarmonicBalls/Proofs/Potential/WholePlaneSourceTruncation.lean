@@ -122,4 +122,5 @@ theorem wholePlane_source_truncation_ae {K : Set ℂ} {ν : Measure ℂ}
       (wholePlane_source_truncation_on hK hν isBounded_ball E hE hmono hcover).1)
   simpa only [Metric.iUnion_ball_nat, Measure.restrict_univ] using h
 
+
 end HarmonicBalls

@@ -69,4 +69,5 @@ theorem laplacianLE_disc_of_finite_removal {μ : Measure ℂ}
     ((greenPotentialBallContinuousStep_holds μ hμ R βm βp hR hV).mono ball_subset_closedBall)
     (greenPotentialBallLaplacianStep_holds μ hμ R βm βp hR hV) K hw
 
+
 end HarmonicBalls

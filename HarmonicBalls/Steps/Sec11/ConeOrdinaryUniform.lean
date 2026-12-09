@@ -36,6 +36,7 @@ theorem cone_ordinary_event_probability_eq_reference
       (wholePlaneGFFAffineInvariance_proved P hC hcirc) Q hQ M n]
   exact cone_event_probability_eq_across_spaces hG hG' hμ hμ' Q hQ M 1 0
 
+
 universe u
 
 /-- A positive unit-scale probability gives a uniform positive lower bound

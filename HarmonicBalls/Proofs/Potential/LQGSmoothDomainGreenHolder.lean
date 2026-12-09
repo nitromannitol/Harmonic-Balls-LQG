@@ -37,6 +37,8 @@ theorem negMoment_restrict_of_upper {μ : Measure ℂ} [IsLocallyFiniteMeasure �
   · exact nonpos_iff_eq_zero.1 ((Measure.le_iff'.1 hle {x}).trans
       (measure_singleton_eq_zero_of_le_rpow hβ (hball x hx)).le)
 
+
+
 theorem newtonPotential_holder_of_upper {μ : Measure ℂ} [IsLocallyFiniteMeasure μ]
     {R r₀ βplus : ℝ} (hR : 0 < R) (hr₀ : 0 < r₀) (hβ : 0 < βplus)
     (hup : ∀ r, 0 < r → r < r₀ → ∀ z ∈ ball (0 : ℂ) R, μ (ball z r) ≤ ENNReal.ofReal (r ^ βplus)) {O : Set ℂ}
@@ -56,6 +58,8 @@ theorem newtonPotential_holder_of_upper {μ : Measure ℂ} [IsLocallyFiniteMeasu
     mul_nonneg (inv_nonneg.2 (mul_nonneg Real.pi_pos.le hα.le)) hK0, fun f M hf hM hfM => ?_⟩
   exact newtonPotential_integrable_and_sub_le hα (greenPotentialHolderExponent_le_one βplus) hK0 hsupp
     (fun x hx => (hK x hx).1) (fun x hx => (hK x hx).2) hf hM hfM
+
+
 
 theorem integrableOn_greenFunction_mul_of_upper {μ : Measure ℂ} [IsLocallyFiniteMeasure μ]
     {R r₀ βplus : ℝ} (hR : 0 < R) (hr₀ : 0 < r₀) (hβ : 0 < βplus)
@@ -88,6 +92,8 @@ theorem integrableOn_greenFunction_mul_of_upper {μ : Measure ℂ} [IsLocallyFin
     ring
   rw [norm_mul, Real.norm_eq_abs, Real.norm_eq_abs, abs_of_nonneg hG0, mul_comm]
   exact mul_le_mul (hy.trans (le_abs_self M)) hG hG0 (abs_nonneg M)
+
+
 
 theorem continuousOn_greenPotential_of_upper {μ : Measure ℂ} [IsLocallyFiniteMeasure μ]
     {R r₀ βplus : ℝ} (hR : 0 < R) (hr₀ : 0 < r₀) (hβ : 0 < βplus)
@@ -137,6 +143,8 @@ theorem continuousOn_greenPotential_of_upper {μ : Measure ℂ} [IsLocallyFinite
   exact tendsto_integral_mul_of_sq_integral_le (abs_nonneg M)
     (eventually_nhdsWithin_of_forall hsq) (hsq x₀ hx₀).1 (hsq x₀ hx₀).2.1 (hsq x₀ hx₀).2.2 hlim hf
     (hfM.mono fun y hy => hy.trans (le_abs_self M))
+
+
 
 theorem harmonicOnNhd_newtonPotential_sub_greenPotential_of_upper {μ : Measure ℂ}
     [IsLocallyFiniteMeasure μ] {R r₀ βplus : ℝ} (hR : 0 < R) (hr₀ : 0 < r₀) (hβ : 0 < βplus)
@@ -261,6 +269,7 @@ theorem harmonicOnNhd_newtonPotential_sub_greenPotential_of_upper {μ : Measure 
   rw [h1, integral_integral_swap hFint, integral_congr_ae hinner, integral_const_mul,
     hW x (hOcl hx), inv_mul_cancel_left₀ hpi']
 
+
 theorem greenPotential_local_holder_of_upper {μ : Measure ℂ} [IsLocallyFiniteMeasure μ]
     {R r₀ βplus : ℝ} (hR : 0 < R) (hr₀ : 0 < r₀) (hβ : 0 < βplus)
     (hup : ∀ r, 0 < r → r < r₀ → ∀ z ∈ ball (0 : ℂ) R, μ (ball z r) ≤ ENNReal.ofReal (r ^ βplus)) {O : Set ℂ}
@@ -340,6 +349,8 @@ theorem greenPotential_local_holder_of_upper {μ : Measure ℂ} [IsLocallyFinite
     _ ≤ C * |M| * dist x x' ^ κ + C' * dist x x' ^ κ := add_le_add (h2.trans h4) h1
     _ = (C * |M| + C') * dist x x' ^ κ := by ring
 
+
+
 theorem greenPotential_holder_of_upper {μ : Measure ℂ} [IsLocallyFiniteMeasure μ]
     {R r₀ βplus : ℝ} (hR : 0 < R) (hr₀ : 0 < r₀) (hβ : 0 < βplus)
     (hup : ∀ r, 0 < r → r < r₀ → ∀ z ∈ ball (0 : ℂ) R, μ (ball z r) ≤ ENNReal.ofReal (r ^ βplus)) {O : Set ℂ}
@@ -368,6 +379,7 @@ theorem greenPotential_holder_of_upper {μ : Measure ℂ} [IsLocallyFiniteMeasur
       _ ≤ 2 * Q := by linarith
       _ ≤ max D 0 := (le_max_right C _).trans (le_max_left _ _)
       _ ≤ max D 0 * dist x x' ^ κ := le_mul_of_one_le_right hD0 h1
+
 
 end GreenGeneral
 

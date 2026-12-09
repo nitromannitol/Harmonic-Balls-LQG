@@ -132,4 +132,5 @@ theorem IsWholePlaneGFF.exists_pinch_frequency_criterion_of_diameter_moments
     h.ae_internal_pinch_frequency_of_normalizedLQG hAff hCC hγ hγ₂ hα hμ hfull
       𝔇 h𝔇 hD haxioms hconfig M (hcriterion hmom) δ hδ⟩
 
+
 end HarmonicBalls

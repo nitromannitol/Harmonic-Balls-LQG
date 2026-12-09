@@ -144,4 +144,5 @@ theorem exists_scaled_ball_criterion_of_centerwise_diameter_moments
     (scaledBallDiameterWithScale D hcirc s ξ ε c a) N hmoment
   exact hcriterion a A C ha0 hatop hAtop hCfin hratio hbound
 
+
 end HarmonicBalls

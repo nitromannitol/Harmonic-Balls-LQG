@@ -164,6 +164,7 @@ theorem decoder_sel_eq (T : ProfileDecoderDerived.TestFamily) (γ α₀ : ℝ)
   rw [hext, hSel y]
   exact (canonicalDecoder_limit T γ α₀ y ⟨_, hlim⟩).unique hlim
 
+
 /-- The supremum of the internal metric over `S × S` of a closed bounded set equals the supremum over a
 countable dense subset `D₀ ⊆ S` (the lower semicontinuity of the internal metric on `S × S`). -/
 theorem closed_internal_iSup_eq (F : ℂ → ℂ → ℝ) (hF : IsEuclideanLengthMetric F)
@@ -210,6 +211,7 @@ theorem closedSup_eq_countable_sup {Ω : Type*} [MeasurableSpace Ω] {P : Measur
       = ⨆ p : ↥(D₀ ×ˢ D₀), internalMetric (M ω) S p.1.1 p.1.2 := iSup_congr hpt
     _ = ⨆ u ∈ S, ⨆ v ∈ S, internalMetric (M ω) S u v :=
         (closed_internal_iSup_eq (M ω) hEω hNω hS hSb hD₀S hSD₀).symm
+
 
 /-- **Event sample representation (row 17, derived).** The event set `E = {s | A (rawFunctional s) ≤ c ∧
 C ≤ Dec s S₁}` represents both the unshifted closed event and its Cameron-Martin shifted version, for every

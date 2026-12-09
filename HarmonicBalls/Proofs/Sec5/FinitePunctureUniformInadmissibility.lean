@@ -99,4 +99,5 @@ theorem ae_uniform_finset_punctured_disc_infimum_not_admissible
   exact finite_puncture_inadmissible_of_singleton hV.1 zero_lt_one
     (hV.2 1 zero_lt_one) K hK ha hzK ht.1 (hsmall t ht z hz a (hK ha) hdist)
 
+
 end HarmonicBalls

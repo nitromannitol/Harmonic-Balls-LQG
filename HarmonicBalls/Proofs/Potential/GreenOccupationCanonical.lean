@@ -72,6 +72,7 @@ theorem lqg_green_occupation_density_potential {Ω : Type u} [MeasurableSpace Ω
   rw [heq]
   exact ⟨((hp D hD f hf).1 x hx).const_mul 2, integral_const_mul 2 _⟩
 
+
 /-- A continuous off-pole occupation density is uniquely determined at every
 starting point, including points outside the domain. -/
 theorem occupation_density_eq_green_off_pole_all {D : Set ℂ}

@@ -117,4 +117,5 @@ theorem IsEuclideanLengthMetric.internalAcross_spheres_pos_lt_top
   · exact (iInf_le_of_le x (iInf_le_of_le hx (iInf_le_of_le y
       (iInf_le_of_le hy (hbounds x hx y hy).2)))).trans_lt hb
 
+
 end HarmonicBalls

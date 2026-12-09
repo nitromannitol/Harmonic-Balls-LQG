@@ -155,4 +155,5 @@ theorem hasLaplacian_integrable_density_transposedGreen {V : Set ℂ}
   filter_upwards [hae] with x hx
   exact hx.2.symm
 
+
 end HarmonicBalls

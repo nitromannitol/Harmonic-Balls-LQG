@@ -115,4 +115,5 @@ theorem IsCorrectedPinchConfiguration.exists_open_first_representative
   rw [h₁, ← h₂]
   rfl
 
+
 end HarmonicBalls

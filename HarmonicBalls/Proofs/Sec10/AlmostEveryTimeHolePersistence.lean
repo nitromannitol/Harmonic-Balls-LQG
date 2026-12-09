@@ -72,4 +72,5 @@ theorem ae_time_ae_no_holes_of_rational_times_for_countable_centres
   obtain ⟨V, hV, hbV, _⟩ := hp q ⟨hqt.le, hq.le⟩
   exact hr q (htpos.trans hqt) z hz V hV hbV
 
+
 end HarmonicBalls

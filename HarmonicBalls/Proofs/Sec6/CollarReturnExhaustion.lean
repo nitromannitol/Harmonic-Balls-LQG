@@ -57,6 +57,7 @@ theorem eventually_no_core_return_of_open_exhaustion
   rw [dite_eq_left h]
   exact (Classical.choose_spec h).2.2
 
+
 /-- Brownian motion started in the bounded union eventually has no return to
 an interior closed core after exiting any domain containing the corresponding
 exhaustion member. The conclusion holds simultaneously for all such domains. -/

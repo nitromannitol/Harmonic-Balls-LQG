@@ -40,6 +40,7 @@ def CanonicalDecoderIdentityStmt : Prop :=
     IsLQGMeasureOfField P γ α₀ hcirc μ → LQGMeasureExistence P γ α₀ hC hcirc →
     ∀ᵐ ω ∂P, μ ω = ProfileDecoderDerived.decoder canonicalTest γ α₀ (canonicalSel (posPart (hcirc ω)))
 
+
 /-- **Almost sure identification of an α-LQG measure with the decoder of the selected profile**
 (the α-version of `ae_reference_eq_decoder`, with the LQG parameter `γ` and the
 α-parameter `α₀` of the field circle averages kept apart). For a selector `Sel` with `Sel (posExtend y) = y`,

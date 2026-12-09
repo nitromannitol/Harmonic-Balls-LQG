@@ -145,4 +145,5 @@ theorem ae_exists_locally_uniform_limit_halfDiscClock
     exact hj t ⟨t.coe_nonneg, by exact_mod_cast ht⟩
   exact exists_continuous_monotone_limit_of_uniform_on_nat_intervals B hBc hB0 hBm hnatB
 
+
 end HarmonicBalls

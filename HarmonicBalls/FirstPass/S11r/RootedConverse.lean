@@ -143,4 +143,5 @@ theorem ae_rootedLocalIdent_windowConverse_buffered {Ω : Type u} [MeasurableSpa
   rw [← hobs]
   exact hid x hx y hy
 
+
 end HarmonicBalls

@@ -98,4 +98,5 @@ theorem IsEuclideanLengthMetric.internalMetric_sdiff_zero_eq_of_log_corridors
   intro n z hz
   exact logSingularity_weylExponent_le hξ hα (hr n) (hinner n z hz)
 
+
 end HarmonicBalls

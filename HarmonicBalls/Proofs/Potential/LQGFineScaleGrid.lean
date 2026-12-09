@@ -40,6 +40,8 @@ theorem summable_fine_scale_grid {A t : ℝ} {m : ℕ} (hA : 0 ≤ A)
   · simp only [h, ↓reduceIte, norm_zero]
     exact mul_nonneg (pow_nonneg hr _) (pow_nonneg ht _)
 
+
+
 /-- A sufficiently steep threshold yields summability for every nonnegative
 spatial growth factor and every geometric decay factor below one. -/
 theorem exists_summable_fine_scale_grid {A t : ℝ} (hA : 0 ≤ A)
@@ -85,6 +87,7 @@ theorem ae_eventually_fine_scale_grid_abs_lt {Ω : Type*} [MeasurableSpace Ω]
   filter_upwards [he] with ω hω
   filter_upwards [hω] with j hj n hn i hi
   simpa [Y, hn] using hj n i hi
+
 
 /-- Uniform scale increment bounds give almost-sure control over indexed
 families of whole-plane fields when the index counts have geometric growth. -/
@@ -154,6 +157,7 @@ theorem ae_fine_scale_gff_increment {γ : ℝ} (hγ : 0 < γ) (hγ2 : γ < 2)
   · intro j n i _ _
     exact hinc (hG j n i) _ _ (hd n) (hd1 n) (hs j n i).1 (hs j n i).2
 
+
 /-- Circle averages in affine coordinates, recentered at the unit circle. -/
 noncomputable def affineRecentredCircle (h : ℝ → ℂ → ℝ) (a : ℝ) (z : ℂ)
     (r : ℝ) (w : ℂ) : ℝ :=
@@ -206,6 +210,7 @@ theorem ae_fine_scale_affine_gff_increment {γ : ℝ} (hγ : 0 < γ) (hγ2 : γ 
   choose hC' hH using hex
   exact hm P hC' H hH N s hN hs
 
+
 /-- A bounded disk admits dyadic spatial grids with quadratic cardinality. -/
 theorem exists_dyadic_ball_grids (R : ℝ) (hR : 0 < R) :
     ∃ S : ℕ → Finset ℂ, ∀ j,
@@ -237,6 +242,7 @@ theorem exists_dyadic_ball_grids (R : ℝ) (hR : 0 < R) :
       field_simp
       rw [show (4 : ℝ) = 2 ^ 2 by norm_num, ← pow_mul, Nat.mul_comm j 2]
 
+
 /-- The number of standard radial grid points has geometric growth. -/
 theorem radial_grid_count_le {a : ℝ} (ha : 0 ≤ a) (j n : ℕ) :
     ((LatticeProb.LQG.GMCScaleGrid.gridCount a (n + j) : ℝ) + 1) ≤
@@ -258,6 +264,7 @@ theorem radial_grid_count_le {a : ℝ} (ha : 0 ≤ a) (j n : ℕ) :
   calc
     _ ≤ 2 * d ^ (-(a / 2)) := by linarith
     _ = _ := by rw [hp]; ring
+
 
 /-- The product of spatial and radial grid counts has geometric growth. -/
 theorem spatial_radial_grid_count_le {a R : ℝ} (ha : 0 ≤ a) (hR : 0 < R)
@@ -291,6 +298,7 @@ theorem spatial_radial_grid_count_le {a R : ℝ} (ha : 0 ≤ a) (hR : 0 < R)
     _ ≤ (((4 * R + 1) ^ 2 + 1) * (4 : ℝ) ^ j) * (2 * q ^ j * q ^ n) := hp
     _ = _ := by rw [mul_pow]; ring
 
+
 /-- A finite family of centers and radial indices can be enumerated together. -/
 theorem exists_spatial_radial_enumeration (S : ℕ → Finset ℂ) (Q : ℕ → ℕ → ℕ) :
     ∃ z : ℕ → ℕ → ℕ → ℂ, ∃ k : ℕ → ℕ → ℕ → ℕ,
@@ -321,6 +329,7 @@ theorem exists_spatial_radial_enumeration (S : ℕ → Finset ℂ) (Q : ℕ → 
       omega
     · exact congrArg Prod.fst hval
     · exact congrArg Prod.snd hval
+
 
 open LatticeProb.LQG LatticeProb.LQG.GMCScaleGrid LatticeProb.LQG.GMCRatioLimit
 
@@ -404,6 +413,8 @@ theorem ae_fine_scale_affine_gff_increment_on_ball_grid
   obtain ⟨i, hi, hzi, hki⟩ := hcover j n x hx l hl
   have hi0 := hj n hn i hi
   simpa [s, hzi, hki] using hi0
+
+
 
 /-- The radial grid can be chosen slowly enough for any positive decay rate. -/
 theorem exists_fine_scale_grid_rate {c : ℝ} (hc : 0 < c) :
@@ -595,6 +606,7 @@ theorem lqgApprox_ball_le_of_band_grid {γ E t s : ℝ} {n : ℕ}
   rw [ENNReal.ofReal_mul hc0.le, ENNReal.ofReal_add (mul_nonneg he0.le hId0) (mul_nonneg he0.le hE)]
   gcongr
 
+
 /-- At sufficiently fine scales, the mass in each grid cell is controlled by
 the mass at the upper endpoint of the same radial band and a recentred error.
 The estimate is simultaneous over all cells and all radii in those bands. -/
@@ -651,6 +663,7 @@ theorem ae_fine_scale_affine_ball_le_band
   have h := lqgApprox_ball_le_of_band_grid hγ hcont ht1 ht2 hs.1 hs.2 hη (hj n hn x hx i hi)
   simpa only [mul_one] using h
 
+
 /-- The affine band comparison, expressed for the original field and balls
 at the spatial grid scale. -/
 theorem ae_fine_scale_ball_le_band
@@ -702,6 +715,7 @@ theorem ae_fine_scale_ball_le_band
       rw [hscale']
       simp only [mul_add]
       ac_rfl
+
 
 /-- The scaled recentring error is the dyadic area factor times the
 circle-average exponential at four times the grid scale. -/

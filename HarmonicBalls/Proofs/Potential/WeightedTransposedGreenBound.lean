@@ -111,4 +111,5 @@ theorem tendsto_weighted_transposedGreen_of_L1 {R : ℝ} (hR : 0 < R)
   rw [heq]
   exact hb
 
+
 end HarmonicBalls

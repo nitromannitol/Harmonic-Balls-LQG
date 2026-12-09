@@ -55,6 +55,7 @@ theorem exists_goodAnnulus_threshold_of_nullMeasurable_events
   refine ⟨(1 / 2 : ℝ) ^ (n + 1), ⟨by positivity, ?_⟩, (hn n le_rfl).le⟩
   exact pow_lt_one₀ (by norm_num) (by norm_num) (by omega)
 
+
 universe u
 
 /-- The Section 8 measurable versions yield a deterministic threshold for a

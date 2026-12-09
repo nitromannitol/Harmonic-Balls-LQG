@@ -66,6 +66,7 @@ theorem tendsto_all_tiles_failure_of_common_factor
     have hle : a n * R ω ≤ a n * r n := by gcongr; exact le_of_not_gt hR
     exact (hle.trans_lt (hmargin n)).trans_le hω
 
+
 /-- The common-factor estimate and conditional mass positivity select a
 fixed scale and mass-carrying class with all tile diameters below `d`. -/
 theorem exists_mass_tile_class_of_conditional_mass_and_common_factor
@@ -97,6 +98,7 @@ theorem exists_mass_tile_class_of_conditional_mass_and_common_factor
     P μ univ S C (fun n => {ω | ∀ i : ι n, X n i ω < d}) c hcover hsmall
   exact ⟨n, j, by simpa using hj⟩
 
+
 /-- For the unit-circle normalized whole-plane GFF, the common factor
 `exp (ξ h₁(0))` equals one almost surely, so it has no exceptional tail. -/
 theorem IsWholePlaneGFF.tendsto_all_tiles_failure_of_pinned_circle_factor
@@ -122,6 +124,7 @@ theorem IsWholePlaneGFF.tendsto_all_tiles_failure_of_pinned_circle_factor
     simp [hz]
   apply tendsto_all_tiles_failure_of_common_factor P ι X R a (fun _ => 1) d ?_ ht hsum
   simpa using hmargin
+
 
 /-- A uniform geometric tile-failure bound beats a geometric bound on the
 number of tiles when the product of their rates is less than one. -/

@@ -71,4 +71,5 @@ theorem localRoot_eventually_count_ae (hL1 : LocalRootedFieldMeasureDomination.{
   exact (veryGoodComparableScaleCount_eventually_iff_recentredGood (μ x.1) x.2 (localRadius j)
     (localRadius_pos hj) hxpos β N₀ a b C₁m C₁p C₂m C₂p C₃ m ζ).2 hx
 
+
 end HarmonicBalls

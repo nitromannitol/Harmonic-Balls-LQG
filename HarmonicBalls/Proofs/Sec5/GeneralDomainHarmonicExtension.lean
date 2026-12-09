@@ -78,4 +78,6 @@ theorem harmonic_extension_unique_of_locallyFiniteRankOn
   exact heq.of_subset_closure hf.continuousOn hg.continuousOn sdiff_subset
     (by rw [hcl]; exact subset_closure)
 
+
+
 end HarmonicBalls

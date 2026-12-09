@@ -159,6 +159,7 @@ private theorem step8EventCalibrationWithCertificate
   exact insertionZeroUnit_of_href hγ0 hγ2 hgeo (hK γ) hR hRootFr hPos hNon
     (fun Ω _ P hC hcirc μ => hA10 Ω P γ hC hcirc μ) hHref
 
+
 private theorem step8EventCalibrationWithCertificate_zero_of_decoders
     (hN2 : ∀ γ ξ : ℝ, 0 < γ → γ < 2 → 0 < ξ → ∀ c₁ c₂ : ℂ, ∀ r₁ r₂ : ℝ,
       LocalMetricReplacementStmt.{0} γ ξ c₁ c₂ r₁ r₂)
@@ -257,6 +258,7 @@ theorem step8_uniform_source_certificate_canonical_zero
       (fun c₁ c₂ r₁ r₂ => LocalDecoderCommon.localMeasureKernelStmt_derived γ c₁ c₂ r₁ r₂)
       localLQGMetricNormalizedMeasurableFixedMetric_derived lqgMetricFieldAxiomsUnivFrozen_derived
       (allModelsAt_zero_scale_zero_of_unit_univ hU (hcal q hq))) k
+
 
 /-- The uniform canonical event is the physical scale-one certificate. -/
 theorem step8_uniform_insertion_certificate_canonical_zero
@@ -490,6 +492,7 @@ theorem step8_uniform_source_certificate
       exact (hno P α hC D hD).elim
     · intro α _ k Ω _ P hC _ _ D _ _ hD
       exact (hno P α hC D hD).elim
+
 
 /-- The common event is the physical scale-one certificate and gives all insertion frequencies. -/
 theorem step8_uniform_insertion_certificate

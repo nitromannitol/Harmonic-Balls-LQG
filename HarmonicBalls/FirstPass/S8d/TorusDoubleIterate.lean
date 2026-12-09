@@ -47,4 +47,5 @@ theorem s8d_torusPhase_double_iterate (m : ℕ) (θ : PhaseTorus) :
     push_cast at hx1 hx2 hjk ⊢
     linear_combination (2 : ℂ) * hjk + hx1 / 100 + (hx2 / 100) * Complex.I
 
+
 end HarmonicBalls

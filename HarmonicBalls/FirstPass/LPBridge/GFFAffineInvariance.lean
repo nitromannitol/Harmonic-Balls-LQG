@@ -9,6 +9,7 @@ public import LatticeProb.Gauss.GFFAffineInvariance
 /-!
 # Bridge: the LP affine invariance of the whole-plane GFF to the HB statement `WholePlaneGFFAffineInvariance`
 
+
 `LatticeProb.LQG.AffineDerived.WholePlaneGFFAffineInvarianceLP` (`LatticeProb/Gauss/GFFAffineInvariance.lean`) is the
 LP form of `HarmonicBalls.WholePlaneGFFAffineInvariance` (`HarmonicBalls/Proposed/LQG.lean:56`). The hypothesis and the
 conclusion are the structure `IsWholePlaneGFF` of the two copies, transported along `isWholePlaneGFF_iff`

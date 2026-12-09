@@ -30,6 +30,7 @@ theorem IsWholePlaneGFF.pinchLocal_three_positive
   exact hh.pinchLocal_three_positive_of_first_two hμ hγ hγ₂ hα hD hgeo hconfig
     (hh.pinchLocal_first_two_positive hγ hγ₂ hα hμ hD hgeo)
 
+
 /-- The local triple event contains a measurable set of positive probability. -/
 theorem IsWholePlaneGFF.pinchLocal_three_exists_measurable_pos
     {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω}

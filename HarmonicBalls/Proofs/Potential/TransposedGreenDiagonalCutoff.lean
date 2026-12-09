@@ -100,4 +100,5 @@ theorem transposedGreen_diagonal_cutoff
     simpa [A, G, Set.indicator_apply] using hx
   · simpa [A, G, Set.indicator_apply] using hlim
 
+
 end HarmonicBalls

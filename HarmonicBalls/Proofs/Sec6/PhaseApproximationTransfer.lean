@@ -85,6 +85,7 @@ theorem phaseVeryGoodCriterionThree_of_shifted_centres {μ : Measure ℂ} {ρ : 
     (goodAnnulus_radius_count_le_of_transfer hρ n z (z + displacement n) a b a' b'
       (htransfer n hn z hz))
 
+
 /-- Finite phase representatives suffice if the source counts hold uniformly
 at nearby centres and good annuli transfer under the corresponding small
 centre displacement. These two uniformity conditions are explicit hypotheses. -/

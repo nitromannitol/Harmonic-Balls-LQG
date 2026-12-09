@@ -59,4 +59,5 @@ theorem IsEuclideanLengthMetric.exists_geodesic_of_bounded_sets
   intro z R
   exact hbounded _ ⟨z, R, fun _ hw => hw⟩
 
+
 end HarmonicBalls

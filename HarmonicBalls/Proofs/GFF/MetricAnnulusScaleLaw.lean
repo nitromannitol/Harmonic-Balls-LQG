@@ -401,4 +401,5 @@ theorem normalizedAcross_tight {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω}
     _ = P {ω | ENNReal.ofReal ((N : ℝ) + 1)⁻¹ ≤ normalizedAcross γ ξ hC hcirc 𝔇 z₀ a b r ω ∧
           normalizedAcross γ ξ hC hcirc 𝔇 z₀ a b r ω ≤ ENNReal.ofReal ((N : ℝ) + 1)} := rfl
 
+
 end HarmonicBalls

@@ -47,6 +47,7 @@ theorem condExp_indicator_pos_of_shifted_observable_versions
   rw [he]
   exact hp
 
+
 /-- Conditional positivity for geometric events with a common
 modulo-constant field representation under every fixed smooth shift. -/
 theorem IsWholePlaneGFF.condExp_modConst_pos_of_interior_shift_versions

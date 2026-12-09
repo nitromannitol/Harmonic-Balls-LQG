@@ -61,6 +61,7 @@ theorem ae_countableCentresHorizon_pos_of_upperBound
   exact ENNReal.toReal_pos (ne_of_gt hp)
     (ne_top_of_le_ne_top (by simp) (denseSequenceBallHorizon_le_one _ _))
 
+
 /-- The dyadically rescaled horizons have a common law and are positive
 almost surely. Proposition 7.1 supplies positivity; fixed-centre family
 measurability suffices for their common law. -/

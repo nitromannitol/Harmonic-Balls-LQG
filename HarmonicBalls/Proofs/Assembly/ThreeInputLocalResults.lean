@@ -127,6 +127,7 @@ example : ClusterSubharmonicBallStmt.{u} := clusterSubharmonicBall_of_three_stag
 
 end ThreeStagedInputs
 
+
 -- Guard: standard axioms only; binder shape of each export (hDG, hCC, hE, frozen conclusion); the hE binder is the
 -- all-insertion form and equals the premise of the staged I2 export; closure of the exports reaches no theorem that
 -- proves Lemma 8.2 (the open obligation) and no non-definitional Proposed or External constant.

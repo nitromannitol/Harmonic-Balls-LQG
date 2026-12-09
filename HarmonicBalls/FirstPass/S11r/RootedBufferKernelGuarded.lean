@@ -146,4 +146,5 @@ theorem ae_rootedLocalIdent_assembled_kernel_guarded {Ω : Type u} [MeasurableSp
     (ae_restrict_iff' (measurableSet_ball : MeasurableSet (ball (uc j) (ur j)))).1 (hκ2 j α₀ hα Ω P hC hcirc hG)
   exact ⟨uc, dc, ur, dr, κ, m, hbuf, hWin, hκm, hmm, hwin, hRLI, hRLIm, hκA⟩
 
+
 end HarmonicBalls

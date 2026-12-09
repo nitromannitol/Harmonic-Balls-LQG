@@ -116,4 +116,5 @@ theorem harmonicBallLocalSet_of_steps
       · rintro ⟨n, hn⟩
         exact ((propext_iff.mp (heq n)).mpr hn).trans (hVsub n)
 
+
 end HarmonicBalls

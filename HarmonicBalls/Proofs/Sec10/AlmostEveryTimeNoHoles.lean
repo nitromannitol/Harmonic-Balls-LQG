@@ -91,6 +91,7 @@ theorem ae_cluster_no_holes_all_times_iff_ae_deterministic_time
     intro t htT ht U hU
     exact hω ⟨t, htT⟩ ht z hz U hU
 
+
 /-- The same almost-every-time criterion expressed as connectedness of closed
 cluster complements. The premise is uniform over `Z`, which may be a singleton
 or the whole unit disk. -/

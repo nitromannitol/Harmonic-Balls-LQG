@@ -56,6 +56,7 @@ theorem exists_ae_all_subcritical_mass_eventually_dyadic_goodAnnuli_count_all_sc
   rw [heq]
   exact hw _
 
+
 /-- A single threshold and full-measure field event work for the normalized
 restriction of every existing subcritical singular limit. Annuli use the original
 whole-plane measure; the eventual index may depend on the root and scale. -/

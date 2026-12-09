@@ -358,4 +358,5 @@ theorem IsEuclideanLengthMetric.exists_summable_path_concatenation
     exact hD.summablePath_dist_le hp hjoin hsum hend hs hst ht
   · exact hD.summablePath_curveLength_le hp hjoin hsum hend
 
+
 end HarmonicBalls

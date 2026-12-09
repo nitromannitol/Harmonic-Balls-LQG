@@ -64,6 +64,7 @@ theorem isOpen_candidate_noncontact
       (hGcont.const_mul (-t)).eventually_lt (hvcont x hx.1) hlt] with y hy hlt'
     exact ⟨hy, Or.inr hlt'⟩
 
+
 /-- Comparison on a bounded domain when the larger function has the prescribed
 Laplacian wherever it is strictly larger. -/
 theorem eqOn_of_obstacle_comparison {U : Set ℂ} (hU : IsOpen U)

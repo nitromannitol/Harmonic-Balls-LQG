@@ -152,4 +152,5 @@ theorem IsWholePlaneGFF.localModConstPairingShift_observable_laws
   rw [Measure.map_map hF hS] at hf hb
   exact ⟨hf, hb⟩
 
+
 end HarmonicBalls

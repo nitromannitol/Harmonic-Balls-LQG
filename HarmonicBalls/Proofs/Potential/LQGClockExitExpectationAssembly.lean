@@ -46,6 +46,7 @@ theorem intervalIntegral_path_eq_integral_occupation (F : ℂ → ℝ) (hF : Mea
   · rintro ⟨hs, h0, _⟩
     exact ⟨h0, (Real.toNNReal_le_iff_le_coe).mp hs⟩
 
+
 variable {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
 
@@ -96,6 +97,7 @@ theorem aemeasurable_region_stopped_occupation
   by_cases hz : z ∈ S
   · rw [Set.indicator_of_mem hz, Set.indicator_of_mem hz, hω, hω, hrec d z hd]
   · rw [Set.indicator_of_notMem hz, Set.indicator_of_notMem hz]
+
 
 private theorem integrable_of_le_unit_occupation' (b : ContinuousPath ℂ) {μ : Measure ℂ}
     (hμ : μ ≤ Measure.map (fun t => b t) (Measure.map Real.toNNReal (volume.restrict (Icc (0 : ℝ) 1))))
@@ -164,6 +166,7 @@ theorem lqgClockApprox_eq_regions {γ δ : ℝ} (hδ : δ ≤ 1/2) (h : ℝ → 
       rw [Set.indicator_of_notMem (show z ∉ {z : ℂ | ‖z‖ < δ} from h1),
         Set.indicator_of_notMem h2, Set.indicator_of_mem h3]
       ring
+
 
 private theorem abs_sub_three_le (a₁ b₁ c₁ a₂ b₂ c₂ : ℝ) :
     |(a₁ + b₁ + c₁) - (a₂ + b₂ + c₂)| ≤ |a₁ - a₂| + |b₁ - b₂| + |c₁ - c₂| := by
@@ -257,6 +260,7 @@ theorem ae_tendsto_clockApprox_green_expectedLBMExitTime_of_annular_exterior_inc
     refine (lintegral_mono_ae hpt).trans ?_
     rw [lintegral_add_left' hmIA, lintegral_add_left' hmI]
     exact add_le_add (add_le_add (hI k y μD hμD) (hA k y hy)) (hE k y hy)
+
 
 /-- A clock approximation up to a time at most one splits into its parts in the open half disc
 and in the closed exterior of the half disc. -/

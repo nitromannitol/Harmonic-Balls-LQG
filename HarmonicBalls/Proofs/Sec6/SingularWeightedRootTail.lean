@@ -64,6 +64,7 @@ theorem exists_singularWeighted_unitDisc_root_goodAnnuli_polynomial_tail
     (ae_subcritical_singularWeight_unitDisc_mass_pos_ne_top hgrowth hγ hγ2 hα h hμ hE)
     ε hε hε1 hlog
 
+
 /-- The fixed-threshold polynomial tail holds simultaneously over the weights
 for nonpositive singularities, without a separate existence hypothesis. The
 threshold and scale-dependent constant do not depend on the singularity. The

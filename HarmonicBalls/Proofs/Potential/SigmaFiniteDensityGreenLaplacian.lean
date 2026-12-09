@@ -110,6 +110,7 @@ theorem hasLaplacian_sigmaFinite_density_transposedGreen {V : Set ℂ}
   filter_upwards [hae] with x hx
   exact hx.2.symm
 
+
 /-- Planar volume has the local upper growth needed for the observer estimates. -/
 private theorem planar_volume_upper_growth :
     ∀ R : ℝ, 0 < R → ∃ r₀ β : ℝ, 0 < r₀ ∧ 0 < β ∧

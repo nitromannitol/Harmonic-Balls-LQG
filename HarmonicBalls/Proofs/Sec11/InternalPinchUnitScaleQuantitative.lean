@@ -83,4 +83,6 @@ theorem ae_internal_pinchBlockDensity_of_unitScale_stationary_lqg_event_of_lt_pr
     hγ hγ₂ hα hgff hμ hD hmloc haxioms htrivial
     (pointwiseBirkhoff_of_latticeProb _ _ _) hstat' δ hδ' 
 
+
+
 end HarmonicBalls

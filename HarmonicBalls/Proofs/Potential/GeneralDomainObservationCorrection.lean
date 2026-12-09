@@ -157,4 +157,5 @@ theorem ae_lqg_exists_harmonic_generalDomain_transposed_correction
     simpa only [newtonKernel_comm] using hx.2.1
   exact ⟨hx.1, hi, hx.2.2, heq x hxV hx.2.2 hi hx.1⟩
 
+
 end HarmonicBalls

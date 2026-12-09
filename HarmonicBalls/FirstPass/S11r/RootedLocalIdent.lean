@@ -18,6 +18,7 @@ public import HarmonicBalls.FirstPass.S11r.RootedTranslate
 /-!
 # Rooted local identification event
 
+
 Let `T` be a centred raw pairing (a whole-plane field seen from the root `z`, centred at `0`), `D` a local window,
 `κ` the local measure decoder and `m` the local metric decoder (`LocalMeasureKernelStmt`, `LocalMetricReplacementStmt`).
 The centred canonical field is `canonFieldOf γ T`; its decoders are `Dμ`, `Dd` (`LQGCanonicalIdentificationStmt`).
@@ -1106,6 +1107,7 @@ theorem ae_rootedLocalIdent_buffered {Ω : Type u} [MeasurableSpace Ω] {P : Mea
   obtain ⟨c, hc, heq⟩ := hω
   exact ⟨bufferRadius (uc j) (dc j) (ur j) (dr j), c, bufferRadius_pos (hbuf j), hc,
     closedBall_bufferRadius_subset hzj, heq⟩
+
 
 /-! ### Metric converse on a window
 

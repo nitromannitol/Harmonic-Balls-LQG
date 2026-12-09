@@ -137,4 +137,5 @@ theorem IsWholePlaneGFF.identDistrib_lqgMeasure_singularMetric_observable
     hEq.mono fun ω hω => congrArg (Prod.mk (μ ω)) hω
   exact (IdentDistrib.of_ae_eq hd.aemeasurable_fst heq).symm.trans hd
 
+
 end HarmonicBalls

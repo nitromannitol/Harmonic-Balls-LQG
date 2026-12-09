@@ -209,4 +209,5 @@ theorem sigmaFinite_observer_green_Linfinity_duality
       filter_upwards [hS g] with y hy
       rw [hy]
 
+
 end HarmonicBalls

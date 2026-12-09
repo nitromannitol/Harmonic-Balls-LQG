@@ -192,4 +192,5 @@ theorem ae_locally_finite_puncture_inadmissible_all_centres
     exact ball_subset_closedBall (hKR ha)
   exact hdisc z hz K hKR hKloc hzK a ha t ht ((hadm.1 a hac).mono subset_closure)
 
+
 end HarmonicBalls

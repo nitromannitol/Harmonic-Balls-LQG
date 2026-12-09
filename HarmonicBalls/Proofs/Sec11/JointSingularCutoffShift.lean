@@ -126,4 +126,5 @@ theorem IsWholePlaneGFF.exists_joint_singular_cutoff_shift_decoder
     · funext n
       exact hg' n
 
+
 end HarmonicBalls

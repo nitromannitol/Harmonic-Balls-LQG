@@ -121,4 +121,6 @@ theorem IsHarmonicMinorant.sub_le_of_boundary_finset_punctured
   filter_upwards [self_mem_nhdsWithin] with ε hεpos
   exact hε ε hεpos
 
+
+
 end HarmonicBalls

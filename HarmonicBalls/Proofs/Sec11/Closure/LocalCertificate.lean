@@ -56,4 +56,5 @@ theorem pinchEventPositiveProbabilityStmt_of_localCertificate
   exact correctedLocalPinchCertificate_innerWitness P 0 hC hcirc μ D U T Q' Q M hgff
     (hcert γ ξ hγ hγ' 0 hQ Ω P hC hcirc μ D hgff hμ hD M hM)
 
+
 end HarmonicBalls

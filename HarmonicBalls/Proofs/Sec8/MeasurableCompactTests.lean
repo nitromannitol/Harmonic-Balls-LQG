@@ -66,6 +66,7 @@ theorem compact_obstacle_tests_iff_rational
         fun x hx => ⟨hx.1, fun hxK => hx.2 (hKs hxK)⟩)).trans_lt hmass
     exact (not_le_of_gt hprob) (htest s hsU hmass' u hu)
 
+
 open MarkovProcess in
 /-- Strict compact-obstacle tests define a Borel set of measures. -/
 theorem measurableSet_compact_obstacle_tests

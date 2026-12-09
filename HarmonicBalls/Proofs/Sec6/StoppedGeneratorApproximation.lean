@@ -72,6 +72,7 @@ theorem le_integral_exitTime_of_generator_approximation
   dsimp [g] at hle
   linarith [abs_le.mp hxapprox]
 
+
 /-- The restricted Green potential satisfies the stopped representation when
 it can be uniformly approximated by generator-harmonic functions on the
 punctured domain. -/

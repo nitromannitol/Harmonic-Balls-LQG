@@ -120,4 +120,6 @@ theorem IsPinchPointProofConfiguration.exists_first_buffered_weight_corridor_bou
     have h0 : x ∉ ball (0 : ℂ) δ := fun hx0 => hx (Or.inr hx0)
     simp [f, hQzero x hq, h0zero x h0]
 
+
+
 end HarmonicBalls

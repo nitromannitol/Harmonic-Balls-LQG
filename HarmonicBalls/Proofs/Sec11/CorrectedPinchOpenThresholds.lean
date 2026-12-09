@@ -143,4 +143,5 @@ theorem IsEuclideanLengthMetric.six_corridor_weyl_upper_bound
       gcongr
       exact le_iSup_of_le y (le_iSup_of_le hy le_rfl)
 
+
 end HarmonicBalls

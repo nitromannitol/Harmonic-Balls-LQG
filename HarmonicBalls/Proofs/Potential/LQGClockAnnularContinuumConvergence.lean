@@ -116,6 +116,8 @@ private theorem exists_measurable_annular_exit_radius_real_horizon_sample {Ω : 
   · rfl
   · rfl
 
+
+
 private theorem ae_continuous_inserted_density
     {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
     {hC : Ω → (ℂ → ℝ) → ℝ} {hcirc : Ω → ℝ → ℂ → ℝ}
@@ -170,6 +172,7 @@ private theorem aemeasurable_annular_exit_radius_real_time
   apply intervalIntegral.integral_congr
   intro u hu
   simp [f, g, Set.indicator_sub]
+
 
 private def horizonRationalTime (N : ℕ) (q : ℚ) : Icc (0 : ℝ) N :=
   ⟨min (N : ℝ) (max (q : ℝ) 0), ⟨le_min (Nat.cast_nonneg N) (le_max_right _ _), min_le_left _ _⟩⟩
@@ -230,6 +233,7 @@ theorem aemeasurable_annular_exit_clock_radius_iSup
   exact (horizon_iSup_eq_rational N _
     (ENNReal.continuous_ofReal.comp ((htime r hr).sub (htime ε hε)).abs)).symm
 
+
 /-- Grid-to-dyadic exit-stopped clock differences are almost surely summable
 uniformly in time on every finite integer horizon. -/
 theorem exists_ae_tsum_annular_grid_exit_clock_lt_top
@@ -275,6 +279,7 @@ theorem exists_ae_tsum_annular_grid_exit_clock_lt_top
     simp_rw [lintegral_finsetSum' _ (fun i hi => hS _ i hi)]
     exact (hK D hDb).2 N
   exact ae_lt_top' (AEMeasurable.tsum hm) hint.ne
+
 
 /-- On each finite time interval the exit-stopped annular clocks converge
 uniformly over every radius in sufficiently small dyadic shells. -/
@@ -385,6 +390,7 @@ theorem ae_annular_exit_clock_shell_convergence
   have hhJ := hJ (k-K) hkJ
   rw [Nat.sub_add_cancel hkK] at hhJ
   exact hhJ s hs1 hs2 t ht
+
 
 /-- For a fixed Brownian starting point, the actual exit-stopped annular clocks
 converge uniformly on every finite time interval as the positive smoothing

@@ -40,6 +40,7 @@ theorem regularizedFamily_closure_eq_of_deleted_cluster_contained_in_original
   exact regularizedFamily_closure_eq_clusterOn_of_component_compact_containment
     hμ hVμ hU hUb ht hz.1 hw hΛ hcl
 
+
 /-- Under original-domain containment of the deleted cluster, regularized
 clusters for measures agreeing away from the deletion coincide. -/
 theorem regularizedFamily_eq_of_deleted_cluster_contained_in_original
@@ -62,5 +63,7 @@ theorem regularizedFamily_eq_of_deleted_cluster_contained_in_original
   have hΛcl : closure (Λ t) ⊆ U := heq ▸ hcl
   exact regularizedFamily_eq_of_component_restrict_sdiff_relative_countable
     hμ hν hVμ hVν hU rfl hK hμν ht hΛ hΛ' (Or.inl hΛcl)
+
+
 
 end HarmonicBalls

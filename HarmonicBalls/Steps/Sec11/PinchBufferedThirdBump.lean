@@ -70,4 +70,5 @@ theorem IsPinchPointProofConfiguration.exists_smooth_weight_for_internal_pinch
     hzeroE hreverse hfirst hsecond hthird hclear
   simpa only [hfactor] using hmargin
 
+
 end HarmonicBalls

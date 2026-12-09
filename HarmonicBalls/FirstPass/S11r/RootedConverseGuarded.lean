@@ -99,4 +99,5 @@ theorem ae_rootedLocalIdent_windowConverse_buffered_guarded {Ω : Type u} [Measu
   rw [← hobs]
   exact hid x hx y hy
 
+
 end HarmonicBalls

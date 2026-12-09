@@ -104,4 +104,5 @@ theorem ae_time_ae_lqg_cluster_right_continuous_for_countable_centres
   filter_upwards [hw] with ω hω z hz
   exact hω ⟨z, hz⟩
 
+
 end HarmonicBalls

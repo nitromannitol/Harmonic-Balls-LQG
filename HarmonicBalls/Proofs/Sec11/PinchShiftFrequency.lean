@@ -61,4 +61,5 @@ theorem IsPinchPointProofConfiguration.ae_positive_pinchBlockDensity_of_shiftMap
   exact ae_positive_pinchBlockDensity_of_unitScale_stationary_lqg_event
     h.toIsPinchPointConfiguration M 0 hγ hγ₂ hα hgff hμ hD hmloc haxioms htrivial hstat hp
 
+
 end HarmonicBalls

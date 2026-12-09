@@ -60,6 +60,7 @@ theorem exists_isLQGMetricOfField_translatedPairing {Ω : Type u} [MeasurableSpa
   intro u v
   exact ⟨ENNReal.toReal_nonneg, ENNReal.ofReal_toReal (hω.1 u v).ne⟩
 
+
 /-- **Translated LQG metric exists, without the affine-invariance binder.** The same statement as
 `exists_isLQGMetricOfField_translatedPairing` with the binder `hAff` removed: the affine invariance of the whole-plane GFF
 is the theorem `wholePlaneGFFAffineInvariance_derived` (`FirstPass/S11v/Affine.lean`, derived from `IsWholePlaneGFF`
@@ -72,5 +73,6 @@ theorem exists_isLQGMetricOfField_translatedPairing_derived {Ω : Type u} [Measu
     ∃ D : Ω → ℂ → ℂ → ℝ, IsLQGMetricOfField P γ ξ γ (S11c.translatedPairing hC hcirc z) D :=
   exists_isLQGMetricOfField_translatedPairing hγ0 hγ2
     (fun Q C K => HarmonicBalls.wholePlaneGFFAffineInvariance_derived Q C K) hG h𝔇 hField z
+
 
 end HarmonicBalls

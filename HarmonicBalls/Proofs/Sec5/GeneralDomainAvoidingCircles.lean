@@ -203,4 +203,9 @@ theorem exists_local_harmonic_replacement_of_locallyFiniteRankOn
     hr.1 hball hKclosed hK hdis hh' hbound'
   exact ⟨r, hr.1, q, hq, heq⟩
 
+
+
+
+
+
 end HarmonicBalls

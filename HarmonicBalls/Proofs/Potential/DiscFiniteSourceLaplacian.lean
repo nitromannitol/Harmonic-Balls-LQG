@@ -85,4 +85,5 @@ theorem hasLaplacian_disc_greenPotential {ν : Measure ℂ} [IsFiniteMeasure ν]
           simpa using h
     _ = (∫ x, φ x ∂(0 : Measure ℂ)) - ∫ x, φ x ∂ν := by rw [integral_zero_measure, zero_sub, integral_neg]
 
+
 end HarmonicBalls

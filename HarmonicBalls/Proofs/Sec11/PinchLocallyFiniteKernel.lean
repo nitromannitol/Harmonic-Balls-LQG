@@ -126,4 +126,5 @@ theorem exists_jointlyMeasurable_pinch_mass_potential_event
   intro z
   simp only [hg z, hf z]
 
+
 end HarmonicBalls

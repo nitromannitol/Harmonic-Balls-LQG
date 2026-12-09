@@ -86,4 +86,6 @@ theorem harmonicOnNhd_eq_of_locallyFiniteRankOn_ball
     (fun y hy hyK => sub_eq_zero.mpr (hbd y hy hyK)) hx
   exact sub_eq_zero.mp heq
 
+
+
 end HarmonicBalls

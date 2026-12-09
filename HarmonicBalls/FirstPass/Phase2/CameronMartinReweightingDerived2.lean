@@ -161,6 +161,7 @@ theorem law_shift {T : Type*} {Y : T → Ω → ℝ} (hY : IsGaussianProcess Y P
 
 end Law
 
+
 /-! ### Assembly helpers -/
 
 section Assembly
@@ -257,6 +258,7 @@ theorem isProbabilityMeasure_tilt {P : Measure Ω} [IsProbabilityMeasure P] {X :
   simp
 
 end Assembly
+
 
 /-! ### The derived Cameron-Martin reweighting -/
 
@@ -396,5 +398,6 @@ theorem cameronMartinGFFReweighting_derived : CameronMartinGFFReweighting.{u} :=
     exact hx.add (continuous_realCircleAverage hf.continuous).continuousOn
 
 end Main
+
 
 end HarmonicBalls.S11aj

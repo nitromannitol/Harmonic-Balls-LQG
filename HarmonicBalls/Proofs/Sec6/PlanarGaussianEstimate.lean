@@ -50,6 +50,7 @@ private theorem integral_gaussian_eq (g : ℝ → ℝ) (hg : Continuous g) (x : 
     ∫ y, g y ∂gaussianReal x t = ∫ z, g (x + Real.sqrt t * z) ∂(gaussianReal 0 1) := by
   rw [MarkovProcess.gaussianReal_eq_map_add_sqrt_mul x t, integral_map (by fun_prop) hg.aestronglyMeasurable]
 
+
 variable {f : ℝ → ℝ}
 
 /-- A pure-algebra step: away from the origin a constant is dominated by a quadratic. -/
@@ -174,6 +175,7 @@ theorem abs_gaussianQuotient_sub_le (hf : ContDiff ℝ 2 f) {B M ε δ : ℝ}
         mul_le_mul_of_nonneg_left hIabs (inv_nonneg.mpr ht.le)
     _ = ε + 2 * M * (t : ℝ) * gaussianMoment4 / δ ^ 2 := by
         field_simp
+
 
 /-- Gaussian difference quotients converge uniformly over a family whose
 second derivatives have a common bound and modulus of continuity. -/

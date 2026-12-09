@@ -88,6 +88,7 @@ theorem exists_nearby_goodAnnulus_fineGrid_smallTolerance
   simp only [T, Set.mem_ofPred_eq, and_assoc] at hcount
   exact_mod_cast hcount
 
+
 /-- The fine-grid count covers every point of the middle annulus, using a
 mesh chosen after the displacement constant and physical scale. -/
 theorem exists_all_middleAnnulus_goodAnnulus_counts_smallTolerance

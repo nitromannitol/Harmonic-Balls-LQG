@@ -855,4 +855,6 @@ theorem greenFunction_bounded_open_comm {U : Set ℂ}
   greenFunction_reciprocity_of_finite_disc_reciprocity
     greenFunction_finite_discs_comm hU hUb x y
 
+
+
 end HarmonicBalls

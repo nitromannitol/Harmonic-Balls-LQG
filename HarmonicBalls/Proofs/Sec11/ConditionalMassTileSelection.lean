@@ -66,6 +66,7 @@ theorem exists_mass_tile_class_of_conditional_mass_and_union_bound
     P μ univ S C (fun n => {ω | ∀ i : ι n, ω ∈ E n i}) c hcover hsmall
   exact ⟨n, j, by simpa using hj⟩
 
+
 /-- For every prescribed finite mass threshold, conditional LQG mass
 positivity and the tile union bound select one positive-probability class. -/
 theorem IsWholePlaneGFF.exists_mass_tile_class_of_full_support

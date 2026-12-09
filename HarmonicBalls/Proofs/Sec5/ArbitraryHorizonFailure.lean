@@ -137,4 +137,5 @@ theorem uniformScale_containmentFailure_smallTime
             exact hn)).symm
       _ = L (unitClusterContainmentUntil T)ᶜ := by rw [← hd.map_eq]
 
+
 end HarmonicBalls

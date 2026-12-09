@@ -80,6 +80,7 @@ theorem ae_exteriorBufferedRoots_side (ρ : Measure ℂ) (n : ℕ) :
   filter_upwards [ae_restrict_mem (measurableSet_exteriorBufferedRoots n)] with z hz
   exact Or.inr (le_of_lt hz)
 
+
 /-- If the reference root measure is dominated by area, almost every sampled
 root lies in one of the interior or exterior buffered regions. -/
 theorem IsWholePlaneGFF.ae_ae_buffered_root_cover

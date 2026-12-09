@@ -95,6 +95,7 @@ theorem planarBrownian_hitting_probability_ge_of_circle
   apply exitTime_le_of_shift_exitTime_le ω ((τ ω).untopD 0) ?_ hω
   simpa [τ, ENNReal.coe_toNNReal (ne_of_lt hf)] using ht
 
+
 universe u
 
 /-- A stopped Green-potential representation yields the fine-support hitting

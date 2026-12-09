@@ -11,6 +11,7 @@ public import HarmonicBalls.Draft.Section2
 /-!
 # Common measure decoder on a ball containing `0`
 
+
 For a radius `R > 0` the punctured ball `X = B_R(0) \ {0}` is connected (`isPreconnected_ball_diff_zero`). It is covered
 by countably many balls `B j = ball (f j) (ρ j)` with `closedBall (f j) (ρ j) ⊆ X`, so that `0 ∉ closedBall` and the
 frozen local decoder `LocalLQGDecoderCommonFrozen` (Frozen/S11c.lean) applies to each `B j`. The local kernels are glued by

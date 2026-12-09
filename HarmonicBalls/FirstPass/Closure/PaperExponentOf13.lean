@@ -8,6 +8,7 @@ public import HarmonicBalls.FirstPass.Closure.Main12CanonicalOf13
 
 /-! # Paper-exponent records of the counted canonical closures, fed by the numbered Lemma 11.13
 
+
 The counted canonical closures `closure_11_11_canonical_of_11_13` (`FirstPass/Closure/Sec11CanonicalOf13.lean:29`) and
 `closure_1_2_faithful_canonical_of_11_13` (`FirstPass/Closure/Main12CanonicalOf13.lean:70`) take the numbered canonical
 Lemma 11.13, `h13 : CorrectedLemma11_13CanonicalStmt` (`FirstPass/S11i/Faithful.lean:102`), in place of the internal part (d)
@@ -81,5 +82,6 @@ theorem closure_1_2_paperExponent_of_11_13
     (hTor : TorhorstSimpleLoopFrozen) :
     HarmonicBallNoveltyFaithfulStmt.{u} :=
   closure_1_2_faithful_canonical_of_11_13 hDG hAff hCC hW hE hN hL1 hE1 hE3 hB hCamp hDecFrozen hDec hCM hAx h13 hTor
+
 
 end HarmonicBalls.Closure

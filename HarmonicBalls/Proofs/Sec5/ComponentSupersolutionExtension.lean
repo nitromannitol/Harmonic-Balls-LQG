@@ -144,4 +144,6 @@ theorem regularizedFamily_strongCompatibility_of_connectedComponentIn_eq_ball
     (by simpa using hzR) ht hΛ (by simpa using hcompact)
   simpa only [sdiff_empty, clusterOn_ball μ hR.ne', hc] using h
 
+
+
 end HarmonicBalls
