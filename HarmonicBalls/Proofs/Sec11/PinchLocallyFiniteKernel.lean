@@ -2,7 +2,7 @@ module
 
 public import HarmonicBalls.Steps.Sec11.PinchJointMeasure
 
-@[expose] public section
+public section
 
 /-! # Kernel representation of a locally finite random measure
 
