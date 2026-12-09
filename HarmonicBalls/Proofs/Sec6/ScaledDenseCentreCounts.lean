@@ -16,7 +16,7 @@ namespace HarmonicBalls.Section6
 open MeasureTheory Metric Set Filter Topology
 open scoped ENNReal
 
-private instance : Nonempty (ball (0 : ℂ) ((1 : ℝ) / 100)) :=
+instance : Nonempty (ball (0 : ℂ) ((1 : ℝ) / 100)) :=
   ⟨⟨0, mem_ball_self (by norm_num)⟩⟩
 
 /-- A deterministic countable family dense in the relative centre ball. -/
